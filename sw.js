@@ -1,6 +1,6 @@
-const C='dgt-v06';
+const C='dgt-v07';
 const ROOT=new URL('./',self.location.href);
-const SHELL=['./','./index.html','./manifest.json'].map(p=>new URL(p,ROOT).href);
+const SHELL=['./','./index.html','./manifest.json','./curriculum.js'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>/^dgt-v\d+$/.test(k)&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

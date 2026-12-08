@@ -1,0 +1,115 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+const vm = require('node:vm');
+
+const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+
+function openApp(storage = new Map()) {
+  const app = {};
+  const elements = new Map();
+  const answers = [0, 1, 2].map(n => ({
+    dataset: {n}, classList: new Set()
+  }));
+  const chapters = Array.from({length: 16}, (_, lesson) => ({dataset: {lesson}}));
+  const button = id => {
+    if (!app.innerHTML.includes('id="' + id + '"')) return null;
+    if (!elements.has(id)) elements.set(id, {});
+    return elements.get(id);
+  };
+  const context = vm.createContext({
+    window: {},
+    navigator: {},
+    document: {
+      getElementById: id => id === 'app' ? app : button(id),
+      querySelectorAll: selector => selector === '.answer' ? answers : chapters
+    },
+    localStorage: {
+      getItem: key => storage.get(key) ?? null,
+      setItem: (key, value) => storage.set(key, value)
+    }
+  });
+  vm.runInContext(read('curriculum.js'), context);
+  vm.runInContext(read('index.html').match(/<script>([\s\S]+?)<\/script>/)[1], context);
+  return {app, answers, chapters, button, run: code => vm.runInContext(code, context)};
+}
+
+test('bank has unique permanent IDs, three distinct options and valid answers', () => {
+  const {run, app} = openApp();
+  assert.equal(run('Q.length'), 39);
+  assert.equal(run('new Set(Q.map(q => q.id)).size'), 39);
+  assert.equal(run('new Set(Q.map(q => q[0])).size'), 39);
+  assert.equal(run(`Q.every(q => q.id && q[0] && q[1] && q[6]
+    && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
+    && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
+  assert.match(app.innerHTML, /39 вопросов/);
+});
+
+test('each developed chapter opens its quiz from the lesson screen', () => {
+  const {app, button, chapters} = openApp();
+  for (const [chapter, count] of [[0, 6], [3, 7], [7, 9], [8, 15]]) {
+    button('lessons').onclick();
+    chapters[chapter].onclick();
+    assert.match(app.innerHTML, new RegExp('Тест по уроку · ' + count));
+    button('chapter-quiz').onclick();
+    assert.match(app.innerHTML, new RegExp('Вопрос 1 / ' + count));
+    button('exit').onclick();
+  }
+  button('lessons').onclick();
+  chapters[2].onclick();
+  assert.equal(button('chapter-quiz'), null);
+});
+
+test('old mistakes migrate and a new mistake survives reopening and clears after correction', () => {
+  const storage = new Map([['errors-v05', '[0, 7, 999, 0]']]);
+  const initial = openApp(storage);
+  assert.deepEqual(JSON.parse(storage.get('errors-v06')), ['concept-herd', 'sign-stop']);
+  initial.button('lessons').onclick();
+  initial.chapters[7].onclick();
+  initial.button('chapter-quiz').onclick();
+  initial.answers[0].onclick();
+  initial.button('next').onclick();
+  initial.answers[1].onclick();
+  assert.ok(JSON.parse(storage.get('errors-v06')).includes('priority-right'));
+
+  const reopened = openApp(storage);
+  reopened.button('errors').onclick();
+  reopened.answers[0].onclick();
+  reopened.button('next').onclick();
+  reopened.answers[1].onclick();
+  reopened.button('next').onclick();
+  reopened.answers[0].onclick();
+  reopened.button('next').onclick();
+  assert.deepEqual(JSON.parse(storage.get('errors-v06')), []);
+  assert.match(reopened.app.innerHTML, /3 \/ 3/);
+});
+
+test('offline shell precaches and serves the curriculum after a network failure', async () => {
+  const handlers = {};
+  const cached = new Map();
+  const cache = {
+    async addAll(urls) { for (const url of urls) cached.set(url, new Response(url)); },
+    async match(url) { return cached.get(url); }
+  };
+  vm.runInNewContext(read('sw.js'), {
+    self: {
+      location: {href: 'https://example.test/dgt-trainer/sw.js'},
+      addEventListener: (name, handler) => { handlers[name] = handler; },
+      skipWaiting: () => {}
+    },
+    URL, Response,
+    caches: {open: async () => cache},
+    fetch: async () => { throw new Error('offline'); }
+  });
+  let installed;
+  handlers.install({waitUntil: promise => { installed = promise; }});
+  await installed;
+  const url = 'https://example.test/dgt-trainer/curriculum.js';
+  let response;
+  handlers.fetch({
+    request: {url, method: 'GET', mode: 'no-cors'},
+    respondWith: promise => { response = promise; }
+  });
+  assert.equal(await (await response).text(), url);
+});
