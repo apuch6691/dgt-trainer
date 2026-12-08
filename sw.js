@@ -1,4 +1,4 @@
-const C='dgt-v090';
+const C='dgt-v0100';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./curriculum.js','./exam.js','./priority-crossing.svg','./icon-192.png','./icon-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));

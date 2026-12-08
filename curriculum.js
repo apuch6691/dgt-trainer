@@ -1,6 +1,88 @@
 const trafficRules = 'https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514';
 
+// Editorial records share a source rule, while identities remain permanent.
+const sourceGroups = [
+  [0,"LSV","ani","приложение I, п. 1","concept-herd concept-instructor"],
+  [0,"LSV","ani","приложение I, п. 4","concept-walking-bike concept-stroller concept-wheelchair concept-moped-rider"],
+  [3,"RGC","a50","50.1","speed-urban-single speed-shared-surface speed-bus-lane speed-two-each speed-count-direction"],
+  [3,"RGC","a50","50.2","speed-posted-lower"],
+  [3,"RGC","a50","50.5","speed-travesia"],
+  [4,"RGC","a80","80.1","reverse-missed-turn reverse-dead-end reverse-minimum"],
+  [4,"RGC","a80","80.2","reverse-parking-limit reverse-junction"],
+  [4,"RGC","a80","80.3","reverse-motorway"],
+  [4,"RGC","a81","81.1","reverse-obscured"],
+  [4,"RGC","a81","81.3","reverse-pedestrian"],
+  [7,"RGC","a57","57.1","priority-crossing priority-right priority-paved priority-tram priority-roundabout priority-motorway-entry"],
+  [7,"RGC","a59","59.1","priority-blocked-exit"],
+  [7,"RGC","a58","58.1","priority-yield-braking"],
+  [7,"RGC","a56","56.5","priority-yield-empty"],
+  [7,"RGC","a69","69","priority-emergency"],
+  [8,"RGC","a56","56.5","sign-stop"],
+  [8,"RGC","a56","56.3 и приложение I, 4.2","signal-red"],
+  [8,"RGC","a133","133.1","agent-over-green"],
+  [8,"RGC","a141","приложение I, 1.1.a","agent-vertical-inside agent-vertical-safety"],
+  [8,"RGC","a141","приложение I, 1.1.b","agent-horizontal-crossing agent-horizontal-lowered"],
+  [8,"RGC","a141","приложение I, 1.1.c","agent-swinging-light"],
+  [8,"RGC","a141","приложение I, 1.1.d","agent-arm-slow"],
+  [8,"RGC","a141","приложение I, 1.1.e","agent-whistle-short agent-whistle-long"],
+  [8,"RGC","a141","приложение I, 1.2.a–d","agent-flag-red agent-flag-green agent-flag-yellow agent-vehicle-arm-stop"],
+  [9,"LSV","a13","13.3 и приложение II, п. 8","driver-phone"],
+  [13,"RGC","a117","117.1","safety-belt"],
+  [13,"RGC","a14","14.1","cargo-sliding cargo-lights"],
+  [13,"RGC","a14","14.2","cargo-dust"],
+  [13,"RGC","a15","15.3","cargo-divisible cargo-indivisible"],
+  [13,"RGC","a15","15.6","cargo-panel cargo-full-width cargo-night"],
+  [6,"RGC","a94","94.1.b","stop-crosswalk"],
+  [6,"RGC","a94","94.1.e","stop-tram"],
+  [6,"RGC","a94","94.1.f","stop-hidden-sign"],
+  [6,"RGC","a94","94.1.g","stop-motorway-rest"],
+  [6,"RGC","a94","94.1.a","stop-tunnel"],
+  [6,"RGC","a94","94.1.h","stop-bicycle-lane"],
+  [6,"RGC","a94","94.1.d","stop-turn-space"],
+  [6,"RGC","a92","92.1","park-alignment"],
+  [6,"RGC","a94","94.2.b","park-time-limit"],
+  [14,"RGC","a54","54.1","gap-wet"],
+  [14,"RGC","a54","54.1","gap-brake-test"],
+  [14,"RGC","a54","54.2","gap-overtaker"],
+  [14,"RGC","a54","54.2","gap-long-combination"],
+  [14,"RGC","a54","54.1, 54.3.a","gap-city"],
+  [14,"RGC","a54","54.1, 54.3.b","gap-no-passing"],
+  [14,"RGC","a54","54.2","gap-heavy"],
+  [14,"RGC","a53","53.1","gap-planned-slowing"]
+];
+const editorialRecords = {};
+for (const [chapter, law, anchor, article, ids] of sourceGroups) {
+  const documentId = law === 'RGC' ? 'BOE-A-2003-23514' : 'BOE-A-2015-11722';
+  for (const id of ids.split(' ')) {
+    if (editorialRecords[id]) throw Error('Repeated editorial ID: ' + id);
+    editorialRecords[id] = {
+      category: 'B', chapter, subtopic: id, level: ['priority-crossing','reverse-dead-end','gap-heavy','cargo-indivisible','agent-horizontal-lowered'].includes(id) ? 'повышенная' : 'базовая',
+      article, source: 'https://www.boe.es/buscar/act.php?id='+documentId+'#'+anchor,
+      reviewed: '2026-12-08', revision: '0.10.0', status: 'published',
+      origin: 'Авторская тренировка проекта', rights: 'Собственный текст проекта',
+      artwork: id === 'priority-crossing' ? 'Схема проекта, f5a8ac1' : null
+    };
+  }
+}
+
 const optionsRu = {
+  'stop-crosswalk': ["Да, с работающим двигателем","Нет, нужно выбрать другое место","Да, если сначала осмотреться"],
+  'stop-tram': ["Да, если колесо не касается рельса","Да, на минуту","Нет, нужно оставить место для трамвая"],
+  'stop-hidden-sign': ["В другом месте, где знак останется виден","Перед знаком с аварийной сигнализацией","Здесь, если оставаться за рулём"],
+  'stop-motorway-rest': ["На правой обочине","В специально отведённом месте","В конце полосы разгона"],
+  'stop-tunnel': ["Да, с ближним светом","Да, если никто не приближается","Нет, остановка запрещена"],
+  'stop-bicycle-lane': ["Нет, даже для короткой доставки","Да, если разгружать справа","Да, если не видно велосипедов"],
+  'stop-turn-space': ["Да, если ждать в машине","Нет, это помешает повороту","Да, если автобус ещё не подъехал"],
+  'park-alignment': ["По диагонали к бордюру","Поперёк улицы","Параллельно краю проезжей части"],
+  'park-time-limit': ["Нет, разрешение не продлевает предельный срок","Да, до возвращения инспектора","Да, пока разрешение видно"],
+  'gap-wet': ["Дистанцию, нужную для остановки без наезда на машину впереди","Только боковой интервал до бордюра","Только указанное на знаках ограничение"],
+  'gap-brake-test': ["Остановиться после лёгкого касания","Остановиться без столкновения","Обогнать, не проверяя другую полосу"],
+  'gap-overtaker': ["Чтобы она могла ехать по обочине","Чтобы обогнала всех за один раз","Чтобы ей хватило места безопасно завершить обгон"],
+  'gap-long-combination': ["50 метров","30 метров","11 метров"],
+  'gap-city': ["Только длину своей машины","Достаточную для остановки без наезда","Никакой при скорости менее 30 км/ч"],
+  'gap-no-passing': ["Чтобы другие могли обгонять по обочине","Исключительно чтобы прочитать её номер","Чтобы успеть остановиться при её резком торможении"],
+  'gap-heavy': ["Нет, учитываются характеристики машины, которая обязана сохранять дистанцию","Да, за любым грузовиком","Да, но только с пассажирами"],
+  'gap-planned-slowing': ["Сначала затормозить, затем посмотреть","Убедиться в безопасности для тех, кто сзади, и предупредить их","Выключить стоп-сигналы"],
   "concept-herd": ["Водитель","Пешеход","Пассажир"],
   "concept-stroller": ["Правила для велосипедистов","Правила для пешеходов","Правила для водителей мопедов"],
   "concept-moped-rider": ["Пешеход из-за низкой скорости","Пешеход, если мотор работает на холостом ходу","Водитель мопеда"],
@@ -62,6 +144,45 @@ const optionsRu = {
 // Each question has a permanent ID, Spanish prompt, Russian translation,
 // three Spanish options, a zero-based answer, and a Russian explanation.
 const curriculum = {
+  6: {
+    title: 'Остановка и стоянка: выбор места',
+    source: [trafficRules + '#a94', 'RGC, ст. 92, 94'],
+    paragraphs: [
+      "Перед высадкой пассажира осмотри место. На самом пешеходном или велосипедном переходе, на железнодорожном переезде и в тоннеле останавливаться по собственному желанию запрещено. Длительность и включённая аварийная сигнализация ничего не меняют.",
+      "Оставляй другим участникам возможность увидеть знаки, повернуть и проехать. Даже стоя в стороне от трамвайных рельсов, можно перекрыть путь вагону. На autopista и autovía для обычной остановки выбирай специально отведённое место.",
+      "Общее положение машины при остановке и стоянке — параллельно краю проезжей части. Иное расположение возможно, если его предполагают условия дороги, например разметка парковочных мест. Запрет остановки включает запрет стоянки."
+    ],
+    questions: [
+      ["stop-crosswalk","Quiere dejar a un pasajero sobre un paso de peatones vacío. ¿Puede parar allí unos segundos?","Можно ли на несколько секунд остановиться на пустом пешеходном переходе для высадки пассажира?",["Sí, sin apagar el motor","No, debe elegir otro lugar","Sí, si mira antes"],1,"Запрет действует на самом переходе независимо от того, есть ли пешеходы."],
+      ["stop-tram","Su turismo quedaría fuera de los raíles, pero el lateral impediría que pasara el tranvía. ¿Puede parar?","Машина будет вне рельсов, но помешает проезду трамвая. Можно ли остановиться?",["Sí, si no toca el raíl","Sí, durante un minuto","No, también debe dejar espacio al tranvía"],2,"Учитывается доступный вагону габарит, а не только положение колёс автомобиля."],
+      ["stop-hidden-sign","Al parar para consultar el mapa, su vehículo ocultaría una señal de STOP a quienes deben verla. ¿Dónde debe parar?","Вы хотите свериться с картой, но машина закроет STOP от водителей, которым он адресован. Где остановиться?",["En otro lugar donde la señal siga visible","Delante de la señal con los intermitentes puestos","Allí si permanece al volante"],0,"Нельзя останавливаться так, чтобы закрывать знак от участников, к которым он относится."],
+      ["stop-motorway-rest","En una autopista quiere parar para hacer una llamada. No hay emergencia. ¿Qué lugar es adecuado?","На автомагистрали вы хотите остановиться для звонка. Экстренной ситуации нет. Где это можно сделать?",["En el arcén derecho","En una zona habilitada para parar","Al final del carril de aceleración"],1,"Обычную остановку на автомагистрали разрешают в специально отведённой зоне."],
+      ["stop-tunnel","Un pasajero le pide una foto dentro de un túnel. ¿Puede parar voluntariamente junto a la pared?","Пассажир просит сделать фото в тоннеле. Можно ли добровольно остановиться у стены?",["Sí, con las luces de cruce","Sí, si no se acerca nadie","No, la parada está prohibida"],2,"Свободный участок у стены тоннеля не даёт разрешения на остановку для фото."],
+      ["stop-bicycle-lane","Un repartidor quiere detener su turismo un momento en un carril reservado a bicicletas. ¿Está permitido?","Курьер хочет ненадолго остановить легковую машину на выделенной велополосе. Разрешено ли это?",["No, aunque la entrega sea breve","Sí, si descarga por la derecha","Sí, si no ve bicicletas"],0,"Велополосу оставляют свободной. Цель доставки не снимает запрет."],
+      ["stop-turn-space","Cerca de una esquina, su parada impediría a un autobús completar el giro. ¿Puede dejar allí el coche para recoger a alguien?","У угла ваша машина помешает автобусу повернуть. Можно ли там остановиться, чтобы забрать пассажира?",["Sí, si espera dentro","No, porque dificulta el giro","Sí, si el autobús aún no ha llegado"],1,"При выборе места у перекрёстка нужно сохранить пространство для поворота других машин."],
+      ["park-alignment","En una calle sin marcas de estacionamiento ni circunstancias especiales, ¿cómo coloca el turismo al aparcar?","На улице нет парковочной разметки и особых обстоятельств. Как поставить автомобиль?",["En diagonal al bordillo","Perpendicular al eje de la calle","Paralelo al borde de la calzada"],2,"Общее положение при парковке — параллельно краю проезжей части."],
+      ["park-time-limit","Ha terminado el tiempo máximo autorizado por la ordenanza para una plaza regulada. ¿Puede seguir estacionado con el distintivo anterior?","Истёк максимальный срок парковки, установленный муниципальными правилами. Можно ли остаться с прежним разрешением?",["No, el distintivo no amplía el tiempo máximo","Sí, hasta que vuelva el agente","Sí, mientras el distintivo sea visible"],0,"Даже при наличии разрешения нельзя превышать максимальное время стоянки."]
+    ]
+  },
+  14: {
+    title: 'Дистанция: торможение и место для обгона',
+    source: [trafficRules + '#a54', 'RGC, ст. 53–54'],
+    paragraphs: [
+      "Оставляй до машины впереди столько места, чтобы при её резком торможении остановиться без столкновения. Оцени скорость, сцепление шин с дорогой и условия торможения. На мокром покрытии привычного сухого интервала может не хватить.",
+      "На загородной дороге с одной полосой в каждом направлении, где обгон возможен и разрешён, учитывай и водителя позади. Если сам не обозначил намерение обгонять, оставь место, чтобы другой водитель мог безопасно завершить обгон. Для состава длиной более 10 м или машины с разрешённой максимальной массой более 3500 кг в этих условиях требуется минимум 50 м.",
+      "В населённом пункте, на участке с запретом обгона, при нескольких полосах в одном направлении или очень плотном потоке дополнительное требование для обгона не действует. Дистанция для безопасного торможения всё равно нужна. При плановом существенном снижении скорости заранее проверь обстановку сзади и предупреди других установленным способом."
+    ],
+    questions: [
+      ["gap-wet","Empieza a llover y disminuye la adherencia. A igual velocidad, ¿qué debe revisar?","Начался дождь и сцепление ухудшилось. Что пересмотреть при прежней скорости?",["La distancia necesaria para detenerse sin alcanzar al de delante","Solo la distancia lateral al bordillo","Solo el límite indicado por las señales"],0,"Дистанция зависит в том числе от сцепления. При ухудшении сцепления оставь больше места."],
+      ["gap-brake-test","El turismo de delante frena bruscamente. ¿Qué debe permitir la separación que mantenía usted?","Машина впереди резко затормозила. Что должна позволить выбранная вами дистанция?",["Detenerse después de un contacto leve","Detenerse sin colisionar","Adelantar sin mirar el otro carril"],1,"Критерий безопасной дистанции — возможность остановиться без наезда."],
+      ["gap-overtaker","En una carretera fuera de poblado con un carril por sentido se puede adelantar. No piensa adelantar al camión de delante. ¿Qué debe facilitar al turismo que le sigue?","За городом одна полоса в каждом направлении, обгон возможен. Вы не собираетесь обгонять грузовик впереди. Что учесть для машины сзади?",["Que pueda circular por el arcén","Que adelante a todos de una vez","Que tenga espacio para completar con seguridad su adelantamiento"],2,"При этих условиях нужен промежуток, куда обгоняющий сможет безопасно вернуться."],
+      ["gap-long-combination","Conduce un conjunto de 11 m fuera de poblado por una vía de un carril por sentido. Puede adelantarse, el tráfico es fluido y usted no va a adelantar. ¿Qué separación mínima específica debe guardar?","Вы ведёте состав длиной 11 м за городом. По одной полосе на направление, обгон разрешён, поток свободный, сами вы не обгоняете. Какой специальный минимум дистанции?",["50 metros","30 metros","11 metros"],0,"Состав длиннее 10 м в этих условиях должен оставлять минимум 50 м."],
+      ["gap-city","Circula por una calle urbana detrás de otro turismo. ¿Qué distancia debe conservar aunque no tenga que dejar un hueco especial para adelantamientos?","Вы едете по городской улице за другой машиной. Какую дистанцию нужно сохранять даже без специального промежутка для обгона?",["Solo la longitud de su vehículo","La necesaria para detenerse sin alcanzarla","Ninguna si circulan a menos de 30 km/h"],1,"Городское исключение касается места для обгона, а требование безопасного торможения остаётся."],
+      ["gap-no-passing","En un tramo donde está prohibido adelantar, ¿por qué debe seguir guardando distancia con el vehículo precedente?","Почему на участке с запретом обгона всё ещё нужна дистанция до машины впереди?",["Para que otros le adelanten por el arcén","Únicamente para leer su matrícula","Para poder detenerse si frena de golpe"],2,"Запрет обгона не устраняет риск попутного столкновения."],
+      ["gap-heavy","Un camión de 7.500 kg de MMA le precede y usted conduce un turismo de 4 m y 1.700 kg de MMA. ¿Se le impone a usted el mínimo especial de 50 m solo por la masa del camión?","Перед вами грузовик с разрешённой максимальной массой 7500 кг. Вы на легковом автомобиле длиной 4 м с РММ 1700 кг. Обязателен ли для вас специальный минимум 50 м только из-за массы грузовика?",["No, cuentan las características del vehículo que debe guardar la separación","Sí, siempre detrás de un camión","Sí, pero solo con pasajeros"],0,"Масса машины впереди сама по себе не вводит специальный минимум для следующей за ней легковой машины."],
+      ["gap-planned-slowing","Va a reducir considerablemente la velocidad por conveniencia, sin peligro inminente. ¿Qué debe hacer antes?","Вы собираетесь значительно снизить скорость, непосредственной опасности нет. Что сделать заранее?",["Frenar primero y mirar después","Comprobar que es seguro para quienes le siguen y advertirlo","Apagar las luces de freno"],1,"Перед плановым существенным замедлением нужно убедиться в безопасности для других и предупредить их."]
+    ]
+  },
   4: {
     title: "Задний ход: когда и на какое расстояние",
     source: [trafficRules + '#a80', 'RGC, ст. 80–81'],

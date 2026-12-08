@@ -13,8 +13,7 @@ function shuffled(values) {
 }
 
 function examTopic(id) {
-  if (id === 'driver-phone') return 9;
-  return Number(Object.keys(lessonQuestions).find(key => lessonQuestions[key].some(q => q.id === id)));
+  return editorialRecords[id].chapter;
 }
 
 function newExam(now) {

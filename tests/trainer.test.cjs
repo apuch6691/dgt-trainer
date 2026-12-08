@@ -15,13 +15,14 @@ function openApp(storage = new Map()) {
   const chapters = Array.from({length: 16}, (_, lesson) => ({dataset: {lesson}}));
   const button = id => {
     if (!app.innerHTML.includes('id="' + id + '"')) return null;
-    if (!elements.has(id)) elements.set(id, {});
+    if (!elements.has(id)) elements.set(id, {append() {}});
     return elements.get(id);
   };
   const context = vm.createContext({
     window: {},
     navigator: {},
     document: {
+      createElement: () => ({style:{}}),
       getElementById: id => id === 'app' ? app : button(id),
       querySelectorAll: selector => selector === '.answer' ? answers : chapters
     },
@@ -37,14 +38,16 @@ function openApp(storage = new Map()) {
 
 test('bank has unique permanent IDs, three distinct options and valid answers', () => {
   const {run, app} = openApp();
-  assert.equal(run('Q.length'), 56);
-  assert.equal(run('new Set(Q.map(q => q.id)).size'), 56);
-  assert.equal(run('new Set(Q.map(q => q[0])).size'), 56);
+  assert.equal(run('Q.length'), 73);
+  assert.equal(run('new Set(Q.map(q => q.id)).size'), 73);
+  assert.equal(run('new Set(Q.map(q => q[0])).size'), 73);
   assert.equal(run(`Q.every(q => q.id && q[0] && q[1] && q[6]
     && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
     && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
-  assert.match(app.innerHTML, /56 вопросов/);
-  assert.equal(run('Object.keys(optionsRu).length'), 56);
+  assert.match(app.innerHTML, /73 вопроса/);
+  assert.equal(run('Q.every(q => editorialRecords[q.id]?.source.startsWith("https://www.boe.es/") && L[editorialRecords[q.id].chapter] && editorialRecords[q.id].article && editorialRecords[q.id].reviewed)'),true);
+  assert.equal(run('Object.keys(editorialRecords).length'),73);
+  assert.equal(run('Object.keys(optionsRu).length'), 73);
   assert.equal(run(`Q.every(q => optionsRu[q.id]?.length === 3 &&
     optionsRu[q.id].every(a => a.trim()) && new Set(optionsRu[q.id]).size === 3)`), true);
 });
@@ -62,7 +65,7 @@ test('opening the app preserves stored history even if this build cannot interpr
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
   const {app, button, chapters} = openApp();
-  for (const [chapter, count] of [[0, 6], [3, 7], [4, 8], [7, 10], [8, 15], [13, 9]]) {
+  for (const [chapter, count] of [[0, 6], [3, 7], [4, 8], [6, 9], [14, 8], [7, 10], [8, 15], [13, 9]]) {
     button('lessons').onclick();
     chapters[chapter].onclick();
     assert.match(app.innerHTML, new RegExp('Тест по уроку · ' + count));

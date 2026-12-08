@@ -41,7 +41,7 @@ async function main() {
     await other.close();
     await page.goto(base);
     await page.locator('#start').click();
-    for (let i=0; i<56; i++) {
+    for (let i=0; i<73; i++) {
       assert.equal(await page.locator('.answer').count(),3);
       assert.equal(await page.locator('.option-ru:visible').count(),0);
       await page.locator('#translate').click();
@@ -50,7 +50,7 @@ async function main() {
       await page.locator('.answer').nth(await page.evaluate(() => items[i][5])).click();
       await page.locator('#next').click();
     }
-    assert.match(await page.locator('#app').innerText(),/56 \/ 56/);
+    assert.match(await page.locator('#app').innerText(),/73 \/ 73/);
     await context.setOffline(true);
     await page.reload();
     await page.goto(base+'#priority-crossing');
@@ -102,7 +102,7 @@ async function main() {
     await page.locator('#begin-exam').waitFor();
     assert.equal(await page.evaluate(()=>examData().history[0].mistakes.length),30);
     assert.deepEqual(errors,[]);
-    console.log('Browser passed: 56 translations and answers, score, offline reload, diagram, retry, portrait and landscape.');
+    console.log('Browser passed: 73 translations and answers, score, offline reload, diagram, retry, portrait and landscape.');
   } finally {
     if (browser) await browser.close();
     server.close();
