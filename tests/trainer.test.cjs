@@ -37,18 +37,18 @@ function openApp(storage = new Map()) {
 
 test('bank has unique permanent IDs, three distinct options and valid answers', () => {
   const {run, app} = openApp();
-  assert.equal(run('Q.length'), 39);
-  assert.equal(run('new Set(Q.map(q => q.id)).size'), 39);
-  assert.equal(run('new Set(Q.map(q => q[0])).size'), 39);
+  assert.equal(run('Q.length'), 40);
+  assert.equal(run('new Set(Q.map(q => q.id)).size'), 40);
+  assert.equal(run('new Set(Q.map(q => q[0])).size'), 40);
   assert.equal(run(`Q.every(q => q.id && q[0] && q[1] && q[6]
     && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
     && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
-  assert.match(app.innerHTML, /39 вопросов/);
+  assert.match(app.innerHTML, /40 вопросов/);
 });
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
   const {app, button, chapters} = openApp();
-  for (const [chapter, count] of [[0, 6], [3, 7], [7, 9], [8, 15]]) {
+  for (const [chapter, count] of [[0, 6], [3, 7], [7, 10], [8, 15]]) {
     button('lessons').onclick();
     chapters[chapter].onclick();
     assert.match(app.innerHTML, new RegExp('Тест по уроку · ' + count));
@@ -70,8 +70,10 @@ test('old mistakes migrate and a new mistake survives reopening and clears after
   initial.button('chapter-quiz').onclick();
   initial.answers[0].onclick();
   initial.button('next').onclick();
-  initial.answers[1].onclick();
-  assert.ok(JSON.parse(storage.get('errors-v06')).includes('priority-right'));
+  assert.match(initial.app.innerHTML, /src="priority-crossing.svg"/);
+  initial.answers[0].onclick();
+  assert.equal(initial.button('diagram').src, 'priority-crossing.svg#solution');
+  assert.ok(JSON.parse(storage.get('errors-v06')).includes('priority-crossing'));
 
   const reopened = openApp(storage);
   reopened.button('errors').onclick();
@@ -79,7 +81,7 @@ test('old mistakes migrate and a new mistake survives reopening and clears after
   reopened.button('next').onclick();
   reopened.answers[1].onclick();
   reopened.button('next').onclick();
-  reopened.answers[0].onclick();
+  reopened.answers[1].onclick();
   reopened.button('next').onclick();
   assert.deepEqual(JSON.parse(storage.get('errors-v06')), []);
   assert.match(reopened.app.innerHTML, /3 \/ 3/);
