@@ -37,18 +37,18 @@ function openApp(storage = new Map()) {
 
 test('bank has unique permanent IDs, three distinct options and valid answers', () => {
   const {run, app} = openApp();
-  assert.equal(run('Q.length'), 40);
-  assert.equal(run('new Set(Q.map(q => q.id)).size'), 40);
-  assert.equal(run('new Set(Q.map(q => q[0])).size'), 40);
+  assert.equal(run('Q.length'), 56);
+  assert.equal(run('new Set(Q.map(q => q.id)).size'), 56);
+  assert.equal(run('new Set(Q.map(q => q[0])).size'), 56);
   assert.equal(run(`Q.every(q => q.id && q[0] && q[1] && q[6]
     && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
     && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
-  assert.match(app.innerHTML, /40 вопросов/);
+  assert.match(app.innerHTML, /56 вопросов/);
 });
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
   const {app, button, chapters} = openApp();
-  for (const [chapter, count] of [[0, 6], [3, 7], [7, 10], [8, 15]]) {
+  for (const [chapter, count] of [[0, 6], [3, 7], [4, 8], [7, 10], [8, 15], [13, 9]]) {
     button('lessons').onclick();
     chapters[chapter].onclick();
     assert.match(app.innerHTML, new RegExp('Тест по уроку · ' + count));

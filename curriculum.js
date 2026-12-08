@@ -3,6 +3,44 @@ const trafficRules = 'https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514';
 // Each question has a permanent ID, Spanish prompt, Russian translation,
 // three Spanish options, a zero-based answer, and a Russian explanation.
 const curriculum = {
+  4: {
+    title: "Задний ход: когда и на какое расстояние",
+    source: [trafficRules + '#a80', 'RGC, ст. 80–81'],
+    paragraphs: [
+      "Пропустил поворот? Если можно ехать вперёд, продолжай путь. Задний ход (marcha atrás) допускается, когда невозможно ни продолжить движение вперёд, ни повернуть или развернуться, а также как необходимая часть другого манёвра. Проезжай только минимально необходимое расстояние.",
+      "При остановке, парковке или выезде в поток задним ходом можно проехать до 15 метров включительно. Заезжать на перекрёсток при этом запрещено даже на один метр. На autopista и autovía водитель обычной легковой машины не может сдавать назад даже по обочине.",
+      "Перед манёвром подай сигнал и проверь пространство за машиной. Если обзор закрыт, при необходимости выйди и осмотрись или попроси кого-нибудь подсказать. Двигайся медленно. Заметив рядом пешехода, животное или другую машину либо услышав предупреждение, сразу остановись."
+    ],
+    questions: [
+      ["reverse-missed-turn","Ha pasado la calle donde quería girar. Puede seguir de frente. ¿Qué debe hacer?","Вы пропустили поворот и можете ехать вперёд. Что делать?",["Retroceder hasta el giro","Continuar y buscar otro itinerario","Retroceder si no supera 15 metros"],1,"Пропущенный поворот сам по себе не даёт права двигаться задним ходом."],
+      ["reverse-parking-limit","Para estacionar necesitaría retroceder 18 metros por una calle recta. ¿Está permitido?","Для парковки придётся сдать назад 18 метров по прямой улице. Можно ли так сделать?",["Sí, si no hay cruce","Sí, si es de día","No, supera el máximo permitido"],2,"При парковке предел составляет 15 метров, даже если на пути нет перекрёстка."],
+      ["reverse-junction","Al salir de una plaza tendría que retroceder cuatro metros e invadir un cruce. ¿Puede hacerlo?","Чтобы выехать с парковки, нужно сдать назад четыре метра и заехать на перекрёсток. Можно ли?",["No, porque invadiría el cruce","Sí, porque son menos de 15 metros","Sí, si señaliza antes"],0,"При выезде в поток задним ходом запрещено заезжать на перекрёсток. Малое расстояние этого не меняет."],
+      ["reverse-motorway","Se pasa de la salida de una autovía. El arcén está libre. ¿Puede retroceder por él?","Вы проехали свой съезд с autovía. Обочина свободна. Можно ли вернуться по ней задним ходом?",["Sí, hasta el inicio del ramal","No, debe continuar hasta otra salida","Sí, con los intermitentes de emergencia"],1,"На autovía запрет заднего хода распространяется и на обочину."],
+      ["reverse-dead-end","Una calle termina en un muro. No puede avanzar, girar ni dar la vuelta. ¿Cuánto puede retroceder?","Улица упирается в стену. Нельзя ехать вперёд, повернуть или развернуться. Насколько можно сдать назад?",["Siempre hasta 15 metros y nada más","Hasta cualquier plaza libre","Solo la distancia imprescindible para salir"],2,"В тупике действует критерий необходимого расстояния. Предел 15 метров относится к остановке, парковке и выезду в поток."],
+      ["reverse-obscured","Antes de retroceder, no ve un espacio detrás del coche. ¿Cómo debe proceder?","Перед задним ходом часть пространства за машиной не видна. Как поступить?",["Comprobarlo, bajando o pidiendo ayuda si hace falta","Retroceder hasta verlo por el espejo","Tocar el claxon y empezar"],0,"До начала манёвра водитель должен убедиться в безопасности всего пути."],
+      ["reverse-pedestrian","Mientras retrocede aparece una persona junto al coche. ¿Qué debe hacer primero?","Вы сдаёте назад, и рядом с машиной появляется человек. Что сделать в первую очередь?",["Acelerar para terminar antes","Detener el vehículo de inmediato","Seguir si la persona le mira"],1,"Сразу остановись и оцени обстановку. При необходимости откажись от манёвра."],
+      ["reverse-minimum","Para completar el estacionamiento basta retroceder tres metros. ¿Qué recorrido debe hacer?","Чтобы завершить парковку, достаточно сдать назад три метра. Какое расстояние следует проехать?",["Los 15 metros completos","La mitad de la longitud de la calle","Solo los tres metros necesarios"],2,"Даже в пределах 15 метров двигайся назад лишь настолько, насколько требует манёвр."]
+    ]
+  },
+  13: {
+    title: "Как закрепить и обозначить груз",
+    source: [trafficRules + '#a14', 'RGC, ст. 14–15, 117'],
+    paragraphs: [
+      "В легковой машине с ремнями и водитель, и пассажиры по общему правилу пристёгиваются даже в короткой городской поездке (ст. 117). Перед поездкой проверь, что груз не сдвинется при торможении, не упадёт и не нарушит устойчивость машины. Осмотри автомобиль сзади: фонари и номер должны быть видны. Материал, который пылит или может рассыпаться, полностью укрой и закрепи покрытие.",
+      "Для обычного легкового автомобиля допустимый задний выступ считают от длины самой машины: до 10% для делимого груза и до 15% для неделимого. Например, у машины длиной четыре метра это 40 и 60 сантиметров соответственно.",
+      "Выступающий сзади груз обозначают щитом V-20 на его заднем конце. Если выступ занимает всю ширину задней части, нужны два щита по краям в форме перевёрнутой V. Ночью и при заметно ухудшенной видимости добавляют красный огонь."
+    ],
+    questions: [
+      ["cargo-sliding","Una caja pesada se desliza por el maletero al frenar. ¿Qué debe hacer antes de continuar?","При торможении тяжёлый ящик скользит в багажнике. Что нужно сделать до продолжения поездки?",["Colocarlo y sujetarlo para impedir desplazamientos peligrosos","Dejar abierta la tapa del maletero","Circular solo por vías urbanas"],0,"Закрепи ящик так, чтобы торможение или поворот не вызвали опасного смещения."],
+      ["cargo-lights","El equipaje trasero tapa un intermitente. ¿Puede iniciar la marcha así?","Багаж сзади закрывает указатель поворота. Можно ли так выезжать?",["Sí, si funciona el otro intermitente","No, debe dejar visible la señalización","Sí, mientras sea de día"],1,"Груз не должен скрывать световые сигналы автомобиля."],
+      ["cargo-dust","Transporta arena en un remolque abierto. ¿Cómo evita que se disperse durante el viaje?","Вы везёте песок в открытом прицепе. Как предотвратить его рассыпание?",["Mojando solo la capa superior","Circulando siempre despacio","Cubriendo la carga por completo y de forma eficaz"],2,"Пылящий или сыпучий материал необходимо полностью и надёжно укрыть."],
+      ["cargo-divisible","Un turismo mide cuatro metros. ¿Cuánto puede sobresalir por detrás una carga divisible?","Длина легкового автомобиля четыре метра. На сколько сзади может выступать делимый груз?",["40 centímetros","60 centímetros","80 centímetros"],0,"10% от четырёх метров — 40 сантиметров. Считают от длины автомобиля."],
+      ["cargo-indivisible","Transporta una pieza indivisible en un turismo de cuatro metros. ¿Cuál es el máximo saliente trasero?","Вы везёте неделимую деталь на легковой машине длиной четыре метра. Каков максимальный задний выступ?",["40 centímetros","60 centímetros","Un metro"],1,"Для неделимого груза допускается 15% от длины машины: 4 × 0,15 = 0,60 м."],
+      ["cargo-panel","De día, un objeto estrecho sobresale legalmente por detrás de su turismo. ¿Cómo lo señaliza?","Днём узкий предмет выступает сзади легковой машины в допустимых пределах. Как его обозначить?",["Con un pañuelo rojo","Con los intermitentes de emergencia","Con un panel V-20 en el extremo posterior"],2,"Даже небольшой допустимый выступ нужно обозначить щитом V-20 на конце груза."],
+      ["cargo-full-width","La carga sobresale por detrás a todo lo ancho del turismo. ¿Cómo coloca los paneles V-20?","Груз выступает сзади по всей ширине легковой машины. Как установить щиты V-20?",["Uno en cada extremo formando una V invertida","Uno solo en el centro","Dos juntos en el lado izquierdo"],0,"Два щита обозначают оба края выступа. Их полосы образуют перевёрнутую V."],
+      ["cargo-night","Al anochecer lleva una carga que sobresale por detrás, ya marcada con el panel V-20. ¿Qué debe añadir?","С наступлением ночи вы везёте выступающий сзади груз со щитом V-20. Что нужно добавить?",["Una luz blanca","Una luz roja","Un segundo panel en vez de luz"],1,"Ночью задний выступ дополнительно обозначают красным огнём. То же правило действует при существенно ограниченной видимости."]
+    ]
+  },
   3: {
     title: 'Как определить городской лимит',
     source: [trafficRules + '#a50', 'RGC, ст. 50'],
