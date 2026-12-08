@@ -56,7 +56,8 @@ test('opening the app preserves stored history even if this build cannot interpr
   assert.equal(storage.get('errors-v06'), '["future-id","concept-herd"]');
   run('start([Q[0]])');
   answers[0].onclick();
-  assert.equal(storage.get('errors-v06'), '["future-id"]');
+  assert.equal(run('readErrors().length'), 0);
+  assert.ok(storage.get('errors-v06').includes('future-id'));
 });
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
@@ -86,7 +87,7 @@ test('old mistakes migrate and a new mistake survives reopening and clears after
   assert.match(initial.app.innerHTML, /src="priority-crossing.svg"/);
   initial.answers[0].onclick();
   assert.equal(initial.button('diagram').src, 'priority-crossing.svg#solution');
-  assert.ok(JSON.parse(storage.get('errors-v06')).includes('priority-crossing'));
+  assert.ok(initial.run('readErrors()').includes('priority-crossing'));
 
   const reopened = openApp(storage);
   reopened.button('errors').onclick();
@@ -96,7 +97,7 @@ test('old mistakes migrate and a new mistake survives reopening and clears after
   reopened.button('next').onclick();
   reopened.answers[1].onclick();
   reopened.button('next').onclick();
-  assert.deepEqual(JSON.parse(storage.get('errors-v06')), []);
+  assert.equal(reopened.run('readErrors().length'), 0);
   assert.match(reopened.app.innerHTML, /3 \/ 3/);
 });
 

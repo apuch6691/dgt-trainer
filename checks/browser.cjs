@@ -33,6 +33,14 @@ async function main() {
       if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
     });
     await page.locator('#start').click();
+    const other = await context.newPage();
+    await other.goto(base+'#concept-herd');
+    await page.goto(base+'#concept-stroller');
+    await Promise.all([other.locator('.answer').nth(1).click(), page.locator('.answer').first().click()]);
+    assert.deepEqual(await page.evaluate(()=>readErrors().sort()), ['concept-herd','concept-stroller']);
+    await other.close();
+    await page.goto(base);
+    await page.locator('#start').click();
     for (let i=0; i<56; i++) {
       assert.equal(await page.locator('.answer').count(),3);
       assert.equal(await page.locator('.option-ru:visible').count(),0);
@@ -53,7 +61,7 @@ async function main() {
     await page.locator('#retry').click();
     await page.locator('.answer').nth(1).click();
     await page.locator('#next').click();
-    assert.equal(await page.evaluate(()=>localStorage.getItem('errors-v06')),'[]');
+    assert.equal(await page.evaluate(()=>readErrors().length),0);
     await page.setViewportSize({width:740,height:360});
     await page.reload();
     await page.locator('#diagram').waitFor();
