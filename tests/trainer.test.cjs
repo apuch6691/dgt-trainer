@@ -85,6 +85,21 @@ test('old mistakes migrate and a new mistake survives reopening and clears after
   assert.match(reopened.app.innerHTML, /3 \/ 3/);
 });
 
+test('study feedback reveals the answer and lets the learner retry just the missed question', () => {
+  const {run, app, answers, button} = openApp();
+  run('start(Q.slice(0, 2))');
+  answers[2].onclick();
+  assert.match(button('feedback').textContent, /Правильный ответ — Conductor/);
+  button('next').onclick();
+  answers[1].onclick();
+  button('next').onclick();
+  button('retry').onclick();
+  assert.match(app.innerHTML, /Вопрос 1 \/ 1/);
+  answers[0].onclick();
+  button('next').onclick();
+  assert.equal(button('retry'), null);
+});
+
 test('offline shell precaches and serves the curriculum after a network failure', async () => {
   const handlers = {};
   const cached = new Map();
