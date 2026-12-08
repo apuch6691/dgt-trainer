@@ -1,0 +1,68 @@
+// Set NODE_PATH to the directory containing Playwright and BROWSER_PATH to Chromium.
+const {chromium} = require('playwright');
+const assert = require('node:assert/strict');
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname, '..');
+const types = {'.html':'text/html', '.js':'application/javascript', '.json':'application/json', '.svg':'image/svg+xml', '.png':'image/png'};
+
+async function main() {
+  const server = http.createServer((req, res) => {
+    const url = new URL(req.url, 'http://localhost');
+    const name = url.pathname === '/dgt/' ? 'index.html' : url.pathname.slice(5);
+    if (!url.pathname.startsWith('/dgt/') || !/^[\w.-]+$/.test(name) || !types[path.extname(name)] || !fs.existsSync(path.join(root,name))) {
+      res.writeHead(404).end();
+      return;
+    }
+    res.setHeader('Content-Type', types[path.extname(name)]);
+    res.end(fs.readFileSync(path.join(root, name)));
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  let browser;
+  try {
+    browser = await chromium.launch({executablePath: process.env.BROWSER_PATH});
+    const context = await browser.newContext({viewport:{width:360,height:740}});
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', err => errors.push(err.message));
+    const base = 'http://127.0.0.1:' + server.address().port + '/dgt/';
+    await page.goto(base);
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+      if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
+    });
+    await page.locator('#start').click();
+    for (let i=0; i<56; i++) {
+      assert.equal(await page.locator('.answer').count(),3);
+      assert.equal(await page.locator('.option-ru:visible').count(),0);
+      await page.locator('#translate').click();
+      assert.equal(await page.locator('.option-ru:visible').count(),3);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await page.locator('.answer').nth(await page.evaluate(() => items[i][5])).click();
+      await page.locator('#next').click();
+    }
+    assert.match(await page.locator('#app').innerText(),/56 \/ 56/);
+    await context.setOffline(true);
+    await page.reload();
+    await page.goto(base+'#priority-crossing');
+    await page.locator('#diagram').waitFor();
+    assert.ok(await page.locator('#diagram').evaluate(async img=>{await img.decode();return img.naturalWidth>0}));
+    await page.locator('.answer').first().click();
+    await page.locator('#next').click();
+    await page.locator('#retry').click();
+    await page.locator('.answer').nth(1).click();
+    await page.locator('#next').click();
+    assert.equal(await page.evaluate(()=>localStorage.getItem('errors-v06')),'[]');
+    await page.setViewportSize({width:740,height:360});
+    await page.reload();
+    await page.locator('#diagram').waitFor();
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.deepEqual(errors,[]);
+    console.log('Browser passed: 56 translations and answers, score, offline reload, diagram, retry, portrait and landscape.');
+  } finally {
+    if (browser) await browser.close();
+    server.close();
+  }
+}
+main().catch(error=>{console.error(error);process.exitCode=1});

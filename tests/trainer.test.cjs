@@ -44,6 +44,19 @@ test('bank has unique permanent IDs, three distinct options and valid answers', 
     && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
     && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
   assert.match(app.innerHTML, /56 вопросов/);
+  assert.equal(run('Object.keys(optionsRu).length'), 56);
+  assert.equal(run(`Q.every(q => optionsRu[q.id]?.length === 3 &&
+    optionsRu[q.id].every(a => a.trim()) && new Set(optionsRu[q.id]).size === 3)`), true);
+});
+
+test('opening the app preserves stored history even if this build cannot interpret it', () => {
+  const storage = new Map([['errors-v06', '["future-id","concept-herd"]']]);
+  const {run, answers} = openApp(storage);
+  assert.equal(run('readErrors().join()'), 'concept-herd');
+  assert.equal(storage.get('errors-v06'), '["future-id","concept-herd"]');
+  run('start([Q[0]])');
+  answers[0].onclick();
+  assert.equal(storage.get('errors-v06'), '["future-id"]');
 });
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
@@ -129,4 +142,14 @@ test('offline shell precaches and serves the curriculum after a network failure'
     respondWith: promise => { response = promise; }
   });
   assert.equal(await (await response).text(), url);
+  handlers.fetch({
+    request: {url: 'https://example.test/dgt-trainer/other.html', method: 'GET', mode: 'navigate'},
+    respondWith: () => assert.fail('Unknown navigation must pass through')
+  });
+  const manifest = JSON.parse(read('manifest.json'));
+  for (const icon of manifest.icons) {
+    assert.ok(cached.has(new URL(icon.src, url).href));
+    const bytes = fs.readFileSync(path.join(__dirname, '..', icon.src));
+    assert.equal(icon.sizes, bytes.readUInt32BE(16) + 'x' + bytes.readUInt32BE(20));
+  }
 });
