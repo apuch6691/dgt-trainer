@@ -66,6 +66,41 @@ async function main() {
     await page.reload();
     await page.locator('#diagram').waitFor();
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await page.goto(base);
+    await page.locator('#exam').click();
+    page.on('dialog', dialog=>dialog.accept());
+    for (const wrong of [3,4]) {
+      await page.locator('#begin-exam').click();
+      await page.locator('#clock').waitFor();
+      const ids = await page.evaluate(()=>examData().active.ids);
+      assert.equal(new Set(ids).size,30);
+      assert.equal(await page.locator('#translate,#feedback,#voice').count(),0);
+      for (let pos=0; pos<30; pos++) {
+        const key = await page.evaluate(id=>Q.find(q=>q.id===id)[5],ids[pos]);
+        const choice = (key + Number(pos < wrong)) % 3;
+        await page.locator('[data-choice]').nth(choice).click();
+        await page.waitForFunction(([pos,n])=>examData().active.answers[pos]===n,[pos,choice]);
+        if (pos===8) {
+          await page.reload();
+          await page.locator('#exam').click();
+          await page.locator('[aria-pressed="true"]').waitFor();
+          assert.equal(await page.evaluate(()=>examData().active.position),8);
+        }
+        if (pos<29) {
+          await page.locator('#forward').click();
+          await page.waitForFunction(n=>examData().active.position===n,pos+1);
+        }
+      }
+      await page.locator('#finish').click();
+      await page.locator('#begin-exam').waitFor();
+      assert.match(await page.locator('summary').first().innerText(), new RegExp((wrong===3?'Сдан':'Не сдан')+' · ошибок: '+wrong));
+    }
+    await page.locator('#begin-exam').click();
+    await page.locator('#clock').waitFor();
+    await page.clock.install();
+    await page.clock.fastForward(30*60000+1000);
+    await page.locator('#begin-exam').waitFor();
+    assert.equal(await page.evaluate(()=>examData().history[0].mistakes.length),30);
     assert.deepEqual(errors,[]);
     console.log('Browser passed: 56 translations and answers, score, offline reload, diagram, retry, portrait and landscape.');
   } finally {
