@@ -137,12 +137,13 @@ const intensiveQuestions = {
   5: [
     {
       id: "pass-left-turn",
+      revision: "0.16.3",
       es: "El coche que le precede indica claramente que va a girar a la izquierda. Hay espacio suficiente a su derecha dentro de la calzada y puede pasar con seguridad. Si lo adelanta, ¿por dónde debe hacerlo?",
       ru: "Машина впереди явно показывает намерение повернуть налево. Справа на проезжей части достаточно места, проезд безопасен. Если вы будете её обгонять, с какой стороны это сделать?",
       options: ["Por la izquierda, junto a su puerta","Por el arcén, aunque haya espacio en la calzada","Por la derecha, extremando la precaución"],
       optionsRu: ["Слева, рядом с её дверью","По обочине, даже если на проезжей части есть место","Справа, с повышенной осторожностью"],
       answer: 2,
-      explanation: "При явно обозначенном левом повороте разрешён обгон справа при достаточном пространстве и особой осторожности.",
+      explanation: "Если вы решили обогнать машину, которая явно обозначила левый поворот, при достаточном месте обгон выполняют справа с особой осторожностью.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a82",
       article: "RGC, art. 82.2",
       subtopic: "Обгон поворачивающего налево",
@@ -150,6 +151,7 @@ const intensiveQuestions = {
     },
     {
       id: "pass-queues",
+      revision: "0.16.3",
       es: "Por la densidad del tráfico, todos los carriles están ocupados y cada coche sigue el ritmo del de delante. Su fila avanza más que la de la izquierda, sin que usted cambie de carril. ¿Es un adelantamiento?",
       ru: "Из-за плотного потока все полосы заняты, каждая машина едет со скоростью той, что впереди. Ваша полоса идёт быстрее левой, вы не перестраиваетесь. Считается ли это обгоном?",
       options: ["Sí, siempre que pase a dos coches","No, en estas condiciones es el avance de las filas","Sí, salvo si el de la izquierda está detenido"],
@@ -163,6 +165,7 @@ const intensiveQuestions = {
     },
     {
       id: "pass-return-space",
+      revision: "0.16.3",
       es: "Antes de adelantar ve libre el carril contrario, pero no puede asegurarse de que habrá espacio para volver al suyo al terminar. ¿Qué procede?",
       ru: "Перед обгоном встречная полоса свободна, но вы не уверены, что в конце хватит места вернуться на свою. Как поступить?",
       options: ["Esperar hasta comprobar que puede regresar con seguridad","Iniciar la maniobra y decidir después","Confiar en que el de delante frene para dejarle entrar"],
@@ -176,6 +179,7 @@ const intensiveQuestions = {
     },
     {
       id: "pass-abort",
+      revision: "0.16.3",
       es: "Al iniciar un adelantamiento surge un riesgo que dificulta terminarlo. Todavía puede volver con seguridad detrás del vehículo adelantado. ¿Qué debe hacer?",
       ru: "В начале обгона возникла опасность, мешающая его завершить. Вы ещё можете безопасно вернуться за обгоняемой машиной. Что делать?",
       options: ["Mantenerse en paralelo hasta que desaparezca el riesgo","Acelerar hasta completar el adelantamiento","Reducir la velocidad, señalizar y regresar a su carril"],
@@ -189,10 +193,11 @@ const intensiveQuestions = {
     },
     {
       id: "pass-overtaken-speed",
+      revision: "0.16.3",
       es: "Un turismo comienza a adelantarle en una recta. Usted llega a un tramo con un límite más alto. ¿Puede acelerar ahora para alcanzar ese nuevo límite?",
       ru: "На прямой вас начинает обгонять легковая машина. Вы въезжаете на участок с более высоким лимитом. Можно ли сейчас ускориться до нового лимита?",
       options: ["Sí, si el otro turismo también acelera","No, mientras le están adelantando no debe aumentar la velocidad","Sí, si mantiene el carril derecho"],
-      optionsRu: ["Да, если обгоняющий тоже ускоряется","Нет, во время вашего обгона увеличивать скорость нельзя","Да, если остаться в правой полосе"],
+      optionsRu: ["Да, если обгоняющий тоже ускоряется","Нет, пока вас обгоняют, увеличивать скорость нельзя","Да, если остаться в правой полосе"],
       answer: 1,
       explanation: "Более высокий лимит задаёт максимум для участка. При начавшемся обгоне водителю обгоняемого автомобиля запрещено ускоряться.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a86",
@@ -271,6 +276,7 @@ const intensiveQuestions = {
   10: [
     {
       id: "vulnerable-pedestrian-turn",
+      revision: "0.16.3",
       es: "Va a girar a la derecha para entrar en una calle. Una persona ya está cruzando esa calle, aunque no hay paso marcado. ¿A quién corresponde el paso?",
       ru: "Вы поворачиваете направо на другую улицу. Человек уже переходит эту улицу, хотя переход не размечен. У кого преимущество?",
       options: ["Al turismo por haber señalizado el giro","Al peatón que está cruzando","Al turismo si gira despacio"],
@@ -284,6 +290,7 @@ const intensiveQuestions = {
     },
     {
       id: "vulnerable-cycle-group",
+      revision: "0.16.3",
       es: "Espera para entrar en una glorieta sin señales que alteren la prioridad. El primero de un grupo de ciclistas ya ha entrado y los demás le siguen juntos. ¿Debe esperar?",
       ru: "Вы ждёте въезда на круг. Знаков, меняющих приоритет, нет. Первый из группы велосипедистов уже въехал, остальные следуют за ним единой группой. Нужно ли ждать?",
       options: ["Sí, debe dejar pasar al grupo","Solo hasta que pase el primer ciclista","No, los demás deben dividir el grupo"],
@@ -297,6 +304,7 @@ const intensiveQuestions = {
     },
     {
       id: "vulnerable-cycle-crossing",
+      revision: "0.16.3",
       es: "Se aproxima a un paso para ciclistas debidamente señalizado, sin semáforo ni agente. Un ciclista lo está atravesando. ¿Quién tiene preferencia?",
       ru: "Вы приближаетесь к обозначенному велосипедному переезду без светофора и регулировщика. Велосипедист пересекает его. У кого преимущество?",
       options: ["El vehículo de mayor tamaño","El turismo si circula por una avenida","El ciclista que utiliza el paso"],
@@ -310,10 +318,11 @@ const intensiveQuestions = {
     },
     {
       id: "vulnerable-bus-refuge",
+      revision: "0.16.3",
       es: "En una parada señalizada, un pasajero acaba de bajar de un autobús y camina entre este y el refugio peatonal más próximo. ¿Cómo debe actuar al aproximarse?",
       ru: "На обозначенной остановке пассажир вышел из автобуса и идёт между ним и ближайшим пешеходным островком. Что делать при приближении?",
       options: ["Hacerle esperar hasta que pase el turismo","Cederle el paso","Continuar si no hay marcas de paso de peatones"],
-      optionsRu: ["Попросить его ждать проезда машины","Уступить ему дорогу","Ехать дальше, если нет разметки перехода"],
+      optionsRu: ["Заставить пассажира ждать, пока проедет машина","Уступить ему дорогу","Ехать дальше, если нет разметки перехода"],
       answer: 1,
       explanation: "Правило защищает пассажира на пути между остановившимся маршрутным транспортом и ближайшей пешеходной зоной или островком.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a65",
@@ -323,6 +332,7 @@ const intensiveQuestions = {
     },
     {
       id: "vulnerable-zebra",
+      revision: "0.16.3",
       es: "Al aproximarse a un paso de peatones señalizado sin semáforo, ve a una persona que ya está cruzando por él. ¿Qué debe hacer?",
       ru: "Вы приближаетесь к обозначенному переходу без светофора. Человек уже переходит по нему дорогу. Что нужно сделать?",
       options: ["Facilitarle el paso y detenerse si hace falta","Pasar por delante si el peatón aún está en el otro carril, obligándole a esperar","Avisarle con el claxon para que pare"],

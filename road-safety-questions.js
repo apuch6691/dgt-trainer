@@ -283,14 +283,15 @@ const roadSafetyQuestions = [
   },
   {
     id: "pass-cycle-lanes",
+    revision: "0.16.3",
     artworkRevision: "0.14.0",
     chapter: 5,
     subtopic: "Безопасное выполнение обгона",
-    es: "En una carretera con dos carriles para su sentido alcanza a una ciclista. El carril izquierdo está libre. Si decide adelantar, ¿cómo debe ocuparlo?",
-    ru: "На дороге с двумя попутными полосами вы догнали велосипедистку. Левая полоса свободна. Как нужно использовать её при обгоне?",
+    es: "En una carretera con dos carriles por sentido alcanza a una ciclista. El carril izquierdo de su sentido está libre. Si decide adelantar, ¿cómo debe ocuparlo?",
+    ru: "На дороге по две полосы в каждом направлении. Вы догнали велосипедистку. Левая попутная полоса свободна. Как нужно использовать её при обгоне?",
     options: ["Cambiando por completo al carril izquierdo","Pisando solo la línea si cabe el turismo","Sin salir del carril derecho si toca el claxon"],
     optionsRu: ["Полностью перестроиться в левую полосу","Только наехать на линию, если машина помещается","Остаться в правой полосе, подав звуковой сигнал"],
-    explanation: "При нескольких полосах в одном направлении для обгона велосипеда обязателен полный переход в соседнюю полосу.",
+    explanation: "Когда в каждом направлении больше одной полосы, для обгона велосипеда водитель полностью перестраивается в соседнюю полосу.",
     level: "базовая",
     answer: 0,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a35",
@@ -298,6 +299,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "pass-opposing-cycle",
+    revision: "0.16.3",
     artworkRevision: "0.14.0",
     chapter: 5,
     subtopic: "Безопасное выполнение обгона",
@@ -313,6 +315,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "pass-tunnel-one",
+    revision: "0.16.3",
     artworkRevision: "0.14.0",
     chapter: 5,
     subtopic: "Безопасное выполнение обгона",
@@ -328,6 +331,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "pass-following-truck",
+    revision: "0.16.3",
     artworkRevision: "0.14.0",
     chapter: 5,
     subtopic: "Безопасное выполнение обгона",
@@ -343,13 +347,14 @@ const roadSafetyQuestions = [
   },
   {
     id: "pass-return-signal",
+    revision: "0.16.3",
     chapter: 5,
     subtopic: "Безопасное выполнение обгона",
     es: "Ha rebasado al vehículo y ya dispone de espacio para volver a la derecha sin obligar a nadie a frenar. ¿Cómo debe regresar?",
     ru: "Вы опередили машину, и справа уже достаточно места, чтобы вернуться, никого не вынуждая тормозить. Как завершить обгон?",
     options: ["Volver de golpe para liberar antes el carril","Indicar el desplazamiento y regresar de forma gradual","Volver sin señalizar porque ya indicó la salida a la izquierda"],
     optionsRu: ["Резко перестроиться, чтобы быстрее освободить полосу","Обозначить перестроение и плавно вернуться","Вернуться без сигнала, ведь вы уже обозначили уход влево"],
-    explanation: "Возвращение вправо является отдельным боковым манёвром. Его обозначают и выполняют плавно, не вынуждая других менять скорость или траекторию.",
+    explanation: "Как только безопасное возвращение станет возможным, нужно подать сигнал и плавно вернуться на свою полосу, не вынуждая других менять скорость или траекторию.",
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a35",
@@ -458,6 +463,6 @@ const roadSafetyQuestions = [
     article: "RGC, ст. 115.3"
   }
 ].map(question => ({
-  ...question, reviewed:'2026-12-09', revision:'0.14.0',
+  reviewed:'2026-12-09', revision:'0.14.0', ...question,
   reference:'https://www.todotest.com/tests/temesdin.asp'
 }));

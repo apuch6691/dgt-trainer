@@ -106,7 +106,7 @@
 |---|---|
 | `priority-emergency` | [Схема](figures/emergency.svg) |
 | `priority-crossing` | [Схема](priority-crossing.svg) |
-| `priority-right` | [Схема](priority-crossing.svg) |
+| `priority-right` | [Т-образный перекрёсток](figures/priority-t.svg) |
 | `priority-paved` | [Схема](figures/dirt-cross.svg) |
 | `priority-tram` | [Схема](figures/tram-cross.svg) |
 | `priority-roundabout` | [Схема](figures/roundabout.svg) |
@@ -380,3 +380,7 @@
 | `safe-steep` | [Схема](figures/safe-steep.svg) |
 | `safe-splash` | Проверяется безопасное действие в прямо описанной обстановке. |
 | `safe-school-coach` | Проверяется безопасное действие в прямо описанной обстановке. |
+
+## 0.16.3 · перекрёстки, приоритет и обгон
+
+В партии 24 задания со схемой и одно текстовое. Для `priority-right` создан свой Т-образный перекрёсток с боковой улицей. Для `priority-roundabout` поправлено направление машины на нижней левой дуге кольца. В `pass-return-signal` порядок действий после обгона полностью задан словами. Индивидуальные привязки и результаты приведены в [реестре](EDITORIAL_REVIEW.md).

@@ -88,7 +88,8 @@ registerVisual("figures/tyre-cord.svg", "Крупный план поврежд�
 registerVisual("figures/glare.svg", "Одна машина ночью приближается сзади к другой", ["light-overtaken-glare"]);
 registerVisual("figures/rear-view.svg", "Из-за фургона часть пространства за машиной скрыта", ["reverse-obscured"]);
 registerVisual("figures/emergency.svg", "Сзади приближается машина скорой помощи с синими маяками", ["priority-emergency"]);
-registerVisual("priority-crossing.svg", "A движется снизу вверх, B справа налево.", ["priority-crossing","priority-right"], true);
+registerVisual("priority-crossing.svg", "A движется снизу вверх, B справа налево.", ["priority-crossing"], true);
+registerVisual("figures/priority-t.svg", "Машина A едет прямо, справа из примыкающей улицы подъезжает B.", ["priority-right"]);
 registerVisual("stop-line.svg", "Стоп-линия и знак STOP у свободного перекрёстка.", ["sign-stop"], true);
 registerVisual("figures/walking-cycle.svg", "Человек идёт пешком рядом с велосипедом", ["concept-walking-bike"]);
 registerVisual("figures/night-load.svg", "Сумерки, вид сзади на груз и установленную панель V-20", ["cargo-night"]);

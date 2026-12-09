@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="255" viewBox="0 0 400 255" role="img" aria-labelledby="title desc">
+  <title id="title">Две машины у Т-образного перекрёстка</title>
+  <desc id="desc">Вид сверху. Машина A едет снизу вверх, B справа налево. Справа примыкает улица с покрытием.</desc>
+  <defs>
+    <g id="car">
+      <rect x="-15" y="-25" width="30" height="50" rx="8" stroke="#101c29" stroke-width="2"/>
+      <path d="M-11 -15 Q0 -20 11 -15 L9 -7 H-9Z" fill="#263e50"/>
+      <path d="M-10 15 H10 L9 19 H-9Z" fill="#263e50"/>
+    </g>
+  </defs>
+  <rect width="400" height="255" rx="12" fill="#bae0c5"/>
+  <path d="M149 0H251V74H400V176H251V255H149Z" fill="#475664" stroke="#e7ecec" stroke-width="4"/>
+  <path d="M200 0V70 M200 180V255 M255 125H400" stroke="white" stroke-width="2" stroke-dasharray="11 9"/>
+  <use href="#car" transform="translate(225 209)" fill="#ffd45b"/>
+  <use href="#car" transform="translate(318 100) rotate(-90)" fill="#74d2ff"/>
+  <g font-family="system-ui,sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#11202d">
+    <circle cx="225" cy="210" r="10" fill="#fff"/><circle cx="318" cy="100" r="10" fill="#fff"/><text x="225" y="216">A</text><text x="318" y="106">B</text>
+  </g>
+  <path d="M225 178V154m-7 8 7-8 7 8 M287 100H263m8-7-8 7 8 7" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
