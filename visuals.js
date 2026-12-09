@@ -1,0 +1,142 @@
+// Original artwork. Stable question IDs keep visual revisions independent of progress.
+const questionVisuals = {};
+function registerVisual(src, alt, ids, solution = false) {
+  for (const id of ids) questionVisuals[id] = {src, alt, solution};
+}
+registerVisual("figures/ped-red.svg", "Красный стоящий силуэт", ["control-ped-red"]);
+registerVisual("figures/ped-green.svg", "Зелёный шагающий силуэт", ["control-ped-green"]);
+registerVisual("figures/ped-flash.svg", "Зелёный шагающий силуэт, показано мигание", ["control-ped-flash"]);
+registerVisual("figures/filter.svg", "Основная красная секция и боковая зелёная стрелка вправо", ["control-green-filter"]);
+registerVisual("figures/black-red-arrow.svg", "Чёрная стрелка в горящей секции светофора", ["control-black-red-arrow"]);
+registerVisual("figures/black-amber-arrow.svg", "Чёрная стрелка в горящей секции светофора", ["control-black-amber-arrow"]);
+registerVisual("figures/fire-lights.svg", "Два попеременно мигающих огня, показана одна фаза", ["control-fire-exit"]);
+registerVisual("figures/amber-pair.svg", "Два попеременно мигающих огня, показана одна фаза", ["control-amber-yield"]);
+registerVisual("figures/amber-stop-sign.svg", "Мигающая жёлтая секция рядом со знаком STOP", ["control-amber-stop-sign"]);
+registerVisual("figures/amber-distant.svg", "Автомобиль приближается к линии, горит жёлтая секция", ["control-amber-stop"]);
+registerVisual("figures/amber-near.svg", "Автомобиль непосредственно у линии, горит жёлтая секция", ["control-amber-too-close"]);
+registerVisual("figures/red-line.svg", "Красный сигнал и поперечная линия перед перекрёстком", ["signal-red"]);
+registerVisual("figures/red-far.svg", "Автомобиль перед перекрёстком, красный сигнал за ним", ["control-red-far-side"]);
+registerVisual("figures/lane-pair.svg", "Над двумя полосами установлены разные сигналы", ["control-lane-signal-scope"]);
+registerVisual("figures/lane-x.svg", "Красный крест над полосой автомобиля", ["control-lane-red-cross"]);
+registerVisual("figures/lane-light.svg", "Зелёная стрелка над полосой и красный круглый сигнал", ["control-lane-green-main-red"]);
+registerVisual("figures/lane-yield.svg", "Зелёная стрелка над полосой и треугольная разметка", ["control-lane-green-yield"]);
+registerVisual("figures/lane-oblique.svg", "Мигающая жёлтая стрелка направлена вниз и влево", ["control-lane-diagonal"]);
+registerVisual("figures/cycle-lamp.svg", "Дополнительный светофор с силуэтом велосипеда", ["control-cycle-lamp"]);
+registerVisual("figures/bus-white-scope.svg", "Специальный светофор с белой полосой", ["control-bus-white-scope"]);
+registerVisual("figures/bus-horizontal.svg", "Специальный светофор с белой полосой", ["control-bus-horizontal"]);
+registerVisual("figures/tram-oblique.svg", "Специальный светофор с белой полосой", ["control-tram-oblique"]);
+registerVisual("figures/tram-flash.svg", "Специальный светофор с белой полосой в мигающем режиме", ["control-tram-flash"]);
+registerVisual("figures/officer-vertical.svg", "Рука регулировщика поднята вверх", ["agent-vertical-inside","agent-vertical-safety"]);
+registerVisual("figures/officer-horizontal.svg", "Регулировщик вытянул руку горизонтально", ["agent-horizontal-crossing"]);
+registerVisual("figures/officer-lowered.svg", "Рука опущена, пунктиром показано прежнее положение", ["agent-horizontal-lowered"]);
+registerVisual("figures/officer-swing.svg", "Регулировщик раскачивает жёлтый фонарь", ["agent-swinging-light"]);
+registerVisual("figures/officer-slow.svg", "Регулировщик перемещает вытянутую руку вверх и вниз", ["agent-arm-slow"]);
+registerVisual("figures/officer-light.svg", "Регулировщик перед зелёным светофором", ["agent-over-green"]);
+registerVisual("figures/patrol-red.svg", "Автомобиль сопровождения, красный флаг", ["agent-flag-red"]);
+registerVisual("figures/patrol-green.svg", "Автомобиль сопровождения, зелёный флаг", ["agent-flag-green"]);
+registerVisual("figures/patrol-yellow.svg", "Автомобиль сопровождения, жёлтый флаг", ["agent-flag-yellow"]);
+registerVisual("figures/patrol-arm.svg", "Рука сотрудника вытянута из окна наклонно вниз", ["agent-vehicle-arm-stop"]);
+registerVisual("figures/tram-cross.svg", "Трамвай приближается слева к нерегулируемому перекрёстку", ["priority-tram"]);
+registerVisual("figures/dirt-cross.svg", "Автомобиль на грунтовой дороге, слева машина на асфальте", ["priority-paved"]);
+registerVisual("figures/roundabout.svg", "Машины на кольце и у въезда", ["priority-roundabout"]);
+registerVisual("figures/cycle-group.svg", "Группа велосипедистов въезжает на кольцо, автомобиль у соседнего въезда", ["vulnerable-cycle-group"]);
+registerVisual("figures/merge.svg", "Два автомобиля у места слияния полос", ["priority-motorway-entry","priority-yield-braking"]);
+registerVisual("figures/blocked.svg", "За перекрёстком очередь машин, у въезда горит зелёный", ["priority-blocked-exit"]);
+registerVisual("figures/yield.svg", "У въезда треугольный знак, поперечная улица свободна", ["priority-yield-empty"]);
+registerVisual("figures/turn-ped.svg", "Человек пересекает боковую улицу справа от автомобиля", ["vulnerable-pedestrian-turn"]);
+registerVisual("figures/zebra.svg", "Пустой пешеходный переход перед автомобилем", ["stop-crosswalk"]);
+registerVisual("figures/zebra-person.svg", "Человек на обозначенном пешеходном переходе", ["vulnerable-zebra"]);
+registerVisual("figures/cycle-cross.svg", "Велосипедист на переходе между двумя рядами квадратов", ["vulnerable-cycle-crossing"]);
+registerVisual("figures/bus-island.svg", "Пассажир между автобусом и приподнятым островком", ["vulnerable-bus-refuge"]);
+registerVisual("figures/tram-clearance.svg", "Вагон и автомобиль рядом с рельсами, вид сверху", ["stop-tram"]);
+registerVisual("figures/hidden-sign.svg", "Автомобиль перед знаком у края дороги", ["stop-hidden-sign"]);
+registerVisual("figures/turn-space.svg", "Автобус приближается к углу, у которого стоит автомобиль", ["stop-turn-space"]);
+registerVisual("figures/bike-lane.svg", "Вдоль правого края проходит велосипедная полоса", ["stop-bicycle-lane"]);
+registerVisual("figures/curb.svg", "Автомобиль на улице с бордюром без парковочной разметки", ["park-alignment"]);
+registerVisual("figures/reverse-cross.svg", "Машина у стоянки рядом с перекрёстком", ["reverse-junction"]);
+registerVisual("figures/dead-end.svg", "Узкая улица заканчивается стеной", ["reverse-dead-end"]);
+registerVisual("figures/rail-approach.svg", "Открытый железнодорожный переезд", ["control-rail-approach"]);
+registerVisual("figures/rail-unguarded.svg", "Пересечение дороги и железнодорожного пути без шлагбаума", ["control-rail-unguarded"]);
+registerVisual("figures/rail-lifting.svg", "Полушлагбаум в промежуточном положении", ["control-rail-lifting"]);
+registerVisual("figures/rail-stalled.svg", "Автомобиль остановился поперёк железнодорожного пути", ["control-rail-stalled"]);
+registerVisual("figures/rail-cargo-warning.svg", "Груз на железнодорожном пути", ["control-rail-cargo-warning"]);
+registerVisual("figures/bridge.svg", "Очередь у закрытого шлагбаума перед мостом", ["control-bridge-queue"]);
+registerVisual("figures/tunnel.svg", "Въезд в дорожный тоннель", ["light-day-tunnel","stop-tunnel"]);
+registerVisual("figures/tunnel-red.svg", "Красный сигнал у портала тоннеля", ["control-tunnel-entry-red"]);
+registerVisual("figures/two-way.svg", "Двусторонняя улица, по одной полосе в каждом направлении", ["speed-count-direction","speed-urban-single"]);
+registerVisual("figures/avenue.svg", "Четыре обычные полосы, по две в каждом направлении", ["speed-two-each"]);
+registerVisual("figures/bus-lanes.svg", "Улица с выделенными полосами у обоих краёв", ["speed-bus-lane"]);
+registerVisual("figures/shared-level.svg", "Поперечный профиль улицы с тротуаром и дорогой в одном уровне", ["speed-shared-surface"]);
+registerVisual("figures/rural-lanes.svg", "Две свободные полосы одного направления", ["lane-rural-right"]);
+registerVisual("figures/urban-three.svg", "Три полосы одного направления на городской дороге", ["lane-urban-destination"]);
+registerVisual("figures/trailer-lanes.svg", "Автомобиль с прицепом на дороге с тремя попутными полосами", ["lane-long-trailer"]);
+registerVisual("figures/shoulder.svg", "Четыре полосы, машины в очереди и свободная правая обочина", ["lane-shoulder"]);
+registerVisual("figures/left-indicator.svg", "Левый указатель поворота у передней машины, справа свободно", ["pass-left-turn"]);
+registerVisual("figures/queues.svg", "Две плотные попутные очереди автомобилей", ["pass-queues"]);
+registerVisual("figures/return-space.svg", "Встречная полоса свободна, впереди плотная группа автомобилей", ["pass-return-space"]);
+registerVisual("figures/overtake.svg", "Один автомобиль начал опережать другой на прямой дороге", ["pass-abort","pass-overtaken-speed"]);
+registerVisual("figures/load-narrow.svg", "Вид сверху, узкий предмет выступает сзади автомобиля", ["cargo-panel"]);
+registerVisual("figures/load-wide.svg", "Вид сверху, выступающий груз занимает всю ширину кузова", ["cargo-full-width"]);
+registerVisual("figures/gap-truck.svg", "Грузовик и следующие за ним автомобили на двухполосной дороге", ["gap-overtaker","gap-heavy"]);
+registerVisual("figures/reverse-ped.svg", "Человек рядом с задней частью машины", ["reverse-pedestrian"]);
+registerVisual("figures/crest.svg", "Дорога без осевой разметки исчезает за вершиной подъёма", ["lane-blind-crest"]);
+registerVisual("figures/filter-merge.svg", "По поперечной улице едет автомобиль, у перекрёстка включена зелёная стрелка вправо", ["control-green-filter-merge"]);
+registerVisual("figures/filter-ped.svg", "На боковой улице пешеход, у перекрёстка включена зелёная стрелка вправо", ["control-green-filter-ped"]);
+registerVisual("figures/filter-exclusive.svg", "На полосе нанесена стрелка поворота вправо, у перекрёстка включена зелёная стрелка вправо", ["control-green-filter-exclusive"]);
+registerVisual("figures/tyre-cord.svg", "Крупный план повреждения боковины шины, видны нити корда", ["vehicle-tyre-cord"]);
+registerVisual("figures/glare.svg", "Одна машина ночью приближается сзади к другой", ["light-overtaken-glare"]);
+registerVisual("figures/rear-view.svg", "Из-за фургона часть пространства за машиной скрыта", ["reverse-obscured"]);
+registerVisual("figures/emergency.svg", "Сзади приближается машина скорой помощи с синими маяками", ["priority-emergency"]);
+registerVisual("priority-crossing.svg", "A движется снизу вверх, B справа налево.", ["priority-crossing","priority-right"], true);
+registerVisual("stop-line.svg", "Стоп-линия и знак STOP у свободного перекрёстка.", ["sign-stop"], true);
+registerVisual("figures/walking-cycle.svg", "Человек идёт пешком рядом с велосипедом", ["concept-walking-bike"]);
+registerVisual("figures/night-load.svg", "Сумерки, вид сзади на груз и установленную панель V-20", ["cargo-night"]);
+const lessonVisualIds = {
+  "0": ["concept-walking-bike"],
+  "1": [
+    "lane-blind-crest",
+    "lane-long-trailer"
+  ],
+  "3": [
+    "speed-shared-surface",
+    "speed-bus-lane"
+  ],
+  "4": [
+    "reverse-junction",
+    "reverse-obscured"
+  ],
+  "5": [
+    "pass-left-turn",
+    "pass-return-space"
+  ],
+  "6": [
+    "stop-tram",
+    "stop-turn-space"
+  ],
+  "7": [
+    "priority-paved",
+    "priority-roundabout"
+  ],
+  "8": [
+    "agent-horizontal-crossing",
+    "control-lane-green-main-red",
+    "control-black-red-arrow"
+  ],
+  "10": [
+    "vulnerable-cycle-crossing",
+    "vulnerable-bus-refuge"
+  ],
+  "11": [
+    "vehicle-tyre-cord"
+  ],
+  "12": [
+    "light-overtaken-glare"
+  ],
+  "13": [
+    "cargo-full-width",
+    "cargo-night"
+  ],
+  "14": [
+    "gap-overtaker"
+  ]
+};

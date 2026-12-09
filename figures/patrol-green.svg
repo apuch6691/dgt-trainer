@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Автомобиль сопровождения, зелёный флаг</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="99" y="133" width="202" height="48" rx="10" fill="#ecf1ee"/>
+  <path d="M138 133L155 100H231L257 133Z" fill="#6e9aa4" stroke="#172936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="115" y="151" width="166" height="10" rx="0" fill="#436886"/>
+  <circle cx="140" cy="179" r="13" fill="#172936"/>
+  <circle cx="264" cy="179" r="13" fill="#172936"/>
+  <rect x="178" y="93" width="30" height="7" rx="0" fill="#3b85ba"/>
+  <path d="M230 128 L230 41" fill="none" stroke="#172936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M232 43Q247 37 264 44T295 43V74Q278 80 260 73T232 75Z" fill="#238348" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

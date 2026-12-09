@@ -31,7 +31,7 @@ function openApp(storage = new Map()) {
       setItem: (key, value) => storage.set(key, value)
     }
   });
-  for (const name of ['core-questions.js','curriculum.js','intensive-lessons.js','intensive-questions.js','traffic-control-questions.js','bank.js']) vm.runInContext(read(name),context);
+  for (const name of ['core-questions.js','curriculum.js','intensive-lessons.js','intensive-questions.js','traffic-control-questions.js','visuals.js','bank.js']) vm.runInContext(read(name),context);
   vm.runInContext(read('index.html').match(/<script>([\s\S]+?)<\/script>/)[1], context);
   return {app, answers, chapters, button, run: code => vm.runInContext(code, context)};
 }
@@ -50,6 +50,27 @@ test('bank has unique permanent IDs, three distinct options and valid answers', 
   assert.equal(run('Object.keys(optionsRu).length'), 145);
   assert.equal(run(`Q.every(q => optionsRu[q.id]?.length === 3 &&
     optionsRu[q.id].every(a => a.trim()) && new Set(optionsRu[q.id]).size === 3)`), true);
+});
+
+test('all registered figures belong to published questions, exist offline and have a visual review', () => {
+  const {run} = openApp();
+  const questions = JSON.parse(run('JSON.stringify(questionBank)'));
+  const registered = JSON.parse(run('JSON.stringify(Object.keys(questionVisuals))'));
+  assert.deepEqual(registered.sort(), questions.filter(q=>q.illustration).map(q=>q.id).sort());
+  const audit = read('VISUAL_AUDIT.md');
+  const cache = read('sw.js');
+  const paths = new Set();
+  for (const q of questions) {
+    assert.ok(audit.includes('| `'+q.id+'` |'),q.id);
+    if (!q.illustration) continue;
+    const {src, alt, solution} = q.illustration;
+    const svg = read(src);
+    assert.ok(alt.trim() && q.artwork && cache.includes("'./"+src+"'"),q.id);
+    assert.match(svg,/<svg\b/);
+    assert.equal(svg.includes('id="solution"'),solution,q.id);
+    paths.add(src);
+  }
+  for (const file of fs.readdirSync(path.join(__dirname,'..','figures'))) assert.ok(paths.has('figures/'+file),file);
 });
 
 test('opening the app preserves stored history even if this build cannot interpret it', () => {

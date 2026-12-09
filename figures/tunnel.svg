@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Въезд в дорожный тоннель</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <path d="M48 204V112C48 -8 352 -8 352 112V204Z" fill="#919b98" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M81 204V114C81 12 319 12 319 114V204Z" fill="#172936" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M110 225L179 123H220L290 225Z" fill="#50606c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M199 131 L199 218" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+</svg>

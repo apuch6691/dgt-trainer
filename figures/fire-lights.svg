@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Два попеременно мигающих огня, показана одна фаза</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#dbe8ed"/>
+  <rect x="195" y="114" width="10" height="111" rx="0" fill="#667886"/>
+  <g transform="translate(200 100) rotate(0) scale(1)">
+  <rect x="-59" y="-24" width="118" height="48" rx="8" fill="#172936"/>
+  <circle cx="-29" cy="0" r="17" fill="#f45d58"/>
+  <circle cx="29" cy="0" r="17" fill="#41494d"/>
+  <g transform="translate(-31 0) rotate(0) scale(1)">
+  <path d="M-34 -12L-43 -17M-35 3H-46M34 -12L43 -17M35 3H46" fill="none" stroke="#80632d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  </g>
+</svg>

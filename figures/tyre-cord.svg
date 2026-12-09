@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Крупный план повреждения боковины шины, видны нити корда</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <circle cx="200" cy="114" r="100" fill="#343c42"/>
+  <circle cx="200" cy="114" r="59" fill="#475159"/>
+  <circle cx="200" cy="114" r="47" fill="#adb8bd"/>
+  <circle cx="200" cy="114" r="21" fill="#606f79"/>
+  <g transform="translate(244 52) rotate(35) scale(1)">
+  <path d="M-25 -5Q-4 -16 25 -2L7 9L-17 8Z" fill="#766f65" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M-12 -6 L-6 5" fill="none" stroke="#e1d3b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M-5 -6 L1 5" fill="none" stroke="#e1d3b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M2 -6 L8 5" fill="none" stroke="#e1d3b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 -6 L15 5" fill="none" stroke="#e1d3b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

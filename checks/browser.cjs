@@ -1,5 +1,5 @@
 // Set NODE_PATH to the directory containing Playwright and BROWSER_PATH to Chromium.
-const {chromium} = require('playwright');
+const {chromium, devices} = require('playwright');
 const assert = require('node:assert/strict');
 const http = require('node:http');
 const fs = require('node:fs');
@@ -11,7 +11,7 @@ async function main() {
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, 'http://localhost');
     const name = url.pathname === '/dgt/' ? 'index.html' : url.pathname.slice(5);
-    if (!url.pathname.startsWith('/dgt/') || !/^[\w.-]+$/.test(name) || !types[path.extname(name)] || !fs.existsSync(path.join(root,name))) {
+    if (!url.pathname.startsWith('/dgt/') || !/^(?:figures\/)?[\w.-]+$/.test(name) || !types[path.extname(name)] || !fs.existsSync(path.join(root,name))) {
       res.writeHead(404).end();
       return;
     }
@@ -54,6 +54,28 @@ async function main() {
     assert.ok((await page.locator('#app').innerText()).includes(bankSize+' / '+bankSize));
     await context.setOffline(true);
     await page.reload();
+    for (const width of [360,1280]) {
+      await page.setViewportSize({width,height:800});
+      const totals = await page.evaluate(async () => {
+        let count = 0;
+        async function inspect(img) {
+          await img.decode();
+          const box = img.getBoundingClientRect();
+          if (!img.alt || img.src.includes('#solution') || box.width < 200 || box.right > innerWidth || box.left < 0) throw Error(img.src);
+        }
+        for (const q of Q.filter(item => item.illustration)) {
+          start([q]);
+          await inspect(document.getElementById('diagram'));
+          count++;
+        }
+        for (let chapter = 0; chapter < L.length; chapter++) {
+          showLesson(chapter);
+          for (const img of document.querySelectorAll('figure img')) await inspect(img);
+        }
+        return count;
+      });
+      assert.equal(totals,await page.evaluate(()=>Object.keys(questionVisuals).length));
+    }
     await page.goto(base+'#priority-crossing');
     await page.locator('#diagram').waitFor();
     assert.ok(await page.locator('#diagram').evaluate(async img=>{await img.decode();return img.naturalWidth>0}));
@@ -102,6 +124,21 @@ async function main() {
     await page.clock.fastForward(30*60000+1000);
     await page.locator('#begin-exam').waitFor();
     assert.equal(await page.evaluate(()=>examData().history[0].mistakes.length),30);
+    const mobile = await browser.newContext(devices['Pixel 7']);
+    const phone = await mobile.newPage();
+    await phone.goto(base);
+    await phone.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+      if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
+    });
+    await mobile.setOffline(true);
+    await phone.reload();
+    await phone.goto(base+'#control-lane-diagonal');
+    await phone.locator('#diagram').evaluate(async img => {
+      await img.decode();
+      if (img.getBoundingClientRect().right > innerWidth || img.naturalWidth !== 400) throw Error(img.src);
+    });
+    await mobile.close();
     assert.deepEqual(errors,[]);
     console.log('Browser passed: all translations and answers, score, offline reload, diagram, retry, portrait and landscape.');
   } finally {

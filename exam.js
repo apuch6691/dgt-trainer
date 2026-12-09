@@ -162,7 +162,7 @@ function renderExam(data, notice = '') {
     const unanswered = [];
     attempt.answers.forEach((value,i) => {if (value === null) unanswered.push(i);});
     app.innerHTML = '<small>Экзамен · ' + (pos+1) + '/30 · <span id="clock"></span></small><h2 lang="es">' + q[0] + '</h2>'
-      + (q.illustration ? '<img style="max-width:100%" src="'+q.illustration.src+'" alt="'+q.illustration.alt+'">' : '')
+      + (q.illustration ? '<img src="'+q.illustration.src+'" alt="'+q.illustration.alt+'">' : '')
       + q.slice(2,5).map((text,n) => '<button lang="es" data-choice="'+n+'" aria-pressed="'+(attempt.answers[pos]===n)+'">'+(attempt.answers[pos]===n?'● ':'○ ')+text+'</button>').join('')
       + '<button id="previous">Назад</button><button id="forward">Далее</button>'
       + (unanswered.length ? '<details><summary>Без ответа (' + unanswered.length + ')</summary>' +
@@ -180,12 +180,18 @@ function renderExam(data, notice = '') {
       const blanks = attempt.answers.filter(value=>value===null).length;
       if (confirm('Завершить экзамен? Без ответа: '+blanks+'.')) changeExam('finish',attempt.token);
     };
+    const clock = document.getElementById('clock');
     const tick = ()=>{
+      if (document.getElementById('clock') !== clock) {
+        clearInterval(interval);
+        return;
+      }
       const left = Math.max(0, Math.ceil((attempt.deadline-Date.now())/1000));
-      document.getElementById('clock').textContent = Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
-      if (!left) {clearInterval(examClock);changeExam('expire',attempt.token);}
+      clock.textContent = Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+      if (!left) {clearInterval(interval);changeExam('expire',attempt.token);}
     };
-    examClock = setInterval(tick, 500);
+    const interval = setInterval(tick, 500);
+    examClock = interval;
     tick();
   }
   if (notice) {

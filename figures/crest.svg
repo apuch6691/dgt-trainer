@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Дорога без осевой разметки исчезает за вершиной подъёма</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#cbdfe8"/>
+  <path d="M0 114Q200 40 400 117V225H0Z" fill="#93ac8d" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M0 225L180 81Q200 76 220 81L400 225Z" fill="#50606c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

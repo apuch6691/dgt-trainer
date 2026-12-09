@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Сзади приближается машина скорой помощи с синими маяками</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#d7e3db"/>
+  <rect x="73" y="0" width="254" height="225" rx="0" fill="#50606c"/>
+  <path d="M200 0 L200 225" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <g transform="translate(247 67) rotate(0) scale(1)">
+  <rect x="-12" y="-22" width="24" height="44" rx="6" fill="#edbd64"/>
+  <path d="M-9 -13 Q0 -17 9 -13 L7 -6 H-7Z" fill="#172936" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="-7" y="12" width="14" height="4" rx="2" fill="#172936"/>
+  <rect x="-10" y="-20" width="4" height="2" rx="0" fill="#faf8e9"/>
+  <rect x="6" y="-20" width="4" height="2" rx="0" fill="#faf8e9"/>
+  </g>
+  <rect x="228" y="147" width="39" height="62" rx="6" fill="#eeeddc"/>
+  <rect x="232" y="154" width="31" height="11" rx="3" fill="#172936"/>
+  <rect x="232" y="167" width="31" height="5" rx="0" fill="#3588c5"/>
+  <path d="M244 179H251V184H257V191H251V197H244V191H238V184H244Z" fill="#498c78" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

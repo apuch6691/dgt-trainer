@@ -1,0 +1,262 @@
+# Визуальный аудит 0.13.0 · 09.12.2026
+
+Проверены 145 вопросов и теория 16 глав относительно 0.12.0. Схема обязательна, когда нужно распознать сигнал, разметку, положение участников или конфликт траекторий. Для чисто словесной задачи рисунок может случайно подсказать решение. Каждая запись ниже соответствует постоянному ID. Все SVG созданы проектом. Нормативная ссылка для конкретной ситуации хранится в записи вопроса.
+
+Сигналы сверены с [приложением I RGC](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani) и [разъяснением DGT о стрелках](https://www.dgt.es/comunicacion/noticias/20260602-flechas-en-senales-1/). Панель выступающего груза сверена с [приложением XI RGV](https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anxi).
+
+## 1. Понятия и определения
+
+В урок включены ситуации `concept-walking-bike`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `concept-herd` | Определение юридической роли дано в условии словами. |
+| `concept-stroller` | Определение юридической роли дано в условии словами. |
+| `concept-moped-rider` | Определение юридической роли дано в условии словами. |
+| `concept-wheelchair` | Определение юридической роли дано в условии словами. |
+| `concept-instructor` | Определение юридической роли дано в условии словами. |
+| `concept-walking-bike` | [Схема](figures/walking-cycle.svg) |
+
+## 2. Общие правила движения
+
+В урок включены ситуации `lane-blind-crest`, `lane-long-trailer`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `lane-blind-crest` | [Схема](figures/crest.svg) |
+| `lane-rural-right` | [Схема](figures/rural-lanes.svg) |
+| `lane-urban-destination` | [Схема](figures/urban-three.svg) |
+| `lane-shoulder` | [Схема](figures/shoulder.svg) |
+| `lane-long-trailer` | [Схема](figures/trailer-lanes.svg) |
+
+## 3. Права, документы и баллы
+
+Текстовый урок. Проверяется требование к документу или срок.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `licence-conditions` | Проверяется требование к документу или срок. |
+| `licence-address` | Проверяется требование к документу или срок. |
+| `licence-original-found` | Проверяется требование к документу или срок. |
+| `licence-expired` | Проверяется требование к документу или срок. |
+| `licence-after-65` | Проверяется требование к документу или срок. |
+
+## 4. Скоростной режим
+
+В урок включены ситуации `speed-shared-surface`, `speed-bus-lane`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `speed-urban-single` | [Схема](figures/two-way.svg) |
+| `speed-shared-surface` | [Схема](figures/shared-level.svg) |
+| `speed-bus-lane` | [Схема](figures/bus-lanes.svg) |
+| `speed-two-each` | [Схема](figures/avenue.svg) |
+| `speed-count-direction` | [Схема](figures/two-way.svg) |
+| `speed-posted-lower` | Проверяется числовой предел, условия заданы в тексте. |
+| `speed-travesia` | Проверяется числовой предел, условия заданы в тексте. |
+
+## 5. Манёвры
+
+В урок включены ситуации `reverse-junction`, `reverse-obscured`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `reverse-missed-turn` | Проверяется разрешённость манёвра или дистанция в описанных условиях. |
+| `reverse-parking-limit` | Проверяется разрешённость манёвра или дистанция в описанных условиях. |
+| `reverse-junction` | [Схема](figures/reverse-cross.svg) |
+| `reverse-motorway` | Проверяется разрешённость манёвра или дистанция в описанных условиях. |
+| `reverse-dead-end` | [Схема](figures/dead-end.svg) |
+| `reverse-obscured` | [Схема](figures/rear-view.svg) |
+| `reverse-pedestrian` | [Схема](figures/reverse-ped.svg) |
+| `reverse-minimum` | Проверяется разрешённость манёвра или дистанция в описанных условиях. |
+
+## 6. Обгон
+
+В урок включены ситуации `pass-left-turn`, `pass-return-space`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `pass-left-turn` | [Схема](figures/left-indicator.svg) |
+| `pass-queues` | [Схема](figures/queues.svg) |
+| `pass-return-space` | [Схема](figures/return-space.svg) |
+| `pass-abort` | [Схема](figures/overtake.svg) |
+| `pass-overtaken-speed` | [Схема](figures/overtake.svg) |
+
+## 7. Остановка и стоянка
+
+В урок включены ситуации `stop-tram`, `stop-turn-space`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `stop-crosswalk` | [Схема](figures/zebra.svg) |
+| `stop-tram` | [Схема](figures/tram-clearance.svg) |
+| `stop-hidden-sign` | [Схема](figures/hidden-sign.svg) |
+| `stop-motorway-rest` | Проверяется разрешённость остановки по её цели или сроку. |
+| `stop-tunnel` | [Схема](figures/tunnel.svg) |
+| `stop-bicycle-lane` | [Схема](figures/bike-lane.svg) |
+| `stop-turn-space` | [Схема](figures/turn-space.svg) |
+| `park-alignment` | [Схема](figures/curb.svg) |
+| `park-time-limit` | Проверяется разрешённость остановки по её цели или сроку. |
+
+## 8. Приоритет и перекрёстки
+
+В урок включены ситуации `priority-paved`, `priority-roundabout`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `priority-emergency` | [Схема](figures/emergency.svg) |
+| `priority-crossing` | [Схема](priority-crossing.svg) |
+| `priority-right` | [Схема](priority-crossing.svg) |
+| `priority-paved` | [Схема](figures/dirt-cross.svg) |
+| `priority-tram` | [Схема](figures/tram-cross.svg) |
+| `priority-roundabout` | [Схема](figures/roundabout.svg) |
+| `priority-motorway-entry` | [Схема](figures/merge.svg) |
+| `priority-blocked-exit` | [Схема](figures/blocked.svg) |
+| `priority-yield-braking` | [Схема](figures/merge.svg) |
+| `priority-yield-empty` | [Схема](figures/yield.svg) |
+
+## 9. Знаки, сигналы и разметка
+
+В урок включены ситуации `agent-horizontal-crossing`, `control-lane-green-main-red`, `control-black-red-arrow`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `sign-stop` | [Схема](stop-line.svg) |
+| `signal-red` | [Схема](figures/red-line.svg) |
+| `agent-over-green` | [Схема](figures/officer-light.svg) |
+| `agent-vertical-inside` | [Схема](figures/officer-vertical.svg) |
+| `agent-vertical-safety` | [Схема](figures/officer-vertical.svg) |
+| `agent-horizontal-crossing` | [Схема](figures/officer-horizontal.svg) |
+| `agent-horizontal-lowered` | [Схема](figures/officer-lowered.svg) |
+| `agent-swinging-light` | [Схема](figures/officer-swing.svg) |
+| `agent-arm-slow` | [Схема](figures/officer-slow.svg) |
+| `agent-whistle-short` | Акустический сигнал задаётся длительностью и последовательностью. |
+| `agent-whistle-long` | Акустический сигнал задаётся длительностью и последовательностью. |
+| `agent-flag-red` | [Схема](figures/patrol-red.svg) |
+| `agent-flag-green` | [Схема](figures/patrol-green.svg) |
+| `agent-flag-yellow` | [Схема](figures/patrol-yellow.svg) |
+| `agent-vehicle-arm-stop` | [Схема](figures/patrol-arm.svg) |
+| `control-ped-red` | [Схема](figures/ped-red.svg) |
+| `control-ped-green` | [Схема](figures/ped-green.svg) |
+| `control-ped-flash` | [Схема](figures/ped-flash.svg) |
+| `control-red-far-side` | [Схема](figures/red-far.svg) |
+| `control-fire-exit` | [Схема](figures/fire-lights.svg) |
+| `control-amber-stop` | [Схема](figures/amber-distant.svg) |
+| `control-amber-too-close` | [Схема](figures/amber-near.svg) |
+| `control-amber-stop-sign` | [Схема](figures/amber-stop-sign.svg) |
+| `control-amber-yield` | [Схема](figures/amber-pair.svg) |
+| `control-black-red-arrow` | [Схема](figures/black-red-arrow.svg) |
+| `control-black-amber-arrow` | [Схема](figures/black-amber-arrow.svg) |
+| `control-green-filter` | [Схема](figures/filter.svg) |
+| `control-green-filter-merge` | [Схема](figures/filter-merge.svg) |
+| `control-green-filter-ped` | [Схема](figures/filter-ped.svg) |
+| `control-green-filter-exclusive` | [Схема](figures/filter-exclusive.svg) |
+| `control-lane-signal-scope` | [Схема](figures/lane-pair.svg) |
+| `control-lane-red-cross` | [Схема](figures/lane-x.svg) |
+| `control-lane-green-main-red` | [Схема](figures/lane-light.svg) |
+| `control-lane-green-yield` | [Схема](figures/lane-yield.svg) |
+| `control-lane-diagonal` | [Схема](figures/lane-oblique.svg) |
+| `control-cycle-lamp` | [Схема](figures/cycle-lamp.svg) |
+| `control-bus-white-scope` | [Схема](figures/bus-white-scope.svg) |
+| `control-bus-horizontal` | [Схема](figures/bus-horizontal.svg) |
+| `control-tram-oblique` | [Схема](figures/tram-oblique.svg) |
+| `control-tram-flash` | [Схема](figures/tram-flash.svg) |
+| `control-rail-approach` | [Схема](figures/rail-approach.svg) |
+| `control-bridge-queue` | [Схема](figures/bridge.svg) |
+| `control-rail-lifting` | [Схема](figures/rail-lifting.svg) |
+| `control-rail-unguarded` | [Схема](figures/rail-unguarded.svg) |
+| `control-tunnel-entry-red` | [Схема](figures/tunnel-red.svg) |
+| `control-rail-stalled` | [Схема](figures/rail-stalled.svg) |
+| `control-rail-cargo-warning` | [Схема](figures/rail-cargo-warning.svg) |
+
+## 10. Состояние водителя
+
+Текстовый урок. Проверяется состояние водителя или допустимость действия.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `driver-phone` | Проверяется состояние водителя или допустимость действия. |
+| `driver-sleepy-control` | Проверяется состояние водителя или допустимость действия. |
+| `driver-medicine` | Проверяется состояние водителя или допустимость действия. |
+| `driver-screen-video` | Проверяется состояние водителя или допустимость действия. |
+| `driver-earphones` | Проверяется состояние водителя или допустимость действия. |
+| `driver-pet` | Проверяется состояние водителя или допустимость действия. |
+
+## 11. Уязвимые участники
+
+В урок включены ситуации `vulnerable-cycle-crossing`, `vulnerable-bus-refuge`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `vulnerable-pedestrian-turn` | [Схема](figures/turn-ped.svg) |
+| `vulnerable-cycle-group` | [Схема](figures/cycle-group.svg) |
+| `vulnerable-cycle-crossing` | [Схема](figures/cycle-cross.svg) |
+| `vulnerable-bus-refuge` | [Схема](figures/bus-island.svg) |
+| `vulnerable-zebra` | [Схема](figures/zebra-person.svg) |
+
+## 12. Устройство автомобиля
+
+В урок включены ситуации `vehicle-tyre-cord`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `vehicle-tyre-depth` | Проверяется норматив измерения или функция устройства. |
+| `vehicle-tyre-cord` | [Схема](figures/tyre-cord.svg) |
+| `vehicle-tyre-equivalent` | Проверяется норматив измерения или функция устройства. |
+| `vehicle-washer` | Проверяется норматив измерения или функция устройства. |
+| `vehicle-mirrors` | Проверяется норматив измерения или функция устройства. |
+
+## 13. Свет и обзор
+
+В урок включены ситуации `light-overtaken-glare`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `light-day-tunnel` | [Схема](figures/tunnel.svg) |
+| `light-urban-night` | Проверяется выбор света при прямо указанной видимости. |
+| `light-overtaken-glare` | [Схема](figures/glare.svg) |
+| `light-blinded-driver` | Проверяется выбор света при прямо указанной видимости. |
+| `light-rear-fog` | Проверяется выбор света при прямо указанной видимости. |
+
+## 14. Пассажиры и груз
+
+В урок включены ситуации `cargo-full-width`, `cargo-night`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `safety-belt` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-sliding` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-lights` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-dust` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-divisible` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-indivisible` | Проверяется крепление, числовой предел или требование к перевозке. |
+| `cargo-panel` | [Схема](figures/load-narrow.svg) |
+| `cargo-full-width` | [Схема](figures/load-wide.svg) |
+| `cargo-night` | [Схема](figures/night-load.svg) |
+
+## 15. Техника вождения
+
+В урок включены ситуации `gap-overtaker`.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `gap-wet` | Проверяется выбор дистанции или действия по словесным данным. |
+| `gap-brake-test` | Проверяется выбор дистанции или действия по словесным данным. |
+| `gap-overtaker` | [Схема](figures/gap-truck.svg) |
+| `gap-long-combination` | Проверяется выбор дистанции или действия по словесным данным. |
+| `gap-city` | Проверяется выбор дистанции или действия по словесным данным. |
+| `gap-no-passing` | Проверяется выбор дистанции или действия по словесным данным. |
+| `gap-heavy` | [Схема](figures/gap-truck.svg) |
+| `gap-planned-slowing` | Проверяется выбор дистанции или действия по словесным данным. |
+
+## 16. ДТП и первая помощь
+
+Текстовый урок. Проверяется обязанность участника или свидетеля.
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `crash-safe-stop` | Проверяется обязанность участника или свидетеля. |
+| `crash-medical-help` | Проверяется обязанность участника или свидетеля. |
+| `crash-traces` | Проверяется обязанность участника или свидетеля. |
+| `crash-absent-owner` | Проверяется обязанность участника или свидетеля. |
+| `crash-witness` | Проверяется обязанность участника или свидетеля. |

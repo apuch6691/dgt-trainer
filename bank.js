@@ -11,7 +11,8 @@ const questionBank = [
 ].map(question => ({
   category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
   reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,
-  ...question
+  ...question,
+  ...(questionVisuals[question.id] ? {illustration:questionVisuals[question.id], artwork:"SVG original - DGT Trainer 0.13.0"} : {})
 }));
 
 // The UI still consumes its original tuple shape; storage and exam snapshots use IDs.

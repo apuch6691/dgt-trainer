@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Красный сигнал у портала тоннеля</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <path d="M48 204V112C48 -8 352 -8 352 112V204Z" fill="#919b98" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M81 204V114C81 12 319 12 319 114V204Z" fill="#172936" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M110 225L179 123H220L290 225Z" fill="#50606c" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M199 131 L199 218" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <g transform="translate(337 119) rotate(0) scale(0.62)">
+  <rect x="-22" y="-64" width="44" height="128" rx="9" fill="#172936"/>
+  <circle cx="0" cy="-40" r="15" fill="#f45d58"/>
+  <circle cx="0" cy="0" r="15" fill="#3e4e53"/>
+  <circle cx="0" cy="40" r="15" fill="#3e4e53"/>
+  </g>
+</svg>

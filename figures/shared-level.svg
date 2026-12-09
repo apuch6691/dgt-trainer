@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Поперечный профиль улицы с тротуаром и дорогой в одном уровне</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#d7e8f0"/>
+  <rect x="0" y="146" width="400" height="79" rx="0" fill="#afa89a"/>
+  <rect x="90" y="146" width="220" height="10" rx="0" fill="#50606c"/>
+  <path d="M0 146 L89 146" fill="none" stroke="#867d70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M311 146 L400 146" fill="none" stroke="#867d70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(200 111) rotate(0) scale(0.8)">
+  <rect x="-39" y="0" width="78" height="32" rx="7" fill="#edbd64"/>
+  <rect x="-27" y="-13" width="54" height="23" rx="7" fill="#172936"/>
+  <rect x="-34" y="29" width="12" height="15" rx="3" fill="#172936"/>
+  <rect x="22" y="29" width="12" height="15" rx="3" fill="#172936"/>
+  </g>
+  <g transform="translate(49 121) rotate(0) scale(1.8)">
+  <circle cx="0" cy="-8" r="3.8" fill="#895846"/>
+  <path d="M0 -3V6M0 1L-5 5M0 0L5 2M0 6L-5 13M0 6L5 13" fill="none" stroke="#172936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

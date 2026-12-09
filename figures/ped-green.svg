@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Зелёный шагающий силуэт</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#dbe8ed"/>
+  <rect x="195" y="114" width="10" height="111" rx="0" fill="#667886"/>
+  <g transform="translate(200 100) rotate(0) scale(1)">
+  <rect x="-25" y="-55" width="50" height="109" rx="7" fill="#172936"/>
+  <g transform="translate(0 -29) rotate(0) scale(1)">
+  <circle cx="0" cy="-12" r="5" fill="#465156"/>
+  <path d="M0 -5V5M-3 -3V6M3 -3V6M-2 4V15M2 4V15" fill="none" stroke="#465156" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(0 25) rotate(0) scale(1)">
+  <circle cx="0" cy="-12" r="5" fill="#47d998"/>
+  <path d="M0 -5L-2 5L-12 15M-2 5L8 13M0 -4L8 1M-1 -3L-9 2" fill="none" stroke="#47d998" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  </g>
+</svg>

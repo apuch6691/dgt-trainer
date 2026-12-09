@@ -7,8 +7,11 @@
   <path d="M202 150h53" stroke="#fff" stroke-width="6"/>
   <rect x="215" y="185" width="28" height="48" rx="8" fill="#ffcc5e" stroke="#273341" stroke-width="2"/>
   <path d="M219 195q10-6 20 0l-2 7h-16z" fill="#304653"/>
+  <path d="M287 160v27" stroke="#647476" stroke-width="4"/>
+  <g transform="translate(75 27) scale(.69)">
   <path d="m291 127 31 0 22 22 0 31-22 22-31 0-22-22 0-31z" fill="#a32429" stroke="#fff" stroke-width="4"/>
   <text x="306" y="172" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="21" font-weight="700">STOP</text>
+  </g>
   <style>#solution{display:none} #solution:target{display:inline}</style>
   <g id="solution"><path d="M202 150h53" stroke="#ffe98c" stroke-width="7"/><path d="M180 169l15-14m-9 1 10-2-2 10" fill="none" stroke="#ffe98c" stroke-width="3"/></g>
 </svg>

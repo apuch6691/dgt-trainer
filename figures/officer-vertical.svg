@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Рука регулировщика поднята вверх</title>
+  <rect width="400" height="225" fill="#e2ebe6"/>
+  <g transform="translate(182 123) rotate(0) scale(1.05)">
+  <path d="M-13 22L-15 69M12 22L16 69" fill="none" stroke="#172936" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="-19" y="-34" width="38" height="66" rx="9" fill="#294765"/>
+  <rect x="-18" y="-28" width="36" height="23" rx="4" fill="#d7e779"/>
+  <rect x="-17" y="-14" width="34" height="4" rx="0" fill="#faf8e9"/>
+  <circle cx="0" cy="-49" r="14" fill="#be8968"/>
+  <rect x="-18" y="-62" width="36" height="7" rx="2" fill="#172936"/>
+  <rect x="-14" y="-68" width="28" height="8" rx="3" fill="#315269"/>
+  <path d="M-15 -25L-24 13" fill="none" stroke="#172936" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15 -25L22 -79" fill="none" stroke="#294765" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
