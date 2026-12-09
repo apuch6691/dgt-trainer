@@ -1,13 +1,14 @@
 const roadSafetyQuestions = [
   {
     id: "alcohol-minor-cycle",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
     es: "Una ciclista de 17 años vuelve de una fiesta. ¿Qué tasa máxima de alcohol en aire espirado se le permite al conducir la bicicleta?",
     ru: "Семнадцатилетняя велосипедистка возвращается с праздника. Каково допустимое содержание алкоголя в выдохе, пока она управляет велосипедом?",
     options: ["0,15 mg/l","0,0 mg/l","0,25 mg/l"],
     optionsRu: ["0,15 мг/л","0,0 мг/л","0,25 мг/л"],
-    explanation: "Для несовершеннолетнего водителя любого транспортного средства предел равен нулю. Велосипед входит в это правило.",
+    explanation: "Пока водителю нет 18 лет, допустимо только 0,0 мг/л в выдыхаемом воздухе и 0,0 г/л в крови. Это относится и к управлению велосипедом.",
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a14",
@@ -15,6 +16,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "alcohol-preventive",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
     es: "Un agente indica a un conductor sin síntomas que se someta a una prueba en un control preventivo de alcoholemia. ¿Puede exigir que exista una infracción previa?",
@@ -29,6 +31,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "alcohol-second",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
     es: "En un control acaba la primera medición de aire espirado. Procede una segunda prueba reglamentaria. ¿Qué intervalo mínimo debe transcurrir entre ambas?",
@@ -43,6 +46,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "alcohol-contrast",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
     es: "Una conductora discrepa del resultado de la prueba de alcohol y solicita una prueba de contraste. ¿En qué consiste preferentemente?",
@@ -57,10 +61,11 @@ const roadSafetyQuestions = [
   },
   {
     id: "drug-presence",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
-    es: "Un turismo va a iniciar la marcha. Su conductor tiene cannabis de consumo recreativo en el organismo, pero dice sentirse despejado. ¿Puede conducir?",
-    ru: "Водитель собирается ехать после рекреационного употребления каннабиса. Вещество ещё присутствует в организме, хотя водитель чувствует себя бодрым. Разрешена ли поездка?",
+    es: "Un conductor ha consumido cannabis con fines recreativos. La droga sigue presente en su organismo, aunque se siente despejado. ¿Puede empezar a conducir?",
+    ru: "Водитель употребил каннабис в рекреационных целях. Вещество ещё присутствует в организме, хотя водитель чувствует себя бодрым. Можно ли начинать движение?",
     options: ["No, está prohibido conducir con esa presencia","Sí, mientras no supere un umbral de alcohol","Sí, si puede caminar en línea recta"],
     optionsRu: ["Нет, при таком присутствии вещества вождение запрещено","Да, если уровень алкоголя ниже предела","Да, если он может пройти по прямой"],
     explanation: "Запрет распространяется на присутствие рекреационного наркотика в организме. Субъективное ощущение бодрости его не отменяет.",
@@ -71,6 +76,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "drug-saliva",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
     es: "En un control ordinario de drogas se puede obtener saliva del conductor. ¿Qué procedimiento prevé la ley?",
@@ -85,10 +91,11 @@ const roadSafetyQuestions = [
   },
   {
     id: "drug-prescribed",
+    revision: "0.16.5",
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
-    es: "Un tratamiento prescrito deja en el organismo una sustancia incluida entre las drogas. Se utiliza con finalidad terapéutica. ¿Qué otra condición exige la excepción legal para conducir?",
-    ru: "При назначенном лечении в организме остаётся вещество, относящееся к наркотическим. Его принимают с лечебной целью. Какое ещё условие нужно выполнить для предусмотренного законом исключения?",
+    es: "Un médico ha prescrito un medicamento que contiene una sustancia incluida entre las drogas. El conductor lo toma con finalidad terapéutica. ¿Qué otra condición exige la excepción legal para conducir?",
+    ru: "Врач назначил лекарство с веществом, относящимся к наркотическим. Водитель принимает его с лечебной целью. Какое ещё условие нужно выполнить, чтобы применялось предусмотренное законом исключение?",
     options: ["Llevar un pasajero con permiso en vigor","Limitar el viaje a una vía urbana","Estar en condiciones de conducir con diligencia, precaución y atención"],
     optionsRu: ["Взять пассажира с действующими правами","Ехать только по городской улице","Быть способным вести машину осмотрительно, осторожно и внимательно"],
     explanation: "Назначение врача и терапевтическая цель учитываются вместе со способностью безопасно управлять машиной. Сам рецепт не гарантирует такую способность.",
@@ -99,6 +106,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "alcohol-coffee",
+    revision: "0.16.5",
     legalBasis: {source:"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a17", article:"RGC, ст. 17.1 · обязанность сохранять контроль над автомобилем"},
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
@@ -114,6 +122,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "medicine-mix",
+    revision: "0.16.5",
     legalBasis: {source:"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a17", article:"RGC, ст. 17.1 · обязанность сохранять контроль над автомобилем"},
     chapter: 9,
     subtopic: "Алкоголь, наркотики и лекарства",
@@ -124,11 +133,12 @@ const roadSafetyQuestions = [
     explanation: "Алкоголь способен усиливать седативное действие лекарства. Ухудшение внимания и реакции опасно и при дневном свете.",
     level: "базовая",
     answer: 0,
-    source: "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
-    article: "DGT · Alcohol y otras sustancias"
+    source: "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/conocimiento-e-investigacion/Guia-Consejo-Sanitario_vr.pdf#page=138",
+    article: "DGT · Guía de consejo sanitario en seguridad vial laboral, PDF с. 138"
   },
   {
     id: "points-first",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Lucía obtiene el B como primer permiso. Nunca ha sido titular de otra autorización de conducción. ¿Con qué saldo comienza?",
@@ -139,10 +149,11 @@ const roadSafetyQuestions = [
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63",
-    article: "Ley de Tráfico, ст. 63.2"
+    article: "Ley de Tráfico, ст. 63.2.a"
   },
   {
     id: "points-shared",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Un conductor tiene permisos A y B. Pierde puntos por una infracción cometida en motocicleta. ¿Qué ocurre con su saldo al conducir su turismo?",
@@ -152,11 +163,12 @@ const roadSafetyQuestions = [
     explanation: "Баллы принадлежат водителю и распространяются на все категории его прав.",
     level: "базовая",
     answer: 0,
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a64",
-    article: "Ley de Tráfico, ст. 64.3"
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63",
+    article: "Ley de Tráfico, ст. 63.3 и 64.3"
   },
   {
     id: "points-partial",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Tras una pérdida parcial le quedan seis puntos. Pasan dos años sin sanciones firmes por infracciones que resten puntos. Sin hacer cursos, ¿qué saldo recupera por esta vía?",
@@ -171,13 +183,14 @@ const roadSafetyQuestions = [
   },
   {
     id: "points-final",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Se comunica una denuncia que podría costar puntos. ¿En qué momento se descuentan efectivamente del saldo?",
     ru: "Водитель получил извещение о нарушении, которое может повлечь потерю баллов. В какой момент их фактически спишут?",
     options: ["Al anotarse en el registro la infracción con sanción firme en vía administrativa","Al redactar el agente la denuncia","Al recibir la primera carta, aunque la sanción no sea firme"],
     optionsRu: ["При внесении нарушения в реестр после вступления взыскания в силу в административном порядке","При составлении протокола инспектором","При получении первого письма, даже если взыскание ещё не вступило в силу"],
-    explanation: "Само извещение не уменьшает баланс. Списание происходит при регистрации нарушения после вступления административного взыскания в силу.",
+    explanation: "Баллы списывают при внесении нарушения в реестр после вступления взыскания в силу в административном порядке. Если прошёл год со дня вступления взыскания в силу, а нарушение ещё не внесено, баллы за него уже не списываются.",
     level: "повышенная",
     answer: 0,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a64",
@@ -185,13 +198,14 @@ const roadSafetyQuestions = [
   },
   {
     id: "points-course",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Una conductora con 14 puntos supera un curso de conducción segura y eficiente que cumple los requisitos para bonificarla. ¿Con qué saldo máximo puede quedar?",
     ru: "У водительницы 14 баллов. Она прошла курс безопасного и экономичного вождения и выполнила условия для начисления бонуса. До какого максимума может вырасти её баланс?",
     options: ["16 puntos","15 puntos","14 puntos"],
     optionsRu: ["16 баллов","15 баллов","14 баллов"],
-    explanation: "За подходящий курс предусмотрен бонус до двух баллов, но общий баланс ограничен пятнадцатью.",
+    explanation: "При положительном балансе за зачтённый курс начисляют два балла в пределах общего максимума 15. При исходных 14 итог — 15. Каждый вид курса может дать бонус не чаще одного раза в два года.",
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63",
@@ -199,6 +213,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "points-bonus",
+    revision: "0.16.5",
     chapter: 2,
     subtopic: "Баллы водительского удостоверения",
     es: "Un conductor parte de los 12 puntos ordinarios y los conserva durante los primeros tres años sin sanciones firmes. Sin cursos, ¿cuántos tendrá al terminar ese período?",

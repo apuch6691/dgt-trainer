@@ -148,6 +148,8 @@ const coreQuestions = [
   },
   {
     id: "driver-phone",
+    revision: "0.16.5",
+    reviewed: "2026-12-09",
     chapter: 9,
     subtopic: "driver-phone",
     level: "базовая",
@@ -156,7 +158,7 @@ const coreQuestions = [
     options: ["Sí, si mantiene el volante con la otra mano","No, mientras conduce","Sí, si tarda solo unos segundos"],
     optionsRu: ["Да, если другой рукой держать руль","Нет, пока управляете машиной","Да, если всего на несколько секунд"],
     answer: 1,
-    explanation: "Использование телефона в руке запрещено.",
+    explanation: "Чтение сообщения с телефона в руке во время управления запрещено. Приложение II, п. 8 предусматривает за такое использование потерю шести баллов.",
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a13",
     article: "13.3 и приложение II, п. 8"
   },

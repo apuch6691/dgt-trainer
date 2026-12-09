@@ -71,6 +71,7 @@ const intensiveQuestions = {
   2: [
     {
       id: "licence-conditions",
+      revision: "0.16.5",
       es: "Su permiso exige corrección visual para conducir. Va a hacer un trayecto corto y ha dejado las gafas en casa. Tampoco lleva lentillas. ¿Puede conducir así?",
       ru: "В удостоверении указана обязательная коррекция зрения. Вы оставили очки дома и не надели линзы. Можно ли так совершить короткую поездку?",
       options: ["Sí, si conoce el camino","No, debe cumplir la condición del permiso","Sí, mientras conduzca de día"],
@@ -84,12 +85,13 @@ const intensiveQuestions = {
     },
     {
       id: "licence-address",
+      revision: "0.16.5",
       es: "El titular de un permiso español cambia de domicilio. ¿Qué plazo tiene para comunicar el cambio a Tráfico?",
       ru: "Владелец испанского водительского удостоверения сменил место жительства. В какой срок нужно сообщить об этом в Tráfico?",
       options: ["Quince días desde el cambio","Hasta que venza el permiso","Tres meses desde el cambio"],
       optionsRu: ["В течение пятнадцати дней со смены адреса","До окончания срока действия удостоверения","В течение трёх месяцев со смены адреса"],
       answer: 0,
-      explanation: "Об изменении адреса владельца сообщают в течение 15 дней с момента изменения.",
+      explanation: "Владелец сообщает новый адрес в Jefatura Provincial de Tráfico в течение 15 дней со дня изменения.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a10",
       article: "RGConductores, art. 10",
       subtopic: "Изменение адреса",
@@ -97,6 +99,7 @@ const intensiveQuestions = {
     },
     {
       id: "licence-original-found",
+      revision: "0.16.5",
       es: "Tras recibir un duplicado por extravío, encuentra el permiso original dentro de una maleta. ¿Qué hace con el original?",
       ru: "После получения дубликата взамен потерянного удостоверения вы нашли оригинал в чемодане. Что с ним делать?",
       options: ["Guardarlo como repuesto","Destruirlo sin comunicarlo","Devolverlo a la Jefatura Provincial de Tráfico que lo expidió"],
@@ -110,6 +113,7 @@ const intensiveQuestions = {
     },
     {
       id: "licence-expired",
+      revision: "0.16.5",
       es: "Ayer caducó su permiso B. No lo ha renovado ni tiene autorización provisional vigente. ¿Puede conducir hoy al centro de reconocimiento?",
       ru: "Вчера истёк срок вашего удостоверения B. Оно не продлено, действующего временного разрешения нет. Можно ли сегодня самому поехать за рулём в центр медосмотра?",
       options: ["Solo hasta el centro","No, el permiso caducado ya no autoriza a conducir","Sí, durante el mes siguiente"],
@@ -123,6 +127,7 @@ const intensiveQuestions = {
     },
     {
       id: "licence-after-65",
+      revision: "0.16.5",
       es: "Una conductora de 68 años renueva su permiso B. No se le reduce el plazo por motivos médicos. ¿Cuál es la vigencia ordinaria?",
       ru: "Водительнице 68 лет, она продлевает права категории B. По медицинским причинам срок не сокращён. Каков обычный срок действия?",
       options: ["Cinco años","Diez años","Tres años"],
@@ -210,12 +215,13 @@ const intensiveQuestions = {
   9: [
     {
       id: "driver-sleepy-control",
+      revision: "0.16.5",
       es: "De vuelta del trabajo nota que se le cierran los ojos y que ya no mantiene bien la trayectoria. ¿Qué decisión permite recuperar las condiciones necesarias para conducir?",
       ru: "По пути с работы у вас слипаются глаза, вы уже плохо удерживаете траекторию. Какое решение позволит восстановить необходимое для вождения состояние?",
       options: ["Buscar un lugar seguro donde detenerse y descansar antes de continuar","Abrir la ventanilla y terminar el viaje sin parar","Subir la música y seguir al mismo ritmo"],
       optionsRu: ["Найти безопасное место для остановки и отдохнуть перед продолжением","Открыть окно и закончить поездку без остановки","Сделать музыку громче и сохранить темп"],
       answer: 0,
-      explanation: "Водитель должен сохранять контроль над машиной. При выраженной сонливости практическое решение — безопасная остановка и отдых.",
+      explanation: "ПДД требуют сохранять контроль над автомобилем. Если слипаются глаза, DGT советует остановиться в безопасном месте и поспать. Продолжайте поездку, когда снова сможете внимательно управлять.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a17",
       article: "RGC, art. 17.1",
       subtopic: "Сонливость",
@@ -223,12 +229,13 @@ const intensiveQuestions = {
     },
     {
       id: "driver-medicine",
+      revision: "0.16.5",
       es: "Un medicamento le provoca visión borrosa y lentitud de reacción. ¿Puede ponerse al volante mientras persistan esos efectos?",
       ru: "Лекарство вызывает у вас нечёткость зрения и замедляет реакцию. Можно ли садиться за руль, пока сохраняются эти эффекты?",
       options: ["Sí, si el medicamento es de venta libre","Solo para trayectos habituales","No, porque su estado impide una conducción segura"],
       optionsRu: ["Да, если лекарство безрецептурное","Только на знакомых маршрутах","Нет, такое состояние препятствует безопасному вождению"],
       answer: 2,
-      explanation: "Лекарственное средство может нарушить необходимое для вождения физическое или психическое состояние. Важны его действующие на водителя эффекты.",
+      explanation: "Если из-за лекарства зрение и реакция ухудшились настолько, что безопасно управлять невозможно, садиться за руль нельзя. Это касается и безрецептурных препаратов.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a27",
       article: "RGC, art. 27.1",
       subtopic: "Лекарства и управление",
@@ -236,6 +243,7 @@ const intensiveQuestions = {
     },
     {
       id: "driver-screen-video",
+      revision: "0.16.5",
       es: "Un pasajero pone un partido en la pantalla central. Mientras conduce y el turismo está en movimiento, ¿puede seguir el partido en esa pantalla?",
       ru: "Пассажир включает трансляцию матча на центральном экране. Можно ли водителю смотреть матч во время движения?",
       options: ["Sí, si el pasajero maneja los controles","No, ese uso de la pantalla es incompatible con la atención exigida","Sí, si quita el sonido"],
@@ -249,6 +257,7 @@ const intensiveQuestions = {
     },
     {
       id: "driver-earphones",
+      revision: "0.16.5",
       es: "En su turismo particular quiere escuchar un pódcast con auriculares conectados al móvil. ¿Puede utilizarlos mientras conduce?",
       ru: "В собственной легковой машине вы хотите слушать подкаст в наушниках, подключённых к телефону. Можно ли пользоваться ими за рулём?",
       options: ["No, aunque baje el volumen","Sí, si no habla por teléfono","Sí, en carreteras sin tráfico"],
