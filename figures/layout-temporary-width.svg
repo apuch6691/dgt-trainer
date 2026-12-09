@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Конусы и крайние белые линии на дороге с временной организацией движения</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#ccdcd0"/>
+  <rect x="35" y="0" width="330" height="225" rx="0" fill="#485864"/>
+  <path d="M90 0v225" fill="none" stroke="#f4f3e7" stroke-width="2" />
+  <path d="M310 0v225" fill="none" stroke="#f4f3e7" stroke-width="2" />
+  <path d="M200 0v225" fill="none" stroke="#f4f3e7" stroke-width="2" stroke-dasharray="11 8"/>
+  <g transform="translate(150 7)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 41)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 75)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 109)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 143)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 177)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(150 211)">
+  <path d="M-5 5L0 -6 5 5Z" fill="#ed934b"/>
+  <rect x="-5" y="1" width="10" height="2" rx="0" fill="#f4f3e7"/>
+  </g>
+  <g transform="translate(95 85) rotate(180)">
+  <rect x="-12" y="-22" width="24" height="44" rx="5" fill="#85bbcf"/>
+  <path d="M-8 -10q8 -5 16 0" fill="none" stroke="#263847" stroke-width="5" />
+  <rect x="-7" y="12" width="14" height="4" rx="1" fill="#405562"/>
+  </g>
+  <g transform="translate(208 162) rotate(0)">
+  <rect x="-12" y="-22" width="24" height="44" rx="5" fill="#e8b55e"/>
+  <path d="M-8 -10q8 -5 16 0" fill="none" stroke="#263847" stroke-width="5" />
+  <rect x="-7" y="12" width="14" height="4" rx="1" fill="#405562"/>
+  </g>
+  <g transform="translate(310 52) rotate(0)">
+  <rect x="-12" y="-22" width="24" height="44" rx="5" fill="#c0c6b7"/>
+  <path d="M-8 -10q8 -5 16 0" fill="none" stroke="#263847" stroke-width="5" />
+  <rect x="-7" y="12" width="14" height="4" rx="1" fill="#405562"/>
+  </g>
+</svg>

@@ -99,6 +99,19 @@ registerVisual("figures/pass-opposing-cycle.svg", "Велосипедист на
 registerVisual("figures/pass-following-truck.svg", "Высокий грузовик выходит влево перед следующим автомобилем", ["pass-following-truck"]);
 registerVisual("figures/door-cycle-check.svg", "Велосипед приближается со стороны левой двери припаркованной машины", ["door-cycle-check"]);
 registerVisual("figures/pass-tunnel-one.svg", "Тоннель с одной полосой в каждом направлении, впереди автомобиль", ["pass-tunnel-one"]);
+registerVisual("figures/layout-middle.svg", "Три полосы на двусторонней дороге, разделённые прерывистыми линиями", ["layout-middle"]);
+registerVisual("figures/layout-refuge.svg", "Островок в центре двусторонней улицы", ["layout-refuge"]);
+registerVisual("figures/layout-one-way-island.svg", "Односторонняя улица огибает островок с двух сторон", ["layout-one-way-island"]);
+registerVisual("figures/layout-divided.svg", "Две проезжие части с разделительной полосой и боковым въездом", ["layout-divided"]);
+registerVisual("figures/layout-triple.svg", "Три отдельные проезжие части, разделённые двумя зелёными полосами", ["layout-triple"]);
+registerVisual("figures/layout-contraflow-cones.svg", "Ряд конусов отделяет попутные машины от обычного встречного потока", ["layout-contraflow-cones"]);
+registerVisual("figures/layout-temporary-width.svg", "Конусы и крайние белые линии на дороге с временной организацией движения", ["layout-temporary-width"]);
+registerVisual("figures/layout-left-oneway.svg", "Односторонняя улица перед пересечением, стрелки показывают направление потока", ["layout-left-oneway"]);
+registerVisual("figures/layout-lane-change.svg", "Две машины рядом в соседних попутных полосах, у правой включён левый указатель", ["layout-lane-change"]);
+registerVisual("figures/incident-safe-exit.svg", "Машина на правой обочине, слева движется транспорт, справа свободная площадка", ["incident-safe-exit"]);
+registerVisual("figures/beam-travesia.svg", "Припаркованный на обочине автомобиль в темноте, слева проезжая часть", ["beam-travesia"]);
+registerVisual("figures/beam-reversible.svg", "Средняя полоса с двойной прерывистой линией по обеим сторонам", ["beam-reversible"]);
+registerVisual("figures/beam-front-fog-bends.svg", "Извилистая дорога шириной 6 м, знак последовательных поворотов", ["beam-front-fog-bends"]);
 const lessonVisualIds = {
   "0": ["concept-walking-bike"],
   "1": [

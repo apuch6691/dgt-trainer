@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Односторонняя улица огибает островок с двух сторон</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#ccdcd0"/>
+  <rect x="35" y="0" width="330" height="225" rx="0" fill="#485864"/>
+  <rect x="175" y="63" width="50" height="100" rx="24" fill="#d7cdb5"/>
+  <rect x="182" y="71" width="36" height="84" rx="16" fill="#a8b399"/>
+
+  <g transform="translate(260 188) rotate(0)">
+  <rect x="-12" y="-22" width="24" height="44" rx="5" fill="#e8b55e"/>
+  <path d="M-8 -10q8 -5 16 0" fill="none" stroke="#263847" stroke-width="5" />
+  <rect x="-7" y="12" width="14" height="4" rx="1" fill="#405562"/>
+  </g>
+  <rect x="352" y="158" width="38" height="38" rx="3" fill="#20639c" stroke="white" stroke-width="2"/>
+  <path d="M366 188v-13h-5l10-12 10 12h-5v13z" fill="#fff"/>
+</svg>

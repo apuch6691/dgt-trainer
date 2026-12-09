@@ -8,7 +8,8 @@ const questionBank = [
       ...question, chapter:Number(chapter), reviewed:'2026-12-09',
       reference:'https://www.todotest.com/tests/carnet-conducir'
     }))),
-  ...roadSafetyQuestions
+  ...roadSafetyQuestions,
+  ...incidentVisibilityQuestions
 ].map(question => ({
   category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
   reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,

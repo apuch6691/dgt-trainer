@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Извилистая дорога шириной 6 м, знак последовательных поворотов</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#ccdcd0"/>
+  <path d="M115 245C120 159 259 158 213 99S91 46 153 -20" fill="none" stroke="#485864" stroke-width="67" />
+  <path d="M115 245C120 159 259 158 213 99S91 46 153 -20" fill="none" stroke="#f4f3e7" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M292 50l-41 72h82z" fill="#fffdf3" stroke="#b53a35" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M287 111v-8c0-7 14-8 14-15s-10-7-10-15" fill="none" stroke="#25353e" stroke-width="5" />
+  <text x="284" y="160" fill="#21343d" font-family="sans-serif" font-size="21">6 m</text>
+</svg>

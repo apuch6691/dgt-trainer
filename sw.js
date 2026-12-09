@@ -1,6 +1,19 @@
-const C='dgt-v0140';
+const C='dgt-v0150';
 const ROOT=new URL('./',self.location.href);
-const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js',
+const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js',
+  './figures/layout-middle.svg',
+  './figures/layout-refuge.svg',
+  './figures/layout-one-way-island.svg',
+  './figures/layout-divided.svg',
+  './figures/layout-triple.svg',
+  './figures/layout-contraflow-cones.svg',
+  './figures/layout-temporary-width.svg',
+  './figures/layout-left-oneway.svg',
+  './figures/layout-lane-change.svg',
+  './figures/incident-safe-exit.svg',
+  './figures/beam-travesia.svg',
+  './figures/beam-reversible.svg',
+  './figures/beam-front-fog-bends.svg',
   './figures/sign-entry-face.svg',
   './figures/sign-no-traffic.svg',
   './figures/sign-minimum-blue.svg',
