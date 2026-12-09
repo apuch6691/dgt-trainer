@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Автобус на обозначенной остановке подал левый сигнал, автомобиль приближается сзади</title>
+  <rect width="400" height="225" fill="#d8e4da"/>
+  <path d="M52 0h251v225H52Z" fill="#536371"/>
+  <path d="M172 0v225" stroke="#f4f4e8" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="260" y="46" width="34" height="74" rx="6" fill="#88c4d5"/>
+  <path d="M264 57h26" stroke="#283e49" stroke-width="7"/>
+  <circle cx="263" cy="114" r="4" fill="#ffb540"/><path d="m254 112-7-3m8 10-7 4" stroke="#ffd277" stroke-width="3"/>
+  <rect x="218" y="161" width="24" height="44" rx="5" fill="#eab95f"/><path d="M222 173h16" stroke="#283e49" stroke-width="5"/>
+  <rect x="311" y="63" width="49" height="26" rx="3" fill="#276f91"/><text x="335" y="82" text-anchor="middle" fill="white" font-size="16" font-family="sans-serif">BUS</text>
+</svg>

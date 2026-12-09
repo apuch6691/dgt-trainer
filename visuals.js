@@ -55,7 +55,7 @@ registerVisual("figures/bike-lane.svg", "Вдоль правого края пр
 registerVisual("figures/curb.svg", "Автомобиль на улице с бордюром без парковочной разметки", ["park-alignment"]);
 registerVisual("figures/reverse-cross.svg", "Машина у стоянки рядом с перекрёстком", ["reverse-junction"]);
 registerVisual("figures/dead-end.svg", "Узкая улица заканчивается стеной", ["reverse-dead-end"]);
-registerVisual("figures/rail-approach.svg", "Открытый железнодорожный переезд", ["control-rail-approach"]);
+registerVisual("figures/rail-approach.svg", "Открытый железнодорожный переезд", ["control-rail-approach","move-uturn-rail"]);
 registerVisual("figures/rail-unguarded.svg", "Пересечение дороги и железнодорожного пути без шлагбаума", ["control-rail-unguarded"]);
 registerVisual("figures/rail-lifting.svg", "Полушлагбаум в промежуточном положении", ["control-rail-lifting"]);
 registerVisual("figures/rail-stalled.svg", "Автомобиль остановился поперёк железнодорожного пути", ["control-rail-stalled"]);
@@ -112,6 +112,23 @@ registerVisual("figures/incident-safe-exit.svg", "Машина на правой
 registerVisual("figures/beam-travesia.svg", "Припаркованный на обочине автомобиль в темноте, слева проезжая часть", ["beam-travesia"]);
 registerVisual("figures/beam-reversible.svg", "Средняя полоса с двойной прерывистой линией по обеим сторонам", ["beam-reversible"]);
 registerVisual("figures/beam-front-fog-bends.svg", "Извилистая дорога шириной 6 м, знак последовательных поворотов", ["beam-front-fog-bends"]);
+registerVisual("figures/term-platform.svg", "Поперечный профиль дороги с выделенной центральной поверхностью и двумя боковыми полосами", ["term-platform"]);
+registerVisual("figures/term-unmarked-lane.svg", "Две машины встречных направлений на проезжей части без осевой линии", ["term-unmarked-lane"]);
+registerVisual("figures/move-accel-check.svg", "Полоса разгона сужается впереди, по основной дороге идут автомобили", ["move-accel-check"]);
+registerVisual("figures/move-decel-entry.svg", "От основной дороги справа отделяется полоса съезда", ["move-decel-entry"]);
+registerVisual("figures/move-uturn-wait.svg", "Встречный транспорт и очередь за машиной, справа есть площадка", ["move-uturn-wait"]);
+registerVisual("figures/move-left-blind.svg", "Боковой въезд слева перед закрытым деревьями изгибом дороги", ["move-left-blind"]);
+registerVisual("figures/park-roadside.svg", "За правой обочиной — площадка с твёрдым покрытием", ["park-roadside"]);
+registerVisual("figures/park-double-row.svg", "Один автомобиль рядом с рядом машин у бордюра", ["park-double-row"]);
+registerVisual("figures/park-effective-space.svg", "Свободный участок у бордюра между двумя припаркованными автомобилями", ["park-effective-space"]);
+registerVisual("figures/walk-cross-angle.svg", "Пешеход у прямого участка дороги, вид сверху", ["walk-cross-angle"]);
+registerVisual("figures/walk-refuge-wait.svg", "Защищённая площадка и обочина рядом с дорогой", ["walk-refuge-wait"]);
+registerVisual("figures/walk-green-traffic.svg", "Пешеходный переход без отдельной пешеходной секции, транспортный свет зелёный", ["walk-green-traffic"]);
+registerVisual("figures/herd-turn.svg", "У боковой дороги справа стадо пересекает проезжую часть", ["herd-turn"]);
+registerVisual("figures/safe-first-narrow.svg", "Синий автомобиль уже въехал в узкий участок, жёлтый только подъезжает", ["safe-first-narrow"]);
+registerVisual("figures/safe-steep.svg", "Продольный профиль узкого участка: две машины едут навстречу, уклон 9 процентов", ["safe-steep"]);
+registerVisual("figures/walk-left.svg", "Вид в направлении пути пешехода: обочины по обеим сторонам загородной дороги", ["walk-left","walk-push-side"]);
+registerVisual("figures/move-bus-depart.svg", "Автобус на обозначенной остановке подал левый сигнал, автомобиль приближается сзади", ["move-bus-depart"]);
 const lessonVisualIds = {
   "0": ["concept-walking-bike"],
   "1": [

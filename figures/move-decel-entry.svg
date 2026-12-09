@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">От основной дороги справа отделяется полоса съезда</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#e6ece3"/>
+  <rect x="72" y="0" width="152" height="225" rx="0" fill="#536371"/>
+  <path d="M148 0v225" fill="none" stroke="#faf7e9" stroke-width="2" stroke-linejoin="round" stroke-dasharray="10 8"/>
+  <path d="M215 163L344 0h-54L215 85Z" fill="#536371"/>
+  <path d="M223 83v68" fill="none" stroke="#faf7e9" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+  <g transform="translate(192 190) rotate(0) scale(1)">
+  <rect x="-13" y="-23" width="26" height="46" rx="6" fill="#efbf68"/>
+  <path d="M-9 -11Q0 -16 9 -11" fill="none" stroke="#243745" stroke-width="5" stroke-linejoin="round" />
+  <rect x="-7" y="12" width="14" height="4" rx="2" fill="#243745"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Вид в направлении пути пешехода: обочины по обеим сторонам загородной дороги</title>
+  <rect width="400" height="225" fill="#dbe8ed"/>
+  <path d="M0 98q100-25 210-2t190-5v134H0Z" fill="#a5bb98"/>
+  <path d="M0 225 180 94h40l180 131Z" fill="#a99f89"/>
+  <path d="m31 225 151-131h36l151 131Z" fill="#536371"/>
+  <path d="m31 225 151-131m36 0 151 131M200 225V96" fill="none" stroke="#f8f6e8" stroke-width="2" stroke-dasharray="12 7"/>
+</svg>

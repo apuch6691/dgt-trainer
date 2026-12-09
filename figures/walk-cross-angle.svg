@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Пешеход у прямого участка дороги, вид сверху</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#e6ece3"/>
+  <rect x="75" y="0" width="250" height="225" rx="0" fill="#536371"/>
+  <path d="M200 0v225" fill="none" stroke="#faf7e9" stroke-width="2" stroke-linejoin="round" stroke-dasharray="10 8"/>
+  <g transform="translate(341 120) rotate(0) scale(1)">
+  <circle cx="0" cy="-10" r="5" fill="#ad7658"/>
+  <path d="M0 -4V7m0-7-7 6m7-6 7 3M0 7l-6 10m6-10 6 10" fill="none" stroke="#243745" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Пешеходный переход без отдельной пешеходной секции, транспортный свет зелёный</title>
+  <rect x="0" y="0" width="400" height="225" rx="0" fill="#e6ece3"/>
+  <rect x="75" y="0" width="250" height="225" rx="0" fill="#536371"/>
+  <path d="M200 0v225" fill="none" stroke="#faf7e9" stroke-width="2" stroke-linejoin="round" stroke-dasharray="10 8"/>
+  <rect x="78" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="103" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="128" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="153" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="178" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="203" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="228" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="253" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="278" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="303" y="81" width="12" height="27" rx="0" fill="#faf7e9"/>
+  <rect x="334" y="112" width="25" height="66" rx="4" fill="#243745"/>
+  <circle cx="346" cy="124" r="7" fill="#50606b"/>
+  <circle cx="346" cy="144" r="7" fill="#50606b"/>
+  <circle cx="346" cy="164" r="7" fill="#62d19a"/>
+  <g transform="translate(350 87) rotate(0) scale(1)">
+  <circle cx="0" cy="-10" r="5" fill="#ad7658"/>
+  <path d="M0 -4V7m0-7-7 6m7-6 7 3M0 7l-6 10m6-10 6 10" fill="none" stroke="#243745" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(252 175) rotate(0) scale(1)">
+  <rect x="-13" y="-23" width="26" height="46" rx="6" fill="#efbf68"/>
+  <path d="M-9 -11Q0 -16 9 -11" fill="none" stroke="#243745" stroke-width="5" stroke-linejoin="round" />
+  <rect x="-7" y="12" width="14" height="4" rx="2" fill="#243745"/>
+  </g>
+</svg>

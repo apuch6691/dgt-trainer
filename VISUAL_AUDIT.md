@@ -332,3 +332,51 @@
 | `layout-temporary-width` | [Схема](figures/layout-temporary-width.svg) |
 | `layout-left-oneway` | [Схема](figures/layout-left-oneway.svg) |
 | `layout-lane-change` | [Схема](figures/layout-lane-change.svg) |
+
+## Дополнение 0.16.0 · 43 вопроса
+
+| Вопрос | Иллюстрация или основание |
+|---|---|
+| `term-queue` | Проверяется значение термина по числовым или словесным признакам. |
+| `term-platform` | [Схема](figures/term-platform.svg) |
+| `term-unmarked-lane` | [Схема](figures/term-unmarked-lane.svg) |
+| `term-light-trailer` | Проверяется значение термина по числовым или словесным признакам. |
+| `term-laden` | Проверяется значение термина по числовым или словесным признакам. |
+| `term-tare` | Проверяется значение термина по числовым или словесным признакам. |
+| `term-travesia` | Проверяется значение термина по числовым или словесным признакам. |
+| `move-private-exit` | Проверяется действие правила сигнализации; конкретный жест не задан. |
+| `move-accel-check` | [Схема](figures/move-accel-check.svg) |
+| `move-decel-entry` | [Схема](figures/move-decel-entry.svg) |
+| `move-uturn-wait` | [Схема](figures/move-uturn-wait.svg) |
+| `move-uturn-rail` | [Схема](figures/rail-approach.svg) |
+| `move-arm-conflict` | Проверяется действие правила сигнализации; конкретный жест не задан. |
+| `move-left-blind` | [Схема](figures/move-left-blind.svg) |
+| `move-bus-depart` | [Схема](figures/move-bus-depart.svg) |
+| `park-roadside` | [Схема](figures/park-roadside.svg) |
+| `park-manual-slope` | Условия резервирования, уклон или обязанность водителя полностью заданы словами. |
+| `park-loading` | Условия резервирования, уклон или обязанность водителя полностью заданы словами. |
+| `park-vado` | Условия резервирования, уклон или обязанность водителя полностью заданы словами. |
+| `park-double-row` | [Схема](figures/park-double-row.svg) |
+| `park-theft` | Условия резервирования, уклон или обязанность водителя полностью заданы словами. |
+| `park-effective-space` | [Схема](figures/park-effective-space.svg) |
+| `walk-unlit` | Проверяется нормативная дальность видимости. |
+| `walk-left` | [Схема](figures/walk-left.svg) |
+| `walk-push-side` | [Схема](figures/walk-left.svg) |
+| `walk-cross-angle` | [Схема](figures/walk-cross-angle.svg) |
+| `walk-refuge-wait` | [Схема](figures/walk-refuge-wait.svg) |
+| `walk-green-traffic` | [Схема](figures/walk-green-traffic.svg) |
+| `herd-turn` | [Схема](figures/herd-turn.svg) |
+| `equip-speed-display` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-glass-colours` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-horn-tone` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-spare-kit` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-reflector` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-brake-lamp` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `equip-controls` | Проверяется функция или требование к устройству, без задачи на его визуальное распознавание. |
+| `safe-tunnel-gap` | Проверяется безопасное действие в прямо описанной обстановке. |
+| `safe-tunnel-queue` | Проверяется безопасное действие в прямо описанной обстановке. |
+| `safe-tunnel-fire` | Проверяется безопасное действие в прямо описанной обстановке. |
+| `safe-first-narrow` | [Схема](figures/safe-first-narrow.svg) |
+| `safe-steep` | [Схема](figures/safe-steep.svg) |
+| `safe-splash` | Проверяется безопасное действие в прямо описанной обстановке. |
+| `safe-school-coach` | Проверяется безопасное действие в прямо описанной обстановке. |
