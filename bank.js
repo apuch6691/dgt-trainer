@@ -1,0 +1,26 @@
+const legacyIds = ["concept-herd","concept-stroller","concept-moped-rider","concept-wheelchair","concept-instructor","concept-walking-bike","speed-urban-single","sign-stop","signal-red","safety-belt","driver-phone","priority-emergency"];
+const curriculum = {...coreLessons, ...intensiveLessons};
+const questionBank = [
+  ...coreQuestions,
+  ...Object.entries(intensiveQuestions).flatMap(([chapter, questions]) =>
+    questions.map(question => ({
+      ...question, chapter:Number(chapter), reviewed:'2026-12-09',
+      reference:'https://www.todotest.com/tests/carnet-conducir'
+    })))
+].map(question => ({
+  category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
+  reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,
+  ...question
+}));
+
+// The UI still consumes its original tuple shape; storage and exam snapshots use IDs.
+const Q = questionBank.map(q => Object.assign([q.es,q.ru,...q.options,q.answer,q.explanation], {
+  id:q.id, illustration:q.illustration
+}));
+const editorialRecords = Object.fromEntries(questionBank.map(q=>[q.id,q]));
+const optionsRu = Object.fromEntries(questionBank.map(q=>[q.id,q.optionsRu]));
+const lessonQuestions = {};
+for (const question of Q) {
+  const chapter = editorialRecords[question.id].chapter;
+  (lessonQuestions[chapter] ??= []).push(question);
+}
