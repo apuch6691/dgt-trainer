@@ -10,7 +10,8 @@
   <circle cx="0" cy="0" r="15" fill="#3e4e53"/>
   <circle cx="0" cy="40" r="15" fill="#3e4e53"/>
   </g>
-  <rect x="0" y="20" width="45" height="41" rx="5" fill="#172936"/>
+  <rect x="0" y="20" width="45" height="41" rx="5" fill="#374750"/>
+  <circle cx="23" cy="40" r="19" fill="#10191f"/>
   <g transform="translate(23 40) rotate(90) scale(1.35)">
   <path d="M0 10V-9M-6 -3L0 -10L6 -3" fill="none" stroke="#47d998" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
