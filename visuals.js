@@ -91,6 +91,14 @@ registerVisual("priority-crossing.svg", "A движется снизу ввер�
 registerVisual("stop-line.svg", "Стоп-линия и знак STOP у свободного перекрёстка.", ["sign-stop"], true);
 registerVisual("figures/walking-cycle.svg", "Человек идёт пешком рядом с велосипедом", ["concept-walking-bike"]);
 registerVisual("figures/night-load.svg", "Сумерки, вид сзади на груз и установленную панель V-20", ["cargo-night"]);
+registerVisual("figures/sign-entry-face.svg", "Красный круг с белой горизонтальной полосой", ["sign-entry-face"]);
+registerVisual("figures/sign-no-traffic.svg", "Белый круг с красной каймой", ["sign-no-traffic"]);
+registerVisual("figures/sign-minimum-blue.svg", "Синий круг с белым числом 40", ["sign-minimum-blue"]);
+registerVisual("figures/pass-cycle-lanes.svg", "Две попутные полосы, велосипедистка впереди автомобиля", ["pass-cycle-lanes"]);
+registerVisual("figures/pass-opposing-cycle.svg", "Велосипедист на встречной обочине, грузовик впереди автомобиля", ["pass-opposing-cycle"]);
+registerVisual("figures/pass-following-truck.svg", "Высокий грузовик выходит влево перед следующим автомобилем", ["pass-following-truck"]);
+registerVisual("figures/door-cycle-check.svg", "Велосипед приближается со стороны левой двери припаркованной машины", ["door-cycle-check"]);
+registerVisual("figures/pass-tunnel-one.svg", "Тоннель с одной полосой в каждом направлении, впереди автомобиль", ["pass-tunnel-one"]);
 const lessonVisualIds = {
   "0": ["concept-walking-bike"],
   "1": [

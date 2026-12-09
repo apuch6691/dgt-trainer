@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Белый круг с красной каймой</title>
+  <rect width="400" height="225" fill="#dbe8eb"/>
+  <path d="M200 135v90" stroke="#78868a" stroke-width="9"/>
+  <circle cx="200" cy="96" r="73" fill="#fff"/>
+  <circle cx="200" cy="96" r="62" fill="#fff" stroke="#bf302e" stroke-width="15"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Тоннель с одной полосой в каждом направлении, впереди автомобиль</title>
+  <rect width="400" height="225" fill="#434b50"/>
+  <path d="M101 154V84a99 64 0 0 1 198 0v70z" fill="#dbe9df"/>
+  <path d="M-27 225 177 108h46l204 117" fill="#626f76"/>
+  <path d="M200 225v-117" stroke="#f4efda" stroke-width="2"/>
+  <path d="m22 191 152-83m204 83-152-83" stroke="#fff9dc" stroke-width="2"/>
+  <rect x="229" y="134" width="39" height="21" rx="4" fill="#e9b86b"/>
+  <path d="m234 135 4-10h20l5 10z" fill="#94b7c3"/>
+  <rect x="231" y="143" width="6" height="3" fill="#a82d36"/>
+  <rect x="260" y="143" width="6" height="3" fill="#a82d36"/>
+</svg>

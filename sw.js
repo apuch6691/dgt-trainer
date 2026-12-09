@@ -1,6 +1,15 @@
-const C='dgt-v0130';
+const C='dgt-v0140';
 const ROOT=new URL('./',self.location.href);
-const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./traffic-control-questions.js','./core-questions.js','./curriculum.js','./intensive-lessons.js','./intensive-questions.js','./exam.js','./priority-crossing.svg','./stop-line.svg','./icon-192.png','./icon-512.png',
+const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js',
+  './figures/sign-entry-face.svg',
+  './figures/sign-no-traffic.svg',
+  './figures/sign-minimum-blue.svg',
+  './figures/pass-cycle-lanes.svg',
+  './figures/pass-opposing-cycle.svg',
+  './figures/pass-following-truck.svg',
+  './figures/door-cycle-check.svg',
+  './figures/pass-tunnel-one.svg',
+  './traffic-control-questions.js','./core-questions.js','./curriculum.js','./intensive-lessons.js','./intensive-questions.js','./exam.js','./priority-crossing.svg','./stop-line.svg','./icon-192.png','./icon-512.png',
   './figures/walking-cycle.svg', './figures/night-load.svg',
   './figures/amber-distant.svg',
   './figures/amber-near.svg',
