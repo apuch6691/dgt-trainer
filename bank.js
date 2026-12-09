@@ -2,6 +2,7 @@ const legacyIds = ["concept-herd","concept-stroller","concept-moped-rider","conc
 const curriculum = {...coreLessons, ...intensiveLessons};
 const questionBank = [
   ...coreQuestions,
+  ...trafficControlQuestions,
   ...Object.entries(intensiveQuestions).flatMap(([chapter, questions]) =>
     questions.map(question => ({
       ...question, chapter:Number(chapter), reviewed:'2026-12-09',
