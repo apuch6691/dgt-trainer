@@ -319,6 +319,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "layout-middle",
+    revision: "0.16.4",
     chapter: 1,
     subtopic: "Расположение на дороге и специальные полосы",
     es: "Una carretera de doble sentido tiene tres carriles separados por líneas discontinuas. No hay señalización especial. ¿Para qué puede usar el central?",
@@ -414,6 +415,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "layout-contraflow-cones",
+    revision: "0.16.4",
     chapter: 1,
     subtopic: "Расположение на дороге и специальные полосы",
     es: "Circula por un carril habilitado en sentido contrario al habitual. Alcanza a otro turismo. ¿Puede cruzar la fila de conos para adelantar por un carril de circulación normal?",
@@ -430,6 +432,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "layout-temporary-width",
+    revision: "0.16.4",
     chapter: 1,
     subtopic: "Расположение на дороге и специальные полосы",
     es: "En el tramo de la imagen se ha habilitado un carril adicional circunstancial utilizando ambos arcenes. Sin otra limitación señalizada, ¿cuál es el máximo para un turismo que circula por ese carril?",

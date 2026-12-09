@@ -2,9 +2,9 @@
   <title id="title">Улица с выделенными полосами у обоих краёв</title>
   <rect width="400" height="225" fill="#e2ebe6"/>
   <rect x="25" y="0" width="350" height="225" rx="0" fill="#50606c"/>
-  <path d="M112.5 0 L112.5 225" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <path d="M112.5 0 L112.5 225" fill="none" stroke="#faf8e9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
   <path d="M200 0 L200 225" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M287.5 0 L287.5 225" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <path d="M287.5 0 L287.5 225" fill="none" stroke="#faf8e9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
   <g transform="translate(68.75 47) rotate(180) scale(1)">
   <path d="M0 10V-9M-6 -3L0 -10L6 -3" fill="none" stroke="#faf8e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
@@ -17,7 +17,7 @@
   <g transform="translate(331.25 47) rotate(0) scale(1)">
   <path d="M0 10V-9M-6 -3L0 -10L6 -3" fill="none" stroke="#faf8e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="69" y="142" text-anchor="middle" fill="#faf8e9" font-family="system-ui,sans-serif" font-size="18" font-weight="650">BUS</text>
+  <text transform="rotate(180 69 136)" x="69" y="142" text-anchor="middle" fill="#faf8e9" font-family="system-ui,sans-serif" font-size="18" font-weight="650">BUS</text>
   <text x="330" y="142" text-anchor="middle" fill="#faf8e9" font-family="system-ui,sans-serif" font-size="18" font-weight="650">BUS</text>
   <g transform="translate(243 156) rotate(0) scale(1)">
   <rect x="-12" y="-22" width="24" height="44" rx="6" fill="#edbd64"/>

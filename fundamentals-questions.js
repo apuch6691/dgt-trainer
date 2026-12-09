@@ -30,6 +30,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-unmarked-lane",
+    revision: "0.16.4",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Una banda longitudinal permite circular en fila a varios turismos. ¿Puede ser un carril aunque falte la línea pintada que lo separaría del contiguo?",
@@ -248,6 +249,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-loading",
+    revision: "0.16.4",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "Durante el horario indicado para carga y descarga quiere estacionar un turismo en la zona reservada para ir a desayunar. ¿Puede hacerlo si quedan plazas libres?",
@@ -262,6 +264,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-vado",
+    revision: "0.16.4",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "Una entrada de garaje tiene un vado correctamente señalizado. El portón está cerrado. ¿Puede estacionar delante mientras hace una compra?",

@@ -255,6 +255,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "speed-roadworks",
+    revision: "0.16.4",
     chapter: 3,
     subtopic: "Загородная скорость и выбор безопасного темпа",
     es: "Hay gravilla suelta tras unas obras. La señal permite 70 km/h, pero a esa velocidad el conductor no puede detenerse dentro de la distancia que alcanza a ver. ¿Qué debe hacer?",
@@ -362,6 +363,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "sign-entry-face",
+    revision: "0.16.4",
     artworkRevision: "0.14.0",
     chapter: 8,
     subtopic: "Распознавание вертикальных знаков",
@@ -377,6 +379,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "sign-minimum-blue",
+    revision: "0.16.4",
     artworkRevision: "0.14.0",
     chapter: 8,
     subtopic: "Распознавание вертикальных знаков",
@@ -392,6 +395,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "sign-no-traffic",
+    revision: "0.16.4",
     artworkRevision: "0.14.0",
     chapter: 8,
     subtopic: "Распознавание вертикальных знаков",

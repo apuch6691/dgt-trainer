@@ -95,6 +95,7 @@ registerVisual("figures/walking-cycle.svg", "Человек идёт пешко�
 registerVisual("figures/night-load.svg", "Сумерки, вид сзади на груз и установленную панель V-20", ["cargo-night"]);
 registerVisual("figures/sign-entry-face.svg", "Красный круг с белой горизонтальной полосой", ["sign-entry-face"]);
 registerVisual("figures/sign-no-traffic.svg", "Белый круг с красной каймой", ["sign-no-traffic"]);
+registerVisual("figures/speed-30.svg", "Белый круг с красной каймой и числом 30.", ["speed-posted-lower"]);
 registerVisual("figures/sign-minimum-blue.svg", "Синий круг с белым числом 40", ["sign-minimum-blue"]);
 registerVisual("figures/pass-cycle-lanes.svg", "Две попутные полосы, велосипедистка впереди автомобиля", ["pass-cycle-lanes"]);
 registerVisual("figures/pass-opposing-cycle.svg", "Велосипедист на встречной обочине, грузовик впереди автомобиля", ["pass-opposing-cycle"]);

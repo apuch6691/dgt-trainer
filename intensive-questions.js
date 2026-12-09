@@ -29,8 +29,9 @@ const intensiveQuestions = {
     },
     {
       id: "lane-urban-destination",
-      es: "En una avenida urbana que no es autovía ni autopista hay tres carriles señalizados en su sentido. El izquierdo le conviene para su destino. ¿Puede usarlo?",
-      ru: "На городском проспекте, который не является автомагистралью, размечены три полосы в вашем направлении. Левая удобна для вашего маршрута. Можно ли выбрать её?",
+      revision: "0.16.4",
+      es: "En una avenida urbana que no es autovía ni autopista hay tres carriles para turismos en su sentido, delimitados por marcas longitudinales. El izquierdo le conviene para su destino. ¿Puede usarlo?",
+      ru: "На городском проспекте, который не относится к autopista или autovía, продольной разметкой обозначены три попутные полосы для легковых автомобилей. Левая удобна для вашего маршрута. Можно ли выбрать её?",
       options: ["Solo para adelantar","Sí, si no obstaculiza a los demás","Únicamente si está ocupado todo el carril derecho"],
       optionsRu: ["Только для обгона","Да, если вы не мешаете другим","Только если занята вся правая полоса"],
       answer: 1,
