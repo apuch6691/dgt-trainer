@@ -522,6 +522,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-tunnel-gap",
+    revision: "0.16.2",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "Dentro de un túnel sigue a otro coche con un turismo de 1.600 kg de MMA y no pretende adelantar. Si mide la separación en tiempo, ¿cuál es el mínimo reglamentario?",
@@ -536,6 +537,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-tunnel-queue",
+    revision: "0.16.2",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "Una retención detiene por completo su turismo dentro de un túnel. No hay incendio, avería ni orden de evacuación. ¿Qué deben hacer los ocupantes?",
@@ -550,6 +552,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-tunnel-fire",
+    revision: "0.16.2",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "Hay un incendio en un túnel y debe abandonar el coche. Existe un itinerario peatonal de evacuación. ¿En qué dirección debe dirigirse al refugio o salida?",
@@ -621,7 +624,7 @@ const fundamentalsQuestions = [
     article: "RGC, ст. 46.1.e"
   }
 ].map(question => ({
-  ...question, reviewed:'2026-12-09', revision:'0.16.0', status:'published',
+  reviewed:'2026-12-09', revision:'0.16.0', ...question, status:'published',
   rights:'Собственный текст проекта', origin:'Авторская тренировка проекта',
   reference:'https://www.todotest.com/tests/temesdin.asp'
 }));

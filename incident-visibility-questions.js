@@ -156,6 +156,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-country",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "De noche circula a 65 km/h por una carretera interurbana insuficientemente iluminada. Su turismo dispone de luz de carretera y no hay riesgo de deslumbrar. Además de las luces de posición, ¿qué alumbrado corresponde?",
@@ -171,11 +172,12 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-parked",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
-    es: "Está estacionado fuera de la calzada y quiere encender la luz de carretera de forma continua para iluminar un cartel. ¿Se permite con el turismo estacionado?",
+    es: "Está estacionado fuera de la calzada y quiere encender la luz de carretera de forma continua para iluminar un cartel. ¿Está permitido mantener encendida esa luz mientras el turismo está estacionado?",
     ru: "Вы припарковались вне проезжей части и хотите постоянно освещать дальним светом указатель. Разрешено ли это на стоянке?",
-    options: ["Sí, mientras no abra las puertas","Sí, si mantiene el motor en marcha","No, el uso de la luz de carretera está prohibido al estacionar"],
+    options: ["Sí, mientras no abra las puertas","Sí, si mantiene el motor en marcha","No, está prohibido usarla mientras el vehículo está estacionado"],
     optionsRu: ["Да, пока двери закрыты","Да, при работающем двигателе","Нет, при стоянке пользоваться дальним светом запрещено"],
     explanation: "Дальний свет нельзя использовать, когда автомобиль находится на остановке или стоянке. Работающий двигатель этого правила не меняет.",
     level: "базовая",
@@ -186,6 +188,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-road-lit",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "Con visión normal no distingue un vehículo oscuro a 50 m en un tramo de noche, aunque hay algunas farolas. A efectos del alumbrado, ¿cómo se considera ese tramo?",
@@ -201,6 +204,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-reversible",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "Al mediodía entra con su turismo en un carril reversible abierto en su sentido. Hace sol. ¿Bastan las luces diurnas sin encender las de cruce?",
@@ -217,6 +221,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-city-park",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "Deja el turismo estacionado de noche en una calle urbana que no es travesía. El alumbrado permite distinguirlo a suficiente distancia. ¿Debe mantener encendidas las luces de posición?",
@@ -232,10 +237,11 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-travesia",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "De noche estaciona en línea en el arcén de una travesía mal iluminada. Si sustituye las luces de posición por dos luces de posición de un solo lado, ¿qué lado debe quedar iluminado?",
-    ru: "Ночью вы припарковались вдоль плохо освещённого транзитного участка на обочине. Если вместо всех габаритных огней оставить два габаритных огня одной стороны, какую сторону нужно обозначить?",
+    ru: "Ночью вы припарковались параллельно краю дороги на обочине плохо освещённой travesía — участка дороги через населённый пункт. Если вместо всех габаритных огней оставить два габаритных огня одной стороны, какую сторону нужно обозначить?",
     options: ["La que da al exterior de la vía","La que queda más cerca de la farola","La que da a la calzada"],
     optionsRu: ["Обращённую наружу от дороги","Ближайшую к фонарю","Обращённую к проезжей части"],
     explanation: "При продольной стоянке в этих условиях допускаются два габаритных огня со стороны проезжей части. Так виден обращённый к потоку край машины.",
@@ -248,13 +254,14 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-plate",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
-    es: "Al revisar el alumbrado nocturno del turismo, ¿qué placa debe quedar iluminada por el dispositivo de matrícula cuando es obligatorio utilizar alumbrado?",
-    ru: "При проверке ночного освещения автомобиля какой номерной знак должен освещаться специальной подсветкой, когда пользование светом обязательно?",
+    es: "Circula de noche con un turismo. ¿Qué placa de matrícula debe quedar iluminada?",
+    ru: "Вы едете ночью на легковом автомобиле. Какой регистрационный знак должен быть освещён?",
     options: ["Solo la delantera","La placa trasera","Ninguna si ambas placas son reflectantes"],
     optionsRu: ["Только передний","Задний","Ни один, если оба знака светоотражающие"],
-    explanation: "Когда обязательно пользоваться освещением, должен быть освещён задний регистрационный знак. Световозвращающая поверхность этого требования не заменяет.",
+    explanation: "При движении ночью обязателен свет на заднем регистрационном знаке. Световозвращающая поверхность этого требования не заменяет.",
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a103",
@@ -263,6 +270,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-front-fog-bends",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "De noche, con tiempo despejado, la calzada mide 6 m de ancho y una señal anuncia varias curvas próximas entre sí. ¿Puede usar los antiniebla delanteros en ese tramo?",
@@ -279,6 +287,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-meeting",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "Ha cambiado a cruce para no deslumbrar a quien viene de frente. Si después vuelve a necesitar las largas y no hay otros usuarios a los que deslumbrar, ¿cuándo puede restablecerlas?",
@@ -294,6 +303,7 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "beam-failure",
+    revision: "0.16.2",
     chapter: 12,
     subtopic: "Освещение, обзор и обозначение автомобиля",
     es: "Una avería que no se puede reparar en ruta obliga a circular con alumbrado de menor intensidad. ¿Qué criterio debe seguir al reducir la velocidad?",
@@ -467,6 +477,6 @@ const incidentVisibilityQuestions = [
     guidance: "regulation"
   }
 ].map(question => ({
-  ...question, reviewed:'2026-12-09', revision:'0.15.0', status:'published',
+  reviewed:'2026-12-09', revision:'0.15.0', ...question, status:'published',
   rights:'Собственный текст проекта', origin:'Авторская тренировка проекта'
 }));

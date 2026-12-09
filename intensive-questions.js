@@ -405,6 +405,8 @@ const intensiveQuestions = {
   12: [
     {
       id: "light-day-tunnel",
+    artworkRevision: "0.16.2",
+    revision: "0.16.2",
       es: "Entra al mediodía con su turismo en un túnel suficientemente iluminado. ¿Qué alumbrado debe llevar durante el paso?",
       ru: "В полдень вы въезжаете на легковой машине в хорошо освещённый тоннель. Какое освещение требуется во время проезда?",
       options: ["Posición y cruce","Solo las luces de circulación diurna","Solo posición"],
@@ -418,6 +420,7 @@ const intensiveQuestions = {
     },
     {
       id: "light-urban-night",
+    revision: "0.16.2",
       es: "En una calle bien iluminada circula de noche con un turismo. Además de las luces de posición, ¿qué alumbrado debe usar?",
       ru: "Вы едете ночью на легковом автомобиле по хорошо освещённой улице. Какой свет требуется дополнительно к габаритам?",
       options: ["El antiniebla trasero","El de carretera","El de cruce"],
@@ -431,6 +434,7 @@ const intensiveQuestions = {
     },
     {
       id: "light-overtaken-glare",
+    revision: "0.16.2",
       es: "De noche alcanza a otro turismo por detrás. Su luz de carretera puede deslumbrar al conductor por el retrovisor. ¿Cómo debe actuar?",
       ru: "Ночью вы догоняете машину. Ваш дальний свет может ослепить водителя через зеркало. Что делать?",
       options: ["Mantener la luz de carretera hasta que él se aparte","Cambiar a la luz de cruce","Apagar todas las luces delanteras"],
@@ -444,8 +448,9 @@ const intensiveQuestions = {
     },
     {
       id: "light-blinded-driver",
+    revision: "0.16.2",
       es: "Un vehículo que viene de frente le deslumbra y deja de distinguir con claridad lo que hay en su carril. ¿Qué debe hacer?",
-      ru: "Встречная машина ослепила вас, и вы больше не различаете препятствия в своей полосе. Что делать?",
+      ru: "Встречная машина ослепляет вас, и вы плохо различаете, что находится в вашей полосе. Что делать?",
       options: ["Reducir la velocidad cuanto sea necesario, incluso detenerse","Conservar la velocidad y mirar el centro de los faros","Encender la luz de carretera hasta que el otro conductor la apague"],
       optionsRu: ["Снизить скорость настолько, насколько необходимо, вплоть до остановки","Сохранить скорость и смотреть в центр встречных фар","Включить дальний свет, пока встречный водитель не выключит свой"],
       answer: 0,
@@ -457,6 +462,7 @@ const intensiveQuestions = {
     },
     {
       id: "light-rear-fog",
+    revision: "0.16.2",
       es: "Entra en una nube de polvo tan densa que la visibilidad es muy reducida. ¿Qué debe hacer con la luz antiniebla trasera?",
       ru: "Вы въехали в настолько плотное облако пыли, что видимость резко упала. Что делать с задним противотуманным фонарём?",
       options: ["Reservarla exclusivamente para la niebla","Dejarla apagada si es de día","Encenderla mientras duren esas condiciones especialmente desfavorables"],

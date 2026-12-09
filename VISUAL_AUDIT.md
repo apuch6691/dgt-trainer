@@ -212,7 +212,7 @@
 
 | Вопрос | Иллюстрация или основание |
 |---|---|
-| `light-day-tunnel` | [Схема](figures/tunnel.svg) |
+| `light-day-tunnel` | [Схема](figures/tunnel-lit.svg) |
 | `light-urban-night` | Проверяется выбор света при прямо указанной видимости. |
 | `light-overtaken-glare` | [Схема](figures/glare.svg) |
 | `light-blinded-driver` | Проверяется выбор света при прямо указанной видимости. |

@@ -61,7 +61,8 @@ registerVisual("figures/rail-lifting.svg", "Полушлагбаум в пром
 registerVisual("figures/rail-stalled.svg", "Автомобиль остановился поперёк железнодорожного пути", ["control-rail-stalled"]);
 registerVisual("figures/rail-cargo-warning.svg", "Груз на железнодорожном пути", ["control-rail-cargo-warning"]);
 registerVisual("figures/bridge.svg", "Очередь у закрытого шлагбаума перед мостом", ["control-bridge-queue"]);
-registerVisual("figures/tunnel.svg", "Въезд в дорожный тоннель", ["light-day-tunnel","stop-tunnel"]);
+registerVisual("figures/tunnel.svg", "Въезд в дорожный тоннель", ["stop-tunnel"]);
+registerVisual("figures/tunnel-lit.svg", "Дневной въезд в освещённый тоннель", ["light-day-tunnel"]);
 registerVisual("figures/tunnel-red.svg", "Красный сигнал у портала тоннеля", ["control-tunnel-entry-red"]);
 registerVisual("figures/two-way.svg", "Двусторонняя улица, по одной полосе в каждом направлении", ["speed-count-direction","speed-urban-single"]);
 registerVisual("figures/avenue.svg", "Четыре обычные полосы, по две в каждом направлении", ["speed-two-each"]);
