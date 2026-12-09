@@ -3,6 +3,7 @@ const intensiveQuestions = {
   1: [
     {
       id: "lane-blind-crest",
+      revision: "0.16.6",
       es: "Se acerca a un cambio de rasante sin línea central. No ve lo que viene de frente. En circulación normal, ¿qué espacio debe dejar libre?",
       ru: "Вы подъезжаете к перелому профиля без осевой линии. Встречный поток не виден. Какое пространство нужно оставить свободным при обычном движении?",
       options: ["Toda la mitad destinada al sentido contrario","Solo el ancho de una motocicleta","El centro únicamente si aparece otro vehículo"],
@@ -358,6 +359,7 @@ const intensiveQuestions = {
   11: [
     {
       id: "vehicle-tyre-depth",
+      revision: "0.16.6",
       es: "En las ranuras principales de un neumático de su turismo M1 moderno mide 1,3 mm. ¿Cumple el mínimo para circular?",
       ru: "У современной легковой машины M1 глубина основных канавок одной из шин составляет 1,3 мм. Соблюдён ли минимум для движения?",
       options: ["Sí, mientras no se vea la carcasa","Sí, si se trata de una rueda trasera","No, el mínimo para ese turismo es 1,6 mm"],

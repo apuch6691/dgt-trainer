@@ -228,6 +228,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "speed-trailer-motorway",
+    revision: "0.16.6",
     chapter: 3,
     subtopic: "Загородная скорость и выбор безопасного темпа",
     es: "Un turismo arrastra un pequeño remolque de equipaje por una autopista fuera de poblado. Sin una limitación inferior, ¿cuál es el máximo genérico del conjunto?",
@@ -242,13 +243,14 @@ const roadSafetyQuestions = [
   },
   {
     id: "speed-conventional",
+    revision: "0.16.6",
     chapter: 3,
     subtopic: "Загородная скорость и выбор безопасного темпа",
     es: "Viaja en turismo sin remolque por una carretera convencional pavimentada, sin separación física entre sentidos y sin señales de velocidad. ¿Cuál es su máximo genérico fuera de poblado?",
     ru: "Вы едете без прицепа по обычной асфальтированной дороге вне населённого пункта. Встречные направления физически не разделены, знаков скорости нет. Каков общий максимум?",
     options: ["100 km/h","120 km/h","90 km/h"],
     optionsRu: ["100 км/ч","120 км/ч","90 км/ч"],
-    explanation: "Для одиночного легкового автомобиля на описанной обычной дороге действует 90 км/ч.",
+    explanation: "Для легкового автомобиля без прицепа здесь действует предел 90 км/ч. На обычной дороге с физически разделёнными направлениями владелец дороги может установить для такой машины предел 100 км/ч.",
     level: "базовая",
     answer: 2,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48",
@@ -256,6 +258,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "speed-dirt",
+    revision: "0.16.6",
     chapter: 3,
     subtopic: "Загородная скорость и выбор безопасного темпа",
     es: "Una pista sin pavimentar está abierta a la circulación fuera de poblado. En ausencia de un límite inferior, ¿cuál es la velocidad máxima de un turismo?",
@@ -285,6 +288,7 @@ const roadSafetyQuestions = [
   },
   {
     id: "speed-minimum",
+    revision: "0.16.6",
     chapter: 3,
     subtopic: "Загородная скорость и выбор безопасного темпа",
     es: "Un turismo circula por una autovía interurbana despejada, con buenas condiciones y sin causa justificada para ir despacio. ¿Cuál es la velocidad mínima genérica?",

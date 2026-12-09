@@ -102,6 +102,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-private-exit",
+    revision: "0.16.6",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "Al salir de una finca por un camino exclusivamente privado, ¿a qué velocidad debe acceder a la vía pública?",
@@ -497,10 +498,11 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-brake-lamp",
+    revision: "0.16.6",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
-    es: "En un turismo convencional se acciona el freno de servicio. ¿Qué comunica a los usuarios que circulan detrás la luz de frenado?",
-    ru: "В обычном легковом автомобиле задействован рабочий тормоз. Что сообщает едущим сзади включившийся стоп-сигнал?",
+    es: "Ve encenderse las luces de frenado del turismo que circula delante. Según la definición reglamentaria, ¿qué comunican a los usuarios que le siguen?",
+    ru: "У легкового автомобиля впереди загорелись стоп-сигналы. О чём по нормативному определению они сообщают тем, кто едет сзади?",
     options: ["Que se ha seleccionado la marcha atrás","Que está accionado únicamente el freno de estacionamiento","Que se está accionando el freno de servicio"],
     optionsRu: ["Что включена задняя передача","Что включён только стояночный тормоз","Что задействован рабочий тормоз"],
     explanation: "Назначение стоп-сигнала — сообщать следующим сзади о применении рабочего тормоза. Он не указывает выбранную передачу.",
@@ -570,6 +572,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-first-narrow",
+    revision: "0.16.6",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "En un estrechamiento llano sin señal de prioridad no caben dos turismos a la vez. Cuando llega, el de frente ya ha entrado. ¿A quién corresponde el paso?",
@@ -585,10 +588,11 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-steep",
+    revision: "0.16.6",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
-    es: "Dos turismos llegan a la vez a un paso estrecho sin señal de prioridad en una pendiente del 9 %. No hay apartaderos. ¿A cuál se da preferencia?",
-    ru: "Два легковых автомобиля одновременно подъезжают навстречу друг другу к узкому месту на уклоне 9 %. Знаков приоритета и карманов для разъезда нет. Кому уступают?",
+    es: "Dos turismos llegan de frente a la vez a un tramo con una pendiente del 9 %. No caben los dos a la vez y no hay señal de prioridad ni apartaderos. ¿A cuál se da preferencia?",
+    ru: "Два легковых автомобиля одновременно подъезжают навстречу друг другу к участку с уклоном 9 %. Разъехаться на нём невозможно. Знаков приоритета и карманов для разъезда нет. Кому уступают?",
     options: ["Al que baja","Al que sube","Al que lleve más pasajeros"],
     optionsRu: ["Едущему вниз","Едущему вверх","Тому, где больше пассажиров"],
     explanation: "При уклоне от 7 % и невозможности обычного разъезда преимущество у поднимающегося. Исключение о более близком для него кармане здесь не применяется.",
@@ -596,10 +600,11 @@ const fundamentalsQuestions = [
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a63",
     article: "RGC, ст. 63.1",
-    artworkRevision: "0.16.0"
+    artworkRevision: "0.16.6"
   },
   {
     id: "safe-splash",
+    revision: "0.16.6",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "Al borde de la calzada hay un charco y personas en la acera. A la velocidad actual proyectaría agua sobre ellas. ¿Cómo debe adaptar la marcha?",
@@ -614,6 +619,7 @@ const fundamentalsQuestions = [
   },
   {
     id: "safe-school-coach",
+    revision: "0.16.6",
     chapter: 14,
     subtopic: "Тоннели, разъезд и предупреждение опасностей",
     es: "Se acerca a un autobús escolar detenido. Desde su posición aún no ve si alguien va a salir delante de él. ¿Qué exige la norma al aproximarse?",

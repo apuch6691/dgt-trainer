@@ -64,7 +64,7 @@ registerVisual("figures/bridge.svg", "Очередь у закрытого шл�
 registerVisual("figures/tunnel.svg", "Въезд в дорожный тоннель", ["stop-tunnel"]);
 registerVisual("figures/tunnel-lit.svg", "Дневной въезд в освещённый тоннель", ["light-day-tunnel"]);
 registerVisual("figures/tunnel-red.svg", "Красный сигнал у портала тоннеля", ["control-tunnel-entry-red"]);
-registerVisual("figures/two-way.svg", "Двусторонняя улица, по одной полосе в каждом направлении", ["speed-count-direction","speed-urban-single"]);
+registerVisual("figures/two-way.svg", "Стрелка слева направлена вниз, стрелка справа — вверх; между ними осевая линия", ["speed-count-direction","speed-urban-single"]);
 registerVisual("figures/avenue.svg", "Четыре обычные полосы, по две в каждом направлении", ["speed-two-each"]);
 registerVisual("figures/bus-lanes.svg", "Улица с выделенными полосами у обоих краёв", ["speed-bus-lane"]);
 registerVisual("figures/shared-level.svg", "Поперечный профиль улицы с тротуаром и дорогой в одном уровне", ["speed-shared-surface"]);

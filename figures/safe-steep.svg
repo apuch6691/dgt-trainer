@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
   <title id="title">Продольный профиль узкого участка: две машины едут навстречу, уклон 9 процентов</title>
   <rect x="0" y="0" width="400" height="225" rx="0" fill="#e6ece3"/>
-  <path d="M0 174L400 77" fill="none" stroke="#536371" stroke-width="18" stroke-linejoin="round" />
-  <g transform="translate(84 144) rotate(-14) scale(1)">
+  <path d="M0 174L400 138" fill="none" stroke="#536371" stroke-width="18" stroke-linejoin="round" />
+  <g transform="translate(84 151) rotate(-5.143) scale(1)">
   <rect x="-24" y="-14" width="48" height="15" rx="4" fill="#efbf68"/>
   <path d="M-15 -14l5-8h20l6 8z" fill="#243745"/>
   <circle cx="-14" cy="1" r="5" fill="#243745"/>
   <circle cx="14" cy="1" r="5" fill="#243745"/>
   <path d="M27 9h18l-5-5m5 5-5 5" fill="none" stroke="#243745" stroke-width="2" stroke-linejoin="round" />
   </g>
-  <g transform="translate(314 88) rotate(-14) scale(1)">
+  <g transform="translate(314 131) rotate(-5.143) scale(1)">
   <rect x="-24" y="-14" width="48" height="15" rx="4" fill="#89c3d6"/>
   <path d="M-15 -14l5-8h20l6 8z" fill="#243745"/>
   <circle cx="-14" cy="1" r="5" fill="#243745"/>

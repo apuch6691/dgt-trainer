@@ -1,4 +1,4 @@
-const C='dgt-v0165';
+const C='dgt-v0166';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js','./fundamentals-questions.js',
   './figures/speed-30.svg',
