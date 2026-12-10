@@ -462,6 +462,8 @@ const roadSafetyQuestions = [
   },
   {
     id: "door-cycle-check",
+    revision: "0.16.8",
+    reviewed: "2026-12-10",
     artworkRevision: "0.14.0",
     chapter: 10,
     subtopic: "Безопасность велосипедистов",
@@ -477,6 +479,8 @@ const roadSafetyQuestions = [
   },
   {
     id: "fuel-engine",
+    revision: "0.16.8",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Безопасная эксплуатация автомобиля",
     es: "El turismo está inmovilizado ante un surtidor. El conductor quiere mantener el motor al ralentí durante el repostaje para que siga funcionando la climatización. ¿Puede hacerlo?",

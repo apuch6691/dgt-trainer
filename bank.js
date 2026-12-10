@@ -5,7 +5,7 @@ const questionBank = [
   ...trafficControlQuestions,
   ...Object.entries(intensiveQuestions).flatMap(([chapter, questions]) =>
     questions.map(question => ({
-      ...question, chapter:Number(chapter), reviewed:'2026-12-09',
+      reviewed:'2026-12-09', ...question, chapter:Number(chapter),
       reference:'https://www.todotest.com/tests/carnet-conducir'
     }))),
   ...roadSafetyQuestions,

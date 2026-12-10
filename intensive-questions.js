@@ -44,6 +44,8 @@ const intensiveQuestions = {
     },
     {
       id: "lane-shoulder",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Circula en turismo por una carretera interurbana con dos carriles por sentido. Hay una retención y el arcén derecho está libre. Sin emergencia ni autorización especial, ¿puede avanzar por él?",
       ru: "Вы едете на легковом автомобиле за городом по дороге с двумя полосами в каждом направлении. Образовался затор, правая обочина свободна. Разрешено ли ехать по ней без экстренной причины и специального разрешения?",
       options: ["No, debe continuar por la calzada","Sí, mientras no supere 30 km/h","Sí, hasta el siguiente acceso"],
@@ -272,6 +274,8 @@ const intensiveQuestions = {
     },
     {
       id: "driver-pet",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Su perro puede saltar desde el asiento trasero a sus piernas. Antes de salir, ¿qué debe garantizar?",
       ru: "Собака может перепрыгнуть с заднего сиденья к вам на колени. Что нужно обеспечить до начала движения?",
       options: ["Que las ventanillas estén cerradas","Que el animal vea al conductor","Que su colocación impida que interfiera en la conducción"],
@@ -373,6 +377,8 @@ const intensiveQuestions = {
     },
     {
       id: "vehicle-tyre-cord",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Un neumático conserva 3 mm de dibujo, pero en el flanco hay cables al descubierto. ¿Está en condiciones reglamentarias de uso?",
       ru: "Протектор шины имеет глубину 3 мм, но на боковине видны оголённые нити корда. Пригодна ли шина к эксплуатации по правилам?",
       options: ["Sí, porque supera el mínimo de dibujo","No, los cables expuestos impiden utilizarla así","Sí, si mantiene la presión durante una noche"],
@@ -386,6 +392,8 @@ const intensiveQuestions = {
     },
     {
       id: "vehicle-tyre-equivalent",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Al sustituir los neumáticos de un turismo, el taller le propone otra medida. ¿Qué criterio reglamentario debe cumplir?",
       ru: "При замене шин легкового автомобиля мастерская предлагает другой размер. Какое нормативное условие нужно соблюсти?",
       options: ["Las dimensiones y características deben ser las homologadas o sus equivalentes reglamentarios","Basta con que la rueda entre en el paso de rueda","Basta con que el neumático sea de la misma marca"],
@@ -399,6 +407,8 @@ const intensiveQuestions = {
     },
     {
       id: "vehicle-washer",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "En un turismo cerrado, el conductor ve la carretera hacia delante solo a través del parabrisas. ¿Qué dispositivos de limpieza exige el reglamento?",
       ru: "В закрытом легковом автомобиле водитель видит дорогу впереди только через лобовое стекло. Какие устройства для очистки требует регламент?",
       options: ["Solo un limpiaparabrisas","Solo un lavaparabrisas","Limpiaparabrisas y lavaparabrisas"],
@@ -412,6 +422,8 @@ const intensiveQuestions = {
     },
     {
       id: "vehicle-mirrors",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Después de una reparación revisa los retrovisores del turismo. ¿Qué función debe garantizar su disposición?",
       ru: "После ремонта вы проверяете расположение зеркал автомобиля. Какую возможность они должны обеспечивать?",
       options: ["Ver siempre las cuatro ruedas","Ver la circulación por detrás del vehículo","Ver los mandos del salpicadero"],
@@ -500,6 +512,8 @@ const intensiveQuestions = {
   15: [
     {
       id: "crash-safe-stop",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Tras una colisión leve, todavía puede controlar el coche. Al detenerse, ¿qué exigencia debe tener presente primero?",
       ru: "После лёгкого столкновения вы всё ещё контролируете машину. Что нужно учитывать при остановке в первую очередь?",
       options: ["Que el vehículo quede en el centro para que lo vean","Que la detención no cree otro peligro para la circulación","Que nadie pueda pasar por el lugar"],
@@ -513,6 +527,8 @@ const intensiveQuestions = {
     },
     {
       id: "crash-medical-help",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Está implicado en un accidente y hay una persona herida que necesita asistencia sanitaria. ¿Qué actuación forma parte de su deber de auxilio?",
       ru: "Вы стали участником ДТП. Пострадавшему нужна медицинская помощь. Что входит в вашу обязанность оказать содействие?",
       options: ["Solicitar asistencia sanitaria y prestar la ayuda adecuada a las circunstancias","Esperar primero a identificar al responsable del accidente","Aplazar la petición de ayuda hasta completar el parte"],
@@ -526,10 +542,12 @@ const intensiveQuestions = {
     },
     {
       id: "crash-traces",
-      es: "Hay un herido grave tras un accidente. Un testigo quiere barrer unas marcas útiles para aclarar lo ocurrido; dejarlas como están no amenaza a nadie. ¿Qué procede?",
-      ru: "После ДТП есть тяжело пострадавший. Свидетель хочет смести следы, полезные для выяснения обстоятельств. Их сохранение никому не угрожает. Как поступить?",
-      options: ["Barrerlas después de anotarlas de memoria","Barrerlas antes de que llegue la autoridad","Evitar alterar esas pruebas"],
-      optionsRu: ["Смести после того, как запомните их расположение","Смести до прибытия полиции","Сохранить эти следы без изменений"],
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
+      es: "Está implicado en un accidente con un herido grave. Han quedado huellas de frenado útiles para esclarecerlo. Mantenerlas intactas no supone peligro para nadie. ¿Qué debe hacer respecto de ellas?",
+      ru: "Вы участник ДТП с тяжело пострадавшим. На дороге остались следы торможения, полезные для выяснения обстоятельств. Их сохранение никому не угрожает. Как с ними поступить?",
+      options: ["Alterarlas después de memorizar dónde estaban","Borrarlas antes de que lleguen los agentes","Evitar alterar esas pruebas"],
+      optionsRu: ["Изменить следы, запомнив их расположение","Стереть их до прибытия полиции","Сохранить эти следы без изменений"],
       answer: 2,
       explanation: "При тяжёлой травме сохраняют следы, если это не угрожает безопасности пострадавших или движения.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
@@ -539,12 +557,14 @@ const intensiveQuestions = {
     },
     {
       id: "crash-absent-owner",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Al maniobrar daña un coche estacionado. Solo hay daños materiales y el propietario no está presente. ¿Qué debe hacer?",
       ru: "Во время манёвра вы повредили припаркованную машину. Пострадало только имущество, владельца на месте нет. Что делать?",
       options: ["Esperar a que el propietario le localice por su matrícula","Tomar medidas para facilitarle cuanto antes su nombre y dirección, directamente o por medio de los agentes","Comunicarlo únicamente a un pasajero suyo"],
       optionsRu: ["Ждать, пока владелец сам найдёт вас по номеру","Организовать скорейшую передачу владельцу своего имени и адреса напрямую либо через сотрудников полиции","Сообщить только своему пассажиру"],
       answer: 1,
-      explanation: "Отсутствующую пострадавшую сторону нужно обеспечить контактными данными. Это можно сделать через сотрудников полиции, если не получается напрямую.",
+      explanation: "Примите меры, чтобы как можно скорее передать отсутствующему владельцу свои имя и адрес. Если напрямую это сделать не удаётся, передайте сведения через сотрудников полиции.",
       source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
       article: "RGC, art. 129.2.f",
       subtopic: "Повреждённая машина без владельца",
@@ -552,6 +572,8 @@ const intensiveQuestions = {
     },
     {
       id: "crash-witness",
+      revision: "0.16.8",
+      reviewed: "2026-12-10",
       es: "Sin estar implicado, llega a un accidente donde ya actúan agentes. Nadie le solicita colaboración, no tiene información que aportar y puede pasar con seguridad. ¿Debe detenerse solo para observar?",
       ru: "Вы не участник ДТП. На месте уже работают сотрудники полиции. Вас не просят помочь, сведений об аварии у вас нет, и можно безопасно проехать. Обязаны ли вы остановиться только для наблюдения?",
       options: ["No, puede continuar respetando las indicaciones y la seguridad del lugar","Sí, siempre debe quedarse hasta que se retire el último vehículo","Sí, debe bajar a comprobar cada vehículo"],

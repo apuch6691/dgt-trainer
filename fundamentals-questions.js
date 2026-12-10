@@ -480,6 +480,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-spare-kit",
+    revision: "0.16.8",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
     es: "Un turismo lleva un sistema alternativo al cambio de rueda que garantiza su movilidad tras un pinchazo. ¿Exige la norma llevar además una rueda completa de repuesto?",
