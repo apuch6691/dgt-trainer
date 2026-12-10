@@ -2,6 +2,8 @@
 const coreQuestions = [
   {
     id: "concept-herd",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-herd",
     level: "базовая",
@@ -16,6 +18,8 @@ const coreQuestions = [
   },
   {
     id: "concept-stroller",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-stroller",
     level: "базовая",
@@ -24,12 +28,14 @@ const coreQuestions = [
     options: ["Las de los conductores de ciclos","Las de los peatones","Las de los conductores de ciclomotores"],
     optionsRu: ["Правила для велосипедистов","Правила для пешеходов","Правила для водителей мопедов"],
     answer: 1,
-    explanation: "Да, к нему применяются правила для пешеходов.",
+    explanation: "Человек, который пешком везёт детскую коляску, считается пешеходом.",
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
     article: "приложение I, п. 4"
   },
   {
     id: "concept-moped-rider",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-moped-rider",
     level: "базовая",
@@ -44,6 +50,8 @@ const coreQuestions = [
   },
   {
     id: "concept-wheelchair",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-wheelchair",
     level: "базовая",
@@ -52,12 +60,14 @@ const coreQuestions = [
     options: ["Sí, también si la silla tiene motor","Solo cuando apaga el motor","Solo si otra persona empuja la silla"],
     optionsRu: ["Да, в том числе с мотором","Только при выключенном моторе","Только если коляску толкает другой человек"],
     answer: 0,
-    explanation: "Да, независимо от наличия мотора.",
+    explanation: "Человек с инвалидностью, который передвигается в коляске со скоростью шага, считается пешеходом. Коляска может быть с мотором или без него.",
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
     article: "приложение I, п. 4"
   },
   {
     id: "concept-instructor",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-instructor",
     level: "базовая",
@@ -72,6 +82,8 @@ const coreQuestions = [
   },
   {
     id: "concept-walking-bike",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "concept-walking-bike",
     level: "базовая",
@@ -80,7 +92,7 @@ const coreQuestions = [
     options: ["Peatón","Conductora de un ciclo","Pasajera"],
     optionsRu: ["Пешеход","Велосипедистка","Пассажирка"],
     answer: 0,
-    explanation: "Да, закон относит такого человека к пешеходам.",
+    explanation: "Человек, который спешился и ведёт двухколёсный велосипед пешком, считается пешеходом.",
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
     article: "приложение I, п. 4"
   },
@@ -703,6 +715,8 @@ const coreQuestions = [
   },
   {
     id: "agent-over-green",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-over-green",
     level: "базовая",
@@ -713,24 +727,28 @@ const coreQuestions = [
     answer: 1,
     explanation: "Указание регулировщика имеет приоритет над светофором.",
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133",
-    article: "133.1"
+    article: "RGC, ст. 133.1.a, 133.1.c и 133.2"
   },
   {
     id: "agent-vertical-inside",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-vertical-inside",
     level: "базовая",
-    es: "Ya circula dentro del cruce cuando el agente levanta verticalmente el brazo. ¿Le obliga ese gesto a detenerse allí?",
-    ru: "Вы уже на перекрёстке, когда регулировщик поднимает руку вертикально. Обязаны ли вы остановиться там?",
+    es: "Ya ha entrado en la intersección. Un agente situado en ese mismo cruce levanta el brazo verticalmente. ¿Le obliga ese gesto a detenerse dentro del cruce?",
+    ru: "Вы уже въехали на перекрёсток. Регулировщик на этом же перекрёстке поднимает руку вертикально. Обязывает ли этот жест остановиться внутри перекрёстка?",
     options: ["Sí, en el acto","Sí, antes de salir del cruce","No"],
     optionsRu: ["Да, немедленно","Да, до выезда с перекрёстка","Нет"],
     answer: 2,
     explanation: "Этот жест не обязывает останавливаться тех, кто уже въехал на перекрёсток.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.a"
   },
   {
     id: "agent-vertical-safety",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-vertical-safety",
     level: "базовая",
@@ -740,11 +758,13 @@ const coreQuestions = [
     optionsRu: ["Нет","Да, в любом случае","Да, если нет стоп-линии"],
     answer: 0,
     explanation: "Для водителей действует исключение, если достаточно безопасная остановка невозможна.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.a"
   },
   {
     id: "agent-horizontal-crossing",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-horizontal-crossing",
     level: "базовая",
@@ -754,11 +774,13 @@ const coreQuestions = [
     optionsRu: ["Только снизить скорость","Остановиться","Продолжить, если нет пешеходов"],
     answer: 1,
     explanation: "Горизонтальный жест требует остановки участников с пересекающихся направлений.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.b"
   },
   {
     id: "agent-horizontal-lowered",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-horizontal-lowered",
     level: "повышенная",
@@ -768,11 +790,13 @@ const coreQuestions = [
     optionsRu: ["Нет, действие сигнала прекращается при опускании руки","Только при красном свете светофора","Да"],
     answer: 2,
     explanation: "Запрет сохраняется до смены положения регулировщика или нового сигнала.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.b"
   },
   {
     id: "agent-swinging-light",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-swinging-light",
     level: "базовая",
@@ -782,11 +806,13 @@ const coreQuestions = [
     optionsRu: ["Остановиться","Проехать первым","Только снизить скорость"],
     answer: 0,
     explanation: "Покачивание жёлтым или красным фонарём требует остановки адресата.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.c"
   },
   {
     id: "agent-arm-slow",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-arm-slow",
     level: "базовая",
@@ -796,25 +822,29 @@ const coreQuestions = [
     optionsRu: ["Всегда останавливать машину","Снизить скорость","Сохранить скорость"],
     answer: 1,
     explanation: "Движение руки вверх-вниз предписывает снизить скорость.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.d"
   },
   {
     id: "agent-whistle-short",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-whistle-short",
     level: "базовая",
-    es: "¿Qué ordena una serie de silbidos cortos y seguidos de un agente?",
+    es: "¿Qué ordena un agente con una serie de toques de silbato cortos y frecuentes?",
     ru: "Что означает серия коротких частых свистков регулировщика?",
     options: ["Reanudar la marcha","Cambiar de carril","Detener los vehículos"],
     optionsRu: ["Возобновить движение","Сменить полосу","Остановить транспорт"],
     answer: 2,
     explanation: "Серия коротких свистков требует остановки.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.e"
   },
   {
     id: "agent-whistle-long",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-whistle-long",
     level: "базовая",
@@ -824,7 +854,7 @@ const coreQuestions = [
     optionsRu: ["Возобновить движение","Выключить двигатель","Сдать назад"],
     answer: 0,
     explanation: "Длинный свисток означает возобновление движения.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.1.e"
   },
   {
@@ -877,6 +907,8 @@ const coreQuestions = [
   },
   {
     id: "agent-vehicle-arm-stop",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 8,
     subtopic: "agent-vehicle-arm-stop",
     level: "базовая",
@@ -886,7 +918,7 @@ const coreQuestions = [
     optionsRu: ["Посреди проезжей части","Справа","Слева"],
     answer: 1,
     explanation: "Адресат сигнала должен остановиться справа.",
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
     article: "приложение I, 1.2.d"
   },
   {

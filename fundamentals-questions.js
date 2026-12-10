@@ -1,6 +1,8 @@
 const fundamentalsQuestions = [
   {
     id: "term-queue",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Una retención le obliga a permanecer inmóvil cuatro minutos. ¿Cómo se denomina esta inmovilización?",
@@ -15,6 +17,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-platform",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "En un plano se mide la plataforma de una carretera. Además de la calzada, ¿qué superficie forma parte de esa medida?",
@@ -46,6 +50,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-light-trailer",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Un remolque de equipaje no agrícola tiene una MMA de exactamente 750 kg. ¿Cómo se clasifica?",
@@ -60,6 +66,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-laden",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Se pesa un turismo listo para salir con conductor, tres pasajeros y maletas dentro. ¿Qué representa el valor de la báscula?",
@@ -74,6 +82,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-tare",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Al determinar la tara se retiran los ocupantes y el equipaje. ¿Se excluye también la dotación reglamentaria de herramientas?",
@@ -88,13 +98,15 @@ const fundamentalsQuestions = [
   },
   {
     id: "term-travesia",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 0,
     subtopic: "Определения дорог и транспортных средств",
     es: "Una carretera pasa por un poblado sin variante ni itinerario alternativo. ¿Qué nombre recibe el tramo que atraviesa ese poblado?",
     ru: "Дорога проходит через населённый пункт, объезда и альтернативного маршрута нет. Как называется проходящий через него участок?",
     options: ["Travesía","Vía de servicio","Ramal de enlace"],
     optionsRu: ["Транзитный участок дороги через населённый пункт","Сервисная дорога","Соединительный съезд"],
-    explanation: "Такой участок называется travesía. Уточнение об отсутствии альтернативного объезда существенно для определения.",
+    explanation: "Участок carretera в пределах населённого пункта считается travesía. Из определения исключены участки, с которых есть доступ к альтернативной дороге или объездной трассе.",
     level: "повышенная",
     answer: 0,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",

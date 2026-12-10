@@ -388,6 +388,8 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "layout-divided",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 1,
     subtopic: "Расположение на дороге и специальные полосы",
     es: "Dos calzadas están separadas longitudinalmente por una mediana. Se incorpora desde un acceso y no hay ordenación temporal. ¿Qué calzada corresponde al sentido que quiere seguir?",
@@ -404,6 +406,8 @@ const incidentVisibilityQuestions = [
   },
   {
     id: "layout-triple",
+    reviewed: "2026-12-10",
+    revision: "0.16.9",
     chapter: 1,
     subtopic: "Расположение на дороге и специальные полосы",
     es: "En una avenida hay tres calzadas separadas por medianas. Antes de entrar en la central, ¿cómo sabe en qué sentido está permitido circular por ella?",
