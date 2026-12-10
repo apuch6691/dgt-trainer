@@ -53,7 +53,7 @@ registerVisual("figures/hidden-sign.svg", "Автомобиль перед зн�
 registerVisual("figures/turn-space.svg", "Автобус приближается к углу, у которого стоит автомобиль", ["stop-turn-space"]);
 registerVisual("figures/bike-lane.svg", "Вдоль правого края проходит велосипедная полоса", ["stop-bicycle-lane"]);
 registerVisual("figures/curb.svg", "Автомобиль на улице с бордюром без парковочной разметки", ["park-alignment"]);
-registerVisual("figures/reverse-cross.svg", "Машина у стоянки рядом с перекрёстком", ["reverse-junction"]);
+registerVisual("figures/reverse-cross.svg", "Автомобиль в размеченном месте, задней частью к перекрёстку", ["reverse-junction"]);
 registerVisual("figures/dead-end.svg", "Узкая улица заканчивается стеной", ["reverse-dead-end"]);
 registerVisual("figures/rail-approach.svg", "Открытый железнодорожный переезд", ["control-rail-approach","move-uturn-rail"]);
 registerVisual("figures/rail-unguarded.svg", "Пересечение дороги и железнодорожного пути без шлагбаума", ["control-rail-unguarded"]);

@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
-  <title id="title">Машина у стоянки рядом с перекрёстком</title>
+  <title id="title">Припаркованный автомобиль обращён задней частью к перекрёстку</title>
   <rect width="400" height="225" fill="#e2ebe6"/>
   <rect x="0" y="59" width="400" height="80" rx="0" fill="#50606c"/>
-  <rect x="149" y="0" width="102" height="225" rx="0" fill="#50606c"/>
+  <rect x="139" y="0" width="133" height="225" rx="0" fill="#50606c"/>
   <path d="M200 0 L200 53" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
   <path d="M200 146 L200 223" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-  <path d="M0 99 L144 99" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-  <path d="M256 99 L399 99" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-  <rect x="251" y="143" width="50" height="73" rx="0" fill="#50606c"/>
-  <path d="M253 151H294V207H253" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <g transform="translate(275 180) rotate(0) scale(1)">
+  <path d="M0 99 L134 99" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <path d="M277 99 L399 99" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+  <path d="M238 56V3H269V56" fill="none" stroke="#faf8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(254 31) rotate(0) scale(1)">
   <rect x="-12" y="-22" width="24" height="44" rx="6" fill="#edbd64"/>
   <path d="M-9 -13 Q0 -17 9 -13 L7 -6 H-7Z" fill="#172936" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="-7" y="12" width="14" height="4" rx="2" fill="#172936"/>

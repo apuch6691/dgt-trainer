@@ -221,6 +221,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-roadside",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "En una carretera interurbana convencional quiere detenerse voluntariamente. Hay una explanada firme a la derecha, más allá del arcén transitable. ¿Dónde corresponde parar?",
@@ -236,6 +238,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-manual-slope",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "Deja un turismo con cambio manual en una pendiente descendente y se baja. Además de accionar el freno de estacionamiento, ¿qué marcha debe dejar puesta?",
@@ -280,6 +284,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-double-row",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "No encuentra sitio y quiere estacionar junto a una fila de coches ya aparcados para entrar en una tienda. ¿Lo permiten las luces de emergencia?",
@@ -295,10 +301,12 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-theft",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
-    es: "Estaciona y se aleja del turismo para entrar en un edificio. Además de desconectar el sistema de arranque, ¿qué precaución exige el reglamento?",
-    ru: "Вы припарковались и уходите от машины в здание. Какую меру помимо отключения системы запуска требуют правила?",
+    es: "Ha parado el motor y desconectado el sistema de arranque. Va a alejarse del turismo estacionado. ¿Qué precaución exige además el reglamento?",
+    ru: "Вы заглушили двигатель, отключили систему запуска и собираетесь уйти от припаркованного автомобиля. Какую дополнительную меру требуют правила?",
     options: ["Dejar la llave accesible para moverlo","Mantener abierta la puerta del conductor","Impedir que puedan usarlo sin autorización"],
     optionsRu: ["Оставить ключ в доступном месте, чтобы машину можно было передвинуть","Оставить водительскую дверь открытой","Принять меры против использования машины без разрешения"],
     explanation: "Покидая автомобиль, водитель обязан принять меры против его несанкционированного использования.",
@@ -309,6 +317,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "park-effective-space",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 6,
     subtopic: "Выбор места и закрепление припаркованного автомобиля",
     es: "En un tramo autorizado sin plazas individuales pintadas caben dos turismos. Puede aparcar con seguridad en un extremo o en el centro, donde ocuparía todo el espacio útil. ¿Qué criterio rige?",

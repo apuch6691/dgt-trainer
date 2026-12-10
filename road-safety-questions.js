@@ -430,6 +430,8 @@ const roadSafetyQuestions = [
   },
   {
     id: "child-rear-seat",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 13,
     subtopic: "Безопасность детей",
     es: "Una niña de 128 cm viaja en un turismo de cinco plazas. Hay una plaza trasera libre donde se puede instalar correctamente su sistema infantil homologado. ¿Dónde debe viajar?",
@@ -440,10 +442,12 @@ const roadSafetyQuestions = [
     level: "базовая",
     answer: 0,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
-    article: "RGC, ст. 117.3"
+    article: "RGC, ст. 117.1, абз. 2 и 117.3"
   },
   {
     id: "child-airbag",
+    revision: "0.16.7",
+    reviewed: "2026-12-10",
     chapter: 13,
     subtopic: "Безопасность детей",
     es: "En un turismo sin plazas traseras se va a instalar delante una silla infantil a contramarcha. ¿Qué debe hacerse con el airbag frontal de ese asiento?",
