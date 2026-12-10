@@ -181,3 +181,7 @@ const lessonVisualIds = {
     "gap-overtaker"
   ]
 };
+
+registerVisual("figures/pass-urban-right.svg", "Две размеченные попутные полосы, автомобиль впереди слева", ["pass-urban-right"]);
+registerVisual("figures/priority-uphill-bay.svg", "Узкая дорога с уклоном 9 %, две машины и карман ближе к поднимающейся машине", ["priority-uphill-bay"]);
+registerVisual("figures/unload-edge-side.svg", "Автомобиль у бордюра, слева проезжая часть, справа тротуар", ["unload-edge-side"]);

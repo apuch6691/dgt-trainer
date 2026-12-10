@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Две размеченные попутные полосы, автомобиль впереди слева</title>
+  <rect width="400" height="225" fill="#d2cbbc"/>
+  <rect x="44" width="312" height="225" fill="#50616c"/>
+  <path d="M200 0v225" stroke="#f3f1de" stroke-width="3" stroke-dasharray="14 12"/>
+  <path d="M120 43V15m-9 10 9-10 9 10m147 18V15m-9 10 9-10 9 10" fill="none" stroke="#fff4df" stroke-width="4"/>
+  <g transform="translate(120 98) rotate(0)">
+    <rect x="-14" y="-25" width="28" height="50" rx="7" fill="#8dc7d4" stroke="#273d46" stroke-width="2"/>
+    <path d="M-10 -15Q0 -20 10 -15L8 -7H-8Z M-8 12H8L10 17H-10Z" fill="#334955"/>
+    <path d="M-10 -21h4m12 0h4" stroke="#fff4cc" stroke-width="3"/>
+  </g>
+  <g transform="translate(275 174) rotate(0)">
+    <rect x="-14" y="-25" width="28" height="50" rx="7" fill="#edba62" stroke="#273d46" stroke-width="2"/>
+    <path d="M-10 -15Q0 -20 10 -15L8 -7H-8Z M-8 12H8L10 17H-10Z" fill="#334955"/>
+    <path d="M-10 -21h4m12 0h4" stroke="#fff4cc" stroke-width="3"/>
+  </g>
+</svg>

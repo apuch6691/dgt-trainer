@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Автомобиль у бордюра, слева проезжая часть, справа тротуар</title>
+  <rect width="400" height="225" fill="#52636f"/>
+  <rect x="295" width="105" height="225" fill="#dfd5bb"/>
+  <path d="M293 0v225" stroke="#bcae91" stroke-width="7"/>
+  <path d="M90 0v225" stroke="#faf4df" stroke-width="3" stroke-dasharray="12 10"/>
+  <rect x="228" y="51" width="56" height="120" rx="10" fill="#eaba66" stroke="#243745" stroke-width="3"/>
+  <path d="M234 69q22-10 44 0l-4 18h-36z" fill="#34515e"/>
+  <path d="M231 100v35m50-35v35" fill="none" stroke="#805e30" stroke-width="3"/>
+  <path d="M234 56h9m26 0h9" stroke="#fff4cc" stroke-width="4"/>
+</svg>

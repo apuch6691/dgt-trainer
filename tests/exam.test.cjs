@@ -115,3 +115,35 @@ test('exam creation ends safely when there are fewer than 30 distinct questions'
   const h = harness();
   assert.equal(h.run('Q.length = 29; newExam(Date.now())'),null);
 });
+
+test('a resumed snapshot keeps its question, choices and grading after a removal or key change', async () => {
+  const h = harness();
+  const active = h.sheet();
+  active.answers = active.questions.map(q => q.key);
+  active.questions[0].prompt = 'Pregunta guardada';
+  h.storage.set(key, JSON.stringify({active, history:[]}));
+  h.run('Q.splice(0, Q.length);');
+  await h.run("changeExam('open')");
+  assert.match(h.app.innerHTML, /Pregunta guardada/);
+  await h.run("changeExam('finish', examData().active.token)");
+  assert.deepEqual(h.saved().history[0].mistakes, []);
+});
+
+test('legacy sheets migrate with original keys and a mismatched key blocks even expiry', async () => {
+  const h = harness();
+  h.run("Q.forEach((q,i) => {const [id,k] = [...legacyExamKeys][i]; q.id=id; q[5]=k; editorialRecords[id]={chapter:0}})");
+  const old = h.sheet();
+  delete old.questions;
+  const raw = JSON.stringify({active:old,history:[]});
+  h.storage.set(key,raw);
+  await h.run("changeExam('open')");
+  assert.equal(h.saved().active.questions.length,30);
+  assert.deepEqual(h.saved().active.answers,old.answers);
+  old.deadline = Date.now()-1;
+  const expired = JSON.stringify({active:old,history:[]});
+  h.storage.set(key,expired);
+  h.run("const changed = Q.find(q => q.id === examData().active.ids[0]); changed[5] = (changed[5]+1)%3");
+  await h.run("changeExam('open')");
+  assert.match(h.app.innerHTML,/другой версии/);
+  assert.equal(h.storage.get(key),expired);
+});
