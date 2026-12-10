@@ -129,6 +129,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-accel-check",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "Entra en un carril de aceleración. ¿En qué momento debe comprobar por primera vez si podrá incorporarse con seguridad?",
@@ -144,6 +146,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-decel-entry",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "Circula por el carril contiguo a la salida que va a tomar. Comienza el carril de deceleración. ¿Cuándo debe entrar en él?",
@@ -159,6 +163,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-uturn-wait",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "Espera para invertir el sentido donde está permitido. Bloquea a los que vienen detrás y puede salir de la calzada por la derecha sin peligro. ¿Dónde debe esperar?",
@@ -174,6 +180,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-uturn-rail",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "El paso a nivel está abierto, no viene ningún tren y hay anchura suficiente. ¿Puede usar el propio paso para cambiar de sentido?",
@@ -189,6 +197,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-arm-conflict",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "El indicador de un turismo sigue encendido por error. Su conductor hace con el brazo otra señal reglamentaria, claramente visible, que contradice al indicador. ¿Cuál prevalece?",
@@ -203,6 +213,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-left-blind",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Въезд, выезд и изменение направления",
     es: "Al llegar a un acceso situado a la izquierda, una curva le impide ver si viene alguien de frente. ¿Puede empezar el giro confiando en que el otro frenará?",
@@ -218,17 +230,19 @@ const fundamentalsQuestions = [
   },
   {
     id: "move-bus-depart",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 4,
     subtopic: "Выезд маршрутного транспорта",
-    es: "En poblado, un autobús de línea indica que va a salir de una parada señalizada. Si no basta con reducir la velocidad, ¿qué debe hacer quien se acerca por detrás para facilitarle la salida?",
-    ru: "В городе рейсовый автобус обозначил выезд с отмеченной остановки. Если замедления недостаточно, что должен сделать приближающийся сзади водитель, чтобы дать автобусу выехать?",
+    es: "En poblado, un autobús de línea señaliza su salida de una parada señalizada. Usted se acerca por detrás y no puede cambiar de carril con seguridad. Si no basta con reducir la velocidad, ¿qué debe hacer?",
+    ru: "В населённом пункте рейсовый автобус включил указатель для выезда с обозначенной остановки. Вы приближаетесь сзади и безопасно перестроиться не можете. Если замедления недостаточно, что делать?",
     options: ["Mantener el ritmo hasta rebasar al autobús","Tocar el claxon para que el autobús espere","Llegar a detenerse si es preciso"],
     optionsRu: ["Сохранить темп, пока не проедет мимо автобуса","Посигналить, чтобы автобус подождал","При необходимости остановиться"],
     explanation: "В населённом пункте выезду общественного пассажирского транспорта с отмеченной остановки содействуют вплоть до остановки своего автомобиля. Водитель автобуса также обязан убедиться в безопасности.",
     level: "базовая",
     answer: 2,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a73",
-    article: "RGC, ст. 73.2",
+    article: "RGC, ст. 73.2–3",
     artworkRevision: "0.16.0"
   },
   {
@@ -346,6 +360,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "walk-unlit",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "De noche un peatón camina por el arcén de una vía interurbana. ¿A qué distancia mínima debe ser visible para quien se aproxima su elemento luminoso o reflectante reglamentario?",
@@ -360,6 +376,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "walk-left",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "Una persona camina sola fuera de poblado. No hay zona peatonal practicable; ambos arcenes son utilizables y no hay una razón de seguridad para elegir una excepción. ¿Por cuál camina?",
@@ -375,6 +393,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "walk-push-side",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "Una persona lleva a pie su bicicleta por una carretera sin zona peatonal. ¿Por qué lado debe avanzar con ella?",
@@ -390,6 +410,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "walk-cross-angle",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "En un lugar donde puede cruzar con seguridad, un peatón duda entre atravesar la calzada en diagonal o de forma perpendicular a su eje. ¿Qué trayectoria corresponde?",
@@ -405,6 +427,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "walk-refuge-wait",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "Un peatón espera a que le recoja un turismo. A su lado hay un refugio peatonal utilizable. ¿Puede esperar de pie en el arcén?",
@@ -416,10 +440,12 @@ const fundamentalsQuestions = [
     answer: 2,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a122",
     article: "RGC, ст. 122.4",
-    artworkRevision: "0.16.0"
+    artworkRevision: "0.16.10"
   },
   {
     id: "walk-green-traffic",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "En un paso no hay semáforo para peatones. El semáforo de los vehículos permite que circulen por la calzada que quiere cruzar. ¿Puede el peatón entrar ahora?",
@@ -435,6 +461,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "herd-turn",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 10,
     subtopic: "Пешеходы, сопровождаемые животные и переход дороги",
     es: "Va a girar para entrar en otra carretera. Un rebaño ya está cruzando esa carretera, sin paso de ganado marcado. ¿Quién tiene preferencia?",
@@ -450,6 +478,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-speed-display",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
     es: "Un turismo puede superar los 40 km/h en llano. El velocímetro solo muestra millas por hora y no admite otro ajuste. ¿Qué indicación exige el reglamento español?",
@@ -464,10 +494,12 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-glass-colours",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
-    es: "Una pieza transparente de sustitución situada en el campo visual del conductor hace que se confundan los colores de un semáforo. ¿Cumple el requisito técnico?",
-    ru: "После замены прозрачного элемента в поле зрения водителя стало трудно различать цвета светофора. Выполнены ли технические требования?",
+    es: "Una pieza transparente de sustitución del habitáculo está en el campo visual del conductor y hace que se confundan los colores de un semáforo. ¿Cumple el requisito técnico?",
+    ru: "Заменили прозрачный элемент салона в поле зрения водителя. Теперь при взгляде через него можно перепутать цвета светофора. Выполнено ли техническое требование?",
     options: ["Sí, si deja pasar suficiente luz blanca","Sí, si solo se utiliza en ciudad","No, debe conservarse la distinción de los colores de señalización"],
     optionsRu: ["Да, если белого света проходит достаточно","Да, если ездить только в городе","Нет, цвета дорожной сигнализации должны различаться"],
     explanation: "Прозрачные элементы в поле зрения не должны заметно искажать объекты или вызывать смешение сигнальных цветов.",
@@ -478,6 +510,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-horn-tone",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
     es: "Se sustituye el claxon de un turismo particular sin autorización especial. ¿Qué sonido debe producir el dispositivo normal?",
@@ -508,6 +542,8 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-reflector",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
     es: "Ilumina con una linterna un catadióptrico de un turismo estacionado sin batería. ¿Por qué puede verlo brillar desde cerca de la linterna?",
@@ -517,7 +553,7 @@ const fundamentalsQuestions = [
     explanation: "Световозвращатель обозначает присутствие машины отражением внешнего света. Сам он не является электрической лампой.",
     level: "базовая",
     answer: 1,
-    source: "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    source: "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#A1-6",
     article: "RGV, приложение X, п. 1.16"
   },
   {
@@ -537,13 +573,15 @@ const fundamentalsQuestions = [
   },
   {
     id: "equip-controls",
+    revision: "0.16.10",
+    reviewed: "2026-12-10",
     chapter: 11,
     subtopic: "Оборудование, органы управления и световые устройства",
     es: "Un mando esencial solo se alcanza inclinándose tanto que se pierde de vista la carretera. ¿Qué condición incumple esa instalación?",
     ru: "До важного органа управления можно дотянуться только так наклонившись, что дорога пропадает из вида. Какое условие нарушено?",
     options: ["Que todos los mandos tengan idéntica forma","Poder identificar y accionar los mandos en postura normal sin desatender la conducción","Que cualquier mando deba accionarse con la mano izquierda"],
     optionsRu: ["Требование одинаковой формы всех органов управления","Возможность распознавать и использовать органы управления из обычного положения, сохраняя внимание на дороге","Требование управлять любым органом только левой рукой"],
-    explanation: "Органы управления и индикаторы должны быть доступны водителю в нормальном положении без отвлечения от вождения.",
+    explanation: "В обычной позе за рулём водитель должен легко распознавать органы управления и сразу пользоваться ими, сохраняя внимание на дороге.",
     level: "базовая",
     answer: 1,
     source: "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a11",
