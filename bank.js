@@ -12,7 +12,8 @@ const questionBank = [
   ...incidentVisibilityQuestions,
   ...fundamentalsQuestions,
   ...mobilityQuestions,
-  ...documentQuestions
+  ...documentQuestions,
+  ...speedQuestions
 ].map(question => ({
   category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
   reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,
