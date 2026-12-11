@@ -694,5 +694,650 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Описаны исключительные обстоятельства, тип автомобиля, предупреждающие сигналы и состояние светофора."
     }
+  },
+  {
+    "id": "parking-exact-two-minutes",
+    "chapter": 6,
+    "subtopic": "Detención / parada / estacionamiento",
+    "es": "En un lugar autorizado, un conductor espera voluntariamente a su acompañante durante exactamente dos minutos sin salir del coche. ¿Cómo se clasifica esa inmovilización?",
+    "ru": "В разрешённом месте водитель по своей воле ждёт спутника ровно две минуты, не выходя из машины. Как называется эта ситуация по правилам?",
+    "options": [
+      "Estacionamiento",
+      "Parada",
+      "Detención por necesidades del tráfico"
+    ],
+    "optionsRu": [
+      "Стоянка",
+      "Остановка",
+      "Вынужденная остановка из-за условий движения"
+    ],
+    "explanationEs": "Para ser parada, la espera voluntaria debe durar menos de dos minutos y el conductor no puede abandonar el vehículo. A los dos minutos ya es estacionamiento; no hay una causa que obligue a detenerse.",
+    "explanation": "Для остановки (parada) требуется время строго меньше двух минут и водитель не должен покидать автомобиль. Ровно две минуты — уже стоянка (estacionamiento). Причины для вынужденной остановки нет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, conceptos 81 y 82",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Время, добровольный характер и присутствие водителя указаны."
+    }
+  },
+  {
+    "id": "parking-driver-leaves-kiosk",
+    "chapter": 6,
+    "subtopic": "Detención / parada / estacionamiento",
+    "es": "El conductor deja voluntariamente su coche y entra en un quiosco durante 35 segundos. ¿Qué situación es, aunque regrese enseguida?",
+    "ru": "Водитель добровольно оставляет автомобиль и заходит в киоск на 35 секунд. Как называется такая ситуация, даже если он сразу возвращается?",
+    "options": [
+      "Parada porque dura menos de dos minutos",
+      "Detención porque es una gestión rápida",
+      "Estacionamiento"
+    ],
+    "optionsRu": [
+      "Остановка, поскольку прошло меньше двух минут",
+      "Вынужденная остановка, поскольку дело быстрое",
+      "Стоянка"
+    ],
+    "explanationEs": "Al abandonar el coche, ya no se cumple una condición esencial de la parada. Una gestión breve no constituye una emergencia ni una necesidad de la circulación.",
+    "explanation": "Если водитель ушёл от автомобиля, одно из условий parada не выполнено. Короткое личное дело не является аварийной ситуацией или требованием дорожного движения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, conceptos 81 y 82",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Уход водителя и продолжительность описаны явно."
+    }
+  },
+  {
+    "id": "parking-red-light-classification",
+    "chapter": 6,
+    "subtopic": "Detención / parada / estacionamiento",
+    "es": "Un semáforo le obliga a permanecer inmóvil durante 45 segundos antes de continuar. ¿Qué término jurídico corresponde?",
+    "ru": "Светофор заставляет вас стоять 45 секунд, прежде чем продолжить движение. Какой юридический термин подходит?",
+    "options": [
+      "Estacionamiento",
+      "Parada",
+      "Detención"
+    ],
+    "optionsRu": [
+      "Стоянка (estacionamiento)",
+      "Остановка (parada)",
+      "Вынужденная остановка (detención)"
+    ],
+    "explanationEs": "La causa es el cumplimiento de una señal obligatoria. No se trata de una inmovilización elegida por el conductor, por lo que su duración no la convierte en parada o estacionamiento.",
+    "explanation": "Причина неподвижности — обязательный сигнал светофора. Водитель не выбирает остановку по своей воле, поэтому её продолжительность не превращает detención в parada или estacionamiento.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, concepto 80",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Причина неподвижности и время полностью заданы."
+    }
+  },
+  {
+    "id": "parking-urban-left-oneway",
+    "chapter": 6,
+    "subtopic": "Выбор стороны дороги",
+    "es": "En una calle urbana de sentido único va a estacionar en la calzada. Ninguna señal ni ordenanza establece una restricción adicional. ¿Puede elegir el borde izquierdo?",
+    "ru": "Вы собираетесь припарковаться на проезжей части городской улицы с односторонним движением. Знаки и муниципальные правила дополнительных ограничений не устанавливают. Можно ли выбрать левый край?",
+    "options": [
+      "Solo si el coche queda orientado contra el sentido de circulación",
+      "No, únicamente se permite el lado derecho",
+      "Sí, también se permite el lado izquierdo en una vía urbana de sentido único"
+    ],
+    "optionsRu": [
+      "Только если автомобиль ориентирован против направления движения",
+      "Нет, разрешена только правая сторона",
+      "Да, на городской улице с односторонним движением разрешена и левая сторона"
+    ],
+    "explanationEs": "En una vía urbana de sentido único es posible usar ambos lados, siempre que se respeten las señales y las demás condiciones de estacionamiento. No es necesario ni correcto orientar el vehículo en sentido contrario.",
+    "explanation": "На городской улице с односторонним движением можно пользоваться обеими сторонами при соблюдении знаков и других условий стоянки. Разворачивать машину против направления движения не требуется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a90",
+    "article": "RGC, art. 90.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип дороги, направление движения и отсутствие дополнительных ограничений указаны."
+    }
+  },
+  {
+    "id": "parking-clearance-solid-line",
+    "chapter": 6,
+    "subtopic": "Свободная ширина проезда",
+    "es": "Al estacionar, entre el lateral del coche y una línea longitudinal continua que no puede atravesarse quedarían 2,7 metros. ¿Es una colocación admisible?",
+    "ru": "После парковки между боковой частью автомобиля и продольной сплошной линией, которую нельзя пересекать, останется 2,7 метра. Допустимо ли так поставить машину?",
+    "options": [
+      "Sí, si se deja encendido el alumbrado de emergencia",
+      "Sí, si caben turismos pequeños",
+      "No, deja menos de tres metros"
+    ],
+    "optionsRu": [
+      "Да, если включена аварийная сигнализация",
+      "Да, если проезжают небольшие легковые машины",
+      "Нет, остаётся меньше трёх метров"
+    ],
+    "explanationEs": "La separación inferior a tres metros respecto de una marca que prohíbe atravesarla es un supuesto de parada o estacionamiento peligroso o gravemente obstaculizador. Las luces de emergencia no lo autorizan.",
+    "explanation": "Просвет менее трёх метров до линии, пересечение которой запрещено, относится к случаям опасной остановки или стоянки либо серьёзного затруднения движения. Аварийная сигнализация не делает её допустимой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/parking-clearance-line.svg",
+      "alt": "Вид сверху: между боком автомобиля у бордюра и продольной сплошной линией отмечено расстояние 2,7 метра.",
+      "solution": false
+    },
+    "artworkRevision": "0.23.0",
+    "visualReview": {
+      "src": "figures/parking-clearance-line.svg",
+      "alt": "Вид сверху: между боком автомобиля у бордюра и продольной сплошной линией отмечено расстояние 2,7 метра."
+    }
+  },
+  {
+    "id": "parking-three-metres-not-enough",
+    "chapter": 6,
+    "subtopic": "Свободная ширина проезда",
+    "es": "Un vehículo estacionado dejaría 3,2 metros hasta el borde opuesto de la calzada, pero por la geometría del lugar impediría el paso de otros vehículos. ¿Puede quedarse allí?",
+    "ru": "После парковки до противоположного края проезжей части останется 3,2 метра, но из-за конфигурации участка другие машины не смогут проехать. Можно ли оставить автомобиль?",
+    "options": [
+      "Sí, porque supera tres metros",
+      "No, también debe permitir el paso efectivo",
+      "Sí, mientras el conductor permanezca dentro"
+    ],
+    "optionsRu": [
+      "Да, поскольку расстояние больше трёх метров",
+      "Нет, необходимо обеспечить фактическую возможность проезда",
+      "Да, пока водитель находится внутри"
+    ],
+    "explanationEs": "Los tres metros no son una autorización automática. También está prohibido impedir el paso de los demás vehículos, aunque el espacio medido supere ese valor.",
+    "explanation": "Три метра — не автоматическое разрешение на стоянку. Если другой транспорт фактически не может проехать, стоять там нельзя, даже при большем измеренном расстоянии.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Расстояние и невозможность проезда сформулированы прямо."
+    }
+  },
+  {
+    "id": "parking-block-pedestrian-gate",
+    "chapter": 6,
+    "subtopic": "Помехи пешеходам",
+    "es": "Una plaza no tiene señal de vado para vehículos, pero al parar en ella se bloquearía por completo la salida peatonal de una vivienda. ¿Puede efectuar una parada voluntaria allí?",
+    "ru": "На месте нет знака автомобильного выезда (vado), но остановившаяся машина полностью перекроет пешеходный выход из дома. Разрешена ли там добровольная остановка?",
+    "options": [
+      "No, impediría el acceso o la salida de personas",
+      "Sí, si dura menos de dos minutos",
+      "Sí, porque no hay vado señalizado"
+    ],
+    "optionsRu": [
+      "Нет, она помешает входу или выходу людей",
+      "Да, если продлится меньше двух минут",
+      "Да, поскольку нет обозначенного автомобильного выезда"
+    ],
+    "explanationEs": "No se puede bloquear el acceso normal de personas a un inmueble. La exigencia de vado señalizado para el acceso de vehículos no elimina la protección del acceso peatonal.",
+    "explanation": "Нельзя перекрывать обычный вход или выход людей из здания. Требование обозначенного vado для автомобильного выезда не отменяет защиту пешеходного доступа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условие явно указывает на полностью перекрытый пешеходный выход."
+    }
+  },
+  {
+    "id": "parking-block-accessible-ramp",
+    "chapter": 6,
+    "subtopic": "Доступность тротуара",
+    "es": "Para dejar a un pasajero, el conductor quiere detenerse 20 segundos frente a un rebaje de acera para personas con movilidad reducida, impidiendo su uso. ¿Está permitido?",
+    "ru": "Для высадки пассажира водитель хочет остановиться на 20 секунд перед пониженным бордюром для маломобильных людей, перекрыв доступ. Допустимо ли это?",
+    "options": [
+      "Sí, si permanece al volante",
+      "No, ni siquiera durante una parada breve",
+      "Sí, si no hay nadie utilizando el rebaje en ese momento"
+    ],
+    "optionsRu": [
+      "Да, если водитель остаётся за рулём",
+      "Нет, даже при краткой остановке",
+      "Да, если в этот момент никто не пользуется пониженным бордюром"
+    ],
+    "explanationEs": "Obstaculizar el uso normal de un rebaje accesible se considera una situación peligrosa o gravemente obstructiva. La duración breve y la presencia del conductor no eliminan la prohibición.",
+    "explanation": "Блокирование пониженного бордюра для маломобильных людей считается опасной ситуацией или серьёзной помехой. Краткое время и присутствие водителя не отменяют запрет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение пониженного бордюра и факт перекрытия описаны."
+    }
+  },
+  {
+    "id": "parking-on-traffic-island",
+    "chapter": 6,
+    "subtopic": "Разделительные элементы",
+    "es": "En una calle hay una isleta elevada destinada a canalizar el tráfico. No es una zona de estacionamiento. ¿Puede subir a ella y aparcar el turismo?",
+    "ru": "На улице имеется приподнятый островок для направления транспортных потоков. Это не парковочная зона. Можно ли заехать на него и припарковаться?",
+    "options": [
+      "Sí, si no ocupa ningún carril",
+      "Sí, si el turismo pesa menos de 3.500 kg",
+      "No, una isleta de canalización no es lugar para aparcar"
+    ],
+    "optionsRu": [
+      "Да, если автомобиль не занимает полосу движения",
+      "Да, если масса легкового автомобиля меньше 3500 кг",
+      "Нет, направляющий островок не предназначен для парковки"
+    ],
+    "explanationEs": "El estacionamiento sobre elementos que canalizan el tráfico está prohibido. Ni el peso del coche ni dejar libres los carriles lo convierte en un lugar autorizado.",
+    "explanation": "Стоянка на элементах, направляющих транспортные потоки, запрещена. Ни масса автомобиля, ни свободные полосы движения не делают островок разрешённым местом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.e",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение островка и отсутствие парковочного места заданы."
+    }
+  },
+  {
+    "id": "parking-block-parked-car-exit",
+    "chapter": 6,
+    "subtopic": "Выезд другого автомобиля",
+    "es": "Al estacionar junto al bordillo, su coche dejaría encerrado a otro vehículo que está correctamente aparcado y no podría incorporarse a la circulación. ¿Debe elegir otra plaza?",
+    "ru": "Если вы припаркуетесь у бордюра, другой правильно припаркованный автомобиль окажется заблокирован и не сможет выехать. Нужно ли выбрать другое место?",
+    "options": [
+      "Sí, no debe impedir la incorporación del otro vehículo",
+      "No, si deja su número de teléfono",
+      "No, si ambos vehículos quedan junto al bordillo"
+    ],
+    "optionsRu": [
+      "Да, нельзя мешать выезду другого автомобиля",
+      "Нет, если оставить номер телефона",
+      "Нет, если обе машины стоят у бордюра"
+    ],
+    "explanationEs": "No está permitido impedir la incorporación de un vehículo correctamente detenido o estacionado. Dejar un contacto no elimina el obstáculo.",
+    "explanation": "Нельзя препятствовать возвращению в поток правильно остановившегося или припаркованного автомобиля. Оставленный номер телефона не устраняет помеху.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.2.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возможность выезда другого автомобиля однозначно задана."
+    }
+  },
+  {
+    "id": "parking-brake-level-ground",
+    "chapter": 6,
+    "subtopic": "Закрепление автомобиля",
+    "es": "En una plaza horizontal deja el motor apagado y va a salir del coche. ¿Debe accionar el freno de estacionamiento aunque el terreno sea llano?",
+    "ru": "На ровном парковочном месте вы заглушили двигатель и собираетесь выйти из автомобиля. Нужно ли включить стояночный тормоз, несмотря на отсутствие уклона?",
+    "options": [
+      "Sí, también en terreno llano",
+      "No, solo en una pendiente",
+      "No, basta con apagar el motor"
+    ],
+    "optionsRu": [
+      "Да, и на ровной поверхности",
+      "Нет, только на уклоне",
+      "Нет, достаточно заглушить двигатель"
+    ],
+    "explanationEs": "La obligación de dejar accionado el freno de estacionamiento al abandonar el puesto no se limita a las pendientes. Apagar el motor no sustituye al freno.",
+    "explanation": "При оставлении места водителя обязанность включить стояночный тормоз действует и на ровной поверхности. Выключение двигателя тормоз не заменяет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.3.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ровная поверхность и выход водителя описаны."
+    }
+  },
+  {
+    "id": "parking-trailer-slope-securing",
+    "chapter": 6,
+    "subtopic": "Дополнительное закрепление на уклоне",
+    "es": "Estaciona un turismo con un remolque ligero en una pendiente pronunciada y va a abandonar el puesto de conducción. Además de las medidas habituales, ¿debe asegurar el conjunto mediante calzos adecuados o apoyo de una rueda directriz en el bordillo?",
+    "ru": "Вы паркуете легковой автомобиль с лёгким прицепом на заметном уклоне и собираетесь выйти с места водителя. Нужно ли дополнительно закрепить состав специальными упорами или упереть управляемое колесо в бордюр?",
+    "options": [
+      "No, solo se aplica a camiones de más de 3.500 kg",
+      "Sí, la regla también se aplica a los conjuntos de vehículos",
+      "No, un remolque ligero queda siempre excluido"
+    ],
+    "optionsRu": [
+      "Нет, оно действует только для грузовиков свыше 3500 кг",
+      "Да, это правило распространяется и на составы транспортных средств",
+      "Нет, лёгкий прицеп всегда исключён"
+    ],
+    "explanationEs": "La regla adicional se aplica a los conjuntos de vehículos, además de a los autobuses y vehículos de más de 3.500 kg de MMA. La ligereza del remolque no excluye al conjunto.",
+    "explanation": "Дополнительное закрепление требуется для составов транспортных средств, а также автобусов и автомобилей с MMA свыше 3500 кг. Лёгкий прицеп не исключает состав из этого правила.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.3.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Наличие прицепа, заметный уклон и уход с места водителя заданы."
+    }
+  },
+  {
+    "id": "parking-wedges-no-stones",
+    "chapter": 6,
+    "subtopic": "Противооткатные упоры",
+    "es": "Para asegurar un conjunto de vehículos estacionado en una pendiente pronunciada, el conductor decide utilizar calzos. ¿Puede sustituir los calzos por piedras recogidas del suelo?",
+    "ru": "Для закрепления состава транспортных средств на заметном уклоне водитель решил использовать противооткатные упоры. Можно ли заменить их камнями, найденными на земле?",
+    "options": [
+      "Sí, si las piedras son grandes",
+      "Sí, siempre que se coloquen dos piedras por rueda",
+      "No, deben utilizarse elementos destinados expresamente a esa función"
+    ],
+    "optionsRu": [
+      "Да, если камни большие",
+      "Да, если положить по два камня на колесо",
+      "Нет, нужны приспособления, специально предназначенные для этой цели"
+    ],
+    "explanationEs": "Si se utiliza el sistema de calzos, estos deben estar concebidos para asegurar el vehículo. Las piedras u otros objetos improvisados no son admisibles.",
+    "explanation": "Если выбрано закрепление упорами, они должны быть специально предназначены для этой цели. Камни и другие случайные предметы использовать нельзя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.3.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Способ закрепления и материал упора обозначены в тексте."
+    }
+  },
+  {
+    "id": "parking-wedges-remove-before-moving",
+    "chapter": 6,
+    "subtopic": "Противооткатные упоры",
+    "es": "Tras utilizar calzos reglamentarios para asegurar el vehículo, el conductor se dispone a reanudar la marcha. ¿Qué debe hacer con ellos?",
+    "ru": "После использования предусмотренных правилами противооткатных упоров водитель собирается продолжить движение. Что нужно сделать с упорами?",
+    "options": [
+      "Retirarlos de la vía",
+      "Apartarlos al centro de la calzada",
+      "Dejarlos junto al bordillo para otro conductor"
+    ],
+    "optionsRu": [
+      "Убрать их с дороги",
+      "Отодвинуть на середину проезжей части",
+      "Оставить у бордюра для другого водителя"
+    ],
+    "explanationEs": "Al reanudar la marcha los calzos deben retirarse de la vía, no dejarse en ella como posibles obstáculos.",
+    "explanation": "Возобновляя движение, водитель обязан убрать упоры с дороги, а не оставлять их как возможные препятствия.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.3.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Предмет и момент окончания его использования названы."
+    }
+  },
+  {
+    "id": "parking-camper-awning-perimeter",
+    "chapter": 6,
+    "subtopic": "Автодома: габариты",
+    "es": "Una autocaravana estaciona en una plaza pública autorizada. Su ocupante quiere desplegar un toldo lateral que sobresale del perímetro del vehículo. ¿Cumple así las condiciones reglamentarias de estacionamiento?",
+    "ru": "Автодом стоит на разрешённом общественном парковочном месте. Пассажир хочет раскрыть боковой навес, выступающий за габариты автомобиля. Соответствует ли это условиям обычной стоянки?",
+    "options": [
+      "Sí, si no ocupa otra plaza",
+      "No, no debe desplegar elementos fuera del perímetro del vehículo",
+      "Sí, si permanece menos de una hora"
+    ],
+    "optionsRu": [
+      "Да, если не занимает другое парковочное место",
+      "Нет, нельзя выдвигать элементы за габариты автомобиля",
+      "Да, если стоит меньше часа"
+    ],
+    "explanationEs": "Desde el 1 de octubre de 2026 el RGC fija condiciones específicas para el estacionamiento de autocaravanas. Un toldo que sobresale de la proyección del vehículo incumple una de ellas; el tiempo y la disponibilidad de otras plazas no cambian ese requisito.",
+    "explanation": "С 1 октября 2026 года RGC устанавливает специальные условия стоянки автодомов. Навес, выступающий за контур автомобиля при взгляде сверху, нарушает одно из них независимо от времени и наличия свободных мест.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.4.a",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выступание навеса за контур указано явно."
+    }
+  },
+  {
+    "id": "parking-camper-support-legs",
+    "chapter": 6,
+    "subtopic": "Автодома: опора на колёса",
+    "es": "En un estacionamiento público, el conductor de una autocaravana quiere desplegar patas estabilizadoras para que soporten parte de su peso. ¿Es compatible con las condiciones de estacionamiento del RGC?",
+    "ru": "На общественной парковке водитель автодома хочет выдвинуть опорные стойки, чтобы на них приходилась часть веса машины. Допустимо ли это по условиям стоянки RGC?",
+    "options": [
+      "No, debe descansar sobre los neumáticos, sin perjuicio de utilizar calzos o cuñas",
+      "Sí, si las patas quedan dentro de la plaza",
+      "Sí, si el motor está apagado"
+    ],
+    "optionsRu": [
+      "Нет, автодом должен опираться на шины; допускаются упоры или клинья",
+      "Да, если стойки не выходят за границы места",
+      "Да, если двигатель заглушён"
+    ],
+    "explanationEs": "En el estacionamiento de una autocaravana la sustentación corresponde a los neumáticos. Los calzos o cuñas están admitidos, pero apoyar el peso en patas estabilizadoras no satisface esa condición.",
+    "explanation": "При обычной стоянке автодом опирается на шины. Противооткатные упоры или клинья разрешены, но перенос веса на выдвижные стойки не соответствует этому условию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.4.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Способ опоры указан; рисунок не нужен."
+    }
+  },
+  {
+    "id": "parking-camper-water-discharge",
+    "chapter": 6,
+    "subtopic": "Автодома: слив жидкостей",
+    "es": "Una autocaravana está estacionada en una plaza pública. ¿Puede verter allí agua procedente de su lavabo si considera que no está contaminada?",
+    "ru": "Автодом стоит на общественном парковочном месте. Можно ли слить там воду из умывальника, если водитель считает её незагрязнённой?",
+    "options": [
+      "Sí, si el agua es transparente",
+      "Sí, si vierte menos de un litro",
+      "No, no se permite verter fluidos del habitáculo durante el estacionamiento"
+    ],
+    "optionsRu": [
+      "Да, если вода прозрачная",
+      "Да, если слить меньше литра",
+      "Нет, при стоянке нельзя сливать жидкости из жилого отсека"
+    ],
+    "explanationEs": "La condición reglamentaria prohíbe los vertidos de fluidos procedentes del habitáculo. No establece una excepción por aspecto o cantidad del agua.",
+    "explanation": "Правила запрещают слив жидкостей из жилого отсека при стоянке. Исключения по внешнему виду или объёму воды не предусмотрены.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92",
+    "article": "RGC, art. 92.4.c",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Источник жидкости и место её слива однозначны."
+    }
+  },
+  {
+    "id": "parking-bus-stop-voluntary",
+    "chapter": 6,
+    "subtopic": "Запрещённые места остановки",
+    "es": "Una parada de autobús urbano está señalizada como zona de uso exclusivo del transporte público. No hay ningún autobús a la vista. ¿Puede un turismo parar allí para recoger a un amigo?",
+    "ru": "Остановка городского автобуса обозначена как зона исключительно для общественного транспорта. Автобусов не видно. Может ли легковой автомобиль остановиться там, чтобы забрать друга?",
+    "options": [
+      "No, la zona está reservada al transporte público urbano",
+      "Sí, mientras no llegue un autobús",
+      "Sí, durante menos de dos minutos"
+    ],
+    "optionsRu": [
+      "Нет, эта зона предназначена исключительно для городского общественного транспорта",
+      "Да, пока не приехал автобус",
+      "Да, если меньше двух минут"
+    ],
+    "explanationEs": "La reserva de la zona no depende de que haya un autobús presente. También prohíbe la parada voluntaria de un turismo particular, aunque sea breve.",
+    "explanation": "Резервирование зоны не зависит от того, находится ли там автобус в данный момент. Добровольная остановка частного автомобиля запрещена даже на короткое время.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94",
+    "article": "RGC, art. 94.1.i",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение зоны и добровольный характер остановки указаны."
+    }
+  },
+  {
+    "id": "parking-level-crossing-photo",
+    "chapter": 6,
+    "subtopic": "Запрещённые места остановки",
+    "es": "En un paso a nivel abierto, sin circulación ferroviaria a la vista, el acompañante le pide que pare sobre las vías para hacer una foto. ¿Puede hacerlo?",
+    "ru": "На открытом железнодорожном переезде поезда не видно. Пассажир просит остановиться на рельсах для фотографии. Можно ли так поступить?",
+    "options": [
+      "Sí, mientras la barrera esté levantada",
+      "Sí, si el motor sigue en marcha",
+      "No, está prohibido parar en un paso a nivel"
+    ],
+    "optionsRu": [
+      "Да, пока шлагбаум поднят",
+      "Да, если двигатель продолжает работать",
+      "Нет, остановка на железнодорожном переезде запрещена"
+    ],
+    "explanationEs": "El paso a nivel no es un lugar para una parada voluntaria. Una barrera levantada permite atravesarlo cuando sea seguro, no detenerse en él por conveniencia.",
+    "explanation": "Железнодорожный переезд не предназначен для добровольной остановки. Поднятый шлагбаум позволяет безопасно проехать, а не остановиться ради удобства.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94",
+    "article": "RGC, art. 94.1.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указаны переезд и причина добровольной остановки."
+    }
+  },
+  {
+    "id": "parking-sidewalk-no-authorisation",
+    "chapter": 6,
+    "subtopic": "Стоянка на тротуаре",
+    "es": "En una acera ancha destinada a peatones no hay plazas habilitadas. El conductor de un turismo quiere dejar el coche encima, aunque quedaría espacio para caminar. ¿Puede estacionarlo allí?",
+    "ru": "На широком тротуаре для пешеходов нет оборудованных парковочных мест. Водитель легковой машины хочет оставить её на тротуаре, хотя проход для людей останется. Разрешена ли стоянка?",
+    "options": [
+      "Sí, si deja un metro libre",
+      "No, la acera está destinada al paso de peatones",
+      "Sí, si no encuentra sitio en la calzada"
+    ],
+    "optionsRu": [
+      "Да, если оставить один метр свободным",
+      "Нет, тротуар предназначен для движения пешеходов",
+      "Да, если на проезжей части нет места"
+    ],
+    "explanationEs": "La prohibición de estacionar en una acera destinada a peatones no desaparece por su anchura ni por la falta de plazas en la calzada.",
+    "explanation": "Запрет стоянки на пешеходном тротуаре не отменяется его шириной или отсутствием свободных мест на проезжей части.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94",
+    "article": "RGC, art. 94.2.e",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тротуар, тип автомобиля и отсутствие оборудованной стоянки заданы."
+    }
+  },
+  {
+    "id": "parking-door-before-full-stop",
+    "chapter": 6,
+    "subtopic": "Посадка и высадка",
+    "es": "El coche circula muy despacio al acercarse a una plaza. El pasajero quiere abrir la puerta antes de que se detenga por completo. ¿Puede hacerlo?",
+    "ru": "Машина очень медленно движется к парковочному месту. Пассажир хочет открыть дверь до полной остановки автомобиля. Можно ли это сделать?",
+    "options": [
+      "Sí, si circula a paso de persona",
+      "No, debe esperar a la inmovilización completa",
+      "Sí, si la puerta da al bordillo"
+    ],
+    "optionsRu": [
+      "Да, если скорость равна скорости шага",
+      "Нет, нужно дождаться полной остановки",
+      "Да, если дверь выходит к бордюру"
+    ],
+    "explanationEs": "Está prohibido abrir las puertas antes de la inmovilización total del vehículo. Una velocidad muy baja o la orientación de la puerta no constituyen excepciones.",
+    "explanation": "Запрещено открывать двери до полной остановки машины. Очень низкая скорость или расположение двери со стороны бордюра не являются исключениями.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a114",
+    "article": "RGC, art. 114.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Движение автомобиля и намерение открыть дверь заданы."
+    }
+  },
+  {
+    "id": "parking-passenger-left-kerb",
+    "chapter": 6,
+    "subtopic": "Посадка и высадка",
+    "es": "Un coche está correctamente estacionado junto al bordillo izquierdo de una calle urbana de sentido único. Un pasajero puede salir por cualquiera de los dos lados. Como norma general, ¿por qué lado debe apearse?",
+    "ru": "Автомобиль правильно припаркован у левого бордюра городской улицы с односторонним движением. Пассажир может выйти с любой стороны. С какой стороны по общему правилу следует выходить?",
+    "options": [
+      "Por cualquiera sin tener en cuenta el borde de la vía",
+      "Por el izquierdo, el más próximo al borde de la vía",
+      "Por el derecho, porque siempre se sale por ese lado"
+    ],
+    "optionsRu": [
+      "С любой, независимо от расположения края дороги",
+      "С левой, ближайшей к краю дороги",
+      "С правой, поскольку всегда выходят справа"
+    ],
+    "explanationEs": "La norma general dirige la subida y bajada hacia el borde más próximo de la vía, con el vehículo parado. En esta situación ese lado es el izquierdo, no el derecho por defecto.",
+    "explanation": "По общему правилу садятся в неподвижную машину и выходят из неё с ближайшей к краю дороги стороны. Здесь это левая сторона, а не правая по умолчанию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a114",
+    "article": "RGC, art. 114.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.23.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Сторона бордюра, неподвижность и доступные двери указаны."
+    }
   }
 ];

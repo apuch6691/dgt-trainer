@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-labelledby="title">
+  <title id="title">Distancia lateral entre un turismo y la línea continua</title>
+  <rect width="400" height="220" fill="#435764"/>
+  <rect x="354" width="46" height="220" fill="#d9cdb6"/>
+  <path d="M354 0v220" stroke="#eddfc9" stroke-width="5"/>
+  <path d="M162 0v220" stroke="#fff" stroke-width="4"/>
+  <rect x="270" y="46" width="72" height="142" rx="14" fill="#e1a74b" stroke="#24343c" stroke-width="3"/>
+  <path d="M278 81l5-17h46l5 17-3 12h-50zM281 148h50l3 13-5 8h-45l-6-8z" fill="#374c57"/>
+  <g stroke="#f3f5f6" stroke-width="2" fill="none">
+    <path d="M165 117h103M172 113l-7 4 7 4m89-8 7 4-7 4"/>
+  </g>
+  <text x="216" y="106" text-anchor="middle" font-family="sans-serif" font-size="21" fill="white">2,7 m</text>
+</svg>
