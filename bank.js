@@ -13,7 +13,8 @@ const questionBank = [
   ...fundamentalsQuestions,
   ...mobilityQuestions,
   ...documentQuestions,
-  ...speedQuestions
+  ...speedQuestions,
+  ...manoeuvreQuestions
 ].map(question => ({
   category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
   reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,
@@ -22,7 +23,8 @@ const questionBank = [
 }));
 
 // The UI still consumes its original tuple shape; storage and exam snapshots use IDs.
-const Q = questionBank.map(q => Object.assign([q.es,q.ru,...q.options,q.answer,q.explanation], {
+const Q = questionBank.map(q => Object.assign([q.es,q.ru,...q.options,q.answer,
+  q.explanationEs ? q.explanationEs + " — " + q.explanation : q.explanation], {
   id:q.id, illustration:q.illustration
 }));
 const editorialRecords = Object.fromEntries(questionBank.map(q=>[q.id,q]));

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Загородная дорога с примыканием слева и свободным местом за правым краем проезжей части</title>
+  <rect width="400" height="225" fill="#aec79f"/><rect x="119" width="168" height="225" fill="#bdad90"/>
+  <path d="M138 0h119v225H138v-96H0V65h138Z" fill="#52646f"/>
+  <path d="M197 0v62m0 70v93" stroke="#faf5df" stroke-width="2" stroke-dasharray="12 9"/>
+  <path d="M256 0v225" stroke="#faf5df" stroke-width="2"/>
+</svg>

@@ -187,3 +187,11 @@ registerVisual("figures/priority-uphill-bay.svg", "Узкая дорога с у
 registerVisual("figures/unload-edge-side.svg", "Автомобиль у бордюра, слева проезжая часть, справа тротуар", ["unload-edge-side"]);
 
 registerVisual("figures/pace-adjacent-two.svg", "Жёлтый автомобиль у конусов, две полосы в обычном направлении и временный встречный поток слева", ["pace-adjacent-two"]);
+
+registerVisual("figures/man-park-cycle.svg", "Припаркованный жёлтый автомобиль у правого края и приближающийся сзади велосипедист", ["man-park-moving-cycle"]);
+registerVisual("figures/man-ordinary-cross.svg", "Вид сверху на перекрёсток двух двусторонних улиц, жёлтый автомобиль приближается снизу", ["man-right-edge","man-left-cross-centre"]);
+registerVisual("figures/man-unmarked-left.svg", "Автомобиль на правой половине двусторонней улицы без продольной разметки перед примыканием слева", ["man-left-no-line"]);
+registerVisual("figures/man-country-cycle.svg", "Загородная дорога с примыканием слева и свободным местом за правым краем проезжей части", ["man-cycle-country-left"]);
+registerVisual("figures/man-left-arm-up.svg", "Вид сзади: из левого окна автомобиля выставлена левая рука, предплечье поднято, ладонь раскрыта", ["man-arm-bent"]);
+registerVisual("figures/man-left-oncoming.svg", "Жёлтая машина приближается снизу к перекрёстку, синяя движется навстречу", ["man-left-oncoming-speed"]);
+registerVisual("figures/man-lane-paired-lines.svg", "Две попутные полосы, сплошная слева от прерывистой, жёлтый автомобиль справа и синий сзади слева", ["man-lane-paired-lines"]);

@@ -31,23 +31,23 @@ function openApp(storage = new Map()) {
       setItem: (key, value) => storage.set(key, value)
     }
   });
-  for (const name of ['core-questions.js','curriculum.js','intensive-lessons.js','intensive-questions.js','traffic-control-questions.js','road-safety-questions.js','incident-visibility-questions.js','fundamentals-questions.js','mobility-questions.js','document-questions.js','speed-questions.js','visuals.js','bank.js']) vm.runInContext(read(name),context);
+  for (const name of ['core-questions.js','curriculum.js','intensive-lessons.js','intensive-questions.js','traffic-control-questions.js','road-safety-questions.js','incident-visibility-questions.js','fundamentals-questions.js','mobility-questions.js','document-questions.js','speed-questions.js','manoeuvre-questions.js','visuals.js','bank.js']) vm.runInContext(read(name),context);
   vm.runInContext(read('index.html').match(/<script>([\s\S]+?)<\/script>/)[1], context);
   return {app, answers, chapters, button, run: code => vm.runInContext(code, context)};
 }
 
 test('bank has unique permanent IDs, three distinct options and valid answers', () => {
   const {run, app} = openApp();
-  assert.equal(run('Q.length'), 325);
-  assert.equal(run('new Set(Q.map(q => q.id)).size'), 325);
-  assert.equal(run('new Set(Q.map(q => q[0])).size'), 325);
+  assert.equal(run('Q.length'), 350);
+  assert.equal(run('new Set(Q.map(q => q.id)).size'), 350);
+  assert.equal(run('new Set(Q.map(q => q[0])).size'), 350);
   assert.equal(run(`Q.every(q => q.id && q[0] && q[1] && q[6]
     && new Set(q.slice(2, 5)).size === 3 && q.slice(2, 5).every(Boolean)
     && Number.isInteger(q[5]) && q[5] >= 0 && q[5] < 3)`), true);
-  assert.match(app.innerHTML, /325 вопросов/);
+  assert.match(app.innerHTML, /350 вопросов/);
   assert.equal(run('Q.every(q => ["www.boe.es","boe.es","www.dgt.es","sede.dgt.gob.es","revista.dgt.es"].includes(new URL(editorialRecords[q.id].source).hostname) && L[editorialRecords[q.id].chapter] && editorialRecords[q.id].article && editorialRecords[q.id].reviewed)'),true);
-  assert.equal(run('Object.keys(editorialRecords).length'),325);
-  assert.equal(run('Object.keys(optionsRu).length'), 325);
+  assert.equal(run('Object.keys(editorialRecords).length'),350);
+  assert.equal(run('Object.keys(optionsRu).length'), 350);
   assert.equal(run(`Q.every(q => optionsRu[q.id]?.length === 3 &&
     optionsRu[q.id].every(a => a.trim()) && new Set(optionsRu[q.id]).size === 3)`), true);
 });
@@ -86,7 +86,7 @@ test('opening the app preserves stored history even if this build cannot interpr
 
 test('each developed chapter opens its quiz from the lesson screen', () => {
   const {app, button, chapters} = openApp();
-  for (const [chapter, count] of [13,15,36,37,16,19,16,13,50,15,13,13,15,24,15,15].entries()) {
+  for (const [chapter, count] of [13,15,36,37,41,19,16,13,50,15,13,13,15,24,15,15].entries()) {
     button('lessons').onclick();
     chapters[chapter].onclick();
     assert.match(app.innerHTML, new RegExp('Тест по уроку · ' + count));
@@ -184,4 +184,15 @@ test('each published ID has exactly one accepted editorial record', () => {
   const accepted = rows.filter(line => line.endsWith('| Принят |'))
     .map(line => line.match(/^\| \x60([^\x60]+)\x60 \|/)[1]).sort();
   assert.deepEqual(accepted, ids);
+});
+
+test('manoeuvre feedback shows each approved explanation in Spanish and Russian', () => {
+  const {run, answers, button} = openApp();
+  for (const q of run('manoeuvreQuestions')) {
+    run('start([Q.find(item => item.id === ' + JSON.stringify(q.id) + ')])');
+    answers[q.answer].onclick();
+    const feedback = button('feedback').textContent;
+    assert.ok(q.explanationEs && feedback.includes(q.explanationEs), q.id + ' ES');
+    assert.ok(q.explanation && feedback.includes(q.explanation), q.id + ' RU');
+  }
 });

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Припаркованный жёлтый автомобиль у правого края и приближающийся сзади велосипедист</title>
+  <rect width="400" height="225" fill="#d5cdba"/><rect x="34" width="320" height="225" fill="#536371"/>
+  <path d="M152 0v225m123-225v225" stroke="#f8f4df" stroke-dasharray="15 10" stroke-width="2"/>
+  <g transform="translate(314 80) rotate(0)">
+    <rect x="-13" y="-25" width="26" height="50" rx="6" fill="#f1bd5f" stroke="#263b49" stroke-width="2"/>
+    <path d="M-10 -15Q0 -20 10 -15L8 -6H-8Z M-8 12H8L10 17H-10Z" fill="#334955"/>
+    <path d="M-10 -21h4m12 0h4" stroke="#fff4cc" stroke-width="3"/>
+  </g>
+  <g transform="translate(246 169)"><path d="M0 -21v12m0 17v13" stroke="#1b2e39" stroke-width="4" stroke-linecap="round"/><path d="M-8 -7H8m-8 0v17" stroke="#384c55" stroke-width="3"/><path d="M-7 0l1 11m12-11-1 11" stroke="#5d9bb5" stroke-width="5"/><ellipse cy="2" rx="8" ry="7" fill="#ed9364"/><circle cy="-4" r="5" fill="#fff1d2"/></g>
+</svg>

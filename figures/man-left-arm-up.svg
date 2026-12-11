@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Вид сзади: из левого окна автомобиля выставлена левая рука, предплечье поднято, ладонь раскрыта</title>
+  <rect width="400" height="225" fill="#d7e4e6"/><path d="M0 165h400v60H0Z" fill="#697b83"/>
+  <path d="M135 152l9-65q2-15 18-16h119q14 1 19 17l12 64Z" fill="#d59e5f" stroke="#293e4c" stroke-width="3"/>
+  <path d="M153 117l6-33h132l8 33Z" fill="#4a6674"/><rect x="129" y="125" width="190" height="58" rx="12" fill="#edba69" stroke="#293e4c" stroke-width="3"/>
+  <path d="M135 145h27m121 0h29" stroke="#a7493a" stroke-width="9"/><rect x="201" y="157" width="44" height="13" rx="2" fill="#f3f1df"/>
+  <path d="M148 113l-48 1-2-42" fill="none" stroke="#6b493c" stroke-width="15" stroke-linejoin="round"/><path d="M148 113l-48 1-2-42" fill="none" stroke="#d7a47d" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M94 77q-3-4-4-9l-5-8q-1-4 2-4l6 5-2-18q0-4 3-3l3 15-1-22q2-3 4 0l2 20 1-20q2-3 4 0v21l3-15q2-2 4 1l-2 25q-1 7-9 12Z" fill="#d7a47d" stroke="#6b493c" stroke-width="1.5"/>
+</svg>

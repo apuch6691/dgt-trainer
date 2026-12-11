@@ -1,6 +1,12 @@
-const C='dgt-v0190';
+const C='dgt-v0200';
 const ROOT=new URL('./',self.location.href);
-const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js','./fundamentals-questions.js','./mobility-questions.js','./document-questions.js','./speed-questions.js','./figures/pace-adjacent-two.svg',
+const SHELL=['./','./index.html','./manifest.json','./visuals.js','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js','./fundamentals-questions.js','./mobility-questions.js','./document-questions.js','./speed-questions.js','./manoeuvre-questions.js','./figures/man-lane-paired-lines.svg',
+  './figures/man-park-cycle.svg',
+  './figures/man-ordinary-cross.svg',
+  './figures/man-unmarked-left.svg',
+  './figures/man-country-cycle.svg',
+  './figures/man-left-arm-up.svg',
+  './figures/man-left-oncoming.svg','./figures/pace-adjacent-two.svg',
   './figures/pass-urban-right.svg',
   './figures/priority-uphill-bay.svg',
   './figures/unload-edge-side.svg',
