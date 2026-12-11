@@ -346,5 +346,353 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Назначение транспорта, число мест и возможность изменения конфигурации описаны в условии."
     }
+  },
+  {
+    "id": "priority-clear-junction-red",
+    "chapter": 7,
+    "subtopic": "Освобождение перекрёстка",
+    "es": "Su turismo quedó detenido dentro de un cruce con semáforos y estorba al tráfico transversal. Aunque el semáforo de su dirección está rojo, puede salir sin interferir con los usuarios autorizados a avanzar. ¿Qué debe hacer?",
+    "ru": "Ваша машина остановилась внутри перекрёстка со светофорами и мешает поперечному движению. Хотя для вашего направления горит красный, вы можете освободить перекрёсток, не мешая участникам, которым разрешено движение. Как поступить?",
+    "options": [
+      "Salir del cruce sin esperar al verde",
+      "Permanecer inmóvil hasta el siguiente verde",
+      "Dar marcha atrás obligatoriamente hasta la línea de detención"
+    ],
+    "optionsRu": [
+      "Освободить перекрёсток, не дожидаясь зелёного",
+      "Оставаться на месте до следующего зелёного",
+      "Обязательно сдать назад до стоп-линии"
+    ],
+    "explanationEs": "Debe despejar el cruce si puede hacerlo sin entorpecer a quienes tienen el paso permitido. No se trata de entrar en un cruce con luz roja ni de retroceder obligatoriamente.",
+    "explanation": "Если можно никому не помешать, нужно освободить уже занятый перекрёсток. Это не разрешение въезжать на красный и не обязанность сдавать назад.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a59",
+    "article": "RGC, art. 59.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Положение внутри перекрёстка, помеха и возможность безопасного выезда прямо указаны."
+    }
+  },
+  {
+    "id": "priority-roadworks-waiting-queue",
+    "chapter": 7,
+    "subtopic": "Очередь перед дорожными работами",
+    "es": "Al llegar a un tramo en reparación, encuentra un coche esperando para pasar en su mismo sentido. No hay ninguna indicación que le autorice a adelantarlo. ¿Dónde debe colocarse?",
+    "ru": "Подъехав к ремонтируемому участку дороги, вы видите автомобиль, который уже ждёт проезда в вашем направлении. Указаний, разрешающих опередить его, нет. Где нужно остановиться?",
+    "options": [
+      "A su izquierda, para aprovechar el espacio",
+      "Detrás de él, lo más cerca posible del borde derecho",
+      "Delante de él, si su turismo es más pequeño"
+    ],
+    "optionsRu": [
+      "Слева от него, чтобы использовать свободное место",
+      "Позади него, как можно ближе к правому краю",
+      "Перед ним, если ваш автомобиль меньше"
+    ],
+    "explanationEs": "La llegada posterior obliga a guardar el turno detrás del vehículo que espera y a facilitar el paso arrimándose a la derecha. El tamaño del coche no concede una excepción.",
+    "explanation": "Кто приехал позже, занимает место за уже ожидающим автомобилем и по возможности держится у правого края. Размер машины не даёт права проехать без очереди.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a60",
+    "article": "RGC, art. 60.4",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Очередность прибытия и направление движения описаны словами."
+    }
+  },
+  {
+    "id": "priority-roadworks-personnel",
+    "chapter": 7,
+    "subtopic": "Регулирование проезда при ремонте",
+    "es": "En un tramo estrecho por obras, un trabajador encargado de regular el paso le indica que espere. Usted había llegado antes que el coche que viene de frente. ¿Qué debe hacer?",
+    "ru": "На узком участке с дорожными работами сотрудник, отвечающий за регулирование проезда, просит вас подождать. Вы прибыли раньше встречного автомобиля. Как поступить?",
+    "options": [
+      "Pasar por haber llegado primero",
+      "Elegir libremente si espera o pasa",
+      "Esperar según la indicación del trabajador"
+    ],
+    "optionsRu": [
+      "Проехать, поскольку вы прибыли первым",
+      "Самостоятельно решить, ждать или ехать",
+      "Подождать согласно указанию сотрудника"
+    ],
+    "explanationEs": "Las instrucciones del personal que organiza el paso en las obras son obligatorias. Haber llegado primero no permite ignorarlas.",
+    "explanation": "Указания сотрудников, регулирующих проезд в зоне ремонта, обязательны. Более раннее прибытие не позволяет их игнорировать.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a60",
+    "article": "RGC, art. 60.5",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Роль сотрудника и его указание определены в условии."
+    }
+  },
+  {
+    "id": "priority-bridge-yield-side",
+    "chapter": 7,
+    "subtopic": "Разъезд на узком мосту",
+    "es": "Dos turismos se encuentran en un puente donde no caben ambos a la vez. En la entrada que usted utilizó había una señal de prioridad al sentido contrario. No hay agente ni otra señal que altere la situación. ¿Quién debe retroceder para resolver el encuentro?",
+    "ru": "Две легковые машины встретились на мосту, где невозможно разъехаться. При вашем въезде был знак преимущества встречного движения. Регулировщика и других изменяющих ситуацию сигналов нет. Кто должен сдать назад, чтобы разъехаться?",
+    "options": [
+      "Usted",
+      "El conductor que circula en sentido contrario",
+      "El conductor del coche más largo, en todo caso"
+    ],
+    "optionsRu": [
+      "Вы",
+      "Водитель встречной машины",
+      "В любом случае водитель более длинной машины"
+    ],
+    "explanationEs": "La señal de su acceso determina que debe facilitar el paso al otro turismo, incluso retrocediendo para resolver el encuentro. La longitud no sustituye la señalización.",
+    "explanation": "Знак при вашем въезде обязывает пропустить встречный автомобиль, при необходимости сдав назад. Длина машины не отменяет действие знака.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a61",
+    "article": "RGC, art. 61.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Значение знака названо; распознавание изображения знака не проверяется."
+    }
+  },
+  {
+    "id": "priority-narrow-van-car",
+    "chapter": 7,
+    "subtopic": "Очередность разъезда разных видов транспорта",
+    "es": "Un furgón y un turismo sin remolque se encuentran en un estrechamiento llano. No pueden cruzarse, no se sabe cuál entró primero y no hay señales ni personal que regule el paso. ¿A cuál corresponde la preferencia por su clase?",
+    "ru": "Фургон и легковой автомобиль без прицепа встретились на узком ровном участке. Разъехаться невозможно, неизвестно, кто въехал первым, знаков и регулировщиков нет. Кто имеет преимущество по виду транспорта?",
+    "options": [
+      "Al turismo",
+      "Al furgón",
+      "A cualquiera, porque tienen la misma prioridad"
+    ],
+    "optionsRu": [
+      "Легковой автомобиль",
+      "Фургон",
+      "Любой из них, поскольку преимущество одинаковое"
+    ],
+    "explanationEs": "En la clasificación prevista para resolver este encuentro, el furgón tiene preferencia sobre el turismo sin remolque. Esta clasificación se usa cuando no puede determinarse quién entró primero y no hay señalización aplicable.",
+    "explanation": "В предусмотренной для таких ситуаций очередности фургон имеет преимущество перед легковой машиной без прицепа. Эта очередность применяется, когда нельзя определить, кто въехал первым, и нет регулирующих сигналов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1.f y g",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Типы машин, невозможность разъезда и отсутствие установленной очередности заданы в тексте."
+    }
+  },
+  {
+    "id": "priority-narrow-trailer-light",
+    "chapter": 7,
+    "subtopic": "Очередность разъезда с лёгким прицепом",
+    "es": "Un turismo arrastra un remolque de 600 kg de MMA y se encuentra con un camión rígido en un estrechamiento llano. No caben los dos, se desconoce quién entró primero y no hay señales ni regulación del paso. ¿Quién tiene preferencia por su clase?",
+    "ru": "Легковая машина с прицепом разрешённой максимальной массой 600 кг встретилась с грузовиком без прицепа на узком ровном участке. Разъехаться невозможно, неизвестно, кто въехал первым, знаков и регулирования нет. Кто имеет преимущество по виду транспорта?",
+    "options": [
+      "El camión, por ser más pesado",
+      "Ambos tienen la misma prioridad",
+      "El turismo con remolque"
+    ],
+    "optionsRu": [
+      "Грузовик, поскольку он тяжелее",
+      "Оба имеют одинаковое преимущество",
+      "Легковой автомобиль с прицепом"
+    ],
+    "explanationEs": "La categoría de turismos con remolque de hasta 750 kg de MMA precede a la de camiones. No basta comparar las masas reales de los vehículos.",
+    "explanation": "Легковая машина с прицепом разрешённой максимальной массой до 750 кг включительно стоит выше грузовика в установленной очередности. Сравнивать только фактическую массу машин нельзя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1.d y f",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вид состава и разрешённая максимальная масса прицепа указаны точно."
+    }
+  },
+  {
+    "id": "priority-narrow-equal-distance-width",
+    "chapter": 7,
+    "subtopic": "Разъезд машин одного вида",
+    "es": "Dos turismos de igual longitud y MMA pero de distinta anchura se encuentran en un estrechamiento llano sin señales ni regulación. No se sabe cuál entró primero y ambos tendrían que retroceder exactamente la misma distancia. ¿Cuál tiene preferencia?",
+    "ru": "Две легковые машины одинаковой длины и разрешённой максимальной массы, но разной ширины встретились на узком ровном участке без знаков и регулирования. Неизвестно, кто въехал первым; обеим пришлось бы сдавать назад на одинаковое расстояние. У какой преимущество?",
+    "options": [
+      "La más ancha",
+      "La más estrecha",
+      "La que tenga menos ocupantes"
+    ],
+    "optionsRu": [
+      "У более широкой",
+      "У более узкой",
+      "У той, где меньше людей"
+    ],
+    "explanationEs": "Si son del mismo tipo y la distancia de retroceso coincide, se comparan la anchura, la longitud o la MMA. Como los demás datos son iguales, la mayor anchura resuelve este caso.",
+    "explanation": "При одинаковом типе транспорта и равном расстоянии для движения назад учитывают ширину, длину или разрешённую максимальную массу. Здесь все другие параметры равны, поэтому преимущество у более широкой машины.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1, último párrafo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все параметры сравнения заданы, поэтому схема не нужна."
+    }
+  },
+  {
+    "id": "priority-slope-seven-threshold",
+    "chapter": 7,
+    "subtopic": "Порог крутого уклона",
+    "es": "¿A partir de qué inclinación se considera que un tramo tiene gran pendiente a efectos de la preferencia de paso en estrechamientos?",
+    "ru": "Начиная с какого уклона участок считается участком с большим уклоном для определения преимущества при разъезде в узком месте?",
+    "options": [
+      "Del 5 %",
+      "Del 7 %",
+      "Del 10 %"
+    ],
+    "optionsRu": [
+      "С 5 %",
+      "С 7 %",
+      "С 10 %"
+    ],
+    "explanationEs": "El umbral reglamentario es el 7 %, incluido. El 5 % queda por debajo; no es necesario alcanzar el 10 %.",
+    "explanation": "Порог составляет 7 % включительно. Уклон 5 % ниже этого порога, а ждать достижения 10 % не нужно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a63",
+    "article": "RGC, art. 63.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется числовой порог, а не определение уклона по рисунку."
+    }
+  },
+  {
+    "id": "priority-ambulance-no-urgent",
+    "chapter": 7,
+    "subtopic": "Статус транспорта срочных служб",
+    "es": "Una ambulancia circula de regreso a su base sin realizar un servicio urgente. ¿Tiene preferencia especial por el mero hecho de ser una ambulancia?",
+    "ru": "Скорая помощь возвращается на базу, не выполняя срочного вызова. Имеет ли она особое преимущество только потому, что это машина скорой помощи?",
+    "options": [
+      "Sí, en todos sus desplazamientos",
+      "Sí, únicamente fuera de poblado",
+      "No, debe aplicar las reglas ordinarias de prioridad"
+    ],
+    "optionsRu": [
+      "Да, при любых поездках",
+      "Да, только вне населённого пункта",
+      "Нет, действуют обычные правила преимущества"
+    ],
+    "explanationEs": "El régimen especial depende de que se esté prestando un servicio urgente. El tipo de vehículo por sí solo no da prioridad en un desplazamiento ordinario.",
+    "explanation": "Особое преимущество связано с выполнением срочного вызова. Сам по себе статус машины скорой помощи не даёт преимущества при обычной поездке.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a67",
+    "article": "RGC, art. 67.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Отсутствие срочного вызова указано прямо."
+    }
+  },
+  {
+    "id": "priority-emergency-agent-order",
+    "chapter": 7,
+    "subtopic": "Срочные службы и регулировщик",
+    "es": "Un vehículo de bomberos en servicio urgente se aproxima a un cruce. Un agente de circulación le ordena detenerse. ¿Puede el conductor ignorar esa orden por tratarse de una urgencia?",
+    "ru": "Пожарная машина на срочном вызове подъезжает к перекрёстку. Регулировщик приказывает ей остановиться. Может ли водитель проигнорировать это указание из-за срочности вызова?",
+    "options": [
+      "No, debe obedecer al agente",
+      "Sí, si lleva encendida la señal luminosa especial",
+      "Sí, siempre que circule despacio"
+    ],
+    "optionsRu": [
+      "Нет, он обязан выполнить указание регулировщика",
+      "Да, если включён специальный световой сигнал",
+      "Да, если едет медленно"
+    ],
+    "explanationEs": "Incluso en un servicio urgente, las órdenes de los agentes siguen siendo obligatorias. La señal luminosa y una velocidad baja no crean una excepción.",
+    "explanation": "Даже при срочном вызове указания регулировщика обязательны. Включённый маячок и низкая скорость не создают исключения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a68",
+    "article": "RGC, art. 68.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указание регулировщика сообщено словами; распознавание жеста не проверяется."
+    }
+  },
+  {
+    "id": "priority-emergency-light-alone",
+    "chapter": 7,
+    "subtopic": "Световой и звуковой сигналы срочных служб",
+    "es": "Un vehículo de asistencia sanitaria realiza un servicio urgente con su señal luminosa especial activada, pero sin sirena. El conductor ha comprobado que prescindir de la señal acústica no supone peligro para otros usuarios. ¿Es reglamentario?",
+    "ru": "Машина медицинской помощи выполняет срочный вызов с включённым специальным световым сигналом, но без сирены. Водитель убедился, что отсутствие звукового сигнала не создаёт опасности для других участников. Допустимо ли это?",
+    "options": [
+      "No, la sirena es obligatoria en todo momento",
+      "Sí, en esas condiciones debe usar solo la señal luminosa especial",
+      "No, salvo si el vehículo permanece estacionado"
+    ],
+    "optionsRu": [
+      "Нет, сирена обязательна в любой момент",
+      "Да, в этих условиях он обязан использовать только специальный световой сигнал",
+      "Нет, кроме случая стоянки автомобиля"
+    ],
+    "explanationEs": "Si omitir la sirena no entraña peligro para los demás, el conductor debe utilizar únicamente la señal luminosa especial. La ausencia de sirena en ese caso es compatible con el servicio prioritario.",
+    "explanation": "Если отсутствие сирены не создаёт опасности для других участников, водитель обязан использовать только специальный световой сигнал. В таких условиях машина на срочном вызове сохраняет преимущество.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a68",
+    "article": "RGC, art. 68.2, segundo párrafo",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вид службы, срочность, световой сигнал и отсутствие опасности прямо определены."
+    }
+  },
+  {
+    "id": "priority-private-urgent-red",
+    "chapter": 7,
+    "subtopic": "Срочная перевозка на обычной машине",
+    "es": "Por circunstancias especialmente graves y sin otro medio disponible, un conductor realiza en su turismo un traslado urgente de los previstos para los servicios prioritarios. Ha advertido de la situación con las luces de emergencia y avisos acústicos intermitentes. Al llegar a un semáforo rojo, ¿qué debe hacer?",
+    "ru": "Из-за чрезвычайно серьёзных обстоятельств и отсутствия другого способа водитель выполняет на обычной легковой машине срочную перевозку, обычно осуществляемую специальной службой. Он предупреждает остальных аварийной сигнализацией и прерывистыми звуковыми сигналами. Что делать у красного светофора?",
+    "options": [
+      "Pasar si ha avisado con el claxon",
+      "Pasar si el cruce está vacío",
+      "Respetar el semáforo rojo"
+    ],
+    "optionsRu": [
+      "Проехать, если он предупредил звуковым сигналом",
+      "Проехать, если перекрёсток пуст",
+      "Выполнить требование красного сигнала"
+    ],
+    "explanationEs": "Un turismo que realiza excepcionalmente ese traslado no adquiere las exenciones de un vehículo prioritario. Su conductor sigue obligado a respetar las normas, en especial las de los cruces.",
+    "explanation": "Обычная машина, выполняющая такую исключительную перевозку, не получает особых прав транспорта срочных служб. Водитель обязан соблюдать правила, особенно на перекрёстках.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a70",
+    "article": "RGC, art. 70.1 y 2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.22.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Описаны исключительные обстоятельства, тип автомобиля, предупреждающие сигналы и состояние светофора."
+    }
   }
 ];
