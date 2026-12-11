@@ -1,5 +1,8 @@
 const legacyIds = ["concept-herd","concept-stroller","concept-moped-rider","concept-wheelchair","concept-instructor","concept-walking-bike","speed-urban-single","sign-stop","signal-red","safety-belt","driver-phone","priority-emergency"];
 const curriculum = {...coreLessons, ...intensiveLessons};
+for (const q of importedQuestions) {
+  if (q.illustration) registerVisual(q.illustration.src, q.illustration.alt, [q.id]);
+}
 const questionBank = [
   ...coreQuestions,
   ...trafficControlQuestions,
@@ -14,7 +17,8 @@ const questionBank = [
   ...mobilityQuestions,
   ...documentQuestions,
   ...speedQuestions,
-  ...manoeuvreQuestions
+  ...manoeuvreQuestions,
+  ...importedQuestions
 ].map(question => ({
   category:'B', origin:'Авторская тренировка проекта', rights:'Собственный текст проекта',
   reviewed:'2026-12-08', revision:'0.11.0', status:'published', artwork:null,

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "topic-scenario",
+      "chapter": 5,
+      "subtopic": "Подтема",
+      "es": "Pregunta en español",
+      "ru": "Вопрос на русском",
+      "options": [
+        "Opción A",
+        "Opción B",
+        "Opción C"
+      ],
+      "optionsRu": [
+        "Вариант А",
+        "Вариант Б",
+        "Вариант В"
+      ],
+      "correct": "B",
+      "explanationEs": "Explicación en español",
+      "explanation": "Объяснение на русском",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a74",
+      "article": "RGC, art. 74.2",
+      "effective": "2004-01-23",
+      "reviewed": "2026-12-11",
+      "rights": "original",
+      "visual": {
+        "reason": "Укажите, какие условия полностью описаны в тексте."
+      }
+    }
+  ]
+}
