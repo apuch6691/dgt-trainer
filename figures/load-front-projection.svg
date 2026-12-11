@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-labelledby="title">
+  <title id="title">Tabla sobre la baca de un turismo, vista lateral</title>
+  <rect width="400" height="220" fill="#dbeaf1"/>
+  <rect y="169" width="400" height="51" fill="#516473"/>
+  <path d="M0 191h400" stroke="white" stroke-width="3" stroke-dasharray="54 26"/>
+  <g stroke="#243949" stroke-width="3" stroke-linejoin="round">
+    <path d="M95 84V70h16v12m91 0V70h16v15" fill="#617783"/>
+    <path d="M40 143v-33l30-24q8-5 24-5h115q16 0 27 9l42 25 48 6q14 2 14 15v16H39Z" fill="#e7a243"/>
+    <path d="M66 112l23-23h62v23zm96 0V89h45q12 0 21 6l30 17Z" fill="#496775"/>
+    <path d="M162 115v34m-82-32v20m174-20v17" fill="none" stroke-width="1.5"/>
+    <path d="M48 58h306v12H48z" fill="#c29363"/>
+    <path d="M104 57v15m106-15v15" stroke-width="5"/>
+  </g>
+  <path d="M319 124l16 4 3 7h-16Z" fill="#fff9cd"/>
+  <path d="M41 117h10v13H41z" fill="#ad4239"/>
+  <g stroke="#20323e" stroke-width="10" fill="#c1d0d5">
+    <circle cx="97" cy="149" r="16"/><circle cx="282" cy="149" r="16"/>
+  </g>
+  <g stroke="#263b49" fill="none" stroke-width="1.6">
+    <path d="M340 132V33m14 24V33" stroke-dasharray="4 3"/>
+    <path d="M340 41h14m-14-6v12m14-12v12m-14-6h-23"/>
+  </g>
+  <text x="311" y="46" text-anchor="end" font-family="sans-serif" font-size="18" fill="#203545">20 cm</text>
+</svg>

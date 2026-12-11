@@ -1948,5 +1948,708 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
     }
+  },
+  {
+    "id": "restraint-height-boundary",
+    "chapter": 13,
+    "subtopic": "Детские удерживающие устройства",
+    "es": "Un menor mide exactamente 135 cm y viaja en un turismo particular con cinturones instalados. ¿Qué sistema de retención necesita?",
+    "ru": "Рост несовершеннолетнего — ровно 135 см. Он едет в обычной легковой машине с ремнями безопасности. Какое удерживающее устройство ему требуется?",
+    "options": [
+      "Solo el cinturón de adulto, por haber alcanzado 135 cm",
+      "Un sistema infantil homologado adecuado a su talla y peso",
+      "Ningún sistema si ocupa una plaza trasera"
+    ],
+    "optionsRu": [
+      "Только взрослый ремень, поскольку достигнут рост 135 см",
+      "Одобренное детское удерживающее устройство, соответствующее росту и весу",
+      "Никакое, если он сидит сзади"
+    ],
+    "explanationEs": "El límite de 135 cm es inclusivo. En un turismo particular, un menor de esa estatura sigue necesitando un sistema infantil apropiado.",
+    "explanation": "Граница 135 см включается в требование. Для несовершеннолетнего такого роста в обычной легковой машине детское устройство ещё обязательно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.1 y 117.3",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Рост и тип автомобиля полностью заданы."
+    }
+  },
+  {
+    "id": "restraint-rear-all-minors",
+    "chapter": 13,
+    "subtopic": "Исключения при размещении детей",
+    "es": "En un turismo de cinco plazas, tres niños que miden 120 cm cada uno ocupan las tres plazas traseras con sus sistemas infantiles. Llega otro menor de 125 cm. ¿Puede viajar delante con un sistema homologado adecuado?",
+    "ru": "В пятиместном автомобиле три ребёнка ростом 120 см заняли все задние места со своими детскими устройствами. Нужно подвезти ещё одного ребёнка ростом 125 см. Может ли он ехать спереди с подходящим одобренным детским устройством?",
+    "options": [
+      "Sí, porque las tres plazas traseras ya están ocupadas por menores de hasta 135 cm",
+      "No, aunque todas las plazas traseras estén ocupadas por esos menores",
+      "Sí, pero únicamente sin sistema infantil"
+    ],
+    "optionsRu": [
+      "Да, поскольку все три задних места уже заняты детьми ростом до 135 см включительно",
+      "Нет, даже если все задние места заняты такими детьми",
+      "Да, но только без детского устройства"
+    ],
+    "explanationEs": "La ocupación de todas las plazas traseras por menores sujetos a la regla es una excepción que permite usar la delantera con la retención adecuada. Si la silla va a contramarcha, debe desactivarse el airbag frontal.",
+    "explanation": "Если все задние места заняты детьми, подпадающими под это правило, ещё одного ребёнка можно разместить спереди в подходящем устройстве. При установке против хода движения переднюю подушку нужно отключить.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.3, 2.º",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Количество мест и рост детей указаны; расположение понятно без схемы."
+    }
+  },
+  {
+    "id": "restraint-rear-fit-impossible",
+    "chapter": 13,
+    "subtopic": "Исключения при установке кресел",
+    "es": "Un turismo tiene tres plazas traseras, pero no admite la instalación segura de los tres sistemas infantiles necesarios a la vez en esas plazas. ¿Qué solución permite la norma?",
+    "ru": "У легкового автомобиля три задних места, но на них невозможно безопасно установить одновременно три необходимых детских устройства. Какое решение допускается?",
+    "options": [
+      "Instalar un sistema infantil adecuado en la plaza delantera, cumpliendo las condiciones de seguridad",
+      "Colocar al tercer menor detrás sin sistema infantil",
+      "Transportar a dos menores en un único sistema"
+    ],
+    "optionsRu": [
+      "Установить подходящее детское устройство на переднем месте, соблюдая условия безопасности",
+      "Посадить третьего ребёнка сзади без детского устройства",
+      "Перевозить двух детей в одном устройстве"
+    ],
+    "explanationEs": "La imposibilidad de instalar todos los sistemas infantiles detrás permite usar la plaza delantera con un sistema adecuado. No permite prescindir de la retención. Si se instala delante una silla a contramarcha y hay airbag frontal, debe desactivarse.",
+    "explanation": "Если все необходимые детские устройства сзади установить невозможно, разрешено использовать переднее место с подходящим устройством. Отказаться от детского устройства нельзя. Если кресло установлено спереди против хода движения, фронтальную подушку этого места при её наличии нужно отключить.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.3, 3.º",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ограничение по установке задано в тексте."
+    }
+  },
+  {
+    "id": "restraint-manufacturer-fitting",
+    "chapter": 13,
+    "subtopic": "Установка детских устройств",
+    "es": "Compra un sistema infantil homologado y desconoce cómo fijarlo en su modelo de coche. ¿Qué instrucciones debe seguir para instalarlo?",
+    "ru": "Вы купили одобренное детское устройство и не знаете, как закрепить его в своей модели автомобиля. Какими инструкциями следует руководствоваться?",
+    "options": [
+      "Las del fabricante del sistema infantil",
+      "Las que recuerde el vendedor, aunque contradigan el manual",
+      "Las de cualquier silla de aspecto parecido"
+    ],
+    "optionsRu": [
+      "Инструкциями изготовителя детского устройства",
+      "Советами продавца, даже если они противоречат руководству",
+      "Инструкциями любого внешне похожего кресла"
+    ],
+    "explanationEs": "La homologación no garantiza una instalación correcta por sí sola. El fabricante especifica el montaje y la compatibilidad con los vehículos.",
+    "explanation": "Одного одобрения устройства недостаточно для правильной установки. Изготовитель определяет способ монтажа и совместимость с автомобилями.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.4",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется источник инструкции, не конструкция крепления."
+    }
+  },
+  {
+    "id": "restraint-coach-information",
+    "chapter": 13,
+    "subtopic": "Ремни в автобусах",
+    "es": "Un autocar de 40 plazas dispone de cinturones en los asientos. ¿Cómo puede informarse a los viajeros de la obligación de utilizarlos?",
+    "ru": "В туристическом автобусе на 40 мест установлены ремни безопасности. Каким способом можно сообщить пассажирам об обязанности пристёгиваться?",
+    "options": [
+      "Solo mediante un aviso verbal del conductor antes de cada viaje",
+      "No es necesario informar si los cinturones están instalados",
+      "Mediante pictogramas visibles en cada asiento, conforme al modelo reglamentario"
+    ],
+    "optionsRu": [
+      "Только устным объявлением водителя перед каждой поездкой",
+      "Информировать не нужно, если ремни установлены",
+      "С помощью предусмотренных регламентом пиктограмм, видимых на каждом месте"
+    ],
+    "explanationEs": "En los vehículos de más de nueve plazas se debe informar de la obligación. Los pictogramas reglamentarios visibles son una de las formas admitidas.",
+    "explanation": "В транспортных средствах более чем на девять мест пассажиров необходимо информировать. Видимые пиктограммы установленного образца — один из разрешённых способов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.2",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип транспорта и способ информирования сформулированы словами."
+    }
+  },
+  {
+    "id": "restraint-coach-child-belt",
+    "chapter": 13,
+    "subtopic": "Дети в автобусах",
+    "es": "Un niño de cuatro años y 110 cm viaja en un autocar de 30 plazas. No hay un sistema infantil disponible, pero el cinturón instalado es adecuado a su talla y peso. ¿Qué debe utilizar?",
+    "ru": "Четырёхлетний ребёнок ростом 110 см едет в автобусе на 30 мест. Детского устройства нет, но установленный ремень подходит ему по росту и весу. Чем он должен пользоваться?",
+    "options": [
+      "Ningún dispositivo, por ser menor de edad",
+      "El cinturón de seguridad adecuado",
+      "El cinturón de otro pasajero compartido entre ambos"
+    ],
+    "optionsRu": [
+      "Никаким устройством, поскольку он несовершеннолетний",
+      "Подходящим ремнём безопасности",
+      "Одним ремнём на двоих с другим пассажиром"
+    ],
+    "explanationEs": "Para estos vehículos existe una alternativa al sistema infantil cuando no está disponible: el cinturón, si se adapta al menor de al menos tres años.",
+    "explanation": "Для такого транспорта предусмотрена альтернатива при отсутствии детского устройства: ремень, подходящий ребёнку от трёх лет по росту и весу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117",
+    "article": "RGC, art. 117.2",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возраст, рост, вместимость и пригодность ремня заданы."
+    }
+  },
+  {
+    "id": "restraint-driver-reverse-exemption",
+    "chapter": 13,
+    "subtopic": "Исключения из обязанности пристёгиваться",
+    "es": "El conductor de un turismo realiza una maniobra de marcha atrás permitida. ¿Existe una excepción reglamentaria a su obligación de llevar el cinturón durante esa maniobra?",
+    "ru": "Водитель легковой машины выполняет разрешённый манёвр задним ходом. Предусмотрено ли исключение из обязанности пристёгиваться на время этого манёвра?",
+    "options": [
+      "Sí, y puede continuar sin cinturón durante todo el trayecto posterior",
+      "No, la excepción se aplica únicamente en un garaje privado",
+      "Sí, puede prescindir del cinturón durante la maniobra"
+    ],
+    "optionsRu": [
+      "Да, и затем может ехать без ремня до конца поездки",
+      "Нет, исключение действует только в частном гараже",
+      "Да, на время манёвра он вправе не пользоваться ремнём"
+    ],
+    "explanationEs": "La exención se aplica al conductor durante la maniobra. Al reanudar la circulación normal, debe volver a utilizar el cinturón.",
+    "explanation": "Исключение касается водителя во время самого манёвра. При возвращении к обычному движению нужно пристегнуться.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, art. 119.1.a",
+    "effective": "2006-09-06",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Роль водителя и вид манёвра указаны."
+    }
+  },
+  {
+    "id": "restraint-passenger-parking",
+    "chapter": 13,
+    "subtopic": "Исключения из обязанности пристёгиваться",
+    "es": "Mientras el conductor estaciona marcha atrás, un pasajero adulto quiere desabrocharse el cinturón antes de terminar la maniobra. No tiene otra causa de exención. ¿Le alcanza la excepción del estacionamiento?",
+    "ru": "Пока водитель паркуется задним ходом, взрослый пассажир хочет отстегнуть ремень до завершения манёвра. Других оснований для освобождения у него нет. Распространяется ли на него исключение для парковки?",
+    "options": [
+      "No, la excepción de la maniobra corresponde al conductor",
+      "Sí, si el pasajero ocupa un asiento delantero",
+      "Sí, se extiende a todos los ocupantes"
+    ],
+    "optionsRu": [
+      "Нет, исключение для манёвра касается водителя",
+      "Да, если пассажир сидит спереди",
+      "Да, оно распространяется на всех находящихся в машине"
+    ],
+    "explanationEs": "La dispensa por aparcar o retroceder no se extiende automáticamente a los pasajeros.",
+    "explanation": "Освобождение на время парковки или движения задним ходом не распространяется автоматически на пассажиров.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, art. 119.1.a y 117.1",
+    "effective": "2015-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Различаются водитель и пассажир; рисунок не нужен."
+    }
+  },
+  {
+    "id": "restraint-eu-medical-translation",
+    "chapter": 13,
+    "subtopic": "Медицинское освобождение от ремня",
+    "es": "Una viajera tiene un certificado de exención del cinturón por motivos médicos graves expedido por la autoridad competente de otro Estado de la UE. ¿Qué debe acompañar al certificado para que sea válido en España?",
+    "ru": "У пассажирки есть справка об освобождении от ремня по серьёзным медицинским причинам, выданная компетентным органом другой страны ЕС. Что должно прилагаться к справке, чтобы она признавалась в Испании?",
+    "options": [
+      "Una traducción informal hecha por un familiar",
+      "Un justificante del pago del seguro del vehículo",
+      "Su traducción oficial"
+    ],
+    "optionsRu": [
+      "Неофициальный перевод, сделанный родственником",
+      "Подтверждение оплаты страховки автомобиля",
+      "Её официальный перевод"
+    ],
+    "explanationEs": "Se reconoce el certificado de la autoridad competente de otro país de la UE cuando está acompañado de una traducción oficial. Debe mostrarse si lo solicita el agente.",
+    "explanation": "Справка компетентного органа другой страны ЕС признаётся при наличии официального перевода. По требованию инспектора её нужно предъявить.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, art. 119.1.b",
+    "effective": "2006-09-06",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Документ и страна выдачи описаны полностью."
+    }
+  },
+  {
+    "id": "restraint-taxi-urban-child",
+    "chapter": 13,
+    "subtopic": "Детские устройства в такси",
+    "es": "Un taxi realiza un servicio exclusivamente por calles urbanas de una gran ciudad, sin utilizar autopistas, autovías ni carreteras convencionales. Un niño de 130 cm ocupa una plaza trasera. ¿Permite la norma que viaje sin sistema infantil?",
+    "ru": "Такси выполняет поездку исключительно по городским улицам крупного города, без выезда на автомагистрали, скоростные и обычные загородные дороги. Ребёнок ростом 130 см занимает заднее место. Допускается ли поездка без детского удерживающего устройства?",
+    "options": [
+      "Sí, pero solo si el niño pasa al asiento delantero",
+      "No, la excepción solo existe en carreteras interurbanas",
+      "Sí, en ese supuesto urbano existe una excepción específica"
+    ],
+    "optionsRu": [
+      "Да, но только если ребёнок пересядет вперёд",
+      "Нет, исключение существует только на загородных дорогах",
+      "Да, для этого городского случая предусмотрено отдельное исключение"
+    ],
+    "explanationEs": "La excepción del taxi exige una estatura inferior a 135 cm y una plaza trasera en el ámbito urbano indicado. Utilizar un sistema infantil adecuado sigue siendo la opción más segura.",
+    "explanation": "Исключение для такси касается пассажира ростом менее 135 см на заднем месте при указанной городской поездке. Подходящее детское устройство по-прежнему безопаснее.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, art. 119.2, párrafo tercero",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Рост, место и тип маршрута заданы словами."
+    }
+  },
+  {
+    "id": "restraint-taxi-height-exact",
+    "chapter": 13,
+    "subtopic": "Граница исключения в такси",
+    "es": "Un menor mide exactamente 135 cm y ocupa una plaza trasera de un taxi en tráfico urbano. ¿Se le permite viajar sin sistema infantil por la excepción específica de los taxis?",
+    "ru": "Несовершеннолетний ростом ровно 135 см занимает заднее место в городском такси. Разрешено ли ему ехать без детского устройства по специальному исключению для такси?",
+    "options": [
+      "Sí, porque cualquier menor en un taxi queda exento",
+      "Sí, porque el límite de la dispensa incluye 135 cm",
+      "No, esa dispensa no incluye a quien mide exactamente 135 cm"
+    ],
+    "optionsRu": [
+      "Да, поскольку любой ребёнок в такси освобождён от этого требования",
+      "Да, поскольку граница исключения включает 135 см",
+      "Нет, исключение не включает пассажира ростом ровно 135 см"
+    ],
+    "explanationEs": "El precepto especial del taxi utiliza un límite estricto, mientras que la regla general de retención infantil incluye exactamente 135 cm.",
+    "explanation": "Для исключения в такси используется строгая граница ниже 135 см. Общее требование к детскому устройству включает рост ровно 135 см.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, arts. 119.2, párrafo tercero, y 117.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Заданы точный рост, место и вид поездки."
+    }
+  },
+  {
+    "id": "restraint-taxi-driver-current",
+    "chapter": 13,
+    "subtopic": "Ремень водителя такси",
+    "es": "Un taxista en servicio circula normalmente por una calle urbana con cinturón instalado. No realiza ninguna maniobra de estacionamiento ni tiene exención médica. ¿Puede viajar sin abrocharlo por el mero hecho de conducir un taxi?",
+    "ru": "Водитель такси на линии едет по городской улице на автомобиле с установленным ремнём. Он не паркуется и не имеет медицинского освобождения. Может ли он не пристёгиваться только потому, что работает в такси?",
+    "options": [
+      "Sí, siempre que lleve pasajeros",
+      "No, la profesión de taxista ya no es por sí sola una excepción",
+      "Sí, si no sale del poblado"
+    ],
+    "optionsRu": [
+      "Да, если он везёт пассажиров",
+      "Нет, сама работа водителем такси больше не является основанием для исключения",
+      "Да, если он не выезжает из населённого пункта"
+    ],
+    "explanationEs": "Desde octubre de 2026 la exención por estar de servicio como taxista ha desaparecido del artículo 119. La regla general del cinturón se aplica salvo otra excepción válida.",
+    "explanation": "С октября 2026 года из статьи 119 исключено освобождение работающих водителей такси. Действует общее требование к ремню, если нет другого законного исключения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, arts. 119.2 y 117.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Режим работы и отсутствие других исключений указаны."
+    }
+  },
+  {
+    "id": "restraint-ambulance-care-interurban",
+    "chapter": 13,
+    "subtopic": "Освобождение для медперсонала",
+    "es": "En una ambulancia asistencial en servicio urgente por una autovía fuera de poblado, una sanitaria ocupa el compartimento del paciente para prestarle asistencia en ruta. ¿Existe una exención del cinturón para esa situación?",
+    "ru": "На загородном участке autovía машина скорой помощи выполняет срочный вызов. Медработница оказывает помощь пациенту в оборудованном для этого отсеке во время движения. Действует ли для неё исключение из обязанности пристёгиваться?",
+    "options": [
+      "Sí, la excepción específica alcanza también a las vías interurbanas",
+      "Sí, y por ello cualquier pasajero de cualquier vehículo urgente está exento en autovía",
+      "No, todas las exenciones de ambulancia terminan al salir del poblado"
+    ],
+    "optionsRu": [
+      "Да, специальное исключение действует и на загородных дорогах",
+      "Да, поэтому любой пассажир любого спецтранспорта освобождён от ремня на скоростной дороге",
+      "Нет, все исключения для скорой помощи перестают действовать за пределами населённого пункта"
+    ],
+    "explanationEs": "La excepción especial comprende al personal que atiende al paciente en el compartimento asistencial de una ambulancia acondicionada para ello durante un servicio urgente. No es una dispensa general para todos los ocupantes.",
+    "explanation": "Специальное исключение охватывает медперсонал, оказывающий помощь пациенту в оборудованном для этого отсеке скорой помощи при срочном вызове. Это не общее освобождение всех находящихся в спецтранспорте.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119",
+    "article": "RGC, art. 119.2, párrafo segundo",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вид машины, срочность, место и функция медработника указаны."
+    }
+  },
+  {
+    "id": "protect-moto-interurban-gloves",
+    "chapter": 13,
+    "subtopic": "Экипировка мотоциклиста",
+    "es": "En una carretera interurbana, el pasajero de una motocicleta convencional lleva casco y calzado cerrado. ¿Qué otro elemento de protección debe llevar en las manos?",
+    "ru": "На загородной дороге пассажир обычного мотоцикла носит шлем и закрытую обувь. Какое дополнительное средство защиты рук обязательно?",
+    "options": [
+      "Ninguno, porque los guantes solo son obligatorios para el conductor",
+      "Guantes de protección",
+      "Cualquier pulsera reflectante"
+    ],
+    "optionsRu": [
+      "Никакое, поскольку перчатки обязательны только для водителя",
+      "Защитные перчатки",
+      "Любой светоотражающий браслет"
+    ],
+    "explanationEs": "La obligación de guantes de protección en vías interurbanas afecta también al pasajero de la motocicleta.",
+    "explanation": "На загородных дорогах требование защитных перчаток относится и к пассажиру мотоцикла.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.1.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип дороги и роль участника однозначны."
+    }
+  },
+  {
+    "id": "protect-moto-urban-footwear",
+    "chapter": 13,
+    "subtopic": "Экипировка мотоциклиста",
+    "es": "Una persona va a conducir una motocicleta convencional solo por calles urbanas. Lleva casco, pero piensa hacerlo con sandalias abiertas. ¿Cumple el requisito relativo al calzado?",
+    "ru": "Человек собирается управлять обычным мотоциклом только по городским улицам. Шлем есть, но он хочет ехать в открытых сандалиях. Соответствует ли это требованию к обуви?",
+    "options": [
+      "Sí, si no abandona el casco urbano",
+      "No, se exige calzado cerrado que cubra el pie completo",
+      "Sí, si las sandalias llevan una correa trasera"
+    ],
+    "optionsRu": [
+      "Да, если он не выезжает из города",
+      "Нет, требуется закрытая обувь, покрывающая всю стопу",
+      "Да, если у сандалий есть задний ремешок"
+    ],
+    "explanationEs": "La exigencia de calzado cerrado no se limita a las carreteras interurbanas. También se aplica en ciudad.",
+    "explanation": "Требование закрытой обуви не ограничивается загородными дорогами. Оно действует и в городе.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.1.c",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Открытая обувь прямо названа; внешний вид не требуется показывать."
+    }
+  },
+  {
+    "id": "protect-quad-structure-belt",
+    "chapter": 13,
+    "subtopic": "Исключение для защитной конструкции",
+    "es": "Un cuadriciclo dispone de estructura de autoprotección y cinturones, circunstancia que consta en su tarjeta ITV. ¿Qué sistema debe utilizar su conductor en lugar de casco, guantes y calzado cerrado conforme a esta excepción?",
+    "ru": "Квадрицикл имеет защитную конструкцию и ремни безопасности, что указано в его карте ITV. Какое устройство водитель обязан использовать вместо шлема, перчаток и закрытой обуви согласно этому исключению?",
+    "options": [
+      "Únicamente el casco, incluso si lleva cinturón",
+      "Ninguno, por disponer de estructura de protección",
+      "El cinturón de seguridad"
+    ],
+    "optionsRu": [
+      "Только шлем, даже если есть ремень",
+      "Никакое, поскольку есть защитная конструкция",
+      "Ремень безопасности"
+    ],
+    "explanationEs": "La exención de esos tres elementos requiere la estructura y los cinturones documentados. A cambio, el cinturón resulta obligatorio en cualquier vía.",
+    "explanation": "Для освобождения от этих трёх средств защиты требуются защитная конструкция и ремни, указанные в документации. В таком случае ремень обязателен на любой дороге.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.1, último párrafo",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все технические условия и документальное подтверждение заданы."
+    }
+  },
+  {
+    "id": "moto-passenger-eight-mother",
+    "chapter": 13,
+    "subtopic": "Перевозка детей на мотоцикле",
+    "es": "Una madre quiere llevar a su hijo de ocho años en una motocicleta autorizada para dos plazas. El menor lleva la protección obligatoria, incluido el casco homologado, y puede sentarse detrás con los pies en los reposapiés. ¿Está permitido por la regla de edad?",
+    "ru": "Мать хочет перевезти восьмилетнего сына на мотоцикле, допущенном к перевозке двух человек. Ребёнок в обязательной защитной экипировке, включая одобренный шлем, может сидеть позади водителя, опираясь ногами на подножки. Разрешено ли это по возрастному правилу?",
+    "options": [
+      "No, siempre es necesario que tenga más de doce años",
+      "Sí, puede aplicarse la excepción para hijos mayores de siete años",
+      "Sí, pero solo si se sienta delante de la conductora"
+    ],
+    "optionsRu": [
+      "Нет, ребёнку всегда должно быть больше двенадцати лет",
+      "Да, может применяться исключение для детей старше семи лет",
+      "Да, но только если он сидит перед водителем"
+    ],
+    "explanationEs": "La regla admite excepcionalmente a menores mayores de siete años cuando conduce su progenitor, tutor o adulto autorizado y se cumplen las condiciones de seguridad.",
+    "explanation": "Исключение допускает перевозку детей старше семи лет родителем, опекуном или уполномоченным совершеннолетним при соблюдении условий безопасности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12",
+    "article": "RGC, art. 12.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Родство, возраст и оснащение описаны."
+    }
+  },
+  {
+    "id": "moto-passenger-ten-unauthorised",
+    "chapter": 13,
+    "subtopic": "Перевозка детей на мотоцикле",
+    "es": "Un adulto quiere llevar en su motocicleta a un niño de diez años. No es su padre ni tutor y tampoco ha recibido autorización de sus progenitores o tutor. Aunque el niño lleva casco y la moto admite pasajero, ¿puede transportarlo?",
+    "ru": "Совершеннолетний хочет перевезти на мотоцикле десятилетнего ребёнка. Он не является его родителем или опекуном и не получил от них разрешения. У ребёнка есть шлем, мотоцикл допускает пассажира. Может ли он его перевозить?",
+    "options": [
+      "Sí, cualquier adulto puede llevar a un niño mayor de siete años",
+      "No, no reúne las condiciones de la excepción por edad",
+      "Sí, si el trayecto es inferior a cinco kilómetros"
+    ],
+    "optionsRu": [
+      "Да, любой совершеннолетний может перевозить ребёнка старше семи лет",
+      "Нет, условия возрастного исключения не соблюдены",
+      "Да, если поездка короче пяти километров"
+    ],
+    "explanationEs": "Con diez años no se cumple la edad general. Para la excepción se requiere el vínculo o autorización previstos, además de las condiciones de protección.",
+    "explanation": "В десять лет общий возрастной порог ещё не достигнут. Для исключения необходимы предусмотренное родство, опекунство или разрешение, а также соблюдение требований защиты.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12",
+    "article": "RGC, art. 12.1 y 12.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возраст и отсутствие полномочий прямо указаны."
+    }
+  },
+  {
+    "id": "moto-passenger-front-forbidden",
+    "chapter": 13,
+    "subtopic": "Размещение пассажира мотоцикла",
+    "es": "Una motocicleta tiene plaza para un pasajero de quince años con casco homologado. El conductor propone que se siente entre él y el manillar. ¿Es una posición permitida?",
+    "ru": "На мотоцикле есть место для пятнадцатилетнего пассажира в одобренном шлеме. Водитель предлагает сесть между ним и рулём. Разрешено ли такое положение?",
+    "options": [
+      "No, debe usar el asiento de pasajero situado detrás",
+      "Sí, si el pasajero lleva un casco integral",
+      "Sí, si el conductor conserva acceso a los mandos"
+    ],
+    "optionsRu": [
+      "Нет, он должен занимать пассажирское место позади водителя",
+      "Да, если у пассажира закрытый шлем",
+      "Да, если водитель может пользоваться органами управления"
+    ],
+    "explanationEs": "El pasajero de una motocicleta convencional no puede situarse entre el conductor y el manillar. La plaza correspondiente está detrás del conductor.",
+    "explanation": "Пассажиру обычного мотоцикла запрещено находиться между водителем и рулём. Для него предусмотрено место позади водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12",
+    "article": "RGC, art. 12.1.b y último párrafo",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Положение пассажира описано без пространственной неопределённости."
+    }
+  },
+  {
+    "id": "moto-passenger-footrests",
+    "chapter": 13,
+    "subtopic": "Посадка пассажира мотоцикла",
+    "es": "Un pasajero de dieciséis años ocupa el asiento trasero de una motocicleta convencional autorizada. ¿Cómo debe colocar las piernas durante la marcha?",
+    "ru": "Шестнадцатилетний пассажир занимает заднее место обычного мотоцикла, допущенного к перевозке пассажира. Как он должен расположить ноги во время движения?",
+    "options": [
+      "Con los pies colgando sin apoyarlos, siempre que no toquen el suelo",
+      "Con ambas piernas en el mismo lado del vehículo",
+      "A ambos lados, con los pies apoyados en los reposapiés laterales"
+    ],
+    "optionsRu": [
+      "Со свободно свисающими ногами без опоры, если они не касаются земли",
+      "Обе ноги с одной стороны мотоцикла",
+      "По обе стороны мотоцикла, опираясь ногами на боковые подножки"
+    ],
+    "explanationEs": "La postura reglamentaria es a horcajadas y con apoyo de los pies en los reposapiés previstos.",
+    "explanation": "По правилам пассажир сидит верхом и опирается ногами на предусмотренные подножки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12",
+    "article": "RGC, art. 12.1.a",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Требование к посадке сформулировано однозначно; вопрос не зависит от изображения."
+    }
+  },
+  {
+    "id": "load-tourism-front-projection",
+    "chapter": 13,
+    "subtopic": "Габариты груза легкового автомобиля",
+    "es": "Una tabla indivisible sobre la baca de un turismo particular sobresale 20 cm por delante del vehículo. ¿Permite el margen del 15 por ciento llevarla así?",
+    "ru": "Неделимая доска на багажнике крыши обычной легковой машины выступает на 20 см вперёд за её габарит. Допускает ли правило 15 процентов такую перевозку?",
+    "options": [
+      "No, ese margen para turismos se refiere al extremo posterior",
+      "Sí, siempre que se coloque una señal V-20 delante",
+      "Sí, el 15 por ciento se aplica por igual delante y detrás"
+    ],
+    "optionsRu": [
+      "Нет, этот допуск для легковых автомобилей относится к выступу сзади",
+      "Да, если спереди установить знак V-20",
+      "Да, допуск 15 процентов одинаково действует спереди и сзади"
+    ],
+    "explanationEs": "En un turismo la excepción por carga indivisible permite un saliente posterior, no delantero. La señalización no convierte un saliente prohibido en permitido.",
+    "explanation": "В легковой машине исключение для неделимого груза допускает выступ сзади, а не спереди. Обозначение выступа не делает запрещённое положение разрешённым.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a15",
+    "article": "RGC, art. 15.1 y 15.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/load-front-projection.svg",
+      "alt": "Вид сбоку на легковой автомобиль с доской на крыше. Передний конец доски выступает за бампер на 20 см.",
+      "solution": false
+    },
+    "artworkRevision": "0.25.0",
+    "visualReview": {
+      "src": "figures/load-front-projection.svg",
+      "alt": "Вид сбоку на легковой автомобиль с доской на крыше. Передний конец доски выступает за бампер на 20 см."
+    }
+  },
+  {
+    "id": "load-narrow-moto-rear-limit",
+    "chapter": 13,
+    "subtopic": "Габариты груза двухколёсного транспорта",
+    "es": "Una motocicleta de 85 cm de anchura lleva una carga en su parte trasera. ¿Cuánto puede sobresalir como máximo por el extremo posterior, sin perjuicio de los demás límites aplicables?",
+    "ru": "Мотоцикл шириной 85 см перевозит груз сзади. На сколько максимально груз может выступать за задний габарит мотоцикла при соблюдении остальных требований?",
+    "options": [
+      "50 cm",
+      "25 cm",
+      "40 cm"
+    ],
+    "optionsRu": [
+      "50 см",
+      "25 см",
+      "40 см"
+    ],
+    "explanationEs": "En vehículos de menos de un metro de anchura, el límite de saliente posterior es de 0,25 m. No debe confundirse con los límites laterales.",
+    "explanation": "Для транспортных средств шириной менее метра задний выступ ограничен 0,25 м. Не следует путать это с боковыми пределами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a15",
+    "article": "RGC, art. 15.4",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ширина машины и направление измерения заданы; требуется знать числовой предел."
+    }
+  },
+  {
+    "id": "load-plate-visibility",
+    "chapter": 13,
+    "subtopic": "Видимость регистрационного знака",
+    "es": "Un portaequipajes trasero con cajas deja visibles todas las luces del turismo, pero impide leer su placa de matrícula. No hay otra placa trasera visible. ¿Puede circular así?",
+    "ru": "Заднее багажное крепление с коробками не закрывает ни одного светового прибора легковой машины, но не позволяет прочитать её регистрационный номер. Другого видимого знака сзади нет. Можно ли ехать в таком виде?",
+    "options": [
+      "No, la matrícula también debe quedar visible conforme a la normativa",
+      "Sí, si solo circula de día",
+      "Sí, porque las luces no están tapadas"
+    ],
+    "optionsRu": [
+      "Нет, регистрационный знак также должен быть видим согласно правилам",
+      "Да, если ехать только днём",
+      "Да, поскольку световые приборы не закрыты"
+    ],
+    "explanationEs": "La carga y sus accesorios no deben ocultar los elementos identificativos obligatorios. Que los intermitentes y las luces estén libres no basta.",
+    "explanation": "Груз и его крепления не должны закрывать обязательные идентификационные элементы. Одной видимости поворотников и фонарей недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a14",
+    "article": "RGC, art. 14.1.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Закрытие номера задано прямо; не нужно искать его на рисунке."
+    }
+  },
+  {
+    "id": "load-protrusion-end-protection",
+    "chapter": 13,
+    "subtopic": "Защита выступающего груза",
+    "es": "Una pieza metálica sobresale por detrás de un turismo dentro de los límites de longitud permitidos y lleva la señalización exigida. Su extremo tiene un borde duro y está sin proteger. ¿Qué medida exige el reglamento además de respetar las dimensiones?",
+    "ru": "Металлическая деталь выступает сзади легкового автомобиля в пределах допустимой длины и обозначена требуемым образом. Её выступающий конец имеет жёсткий незащищённый край. Какую меру требует регламент помимо соблюдения габаритов?",
+    "options": [
+      "Retirar la señalización para que el extremo se vea mejor",
+      "Ninguna medida adicional si el saliente está dentro del límite",
+      "Proteger la extremidad saliente para reducir los daños en caso de contacto"
+    ],
+    "optionsRu": [
+      "Убрать обозначение, чтобы край был лучше виден",
+      "Никакой дополнительной меры, если выступ в пределах допуска",
+      "Защитить выступающий конец, чтобы уменьшить вред при возможном контакте"
+    ],
+    "explanationEs": "Respetar los límites y señalizar el saliente no elimina la obligación de reducir el peligro físico de su extremo.",
+    "explanation": "Соблюдение предельных размеров и обозначение выступа не отменяют обязанность уменьшить физическую опасность его конца.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a15",
+    "article": "RGC, art. 15.5",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.25.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Материал, наличие обозначения и отсутствие защиты описаны."
+    }
   }
 ];
