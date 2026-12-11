@@ -1339,5 +1339,614 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Сторона бордюра, неподвижность и доступные двери указаны."
     }
+  },
+  {
+    "id": "equip-tread-wear-indicator",
+    "chapter": 11,
+    "subtopic": "Индикаторы износа шин",
+    "es": "En un neumático de turismo homologado según el Reglamento CEPE/ONU n.º 30, el dibujo principal se ha desgastado hasta quedar al nivel de los indicadores de desgaste. ¿Qué indica este hecho?",
+    "ru": "На шине легкового автомобиля, одобренной по Правилам ЕЭК ООН № 30, основной рисунок протектора стёрся до уровня индикаторов износа. Что это означает?",
+    "options": [
+      "Que ha alcanzado la profundidad mínima del dibujo",
+      "Que la presión de inflado es correcta",
+      "Que el neumático admite una carga mayor"
+    ],
+    "optionsRu": [
+      "Достигнута минимальная глубина протектора",
+      "Давление в шине соответствует норме",
+      "Шина выдерживает повышенную нагрузку"
+    ],
+    "explanationEs": "Los indicadores señalan que las ranuras principales han llegado al mínimo legal, de 1,6 mm en un turismo M1 ordinario. No miden la presión ni la capacidad de carga.",
+    "explanation": "Индикатор износа (indicador de desgaste) показывает достижение минимально допустимой глубины основных канавок. Для обычной легковой машины M1 это 1,6 мм. Индикатор не измеряет давление и не определяет допустимую нагрузку.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anvii",
+    "article": "RGV, anexo VII.2 y 3",
+    "effective": "2026-05-30",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "В условии явно сказано, что рисунок достиг уровня индикатора; распознавать индикатор на фотографии не требуется."
+    }
+  },
+  {
+    "id": "equip-chains-driven-wheels",
+    "chapter": 11,
+    "subtopic": "Цепи противоскольжения",
+    "es": "Un turismo de tracción delantera lleva neumáticos normales y llega a un tramo donde se exige equipamiento antideslizante. Si utiliza cadenas autorizadas, ¿dónde debe colocarlas como mínimo?",
+    "ru": "Переднеприводный легковой автомобиль с обычными шинами подъехал к участку, где обязательно противоскользящее оснащение. Если водитель использует разрешённые цепи, куда их необходимо установить как минимум?",
+    "options": [
+      "En las dos ruedas delanteras",
+      "En las dos ruedas traseras",
+      "En una sola rueda delantera"
+    ],
+    "optionsRu": [
+      "На оба передних колеса",
+      "На оба задних колеса",
+      "Только на одно переднее колесо"
+    ],
+    "explanationEs": "Las cadenas deben actuar al menos sobre una rueda motriz de cada lado. En un turismo de tracción delantera son las dos ruedas delanteras.",
+    "explanation": "Цепи противоскольжения (cadenas) устанавливают как минимум на одно ведущее колесо с каждой стороны. У переднеприводной машины это оба передних колеса.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12",
+    "article": "RGV, art. 12.5.2",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип привода и выбор конкретных колёс указаны в условии и вариантах; рисунок осей не нужен."
+    }
+  },
+  {
+    "id": "equip-tyre-pressure-regular",
+    "chapter": 11,
+    "subtopic": "Давление в шинах",
+    "es": "Un conductor comprueba la presión de los neumáticos únicamente cuando tiene que sustituirlos. ¿Es suficiente según el reglamento?",
+    "ru": "Водитель проверяет давление в шинах только при их замене. Достаточно ли этого по регламенту?",
+    "options": [
+      "Sí, si el coche supera la ITV",
+      "No, hay que comprobarla regularmente con un manómetro homologado y verificado",
+      "Sí, si no observa daños externos"
+    ],
+    "optionsRu": [
+      "Да, если машина проходит техосмотр",
+      "Нет, его нужно регулярно проверять одобренным и поверенным манометром",
+      "Да, если нет видимых повреждений"
+    ],
+    "explanationEs": "La presión necesita controles periódicos mediante manómetros homologados y verificados. Una ITV favorable o el aspecto exterior no sustituyen esa comprobación.",
+    "explanation": "Давление (presión de inflado) необходимо регулярно измерять одобренным и поверенным манометром. Хороший внешний вид шины и успешное прохождение ITV не заменяют измерение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anvii",
+    "article": "RGV, anexo VII.6",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-car-tyre-regroove",
+    "chapter": 11,
+    "subtopic": "Повторная нарезка протектора",
+    "es": "Los neumáticos de un turismo de 1.800 kg de MMA tienen el dibujo muy gastado. ¿Está permitido recuperar la profundidad cortando nuevas ranuras en la goma existente (resculturado)?",
+    "ru": "Протектор шин легкового автомобиля с разрешённой максимальной массой 1800 кг сильно изношен. Разрешено ли восстановить глубину, прорезав новые канавки в имеющемся слое резины (resculturado)?",
+    "options": [
+      "Sí, si el taller garantiza una profundidad de 1,6 mm",
+      "Sí, únicamente en los neumáticos traseros",
+      "No, en este turismo no está autorizado el resculturado"
+    ],
+    "optionsRu": [
+      "Да, если мастерская гарантирует глубину 1,6 мм",
+      "Да, но только на задних шинах",
+      "Нет, повторная нарезка протектора на этом автомобиле запрещена"
+    ],
+    "explanationEs": "El resculturado solo se admite en vehículos de más de 3.500 kg de MMA con neumáticos marcados Regroovable o ∪. Este turismo tiene una MMA de 1.800 kg.",
+    "explanation": "Повторная нарезка допускается только при разрешённой максимальной массе свыше 3500 кг на шинах с маркировкой Regroovable или ∪. У этой машины MMA составляет 1800 кг.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anvii",
+    "article": "RGV, anexo VII.4",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-winter-tyres-all-axles",
+    "chapter": 11,
+    "subtopic": "Зимние шины и ограничения движения",
+    "es": "Un turismo de 1.900 kg de MMA quiere cumplir una restricción de movilidad invernal mediante neumáticos de nieve certificados 3PMSF, sin cadenas. ¿En qué ejes debe llevar esos neumáticos?",
+    "ru": "Легковой автомобиль с разрешённой максимальной массой 1900 кг должен выполнить зимнее ограничение движения с помощью сертифицированных зимних шин 3PMSF, без цепей. На каких осях нужны такие шины?",
+    "options": [
+      "Solo en el eje motriz",
+      "En todos los ejes",
+      "Solo en el eje delantero"
+    ],
+    "optionsRu": [
+      "Только на ведущей оси",
+      "На всех осях",
+      "Только на передней оси"
+    ],
+    "explanationEs": "Desde el 30 de mayo de 2026, para cumplir las restricciones invernales con esta alternativa, un vehículo de hasta 3.500 kg de MMA debe montar neumáticos certificados 3PMSF en todos sus ejes. La regla no significa que sean obligatorios todo el año.",
+    "explanation": "С 30 мая 2026 года для соблюдения зимних ограничений таким способом транспортное средство с MMA до 3500 кг включительно должно иметь шины 3PMSF на всех осях. Это не означает обязательность зимних шин круглый год.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anvii",
+    "article": "RGV, anexo VII.5",
+    "effective": "2026-05-30",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-winter-tyre-speed-notice",
+    "chapter": 11,
+    "subtopic": "Индекс скорости зимних шин",
+    "es": "Un turismo lleva neumáticos especiales de nieve autorizados cuyo código de velocidad es inferior al indicado en la ficha técnica. ¿Qué medida exige el reglamento en el habitáculo?",
+    "ru": "На легковом автомобиле установлены допустимые специальные зимние шины, индекс скорости которых ниже указанного в технической карте. Какое требование установлено для салона автомобиля?",
+    "options": [
+      "Colocar un aviso con la fecha de fabricación de los neumáticos",
+      "Colocar un aviso con la profundidad del dibujo",
+      "Recordar al conductor la velocidad límite en un lugar visible"
+    ],
+    "optionsRu": [
+      "Разместить напоминание о дате изготовления шин",
+      "Разместить напоминание о глубине протектора",
+      "Разместить на видном месте напоминание о предельной скорости"
+    ],
+    "explanationEs": "El conductor debe poder ver la limitación de velocidad de esos neumáticos. También deberá respetar los límites de la vía y cualquier otro límite aplicable.",
+    "explanation": "В салоне на видном для водителя месте должна быть указана предельная скорость этих шин. При движении также соблюдают дорожные ограничения и все остальные применимые пределы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anvii",
+    "article": "RGV, anexo VII.5",
+    "effective": "2026-05-30",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-brake-service-function",
+    "chapter": 11,
+    "subtopic": "Рабочая тормозная система",
+    "es": "Para reducir la velocidad de forma progresiva al acercarse a una retención y detener el turismo con seguridad, ¿qué función de frenado utiliza normalmente?",
+    "ru": "Чтобы плавно снизить скорость при приближении к затору и безопасно остановить легковой автомобиль, какую функцию торможения водитель обычно использует?",
+    "options": [
+      "El frenado de servicio",
+      "El frenado de estacionamiento",
+      "El frenado de socorro como sustituto permanente"
+    ],
+    "optionsRu": [
+      "Рабочее торможение",
+      "Стояночное торможение",
+      "Запасное торможение как постоянную замену"
+    ],
+    "explanationEs": "El freno de servicio permite regular la marcha y detener el vehículo de forma controlada. El de estacionamiento sirve para mantenerlo inmóvil y el de socorro actúa como recurso ante el fallo del principal.",
+    "explanation": "Рабочая тормозная система (freno de servicio) предназначена для управляемого замедления и остановки. Стояночный тормоз удерживает машину на месте, а запасная функция предусмотрена на случай отказа рабочей.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anviii",
+    "article": "RGV, anexo VIII.1.2.1",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-suspension-road-grip",
+    "chapter": 11,
+    "subtopic": "Подвеска и устойчивость",
+    "es": "Un turismo pasa por un firme irregular. ¿Qué función de seguridad cumple su sistema de suspensión elástica?",
+    "ru": "Легковой автомобиль движется по неровному покрытию. Какую функцию безопасности выполняет его упругая подвеска?",
+    "options": [
+      "Aumentar la profundidad del dibujo de los neumáticos",
+      "Sustituir el sistema de dirección",
+      "Favorecer la adherencia y la estabilidad del vehículo"
+    ],
+    "optionsRu": [
+      "Увеличивать глубину протектора шин",
+      "Заменять рулевое управление",
+      "Способствовать сцеплению с дорогой и устойчивости автомобиля"
+    ],
+    "explanationEs": "La suspensión contribuye al contacto adecuado con el pavimento y a la estabilidad en marcha. No repara el desgaste del neumático ni dirige el vehículo.",
+    "explanation": "Подвеска (suspensión) помогает колёсам сохранять контакт с дорогой и поддерживает устойчивость автомобиля. Она не восстанавливает протектор и не заменяет рулевое управление.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12",
+    "article": "RGV, art. 12.7",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-brake-emergency-function",
+    "chapter": 11,
+    "subtopic": "Запасное торможение",
+    "es": "En la documentación técnica de un automóvil se menciona la función de frenado de socorro. ¿Para qué está prevista?",
+    "ru": "В технической документации автомобиля упоминается функция запасного торможения (frenado de socorro). Для чего она предусмотрена?",
+    "options": [
+      "Para aumentar la potencia del motor",
+      "Para permitir detener el vehículo si falla el frenado de servicio",
+      "Para mantener la velocidad constante en autopista"
+    ],
+    "optionsRu": [
+      "Для увеличения мощности двигателя",
+      "Для возможности остановить автомобиль при отказе рабочего торможения",
+      "Для поддержания постоянной скорости на автомагистрали"
+    ],
+    "explanationEs": "La función de socorro debe permitir una detención controlable a una distancia razonable si falla el freno de servicio. No es un sistema de regulación de la velocidad de crucero.",
+    "explanation": "Запасная тормозная функция обеспечивает возможность управляемой остановки на разумном расстоянии при отказе рабочей тормозной системы. Это не круиз-контроль и не средство увеличения мощности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anviii",
+    "article": "RGV, anexo VIII.1.2.2",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-steering-control",
+    "chapter": 11,
+    "subtopic": "Рулевое управление",
+    "es": "Al valorar el estado del mecanismo de dirección de un turismo, ¿qué capacidad es esencial para el conductor?",
+    "ru": "При оценке состояния рулевого управления легкового автомобиля какая возможность особенно важна для водителя?",
+    "options": [
+      "Mantener y modificar la trayectoria con facilidad, rapidez y seguridad",
+      "Aumentar automáticamente la potencia al girar",
+      "Mantener el vehículo inmóvil sin usar los frenos"
+    ],
+    "optionsRu": [
+      "Легко, быстро и безопасно сохранять и изменять направление движения",
+      "Автоматически увеличивать мощность при повороте",
+      "Удерживать машину неподвижной без тормозов"
+    ],
+    "explanationEs": "La dirección permite controlar el rumbo del vehículo de manera segura. Las funciones de propulsión y de inmovilización corresponden a otros sistemas.",
+    "explanation": "Рулевое управление (dirección) позволяет безопасно сохранять и изменять направление движения. За тягу и удержание неподвижной машины отвечают другие системы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a11",
+    "article": "RGV, art. 11.5",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-powered-reverse",
+    "chapter": 11,
+    "subtopic": "Устройство заднего хода",
+    "es": "Un turismo transformado solo puede moverse hacia atrás si varias personas lo empujan; el conductor no dispone de un dispositivo de marcha atrás accionado por el motor. ¿Cumple el requisito técnico general?",
+    "ru": "Переоборудованный легковой автомобиль может двигаться назад только при толкании людьми; управляемого водителем устройства заднего хода с приводом от двигателя нет. Соответствует ли он общему техническому требованию?",
+    "options": [
+      "Sí, si pesa menos de 3.500 kg",
+      "No, un turismo debe disponer de marcha atrás accionada desde el puesto de conducción",
+      "Sí, si se utiliza únicamente en vías urbanas"
+    ],
+    "optionsRu": [
+      "Да, если его масса менее 3500 кг",
+      "Нет, легковой автомобиль должен иметь устройство заднего хода, управляемое с места водителя",
+      "Да, если он используется только в городе"
+    ],
+    "explanationEs": "El requisito de marcha atrás accionada por el motor se aplica al turismo. Las excepciones previstas para determinados vehículos no incluyen al turismo ordinario.",
+    "explanation": "Для легкового автомобиля требуется устройство заднего хода, приводимое двигателем и управляемое с места водителя. Исключения для некоторых других видов транспорта на обычный легковой автомобиль не распространяются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a11",
+    "article": "RGV, art. 11.6",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-seat-anchorage",
+    "chapter": 11,
+    "subtopic": "Крепление сидений",
+    "es": "Tras una reparación, un asiento del turismo puede desplazarse porque sus anclajes a la estructura no lo sujetan de forma resistente. ¿Qué procede respecto a ese defecto?",
+    "ru": "После ремонта одно из сидений автомобиля смещается, поскольку его крепления к конструкции недостаточно прочны. Как следует поступить с этим дефектом?",
+    "options": [
+      "Reparar el anclaje para que el asiento quede firmemente sujeto",
+      "Considerarlo aceptable si el cinturón funciona",
+      "Compensarlo aumentando la presión de los neumáticos"
+    ],
+    "optionsRu": [
+      "Восстановить крепления, чтобы сиденье было надёжно закреплено",
+      "Считать допустимым, если ремень исправен",
+      "Компенсировать повышением давления в шинах"
+    ],
+    "explanationEs": "El asiento debe estar sujeto de manera resistente a la estructura. El cinturón y los neumáticos cumplen funciones diferentes y no sustituyen un anclaje seguro.",
+    "explanation": "Сиденье (asiento) должно быть прочно закреплено к конструкции автомобиля. Исправный ремень и шины не заменяют надёжное крепление сиденья.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12",
+    "article": "RGV, art. 12.2",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-door-latch-failure",
+    "chapter": 11,
+    "subtopic": "Замки и фиксаторы дверей",
+    "es": "Una puerta del turismo parece cerrada, pero su cierre defectuoso permite que se abra sola al circular. ¿Es admisible ese estado?",
+    "ru": "Дверь легкового автомобиля выглядит закрытой, но из-за неисправного замка может самопроизвольно открыться в движении. Допустимо ли такое состояние?",
+    "options": [
+      "Sí, si no hay pasajero junto a esa puerta",
+      "Sí, si el conductor circula despacio",
+      "No, los cierres deben impedir aperturas involuntarias"
+    ],
+    "optionsRu": [
+      "Да, если рядом с дверью нет пассажира",
+      "Да, если водитель едет медленно",
+      "Нет, замки должны предотвращать непроизвольное открывание"
+    ],
+    "explanationEs": "Los mecanismos de cierre deben impedir que las puertas se abran de manera no deseada. Reducir la velocidad o dejar libre un asiento no corrige el defecto.",
+    "explanation": "Замки и фиксаторы дверей должны предотвращать непроизвольное открывание. Низкая скорость и отсутствие пассажира не устраняют техническую неисправность.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12",
+    "article": "RGV, art. 12.3",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-fuel-filler-location",
+    "chapter": 11,
+    "subtopic": "Топливная система",
+    "es": "Al revisar una transformación de un turismo, se comprueba que la boca de llenado del depósito de combustible se ha instalado dentro del espacio destinado a los pasajeros. ¿Es admisible según el requisito general?",
+    "ru": "При проверке переоборудованного легкового автомобиля выяснилось, что заливная горловина топливного бака находится внутри пассажирского салона. Допустимо ли это согласно общему требованию?",
+    "options": [
+      "Sí, si se abre con llave",
+      "No, la boca o el tapón deben situarse fuera de los recintos de ocupantes y del motor",
+      "Sí, si solo se llena el depósito con el vehículo parado"
+    ],
+    "optionsRu": [
+      "Да, если горловина открывается ключом",
+      "Нет, горловина или крышка должны располагаться вне отсеков для людей и двигателя",
+      "Да, если бак заправляют только на неподвижной машине"
+    ],
+    "explanationEs": "La ubicación exterior de la boca o del tapón forma parte de las exigencias destinadas a reducir los riesgos relacionados con el combustible.",
+    "explanation": "Топливная горловина или крышка бака должна находиться вне отсеков водителя, пассажиров и двигателя. Это требование снижает опасность, связанную с горючим.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a11",
+    "article": "RGV, art. 11.10",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-trailer-inertia-braking",
+    "chapter": 11,
+    "subtopic": "Инерционный тормоз прицепа",
+    "es": "Al decelerar el turismo, el remolque se aproxima al vehículo tractor y esa fuerza acciona el sistema de frenado del remolque. ¿Qué tipo de frenado describe la situación?",
+    "ru": "При замедлении легкового автомобиля прицеп сближается с тягачом, и возникающее усилие приводит в действие тормозную систему прицепа. Как называется такой тип торможения?",
+    "options": [
+      "Frenado de estacionamiento",
+      "Frenado de socorro del turismo",
+      "Frenado por inercia"
+    ],
+    "optionsRu": [
+      "Стояночное торможение",
+      "Запасное торможение легкового автомобиля",
+      "Инерционное торможение"
+    ],
+    "explanationEs": "El freno de inercia aprovecha el esfuerzo generado cuando el remolque tiende a acercarse al vehículo que lo arrastra al decelerar.",
+    "explanation": "Инерционный тормоз прицепа (freno de inercia) использует усилие, возникающее при сближении прицепа с буксирующим автомобилем во время замедления.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anviii",
+    "article": "RGV, anexo VIII.1.6",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-light-trailer-secondary-coupling",
+    "chapter": 11,
+    "subtopic": "Дополнительная сцепка прицепа",
+    "es": "Un remolque de 600 kg de MMA carece de un sistema que lo frene si se rompe el enganche principal. Además de ese enganche, ¿qué dispositivo debe llevar?",
+    "ru": "У прицепа с MMA 600 кг нет системы, которая автоматически тормозит его при разрушении основной сцепки. Какое устройство должно быть дополнительно к основной сцепке?",
+    "options": [
+      "Un segundo permiso de circulación en el parabrisas",
+      "Un acoplamiento secundario que evite que la barra toque el suelo y conserve cierta guía del remolque",
+      "Un segundo neumático de repuesto fijado a la lanza"
+    ],
+    "optionsRu": [
+      "Второе свидетельство о регистрации на лобовом стекле",
+      "Дополнительную сцепку, не позволяющую дышлу коснуться земли и частично сохраняющую управляемость прицепа",
+      "Вторую запасную шину, закреплённую на дышле"
+    ],
+    "explanationEs": "Para un remolque de hasta 1.500 kg de MMA sin frenado en caso de rotura del enganche, se exige un acoplamiento secundario adecuado, como un cable o una cadena.",
+    "explanation": "Для прицепа с MMA до 1500 кг включительно, у которого нет торможения при разрушении сцепки, требуется дополнительное соединение (acoplamiento secundario), например подходящий трос или цепь. Оно помогает удержать дышло над дорогой и частично сохранить управляемость прицепа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a13",
+    "article": "RGV, art. 13.4",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Масса прицепа и отсутствие автоматического торможения заданы; требуется понять назначение дополнительной сцепки, а не распознать её расположение."
+    }
+  },
+  {
+    "id": "equip-trailer-automatic-brake",
+    "chapter": 11,
+    "subtopic": "Автоматическое торможение прицепа",
+    "es": "Un remolque dispone de un dispositivo reglamentario de frenado automático en caso de desenganche. ¿Qué debe hacer ese dispositivo si se rompe el acoplamiento durante la marcha?",
+    "ru": "Прицеп оснащён предусмотренным регламентом устройством автоматического торможения при расцеплении. Что это устройство должно сделать, если сцепка разрушится во время движения?",
+    "options": [
+      "Asegurar automáticamente la detención del remolque",
+      "Desconectar las luces del vehículo tractor",
+      "Acelerar el remolque para evitar que quede atrás"
+    ],
+    "optionsRu": [
+      "Автоматически обеспечить остановку прицепа",
+      "Отключить световые приборы буксирующего автомобиля",
+      "Ускорить прицеп, чтобы он не отставал"
+    ],
+    "explanationEs": "La finalidad del frenado automático es detener el remolque si se separa durante la circulación. No debe depender de una acción posterior del conductor.",
+    "explanation": "Автоматическое торможение предназначено для остановки прицепа при его отсоединении во время движения. Оно не должно зависеть от последующего действия водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12",
+    "article": "RGV, art. 12.8.3",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-caravan-fire-extinguisher",
+    "chapter": 11,
+    "subtopic": "Огнетушитель для состава",
+    "es": "Conduce un turismo con una caravana remolcada, formando un conjunto no especial autorizado. ¿Qué equipo de extinción de incendios debe llevar el conjunto?",
+    "ru": "Вы едете на легковом автомобиле с прицепом-дачей, образующим разрешённый состав транспортных средств, не относящийся к специальным. Какое противопожарное оснащение обязательно для состава?",
+    "options": [
+      "Un equipo homologado, adecuado y en condiciones de uso",
+      "Ninguno, por tratarse de un turismo como vehículo tractor",
+      "Únicamente una botella de agua"
+    ],
+    "optionsRu": [
+      "Одобренное, подходящее и исправное средство пожаротушения",
+      "Никакое, поскольку тягачом является легковой автомобиль",
+      "Только бутылка воды"
+    ],
+    "explanationEs": "El requisito de un equipo de extinción alcanza a los conjuntos no especiales. No desaparece porque el vehículo tractor sea un turismo.",
+    "explanation": "Для составов транспортных средств, не относящихся к специальным, требуется подходящее одобренное средство пожаротушения в исправном состоянии. То, что прицеп буксирует легковой автомобиль, не освобождает от требования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anxii",
+    "article": "RGV, anexo XII.2",
+    "effective": "2010-01-24",
+    "reviewed": "2026-12-11",
+    "answer": 0,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-temporary-spare-limit",
+    "chapter": 11,
+    "subtopic": "Временное запасное колесо",
+    "es": "Tras un pinchazo coloca una rueda de uso temporal autorizada. Su utilización está limitada a 80 km/h. En una autovía con límite de 120 km/h, ¿qué velocidad no debe superar por razón de esa rueda?",
+    "ru": "После прокола вы установили разрешённое временное запасное колесо, ограничение для которого составляет 80 км/ч. На autovía с ограничением 120 км/ч какую скорость нельзя превышать из-за этого колеса?",
+    "options": [
+      "120 km/h",
+      "100 km/h",
+      "80 km/h"
+    ],
+    "optionsRu": [
+      "120 км/ч",
+      "100 км/ч",
+      "80 км/ч"
+    ],
+    "explanationEs": "Hay que respetar las limitaciones de uso de la rueda temporal. El límite de la vía no permite superar el límite propio de ese equipamiento. Los 80 km/h son el límite de esta rueda concreta.",
+    "explanation": "При использовании временного запасного колеса (rueda de uso temporal) соблюдают его собственные эксплуатационные ограничения. Здесь предел 80 км/ч задан в условии, а не является универсальной цифрой для всех запасных колёс.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anxii",
+    "article": "RGV, anexo XII.1.c",
+    "effective": "2010-01-24",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-exhaust-missing-silencer",
+    "chapter": 11,
+    "subtopic": "Выпускная система и шум",
+    "es": "Un turismo de gasolina tiene instalado un escape que carece del silenciador preceptivo. ¿Puede circular así por una carretera interurbana abierta al tráfico?",
+    "ru": "На бензиновом легковом автомобиле установлена выхлопная система без обязательного глушителя. Разрешено ли ездить в таком состоянии по загородной дороге, открытой для движения?",
+    "options": [
+      "Sí, si circula fuera de poblado",
+      "Sí, si circula únicamente durante el día",
+      "No, la prohibición se aplica tanto en vías urbanas como interurbanas"
+    ],
+    "optionsRu": [
+      "Да, если он движется за городом",
+      "Да, если он движется только днём",
+      "Нет, запрет действует и в городе, и за городом"
+    ],
+    "explanationEs": "No se permite circular con escape libre cuando falta el silenciador exigido. La prohibición rige en vías públicas urbanas e interurbanas.",
+    "explanation": "Движение с прямым выхлопом без обязательного глушителя (silenciador) запрещено на городских и загородных дорогах. Время суток не создаёт исключения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a7",
+    "article": "RGC, art. 7.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-11",
+    "answer": 2,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
+  },
+  {
+    "id": "equip-motorcycle-reflective-vest",
+    "chapter": 11,
+    "subtopic": "Обязательное оснащение мотоцикла",
+    "es": "En diciembre de 2026, ¿debe llevar una motocicleta matriculada en España que circula por el país un chaleco reflectante de alta visibilidad conforme a los requisitos de protección individual?",
+    "ru": "В декабре 2026 года должен ли мотоцикл, зарегистрированный и используемый в Испании, быть оснащён светоотражающим жилетом повышенной видимости, соответствующим требованиям к средствам индивидуальной защиты?",
+    "options": [
+      "No, esta dotación solo se exige a los turismos",
+      "Sí, desde el 1 de octubre de 2026 es obligatorio llevarlo en la motocicleta",
+      "Solo cuando lleva pasajero"
+    ],
+    "optionsRu": [
+      "Нет, такое оснащение требуется только легковым автомобилям",
+      "Да, с 1 октября 2026 года его обязательно иметь на мотоцикле",
+      "Только при перевозке пассажира"
+    ],
+    "explanationEs": "El apartado 3 del anexo XII exige que las motocicletas lleven ese chaleco desde el 1 de octubre de 2026. La pregunta se refiere a llevarlo, no a las circunstancias en que debe ponerse.",
+    "explanation": "С 1 октября 2026 года приложение XII.3 RGV требует иметь на мотоцикле светоотражающий жилет повышенной видимости. Здесь спрашивается об обязательном наличии, а не о конкретных случаях его надевания.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anxii",
+    "article": "RGV, anexo XII.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-11",
+    "answer": 1,
+    "revision": "0.24.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все признаки и условия, необходимые для ответа, заданы словами; изображение не добавляет информации."
+    }
   }
 ];

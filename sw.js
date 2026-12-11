@@ -1,4 +1,4 @@
-const C='dgt-v0230';
+const C='dgt-v0240';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./imported-questions.js','./figures/parking-clearance-line.svg','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js','./fundamentals-questions.js','./mobility-questions.js','./document-questions.js','./speed-questions.js','./manoeuvre-questions.js','./figures/man-lane-paired-lines.svg',
   './figures/man-park-cycle.svg',
