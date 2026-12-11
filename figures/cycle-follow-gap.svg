@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Автомобиль следует за велосипедом в одной полосе</title>
+  <rect width="400" height="225" fill="#c8dcca"/>
+  <rect x="84" width="232" height="225" fill="#d9cdb6"/>
+  <rect x="110" width="180" height="225" fill="#52616e"/>
+  <defs>
+    <g id="car"><g transform="translate(0 0) scale(1.42)">
+    <rect x="-13" y="-25" width="26" height="50" rx="6" fill="#f1bd5f" stroke="#263b49" stroke-width="2"/>
+    <path d="M-10 -15Q0 -20 10 -15L8 -6H-8Z M-8 12H8L10 17H-10Z" fill="#334955"/>
+    <path d="M-10 -21h4m12 0h4" stroke="#fff4cc" stroke-width="3"/>
+  </g></g>
+    <g id="cycle"><g transform="translate(0 0) scale(0.82)"><path d="M0 -21v12m0 17v13" stroke="#1b2e39" stroke-width="4" stroke-linecap="round"/><path d="M-8 -7H8m-8 0v17" stroke="#384c55" stroke-width="3"/><path d="M-7 0l1 11m12-11-1 11" stroke="#5d9bb5" stroke-width="5"/><ellipse cy="2" rx="8" ry="7" fill="#ed9364"/><circle cy="-4" r="5" fill="#fff1d2"/></g></g>
+  </defs>
+  <path d="M200 0v225" stroke="#fcf9e9" stroke-width="2" stroke-dasharray="14 12"/>
+  <path d="M155 30v32m-7-8 7 8 7-8" fill="none" stroke="#fdf9eb" stroke-width="3"/>
+  <use href="#cycle" x="244" y="34"/>
+  <use href="#car" x="244" y="173"/>
+  <path d="M237 53h-17m17 82h-17m5-82v82m-4-76 4-6 4 6m-8 70 4 6 4-6" fill="none" stroke="#fcf9e9" stroke-width="1.8"/>
+  <text x="238" y="102" font-family="sans-serif" font-size="21" fill="white">?</text>
+</svg>

@@ -2651,5 +2651,715 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Материал, наличие обозначения и отсутствие защиты описаны."
     }
+  },
+  {
+    "id": "urban-cycle-plaza-pedestrians",
+    "chapter": 10,
+    "subtopic": "Пешеходные зоны",
+    "es": "Una ordenanza permite circular en bicicleta por una plaza peatonal. En un tramo de la plaza hay personas caminando. ¿Quién tiene prioridad de paso?",
+    "ru": "Муниципальные правила разрешают езду на велосипеде по пешеходной площади. На одном из участков площади идут люди. У кого преимущество?",
+    "options": [
+      "Los ciclistas, por circular sobre un vehículo",
+      "Los peatones",
+      "Quien se desplace a mayor velocidad"
+    ],
+    "optionsRu": [
+      "У велосипедистов, поскольку они управляют транспортным средством",
+      "У пешеходов",
+      "У того, кто движется быстрее"
+    ],
+    "explanationEs": "La autorización para circular en bicicleta por una zona peatonal distinta de la acera no elimina la prioridad de las personas que caminan. Hay que adaptar la marcha para no ponerlas en peligro.",
+    "explanation": "Разрешение ехать по пешеходной зоне, не являющейся тротуаром, не отменяет преимущества пешеходов. Велосипедист должен выбирать скорость так, чтобы не подвергать их опасности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-5",
+    "article": "RGC, art. 152.1 y 153.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип зоны, разрешение муниципалитета и наличие пешеходов указаны словами."
+    }
+  },
+  {
+    "id": "urban-cycle-child-foot-adult",
+    "chapter": 10,
+    "subtopic": "Дети на тротуаре",
+    "es": "Una ordenanza municipal permite que los niños de diez años circulen en bicicleta por la acera si cumplen las condiciones del reglamento. ¿Cómo debe acompañar al menor la persona adulta que se hace cargo de él?",
+    "ru": "Муниципальные правила разрешают десятилетним детям ездить на велосипеде по тротуару при соблюдении требований регламента. Как взрослый, присматривающий за ребёнком, должен его сопровождать?",
+    "options": [
+      "Circulando en un patinete eléctrico por la acera",
+      "Circulando en otra bicicleta por la acera",
+      "Caminando"
+    ],
+    "optionsRu": [
+      "На электросамокате по тротуару",
+      "На другом велосипеде по тротуару",
+      "Пешком"
+    ],
+    "explanationEs": "La excepción municipal para los niños requiere que estén a cargo de un adulto que vaya a pie. No autoriza a ese adulto a circular montado por la acera.",
+    "explanation": "Взрослый должен сопровождать ребёнка пешком. Разрешение ребёнку ехать по тротуару не даёт взрослому права ехать рядом на велосипеде или электросамокате.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-5",
+    "article": "RGC, art. 152.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возраст, наличие местного разрешения и тип сопровождения заданы текстом."
+    }
+  },
+  {
+    "id": "urban-cycle-adult-sidewalk",
+    "chapter": 10,
+    "subtopic": "Тротуар и велосипед",
+    "es": "Un ciclista adulto llega a una acera ordinaria, sin vía ciclista señalizada. Está vacía y desea circular por ella sin bajarse de la bicicleta. ¿Puede hacerlo?",
+    "ru": "Взрослый велосипедист подъезжает к обычному тротуару без обозначенной велосипедной дорожки. Тротуар пуст, велосипедист хочет проехать по нему, не спешиваясь. Разрешено ли это?",
+    "options": [
+      "No, la ausencia de peatones no autoriza a circular en bicicleta por la acera",
+      "Sí, si deja libre la mitad de la acera",
+      "Sí, si mantiene una velocidad inferior a la de un peatón"
+    ],
+    "optionsRu": [
+      "Нет, отсутствие пешеходов не разрешает езду на велосипеде по тротуару",
+      "Да, если оставить свободной половину тротуара",
+      "Да, если ехать медленнее пешехода"
+    ],
+    "explanationEs": "La prohibición de circular en bicicleta por una acera ordinaria también se aplica cuando está vacía. La excepción prevista para ciertos niños no se extiende a los ciclistas adultos.",
+    "explanation": "По обычному тротуару взрослый не вправе ехать на велосипеде даже при отсутствии пешеходов. Исключение для некоторых детей на взрослых велосипедистов не распространяется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Уточнено, что это обычный тротуар, а не обозначенная велодорожка."
+    }
+  },
+  {
+    "id": "urban-cycle-lane-preference",
+    "chapter": 10,
+    "subtopic": "Выбор пути велосипедистом",
+    "es": "En una calle hay un carril bici utilizable. No existe señal R-407a ni otra disposición que haga obligatorio su uso. ¿Qué carácter tiene su utilización para el ciclista?",
+    "ru": "На городской улице есть пригодная для движения велосипедная полоса. Знака R-407a и других требований, обязывающих пользоваться ею, нет. Как по правилам следует использовать эту полосу?",
+    "options": [
+      "Está prohibida cuando la calzada está libre",
+      "Es obligatoria en todos los casos",
+      "Es preferente"
+    ],
+    "optionsRu": [
+      "Запрещено, если проезжая часть свободна",
+      "Обязательно во всех случаях",
+      "Предпочтительно"
+    ],
+    "explanationEs": "El uso del carril bici o de la vía específica es preferente. La autoridad competente puede hacerlo obligatorio mediante la señal R-407a.",
+    "explanation": "Велосипедисту следует отдавать предпочтение велополосе или велодорожке. Компетентный орган может сделать её использование обязательным с помощью знака R-407a.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется значение правила при прямо указанном отсутствии обязательного знака."
+    }
+  },
+  {
+    "id": "urban-cycle-center-lane",
+    "chapter": 10,
+    "subtopic": "Положение в полосе",
+    "es": "Un ciclista circula por una calle urbana de un carril por sentido. No hay vía ciclista y la situación permite rodar con seguridad por el centro de su carril. ¿Es correcta esa posición?",
+    "ru": "Велосипедист едет по городской улице с одной полосой в каждом направлении. Велодорожки нет, обстановка позволяет безопасно ехать по центру своей полосы. Правильно ли такое положение?",
+    "options": [
+      "No, debe circular pegado al bordillo en todo caso",
+      "No, solo puede ocupar el centro si está adelantando",
+      "Sí, es la posición preferente cuando la seguridad lo permite"
+    ],
+    "optionsRu": [
+      "Нет, всегда нужно ехать вплотную к бордюру",
+      "Нет, центр полосы можно занимать только при обгоне",
+      "Да, это предпочтительное положение, если безопасность позволяет"
+    ],
+    "explanationEs": "En el ámbito urbano se favorece la circulación de la bicicleta por el centro del carril siempre que resulte seguro para todos. No existe una obligación general de pegarse al bordillo.",
+    "explanation": "В городской среде предпочтительно ехать на велосипеде по центру полосы, когда это безопасно для всех. Общей обязанности прижиматься к бордюру нет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Количество полос и положение велосипедиста описаны однозначно."
+    }
+  },
+  {
+    "id": "urban-cycle-left-turn-lane",
+    "chapter": 10,
+    "subtopic": "Выбор полосы перед поворотом",
+    "es": "En una avenida urbana con dos carriles por sentido, una ciclista se dispone a girar a la izquierda donde está permitido. Puede desplazarse al carril izquierdo con seguridad. ¿Puede utilizarlo para preparar el giro?",
+    "ru": "На городском проспекте с двумя полосами в каждом направлении велосипедистка готовится повернуть налево в разрешённом месте. Она может безопасно перестроиться в левую полосу. Разрешено ли использовать её для подготовки к повороту?",
+    "options": [
+      "Sí, el cambio de dirección permite utilizar otro carril",
+      "Solo si la bicicleta dispone de motor eléctrico auxiliar",
+      "No, una bicicleta nunca puede salir del carril derecho"
+    ],
+    "optionsRu": [
+      "Да, для изменения направления можно использовать другую полосу",
+      "Только если у велосипеда есть вспомогательный электродвигатель",
+      "Нет, велосипеду никогда нельзя покидать правую полосу"
+    ],
+    "explanationEs": "En vías urbanas con al menos dos carriles por sentido, el ciclista debe usar el derecho. Puede utilizar otro para cambiar de dirección o cuando lo exija la seguridad. Debe respetar las reglas de la maniobra.",
+    "explanation": "На городской дороге с двумя или более полосами в каждом направлении велосипедист должен ехать по правой полосе. Другую полосу можно занять для изменения направления или когда этого требует безопасность. Общие правила манёвра сохраняются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Заданы городской характер дороги, две полосы и разрешённый левый поворот."
+    }
+  },
+  {
+    "id": "urban-cycle-follow-five-metres",
+    "chapter": 10,
+    "subtopic": "Дистанция до велосипедиста",
+    "es": "Un turismo sigue a una bicicleta por el mismo carril de una calle urbana. Aún no va a adelantar. ¿Qué separación mínima específica establece el reglamento para esta situación?",
+    "ru": "Легковой автомобиль едет за велосипедом по той же полосе городской улицы. Обгон пока не планируется. Какую специальную минимальную дистанцию устанавливает регламент для этой ситуации?",
+    "options": [
+      "Un metro y medio",
+      "Cinco metros",
+      "Tres metros"
+    ],
+    "optionsRu": [
+      "Полтора метра",
+      "Пять метров",
+      "Три метра"
+    ],
+    "explanationEs": "La regla urbana exige al conductor de un vehículo a motor dejar al menos cinco metros con el ciclista que le precede en el mismo carril. Si para detenerse con seguridad necesita más espacio, debe ampliarlo. No se trata de la separación lateral al adelantar.",
+    "explanation": "В городе водитель механического транспортного средства обязан оставлять не менее пяти метров до велосипедиста, движущегося впереди по той же полосе. Если для безопасной остановки нужно больше места, дистанцию увеличивают. Это не боковой интервал при обгоне.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.4",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/cycle-follow-gap.svg",
+      "alt": "Велосипедист и автомобиль движутся по одной полосе. Отмечено продольное расстояние между ними.",
+      "solution": false
+    },
+    "artworkRevision": "0.26.0",
+    "visualReview": {
+      "src": "figures/cycle-follow-gap.svg",
+      "alt": "Велосипедист и автомобиль движутся по одной полосе. Отмечено продольное расстояние между ними."
+    }
+  },
+  {
+    "id": "urban-cycle-advanced-waiting",
+    "chapter": 10,
+    "subtopic": "Зона ожидания велосипедистов",
+    "es": "Ante un semáforo urbano en rojo hay coches detenidos y una zona de espera adelantada marcada para bicicletas. Una ciclista puede acceder a ella sin peligro y sin rebasar la línea que le corresponde. ¿Puede pasar junto a los coches detenidos para ocuparla?",
+    "ru": "У красного светофора на городской улице стоят автомобили, впереди размечена зона ожидания для велосипедов. Велосипедистка может безопасно добраться до неё, не пересекая предназначенную для неё стоп-линию. Разрешено ли проехать мимо стоящих автомобилей, чтобы занять эту зону?",
+    "options": [
+      "Sí, y después puede continuar aunque siga el rojo",
+      "No, debe permanecer detrás del último coche en todos los casos",
+      "Sí, para utilizar correctamente esa zona de espera"
+    ],
+    "optionsRu": [
+      "Да, а затем можно продолжить движение даже на красный",
+      "Нет, во всех случаях нужно оставаться за последним автомобилем",
+      "Да, для правильного использования зоны ожидания"
+    ],
+    "explanationEs": "La regulación permite rebasar vehículos detenidos para acceder a las zonas de espera adelantada. Esta posibilidad no permite saltarse el semáforo ni realizar una maniobra peligrosa.",
+    "explanation": "Правила позволяют проезжать мимо остановившихся машин для доступа в зону ожидания перед автомобилями. Это не разрешает проезжать на красный сигнал или совершать опасный манёвр.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.5",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/cycle-wait-box.svg",
+      "alt": "Велосипедистка рядом со стоящими автомобилями. Между двумя стоп-линиями размечена зона ожидания для велосипедов. Горит красный сигнал.",
+      "solution": false
+    },
+    "artworkRevision": "0.26.0",
+    "visualReview": {
+      "src": "figures/cycle-wait-box.svg",
+      "alt": "Велосипедистка рядом со стоящими автомобилями. Между двумя стоп-линиями размечена зона ожидания для велосипедов. Горит красный сигнал."
+    }
+  },
+  {
+    "id": "urban-cycle-contraflow-sign",
+    "chapter": 10,
+    "subtopic": "Движение велосипеда против общего направления",
+    "es": "Una calle urbana de un solo carril tiene un límite de 30 km/h. El ayuntamiento estudia autorizar que las bicicletas circulen en ambos sentidos, aunque los demás vehículos solo circulen en uno. ¿Qué requisito de señalización exige el reglamento para establecer esa autorización?",
+    "ru": "На городской улице с одной полосой действует ограничение 30 км/ч. Муниципалитет рассматривает возможность разрешить велосипедам движение в обоих направлениях, хотя остальному транспорту разрешено только одно. Какое требование к обозначению такого разрешения устанавливает регламент?",
+    "options": [
+      "Debe señalizarse previamente",
+      "No hace falta señalizarlo si el límite es de 30 km/h",
+      "Basta con que lo decidan los ciclistas de la calle"
+    ],
+    "optionsRu": [
+      "Необходимо предварительно обозначить разрешение соответствующими сигналами",
+      "Обозначение не нужно, если предел составляет 30 км/ч",
+      "Достаточно решения самих велосипедистов этой улицы"
+    ],
+    "explanationEs": "La autoridad municipal puede permitir esa circulación en calles de un solo carril con límite de 30 km/h o inferior, pero debe señalizarlo previamente. No es una autorización automática para todas las calles de ese tipo.",
+    "explanation": "Муниципалитет вправе разрешить такое движение на улицах с одной полосой и пределом 30 км/ч или ниже, но обязан заранее обозначить его. Само наличие ограничения 30 км/ч не даёт разрешения ехать против общего направления.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.6",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Приведены все параметры улицы и спрашивается условие введения муниципального разрешения."
+    }
+  },
+  {
+    "id": "urban-cycle-contraflow-priority",
+    "chapter": 10,
+    "subtopic": "Разъезд при разрешённом встречном движении велосипедов",
+    "es": "En una calle urbana de un solo carril limitada a 30 km/h, debidamente señalizada para permitir bicicletas en ambos sentidos, su turismo circula en el sentido general establecido para la calle. Una bicicleta viene de frente. Si no pueden cruzarse con seguridad orillándose a su derecha, ¿quién tiene prioridad en este encuentro?",
+    "ru": "На городской улице с одной полосой и ограничением 30 км/ч соответствующими знаками разрешено движение велосипедов в обоих направлениях. Ваш автомобиль едет в общем установленном для улицы направлении, навстречу движется велосипед. Если разъехаться безопасно, сместившись вправо, невозможно, у кого преимущество при этой встрече?",
+    "options": [
+      "El vehículo que haya llegado más tarde",
+      "El vehículo que circula en el sentido general establecido para la calle",
+      "La bicicleta, por ser un usuario vulnerable en cualquier situación"
+    ],
+    "optionsRu": [
+      "У транспорта, который подъехал позже",
+      "У транспорта, движущегося в общем установленном для улицы направлении",
+      "У велосипеда, поскольку он является уязвимым участником в любой ситуации"
+    ],
+    "explanationEs": "Ambos deben arrimarse a su derecha para facilitar un cruce seguro. Cuando no sea posible, tiene preferencia el vehículo que circula en el sentido propio de la vía. La preferencia no exime de evitar el peligro.",
+    "explanation": "Оба участника должны сместиться каждый к своему правому краю, чтобы безопасно разъехаться. Если это невозможно, преимущество у транспорта, движущегося в основном направлении улицы. Преимущество не освобождает от обязанности избегать опасности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.6",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Общее направление и невозможность безопасного разъезда заданы текстом, поэтому схема не обязательна."
+    }
+  },
+  {
+    "id": "urban-cycle-adult-passenger",
+    "chapter": 10,
+    "subtopic": "Перевозка пассажиров на велосипеде",
+    "es": "Una persona de 17 años quiere llevar a un pasajero en una bicicleta construida para ello. Se cumplen los requisitos técnicos aplicables. ¿Le permite su edad transportar al pasajero según el reglamento?",
+    "ru": "Семнадцатилетний человек хочет перевезти пассажира на велосипеде, конструкция которого предусматривает это. Технические требования соблюдены. Позволяет ли его возраст перевозить пассажира по регламенту?",
+    "options": [
+      "Sí, siempre que el pasajero sea adulto",
+      "No, el conductor debe ser mayor de edad",
+      "Sí, porque ya ha cumplido dieciséis años"
+    ],
+    "optionsRu": [
+      "Да, если пассажир совершеннолетний",
+      "Нет, водитель должен быть совершеннолетним",
+      "Да, поскольку ему уже исполнилось шестнадцать лет"
+    ],
+    "explanationEs": "Para transportar pasajeros en bicicletas y otros ciclos se exige que el conductor sea mayor de edad, además de cumplir las condiciones técnicas. La existencia de una plaza no elimina el requisito de edad.",
+    "explanation": "Для перевозки пассажиров на велосипедах и других педальных транспортных средствах водитель должен быть совершеннолетним, помимо соблюдения технических требований. Предусмотренное конструкцией место не отменяет возрастного условия.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-7",
+    "article": "RGC, art. 154.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возраст водителя и техническая пригодность транспорта указаны явно."
+    }
+  },
+  {
+    "id": "urban-cycle-child-weight-limit",
+    "chapter": 10,
+    "subtopic": "Детское кресло на велосипеде",
+    "es": "Un adulto quiere transportar a un menor capaz de sentarse por sí solo en un asiento adicional que cumple los requisitos técnicos, montado en una bicicleta construida para una sola persona. ¿Qué límite de peso establece la norma para el menor?",
+    "ru": "Взрослый хочет перевезти ребёнка, способного самостоятельно сидеть, в дополнительном кресле, отвечающем техническим требованиям, на велосипеде, рассчитанном на одного человека. Какой предельный вес ребёнка устанавливает правило?",
+    "options": [
+      "Hasta 15 kg",
+      "Hasta 30 kg",
+      "Hasta 22 kg"
+    ],
+    "optionsRu": [
+      "До 15 кг включительно",
+      "До 30 кг включительно",
+      "До 22 кг включительно"
+    ],
+    "explanationEs": "El límite para el menor transportado en ese tipo de asiento adicional es de 22 kg. Además, debe poder mantenerse sentado por sí solo y el asiento debe cumplir la normativa técnica aplicable. Hasta que entre en vigor la orden de especificaciones técnicas, el asiento adicional debe estar homologado.",
+    "explanation": "Предельный вес ребёнка в таком дополнительном кресле — 22 кг. Помимо этого, ребёнок должен уметь самостоятельно сидеть, а кресло — отвечать применимым техническим требованиям. До вступления в силу приказа о технических требованиях дополнительное кресло должно иметь официальное одобрение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-7",
+    "article": "RGC, art. 154.2 y RD 518/2026, disp. trans. 2.ª b)",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Числовой предел проверяется при явно заданных остальных условиях."
+    }
+  },
+  {
+    "id": "urban-cycle-child-sitting-ability",
+    "chapter": 10,
+    "subtopic": "Условия перевозки ребёнка",
+    "es": "Un bebé pesa 8 kg, pero todavía no es capaz de sentarse por sí solo. Un adulto quiere llevarlo en un asiento adicional homologado de una bicicleta de una sola plaza. ¿Basta con que el bebé esté por debajo del límite de peso?",
+    "ru": "Младенец весит 8 кг, но ещё не способен самостоятельно сидеть. Взрослый хочет перевозить его в одобренном дополнительном кресле одноместного велосипеда. Достаточно ли того, что вес ребёнка ниже предельного?",
+    "options": [
+      "Sí, el peso es la única condición relativa al menor",
+      "No, también debe ser capaz de sentarse por sí solo",
+      "Sí, si el viaje se hace de día"
+    ],
+    "optionsRu": [
+      "Да, вес — единственное требование, касающееся ребёнка",
+      "Нет, ребёнок также должен уметь самостоятельно сидеть",
+      "Да, если поездка происходит днём"
+    ],
+    "explanationEs": "El peso permitido y la capacidad de sentarse por sí solo son requisitos distintos y acumulativos. Cumplir uno no sustituye al otro.",
+    "explanation": "Допустимый вес и способность самостоятельно сидеть — два разных обязательных условия. Соблюдение одного не заменяет другое.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-7",
+    "article": "RGC, art. 154.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос проверяет отдельное условие, а вес и тип кресла указаны в тексте."
+    }
+  },
+  {
+    "id": "urban-cycle-sidewalk-cycleway-regulation",
+    "chapter": 10,
+    "subtopic": "Велодорожка на тротуаре",
+    "es": "Una vía ciclista está señalizada sobre la acera como acera-bici. Un ciclista quiere saber qué norma local regula la circulación por esa infraestructura. ¿Dónde debe consultar las condiciones específicas?",
+    "ru": "На тротуаре обозначена велосипедная дорожка типа acera-bici. Велосипедист хочет узнать местные правила движения по ней. В каком документе следует искать конкретные условия?",
+    "options": [
+      "En la ordenanza municipal",
+      "En las instrucciones de su seguro particular",
+      "En las normas de la comunidad de propietarios de la calle"
+    ],
+    "optionsRu": [
+      "В муниципальном постановлении",
+      "В условиях своего личного страхового полиса",
+      "В правилах сообщества собственников домов на этой улице"
+    ],
+    "explanationEs": "El reglamento remite la circulación por las aceras-bici a la ordenanza municipal. Una acera-bici señalizada no debe confundirse con una acera ordinaria.",
+    "explanation": "Порядок движения по acera-bici регламентируется муниципальным постановлением. Обозначенную велосипедную дорожку на тротуаре нельзя путать с обычным тротуаром.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-6",
+    "article": "RGC, art. 153.7",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип инфраструктуры задан термином и описанием; узнавание знака не проверяется."
+    }
+  },
+  {
+    "id": "urban-cycle-trailer-animal-limit",
+    "chapter": 10,
+    "subtopic": "Перевозка животных на велосипеде",
+    "es": "Un adulto quiere llevar por una calle urbana en un remolque de bicicleta un perro que pesa 16 kg. Los demás requisitos aplicables se cumplen y no hay restricciones municipales adicionales. ¿Permite ese peso la regla general de transporte de animales en estos remolques?",
+    "ru": "Взрослый хочет перевезти по городской улице в велосипедном прицепе собаку весом 16 кг. Остальные применимые требования соблюдены, дополнительных муниципальных ограничений нет. Допускает ли общий регламент такой вес животного в велосипедном прицепе?",
+    "options": [
+      "Sí, no hay límite de peso para los animales",
+      "No, el límite de peso del animal es de 15 kg",
+      "Sí, si el perro pesa menos de 22 kg"
+    ],
+    "optionsRu": [
+      "Да, вес животных не ограничен",
+      "Нет, предельный вес животного составляет 15 кг",
+      "Да, если собака весит менее 22 кг"
+    ],
+    "explanationEs": "La regla para animales en remolques y elementos equivalentes de los ciclos fija un máximo de 15 kg. El límite de 22 kg corresponde a otro supuesto, el de menores en asientos adicionales. La autorización transitoria para usar remolques y semirremolques hasta que entre en vigor la orden técnica mantiene ese límite de 15 kg.",
+    "explanation": "Для перевозки животных в велосипедных прицепах и аналогичных устройствах предусмотрен предел 15 кг. Предел 22 кг относится к другому случаю — детям в дополнительных креслах. До вступления в силу технического приказа переходное положение разрешает прицепы и полуприцепы. Предел 15 кг для животного сохраняется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-7",
+    "article": "RGC, art. 154.4 y RD 518/2026, disp. trans. 2.ª c)",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется именно масса животного, не конструкция прицепа."
+    }
+  },
+  {
+    "id": "rural-cycle-trailer-after-dark",
+    "chapter": 10,
+    "subtopic": "Велосипедный прицеп за городом",
+    "es": "Un adulto lleva mercancía en un remolque de bicicleta por una carretera interurbana. Cumple las condiciones técnicas, pero ya es de noche. ¿Puede acogerse a la autorización del artículo 154 para transportar esa carga fuera de poblado?",
+    "ru": "Взрослый перевозит груз на велосипедном прицепе по загородной дороге. Технические условия соблюдены, но уже наступила ночь. Может ли он воспользоваться разрешением статьи 154 на перевозку такого груза вне населённого пункта?",
+    "options": [
+      "No, esa autorización interurbana exige que sea de día y que la visibilidad no esté reducida",
+      "Sí, siempre que el remolque no lleve pasajeros",
+      "Sí, basta con encender la luz delantera"
+    ],
+    "optionsRu": [
+      "Нет, это разрешение за городом требует светлого времени суток и нормальной видимости",
+      "Да, если в прицепе нет пассажиров",
+      "Да, достаточно включить передний фонарь"
+    ],
+    "explanationEs": "La autorización transitoria de remolques también está sujeta al artículo 154.5. En vías interurbanas se exige circular de día y sin condiciones que reduzcan la visibilidad. El alumbrado no sustituye estos requisitos.",
+    "explanation": "Переходное разрешение пользоваться прицепами сохраняет условия пункта 154.5. За городом такая перевозка допустима в светлое время суток при отсутствии условий, ухудшающих видимость. Включение света не заменяет эти требования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-7",
+    "article": "RGC, art. 154.4 y 154.5, RD 518/2026, disp. trans. 2.ª c)",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип дороги, время суток и соответствие техническим условиям определены в условии."
+    }
+  },
+  {
+    "id": "urban-vmp-minimum-age",
+    "chapter": 10,
+    "subtopic": "Возраст водителя СИМ",
+    "es": "Una persona de 14 años quiere conducir un patinete eléctrico clasificado como vehículo de movilidad personal por una calle autorizada para estos vehículos. ¿Puede hacerlo por razón de su edad?",
+    "ru": "Четырнадцатилетний подросток хочет управлять электросамокатом, относящимся к средствам индивидуальной мобильности, на улице, где движение таких средств разрешено. Позволяет ли его возраст это делать?",
+    "options": [
+      "No, debe tener al menos 15 años",
+      "Sí, si lo acompaña un adulto que va a pie",
+      "Sí, porque no se exige permiso B"
+    ],
+    "optionsRu": [
+      "Нет, ему должно быть не менее 15 лет",
+      "Да, если рядом пешком идёт взрослый",
+      "Да, поскольку права категории B не требуются"
+    ],
+    "explanationEs": "El reglamento prohíbe conducir vehículos de movilidad personal a los menores de quince años. Que la calle esté autorizada o que no se exija permiso B no cambia esa edad mínima.",
+    "explanation": "Регламент запрещает управление средствами индивидуальной мобильности лицам младше пятнадцати лет. Разрешение движения на улице или отсутствие требования иметь права B не отменяет минимальный возраст.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-8",
+    "article": "RGC, art. 155.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возраст, вид транспорта и разрешённая улица указаны в условии."
+    }
+  },
+  {
+    "id": "urban-vmp-arm-manoeuvre",
+    "chapter": 10,
+    "subtopic": "Сигнал манёвра на СИМ",
+    "es": "Un usuario de un vehículo de movilidad personal provisto de indicadores luminosos va a cambiar de dirección en una calle autorizada. Según la regla específica, ¿qué debe utilizar para advertir de la maniobra?",
+    "ru": "Водитель средства индивидуальной мобильности, оснащённого световыми указателями, собирается изменить направление на разрешённой для него улице. Что он обязан использовать для предупреждения о манёвре согласно специальному правилу?",
+    "options": [
+      "Solo el indicador luminoso, en todos los casos",
+      "Únicamente una señal acústica",
+      "El brazo, en la forma reglamentaria"
+    ],
+    "optionsRu": [
+      "Во всех случаях только световой указатель",
+      "Только звуковой сигнал",
+      "Руку, подавая установленный правилами сигнал"
+    ],
+    "explanationEs": "El artículo 155.4 exige que los conductores de estos vehículos anuncien las maniobras con el brazo conforme al artículo 109. La presencia de indicadores luminosos no elimina esa obligación específica.",
+    "explanation": "Статья 155.4 требует от водителей таких средств предупреждать о манёврах рукой в соответствии со статьёй 109. Наличие световых указателей не отменяет этой специальной обязанности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-8",
+    "article": "RGC, arts. 155.4 y 109.2.a",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется выбор способа подачи сигнала, а не распознавание конкретного жеста."
+    }
+  },
+  {
+    "id": "urban-vmp-reduced-mobility",
+    "chapter": 10,
+    "subtopic": "Люди с ограниченной подвижностью",
+    "es": "Una persona con movilidad reducida se desplaza por una zona urbana en un vehículo de movilidad personal, a paso de persona. ¿Qué consideración le atribuye el reglamento a efectos de circulación?",
+    "ru": "Человек с ограниченной подвижностью перемещается по городской зоне на средстве индивидуальной мобильности со скоростью пешехода. Какой статус присваивает ему регламент для целей дорожного движения?",
+    "options": [
+      "Conductor de ciclomotor",
+      "Peatón",
+      "Conductor de automóvil"
+    ],
+    "optionsRu": [
+      "Водитель мопеда",
+      "Пешеход",
+      "Водитель автомобиля"
+    ],
+    "explanationEs": "En este supuesto específico, el reglamento considera peatón a la persona con movilidad reducida que se desplaza en un VMP al paso de una persona. No es una regla general para cualquier usuario de patinete que circule despacio.",
+    "explanation": "В этом особом случае регламент считает пешеходом человека с ограниченной подвижностью, который передвигается на СИМ со скоростью шага. Это правило не распространяется на любого водителя самоката только потому, что он едет медленно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-8",
+    "article": "RGC, art. 155.6",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указаны отличительные условия специального правового статуса, без необходимости в рисунке."
+    }
+  },
+  {
+    "id": "urban-vmp-night-visible-element",
+    "chapter": 10,
+    "subtopic": "Видимость водителя СИМ",
+    "es": "Un usuario de un patinete eléctrico circula de noche por una vía urbana autorizada. Además del alumbrado exigido al vehículo, ¿a qué distancia mínima debe resultar visible su elemento luminoso o reflectante de protección individual?",
+    "ru": "Водитель электросамоката едет ночью по разрешённой городской дороге. Помимо обязательного освещения самого транспорта, с какого минимального расстояния должен быть виден его индивидуальный светящийся или светоотражающий элемент защиты?",
+    "options": [
+      "A 100 metros",
+      "A 50 metros",
+      "A 150 metros"
+    ],
+    "optionsRu": [
+      "Со 100 метров",
+      "С 50 метров",
+      "Со 150 метров"
+    ],
+    "explanationEs": "Entre el ocaso y la salida del sol o con visibilidad sensiblemente reducida, el conductor de un VMP debe usar al menos un elemento luminoso o reflectante de protección individual visible a 150 m como mínimo. El aplazamiento hasta el 1 de octubre de 2027 solo afecta al uso diurno del alumbrado del vehículo.",
+    "explanation": "От заката до восхода или при существенно сниженной видимости водитель СИМ обязан использовать хотя бы один светящийся или светоотражающий элемент индивидуальной защиты, видимый минимум со 150 м. Отсрочка до 1 октября 2027 года касается только использования освещения самого СИМ в дневное время.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.3, RD 518/2026, disp. trans. 3.ª",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется числовая дальность видимости личного элемента, не светотехника транспортного средства."
+    }
+  },
+  {
+    "id": "urban-vmp-helmet-short-trip",
+    "chapter": 10,
+    "subtopic": "Шлем водителя СИМ",
+    "es": "Un adulto utiliza un vehículo de movilidad personal en una calle donde está autorizada su circulación. El recorrido es muy corto y lo hace de día. ¿Qué obligación establece el reglamento respecto al casco?",
+    "ru": "Взрослый управляет средством индивидуальной мобильности на улице, где его движение разрешено. Поездка очень короткая и происходит днём. Какое требование устанавливает регламент к шлему?",
+    "options": [
+      "Debe llevar un casco homologado o certificado, correctamente abrochado",
+      "Solo debe llevar casco si es menor de dieciséis años",
+      "El casco es voluntario en todos los trayectos urbanos cortos"
+    ],
+    "optionsRu": [
+      "Нужно надеть и правильно застегнуть шлем, имеющий одобрение или сертификат",
+      "Шлем нужен только лицам младше шестнадцати лет",
+      "Во всех коротких городских поездках шлем доброволен"
+    ],
+    "explanationEs": "Para los conductores de VMP existe una obligación específica de utilizar casco homologado o certificado y abrochado. Ni la duración del trayecto ni la luz del día eliminan esa exigencia.",
+    "explanation": "Для водителей СИМ установлено отдельное требование использовать правильно застёгнутый шлем, имеющий одобрение или сертификат. Ни короткая поездка, ни светлое время суток не отменяют обязанность.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вид транспорта, возраст и условия поездки полностью описаны."
+    }
+  },
+  {
+    "id": "urban-cycle-professional-helmet",
+    "chapter": 10,
+    "subtopic": "Шлем профессионального велосипедиста",
+    "es": "Una repartidora adulta realiza su trabajo en bicicleta por una vía urbana. No sale del poblado. ¿Está obligada a utilizar un casco de protección homologado o certificado correctamente abrochado?",
+    "ru": "Совершеннолетняя женщина работает курьером и развозит заказы на велосипеде по городским улицам. Обязана ли она надевать и правильно застёгивать одобренный или сертифицированный защитный шлем?",
+    "options": [
+      "Sí, porque desarrolla una actividad profesional circulando en bicicleta",
+      "Solo si circula durante la noche",
+      "No, porque tiene más de dieciséis años"
+    ],
+    "optionsRu": [
+      "Да, поскольку она осуществляет профессиональную деятельность, передвигаясь на велосипеде",
+      "Только если она едет ночью",
+      "Нет, поскольку ей больше шестнадцати лет"
+    ],
+    "explanationEs": "La obligación de casco de los ciclistas profesionales se extiende a vías urbanas y travesías. La edad adulta no los exime de esa regla durante su actividad profesional.",
+    "explanation": "Для велосипедистов, осуществляющих профессиональную деятельность, обязанность использовать шлем распространяется на городские дороги и участки дорог через населённые пункты. Совершеннолетие не освобождает от этого требования во время работы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Профессиональный характер поездки, возраст и городская дорога явно указаны."
+    }
+  },
+  {
+    "id": "pedestrian-led-group-right",
+    "chapter": 10,
+    "subtopic": "Организованная группа пешеходов",
+    "es": "Un grupo de peatones va dirigido por un monitor a pie por una carretera sin zona peatonal practicable. Los dos arcenes son utilizables. ¿Por qué lado debe circular el grupo en el sentido de su marcha?",
+    "ru": "Организованная группа пешеходов под руководством сопровождающего идёт по дороге без пригодной пешеходной зоны. Обе обочины пригодны. По какой стороне по ходу движения должна идти группа?",
+    "options": [
+      "Por el lado izquierdo, como regla sin excepciones",
+      "Por cualquiera de los lados indistintamente",
+      "Por el lado derecho"
+    ],
+    "optionsRu": [
+      "По левой стороне, как правило без исключений",
+      "По любой стороне без разницы",
+      "По правой стороне"
+    ],
+    "explanationEs": "Los grupos dirigidos por una persona deben circular por la derecha y obedecer las señales y las órdenes de los agentes. Es un supuesto diferente del peatón que camina solo.",
+    "explanation": "Организованные группы под руководством одного человека должны идти по правой стороне и выполнять требования сигналов и указания регулировщиков. Это не то же правило, которое применяется к одиночному пешеходу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a122",
+    "article": "RGC, art. 122.2.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Прямо указано наличие руководителя группы и пригодных обочин."
+    }
+  },
+  {
+    "id": "pedestrian-group-night-lights",
+    "chapter": 10,
+    "subtopic": "Обозначение группы пешеходов",
+    "es": "Un grupo de peatones circula por el arcén de una carretera interurbana durante la noche. Además de los elementos individuales exigibles, ¿qué colores deben mostrar las luces que delimitan el grupo hacia delante y hacia atrás?",
+    "ru": "Группа пешеходов движется ночью по обочине загородной дороги. Помимо обязательных индивидуальных элементов видимости, какого цвета должны быть огни, обозначающие группу спереди и сзади?",
+    "options": [
+      "Amarillo hacia delante y hacia atrás, sin posibilidad de usar rojo",
+      "Blanco o amarillo hacia delante y rojo hacia atrás",
+      "Rojo hacia delante y blanco hacia atrás"
+    ],
+    "optionsRu": [
+      "Жёлтые спереди и сзади, без возможности использовать красный",
+      "Белые или жёлтые спереди и красные сзади",
+      "Красные спереди и белые сзади"
+    ],
+    "explanationEs": "Además de los elementos individuales, el grupo debe llevar en el lado más próximo al centro de la calzada las luces que permitan reconocer su posición y dimensiones. Hacia el frente son blancas o amarillas y hacia atrás rojas.",
+    "explanation": "Кроме индивидуальных элементов, группа должна нести со стороны, ближайшей к центру проезжей части, огни, позволяющие определить её положение и размеры. Вперёд они светят белым или жёлтым, назад — красным.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a123",
+    "article": "RGC, art. 123.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.26.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется сочетание цветов при прямо заданном движении группы ночью за городом."
+    }
   }
 ];
