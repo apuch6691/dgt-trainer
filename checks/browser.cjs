@@ -49,6 +49,10 @@ async function main() {
       assert.equal(await page.locator('.option-ru:visible').count(),3);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await page.locator('.answer').nth(await page.evaluate(() => items[i][5])).click();
+      assert.ok(await page.evaluate(() => {
+        const row = editorialRecords[items[i].id];
+        return document.querySelector('#feedback').firstChild.textContent === 'Верно. ' + row.explanation;
+      }));
       await page.locator('#next').click();
     }
     assert.ok((await page.locator('#app').innerText()).includes(bankSize+' / '+bankSize));

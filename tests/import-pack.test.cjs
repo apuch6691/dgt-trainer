@@ -14,7 +14,13 @@ test('invalid packages and normalized duplicates are rejected before acceptance'
     q => q.optionsRu[2] = q.optionsRu[0].toUpperCase(), q => q.ru = q.es,
     q => q.source = 'https://dgt.es.example.org/rule', q => q.reviewed = '2026-02-31',
     q => q.rights = 'unknown', q => q.effective = '2099-01-01', q => q.es = '<b>test</b>',
-    q => q.visual = {src:'../example.svg', alt:'Схема'}, q => delete q.explanationEs
+    q => q.visual = {src:'../example.svg', alt:'Схема'}, q => delete q.explanation,
+    q => q.explanation = 'Solo español', q => q.explanation = ' ',
+    q => { delete q.explanation; q.explanationEs = 'Texto'; },
+    q => delete q.es, q => delete q.ru, q => delete q.optionsRu,
+    q => q.explanationEn = 'Unknown field', q => q.explanationEs = null,
+    q => q.explanationEs = '  ', q => q.explanationEs = 'Только русский',
+    q => q.explanationEs = '<b>Texto</b>', q => q.explanationEs = 'Dos\nlíneas'
   ]) {
     const pack = structuredClone(template);
     change(pack.questions[0]);
@@ -23,6 +29,17 @@ test('invalid packages and normalized duplicates are rejected before acceptance'
   const pack = structuredClone(template);
   pack.questions.push({...pack.questions[0],id:'another-id',es:pack.questions[0].es.toUpperCase()});
   assert.throws(() => validate(pack,[],'1.0.0','2026-12-11'),/Duplicate/);
+});
+
+test('v1 accepts a mix of Russian-only and legacy explanations without filling absent fields', () => {
+  const pack = structuredClone(template);
+  assert.ok(!Object.hasOwn(pack.questions[0],'explanationEs'));
+  pack.questions.push({...pack.questions[0], id:'legacy-example', es:'Otra pregunta', ru:'Другой вопрос',
+    explanationEs:'Explicación anterior'});
+  const {rows} = validate(pack,[],'1.0.0','2026-12-11');
+  assert.equal(rows[0].explanation,pack.questions[0].explanation);
+  assert.ok(!Object.hasOwn(rows[0],'explanationEs'));
+  assert.equal(rows[1].explanationEs,'Explicación anterior');
 });
 
 test('dry run, digest, atomic append, runtime mapping and repeated import', t => {
@@ -56,7 +73,8 @@ test('dry run, digest, atomic append, runtime mapping and repeated import', t =>
   assert.deepEqual(after.at(-1).illustration,{...pack.questions[0].visual, solution:false});
   assert.equal(after.at(-1).chapter,4);
   assert.equal(after.at(-1).answer,1);
-  assert.equal(after.at(-1).explanationEs,pack.questions[0].explanationEs);
+  assert.equal(after.at(-1).explanation,pack.questions[0].explanation);
+  assert.ok(!Object.hasOwn(after.at(-1),'explanationEs'));
   assert.throws(()=>run([file,'--accept',checked.sha256],dir),/Duplicate/);
   assert.deepEqual(bank(),after);
 });

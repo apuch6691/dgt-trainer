@@ -24,8 +24,23 @@ const legacyExamKeys = new Map([
 ]);
 
 function snapshotQuestion(q) {
-  return {id:q.id, prompt:q[0], choices:q.slice(2,5), key:q[5], explanation:q[6],
+  return {id:q.id, prompt:q[0], choices:q.slice(2,5), key:q[5], explanation:q[6], explanationLanguage:'ru',
     topic:L[examTopic(q.id)][0], illustration:q.illustration || null};
+}
+
+// Older snapshots stored either RU or ES + " — " + RU. Read them without
+// rewriting history or replacing the saved explanation with a later revision.
+function examExplanation(q) {
+  const text = q.explanation;
+  if (q.explanationLanguage === 'ru' || text === editorialRecords[q.id]?.explanation) return text;
+  const es = editorialRecords[q.id]?.explanationEs;
+  if (es && text.startsWith(es + ' — ')) return text.slice(es.length + 3);
+  // The question may have changed or left the bank. Preserve Russian dashes and abbreviations.
+  const split = text.indexOf(' — ');
+  if (split < 0) return text;
+  const prefix = text.slice(0, split);
+  const rest = text.slice(split + 3);
+  return /[a-záéíóúñ]/.test(prefix) && !/[а-яё]/i.test(prefix) && /[а-яё]/i.test(rest) ? rest : text;
 }
 
 function validSnapshot(q, id) {
@@ -192,7 +207,7 @@ function renderExam(data, notice = '') {
         const p = document.createElement('p');
         const answer = entry.answers[entry.ids.indexOf(id)];
         p.textContent = q.topic + ' · ' + q.prompt + ' · Ваш ответ: ' +
-          (answer === null ? 'пропущен' : q.choices[answer]) + ' · Верно: ' + q.choices[q.key] + '. ' + q.explanation;
+          (answer === null ? 'пропущен' : q.choices[answer]) + ' · Верно: ' + q.choices[q.key] + '. ' + examExplanation(q);
         details.append(p);
       }
       app.append(details);

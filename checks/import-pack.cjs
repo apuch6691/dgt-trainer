@@ -6,9 +6,11 @@ const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const norm = s => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-function fields(obj, names) {
+function fields(obj, names, optional = []) {
+  const required = names.split(' ');
   if (!obj || Array.isArray(obj) || typeof obj !== 'object' ||
-      Object.keys(obj).sort().join(' ') !== names.split(' ').sort().join(' '))
+      required.some(key => !Object.hasOwn(obj, key)) ||
+      Object.keys(obj).some(key => !required.includes(key) && !optional.includes(key)))
     throw Error('Expected fields: ' + names);
 }
 
@@ -35,8 +37,9 @@ function validate(pack, bank, revision, today, dir = root) {
   const seen = [...bank], rows = [], matches = [];
   for (const [i, q] of pack.questions.entries()) {
     try {
-      fields(q, 'id chapter subtopic es ru options optionsRu correct explanationEs explanation source article effective reviewed rights visual');
-      for (const key of ['id','subtopic','es','ru','explanationEs','explanation','source','article']) plain(q[key]);
+      fields(q, 'id chapter subtopic es ru options optionsRu correct explanation source article effective reviewed rights visual', ['explanationEs']);
+      for (const key of ['id','subtopic','es','ru','explanation','source','article']) plain(q[key]);
+      if (Object.hasOwn(q,'explanationEs')) plain(q.explanationEs);
       if (!/^[a-z][a-z0-9]*(?:-[a-z0-9]+)+$/.test(q.id) || !Number.isInteger(q.chapter) ||
           q.chapter < 1 || q.chapter > 16 || !['A','B','C'].includes(q.correct) || q.rights !== 'original')
         throw Error('Invalid ID, chapter, key or rights');
@@ -52,7 +55,7 @@ function validate(pack, bank, revision, today, dir = root) {
         const opts = q[key];
         if (!Array.isArray(opts) || opts.length !== 3) throw Error(key + ': expected three options');
         opts.forEach(plain);
-        if (!letters.test(q[stem]) || !letters.test(q[explanation]) ||
+        if (!letters.test(q[stem]) || (Object.hasOwn(q,explanation) && !letters.test(q[explanation])) ||
             opts.some(s => !norm(s) || (key === 'options' && /[а-яё]/i.test(s))) || new Set(opts.map(norm)).size !== 3) throw Error(key + ': language or duplicate choices');
       }
       const duplicate = seen.find(other => other.id === q.id || norm(other.es) === norm(q.es) || norm(other.ru) === norm(q.ru));

@@ -1,4 +1,4 @@
-const C='dgt-v0290';
+const C='dgt-v0300';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./imported-questions.js','./figures/pass-tram-centre.svg','./figures/pass-shared-middle.svg','./figures/pass-junction-r3.svg','./figures/pass-separated-bend.svg','./figures/pass-fallen-rock.svg','./figures/drive-front-slip.svg','./figures/drive-rear-slip.svg','./figures/emergency-corridor-middle.svg','./figures/cycle-follow-gap.svg','./figures/cycle-wait-box.svg','./figures/load-front-projection.svg','./figures/parking-clearance-line.svg','./bank.js','./road-safety-questions.js','./incident-visibility-questions.js','./fundamentals-questions.js','./mobility-questions.js','./document-questions.js','./speed-questions.js','./manoeuvre-questions.js','./figures/man-lane-paired-lines.svg',
   './figures/man-park-cycle.svg',

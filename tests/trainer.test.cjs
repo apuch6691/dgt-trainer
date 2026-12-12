@@ -188,13 +188,17 @@ test('each published ID has exactly one accepted editorial record', () => {
   assert.deepEqual(accepted, ids);
 });
 
-test('manoeuvre feedback shows each approved explanation in Spanish and Russian', () => {
+test('training and mistake feedback show only the Russian explanation for every question', () => {
   const {run, answers, button} = openApp();
-  for (const q of run('manoeuvreQuestions')) {
-    run('start([Q.find(item => item.id === ' + JSON.stringify(q.id) + ')])');
-    answers[q.answer].onclick();
-    const feedback = button('feedback').textContent;
-    assert.ok(q.explanationEs && feedback.includes(q.explanationEs), q.id + ' ES');
-    assert.ok(q.explanation && feedback.includes(q.explanation), q.id + ' RU');
+  const bank = run('questionBank');
+  assert.ok(bank.some(q => q.explanationEs));
+  assert.ok(bank.some(q => !q.explanationEs));
+  for (const [i,q] of bank.entries()) {
+    for (const correct of [true,false]) {
+      run('start([Q[' + i + ']])');
+      answers[correct ? q.answer : (q.answer+1)%3].onclick();
+      const prefix = correct ? 'Верно. ' : 'Ошибка. Правильный ответ — ' + q.options[q.answer] + '. ';
+      assert.equal(button('feedback').textContent, prefix + q.explanation, q.id);
+    }
   }
 });

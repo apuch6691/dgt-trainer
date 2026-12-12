@@ -13,7 +13,7 @@ function harness(initial) {
   const storage = new Map(initial === undefined ? [] : [[key, initial]]);
   const nodes = new Map();
   const events = {};
-  const node = () => ({append(){}, setAttribute(){}});
+  const node = () => ({children:[], append(child){this.children.push(child)}, setAttribute(){}});
   const app = {...node(), prepend(){}, innerHTML:''};
   function button(id) {
     if (!nodes.has(id)) nodes.set(id,node());
@@ -127,6 +127,30 @@ test('a resumed snapshot keeps its question, choices and grading after a removal
   assert.match(h.app.innerHTML, /Pregunta guardada/);
   await h.run("changeExam('finish', examData().active.token)");
   assert.deepEqual(h.saved().history[0].mistakes, []);
+});
+
+test('old exam results show only saved Russian explanations without rewriting snapshots', async () => {
+  const h = harness();
+  const active = h.sheet();
+  assert.equal(active.questions[0].explanationLanguage,'ru');
+  const saved = 'MMA — разрешённая масса. Пример — 2200 кг.';
+  for (const q of active.questions) delete q.explanationLanguage;
+  active.questions[0].explanation = 'Texto anterior. — ' + saved;
+  active.questions[1].explanation = saved;
+  active.questions[2].explanation = 'Texto anterior. — Правило — исключение.';
+  const first = active.ids[0];
+  h.run('editorialRecords[' + JSON.stringify(first) + '] = {chapter:0, explanationEs:"Texto anterior.", explanation:"Новая редакция"}');
+  h.storage.set(key, JSON.stringify({active,history:[]}));
+  await h.run("changeExam('open')");
+  await h.run("changeExam('finish', examData().active.token)");
+  const result = h.saved().history[0];
+  assert.deepEqual(result.questions,active.questions);
+  const review = h.app.children.at(-1).children.slice(1).map(p=>p.textContent);
+  assert.equal(review.length,30);
+  assert.ok(review[0].endsWith(saved) && review[1].endsWith(saved));
+  assert.ok(review[2].endsWith('Правило — исключение.'));
+  assert.ok(review.every(text=>!text.includes('Texto anterior.') && !text.includes('Новая редакция')));
+  assert.equal(h.run("examExplanation({id:'removed', explanationLanguage:'ru', explanation:'Stop — остановка'})"), 'Stop — остановка');
 });
 
 test('legacy sheets migrate with original keys and a mismatched key blocks even expiry', async () => {
