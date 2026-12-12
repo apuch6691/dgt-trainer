@@ -3361,5 +3361,592 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Проверяется сочетание цветов при прямо заданном движении группы ночью за городом."
     }
+  },
+  {
+    "id": "illum-width-marker-lights",
+    "chapter": 12,
+    "subtopic": "Контурные огни широкого транспорта",
+    "es": "Un vehículo de 2,20 m de anchura circula de noche. Además de las luces de posición y del alumbrado que corresponda a la vía, ¿qué luces debe llevar encendidas por su anchura?",
+    "ru": "Транспортное средство шириной 2,20 м движется ночью. Какие огни, помимо габаритных огней и освещения, соответствующего дороге, необходимо включить из-за его ширины?",
+    "options": [
+      "Las luces de emergencia",
+      "Las luces antiniebla traseras",
+      "Las luces de gálibo"
+    ],
+    "optionsRu": [
+      "Аварийную световую сигнализацию",
+      "Задние противотуманные огни",
+      "Контурные огни (luces de gálibo)"
+    ],
+    "explanationEs": "La anchura supera 2,10 m. El alumbrado de gálibo permite identificar la anchura del vehículo y se añade al de posición en esta situación.",
+    "explanation": "Ширина превышает 2,10 м. В этой ситуации контурные огни (luces de gálibo), обозначающие ширину транспортного средства, дополняют обычные габаритные огни.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a99",
+    "article": "RGC, art. 99.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ширина и условия движения указаны числом и текстом."
+    }
+  },
+  {
+    "id": "illum-exact-forty-dipped",
+    "chapter": 12,
+    "subtopic": "Ближний свет при 40 км/ч",
+    "es": "De noche, en una carretera interurbana insuficientemente iluminada, conduce un turismo a 40 km/h exactos con las luces de posición y de cruce encendidas. ¿Es correcto circular así sin encender las luces de carretera?",
+    "ru": "Ночью вы ведёте легковой автомобиль по недостаточно освещённой загородной дороге со скоростью ровно 40 км/ч. Включены габаритные огни и ближний свет. Разрешено ли ехать так без дальнего света?",
+    "options": [
+      "No, debe usar solo las luces de posición",
+      "No, a partir de 40 km/h es obligatorio el de carretera",
+      "Sí, a esa velocidad puede utilizar el de cruce"
+    ],
+    "optionsRu": [
+      "Нет, нужно использовать только габаритные огни",
+      "Нет, начиная с 40 км/ч обязателен дальний свет",
+      "Да, при такой скорости можно использовать ближний свет"
+    ],
+    "explanationEs": "A 40 km/h, si no usa las largas, debe llevar el alumbrado de cruce. Por encima de 40 km/h debe usar las largas si dispone de ellas, salvo que corresponda el cruce, por ejemplo por riesgo de deslumbramiento.",
+    "explanation": "При скорости ровно 40 км/ч нужен ближний свет, если дальний выключен. На такой дороге при скорости выше 40 км/ч включают дальний свет, если он предусмотрен и нет оснований перейти на ближний, например риска ослепления.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a100",
+    "article": "RGC, art. 100.1 y 101.2.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Порог скорости задан точно; рисунок не меняет условие."
+    }
+  },
+  {
+    "id": "illum-combined-high-low",
+    "chapter": 12,
+    "subtopic": "Совместное использование света",
+    "es": "En una carretera interurbana oscura no existe riesgo de deslumbrar. El alumbrado de carretera está permitido y el sistema homologado del turismo permite mantener también el de cruce. ¿Se pueden utilizar ambos simultáneamente?",
+    "ru": "На тёмной загородной дороге нет риска ослепления. Дальний свет разрешён, а одобренная система освещения автомобиля позволяет одновременно оставить ближний. Можно ли использовать оба?",
+    "options": [
+      "Sí",
+      "Solo durante una ráfaga de advertencia",
+      "No, siempre es obligatorio apagar el de cruce"
+    ],
+    "optionsRu": [
+      "Да",
+      "Только при кратковременном световом сигнале",
+      "Нет, всегда необходимо выключать ближний"
+    ],
+    "explanationEs": "El reglamento permite utilizar el alumbrado de carretera junto con el de cruce cuando procede usar las largas.",
+    "explanation": "Регламент допускает совместную работу дальнего и ближнего света, когда использование дальнего разрешено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a100",
+    "article": "RGC, art. 100.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос проверяет совместимость двух режимов освещения."
+    }
+  },
+  {
+    "id": "illum-glare-other-road",
+    "chapter": 12,
+    "subtopic": "Ослепление на соседней дороге",
+    "es": "Con las luces de carretera encendidas, observa que pueden deslumbrar a un conductor que circula por una vía distinta, paralela y próxima a la suya. ¿Debe pasar a cruce?",
+    "ru": "При включённом дальнем свете вы замечаете, что можете ослепить водителя, едущего по другой, близко расположенной параллельной дороге. Нужно ли переключиться на ближний?",
+    "options": [
+      "Solo si el otro conductor hace una señal luminosa",
+      "No, porque no utiliza la misma vía",
+      "Sí, tan pronto como advierta esa posibilidad"
+    ],
+    "optionsRu": [
+      "Только если другой водитель подаст световой сигнал",
+      "Нет, ведь он едет по другой дороге",
+      "Да, как только обнаружится такая возможность"
+    ],
+    "explanationEs": "La prevención del deslumbramiento protege también a los usuarios de otras vías. No hay que esperar a que el otro conductor avise.",
+    "explanation": "Запрет ослепления распространяется и на участников движения на других дорогах. Ждать сигнала от другого водителя не нужно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a102",
+    "article": "RGC, art. 102.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указано, что дороги разные и риск ослепления уже обнаружен."
+    }
+  },
+  {
+    "id": "illum-motorcycle-day",
+    "chapter": 12,
+    "subtopic": "Дневной свет мотоцикла",
+    "es": "Una motocicleta circula por una calle urbana a pleno sol. Según la regla de alumbrado diurno del RGC, ¿qué luz debe llevar encendida?",
+    "ru": "Мотоцикл движется по городской улице в ясный солнечный день. Какой свет необходимо включить согласно правилу дневного освещения RGC?",
+    "options": [
+      "La luz antiniebla trasera",
+      "La luz de cruce",
+      "Únicamente la luz de posición"
+    ],
+    "optionsRu": [
+      "Задний противотуманный огонь",
+      "Ближний свет",
+      "Только габаритные огни"
+    ],
+    "explanationEs": "Las motocicletas deben utilizar el alumbrado de cruce también durante el día, tanto en poblado como fuera de él.",
+    "explanation": "Мотоциклы должны использовать ближний свет и днём, как в населённых пунктах, так и за их пределами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a104",
+    "article": "RGC, art. 104.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип транспорта и дневное время явно названы."
+    }
+  },
+  {
+    "id": "illum-adjacent-contraflow",
+    "chapter": 12,
+    "subtopic": "Ближний свет рядом с временной встречной полосой",
+    "es": "De día conduce el turismo amarillo por un carril de su sentido habitual, inmediatamente contiguo a otro habilitado temporalmente para el sentido contrario. Aunque no entra en ese carril temporal, ¿qué alumbrado mínimo debe utilizar?",
+    "ru": "Днём вы едете на жёлтой машине по полосе обычного направления, непосредственно соседней с полосой, временно отведённой для встречного движения. Какое освещение необходимо использовать, даже если вы не въезжаете на временную полосу?",
+    "options": [
+      "Solo las luces de circulación diurna",
+      "Ninguno si hace sol",
+      "El de cruce"
+    ],
+    "optionsRu": [
+      "Только дневные ходовые огни",
+      "Никакое, если светит солнце",
+      "Ближний свет"
+    ],
+    "explanationEs": "La exigencia de cruce alcanza al carril de sentido normal que está justo al lado del habilitado para el sentido contrario.",
+    "explanation": "Требование ближнего света распространяется и на полосу обычного направления, непосредственно соседнюю с временной встречной полосой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a41",
+    "article": "RGC, art. 41.1 y 104.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pace-adjacent-two.svg",
+      "alt": "Жёлтый автомобиль едет по обычной полосе рядом с конусами. Слева от конусов навстречу едет голубая машина.",
+      "solution": false
+    },
+    "artworkRevision": "0.27.0",
+    "visualReview": {
+      "src": "figures/pace-adjacent-two.svg",
+      "alt": "Жёлтый автомобиль едет по обычной полосе рядом с конусами. Слева от конусов навстречу едет голубая машина."
+    }
+  },
+  {
+    "id": "illum-rear-fog-clearing",
+    "chapter": 12,
+    "subtopic": "Выключение заднего противотуманного света",
+    "es": "La niebla espesa desaparece y queda una lluvia ligera que no reduce sensiblemente la visibilidad. ¿Qué debe hacer con el antiniebla trasero que llevaba encendido?",
+    "ru": "Густой туман рассеялся, остался слабый дождь, не ухудшающий видимость заметно. Что нужно сделать с ранее включённым задним противотуманным огнём?",
+    "options": [
+      "Apagarlo",
+      "Mantenerlo encendido hasta terminar el viaje",
+      "Sustituirlo por las luces de emergencia"
+    ],
+    "optionsRu": [
+      "Выключить его",
+      "Оставить включённым до конца поездки",
+      "Заменить его аварийной сигнализацией"
+    ],
+    "explanationEs": "El antiniebla trasero se reserva para condiciones especialmente desfavorables. Cuando estas terminan, debe apagarse para no molestar a los demás.",
+    "explanation": "Задний противотуманный огонь предназначен для особенно неблагоприятных условий. Когда они заканчиваются, его следует выключить, чтобы не мешать другим.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a106",
+    "article": "RGC, art. 106.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Изменение видимости описано однозначно."
+    }
+  },
+  {
+    "id": "illum-front-fog-not-mandatory",
+    "chapter": 12,
+    "subtopic": "Выбор освещения при ухудшении видимости",
+    "es": "Durante el día, una lluvia intensa reduce sensiblemente la visibilidad. Su turismo lleva las luces de posición y de cruce. ¿Es obligatorio añadir los antiniebla delanteros?",
+    "ru": "Днём сильный дождь заметно ухудшает видимость. На автомобиле включены габаритные огни и ближний свет. Обязательно ли дополнительно включить передние противотуманные фары?",
+    "options": [
+      "No, con las luces de posición y de cruce es suficiente para el alumbrado delantero",
+      "Sí, pero solo si se apagan las luces de posición",
+      "Sí, siempre que llueva intensamente"
+    ],
+    "optionsRu": [
+      "Нет, для освещения спереди достаточно габаритных огней и ближнего света",
+      "Да, но только после выключения габаритных огней",
+      "Да, всегда при сильном дожде"
+    ],
+    "explanationEs": "Para estas condiciones, el reglamento permite elegir entre antiniebla delantero, cruce o carretera según proceda. El delantero no es obligatorio si se utiliza el cruce; las luces de posición siguen siendo exigibles.",
+    "explanation": "При таких условиях регламент допускает передние противотуманные фары, ближний или дальний свет в зависимости от обстановки. При включённом ближнем передние противотуманные не обязательны; габаритные огни остаются необходимыми.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a106",
+    "article": "RGC, art. 99.1 y 106.1 y 2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Перечислены работающие фары и погодные условия."
+    }
+  },
+  {
+    "id": "illum-urban-stop-position",
+    "chapter": 12,
+    "subtopic": "Габаритные огни при остановке в городе",
+    "es": "De noche hace una parada voluntaria de 40 segundos en la calzada junto al bordillo de una calle urbana bien iluminada, sin que sea travesía. Permanece al volante. ¿Puede apagar las luces de posición amparándose en la excepción prevista para los vehículos estacionados?",
+    "ru": "Ночью вы добровольно остановились на 40 секунд на проезжей части у бордюра хорошо освещённой городской улицы, не являющейся travesía. Вы остаётесь за рулём. Можно ли выключить габаритные огни, воспользовавшись исключением для машин на стоянке?",
+    "options": [
+      "No, esa excepción se refiere al estacionamiento",
+      "Sí, porque la parada dura menos de dos minutos",
+      "Sí, si deja encendidas solo las luces de emergencia"
+    ],
+    "optionsRu": [
+      "Нет, это исключение относится к стоянке",
+      "Да, потому что остановка длится меньше двух минут",
+      "Да, если оставить только аварийную сигнализацию"
+    ],
+    "explanationEs": "La excepción de la calle urbana bien iluminada se aplica a los vehículos estacionados. Una parada voluntaria inferior a dos minutos sin abandonar el vehículo no es estacionamiento.",
+    "explanation": "Исключение для хорошо освещённой городской улицы относится к стоянке. Добровольная остановка менее двух минут, при которой водитель не покидает машину, стоянкой не является.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a105",
+    "article": "RGC, art. 105.1 y 3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Продолжительность, вид дороги и нахождение водителя заданы."
+    }
+  },
+  {
+    "id": "rescue-minor-injury-exception",
+    "chapter": 15,
+    "subtopic": "Условия вызова полиции при ДТП",
+    "es": "En un accidente solo se han producido heridas claramente leves. Ya se ha atendido a los afectados, se ha restablecido la seguridad de la circulación y ninguna persona implicada solicita la presencia de agentes. ¿Es obligatorio avisar a los agentes y permanecer esperando su llegada por ese motivo?",
+    "ru": "В ДТП имеются только явно лёгкие травмы. Пострадавшим уже оказана помощь, безопасность движения восстановлена, никто из участников не просит вызвать сотрудников полиции. Обязательно ли по этой причине вызывать их и оставаться в ожидании?",
+    "options": [
+      "Sí, basta cualquier herida para exigir siempre su presencia",
+      "Sí, salvo que ambos vehículos tengan el mismo seguro",
+      "No, concurren las condiciones de la excepción"
+    ],
+    "optionsRu": [
+      "Да, при любой травме всегда необходимо их присутствие",
+      "Да, кроме случая, когда обе машины застрахованы в одной компании",
+      "Нет, выполнены условия исключения"
+    ],
+    "explanationEs": "La excepción exige lesiones claramente leves, circulación segura y que ningún implicado solicite a los agentes. No elimina las demás obligaciones de auxilio e identificación.",
+    "explanation": "Исключение требует явно лёгких травм, восстановленной безопасности движения и отсутствия просьбы участников о вызове полиции. Другие обязанности по помощи и предоставлению данных сохраняются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
+    "article": "RGC, art. 129.2.e",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все три условия исключения описаны."
+    }
+  },
+  {
+    "id": "rescue-vehicle-data-request",
+    "chapter": 15,
+    "subtopic": "Обмен данными автомобиля",
+    "es": "Tras un choque con daños materiales ya ha comunicado su identidad al otro implicado. Este le pide además los datos de su vehículo. ¿Debe proporcionárselos?",
+    "ru": "После столкновения с материальным ущербом вы уже сообщили другому участнику свои личные данные. Он просит также данные вашего транспортного средства. Нужно ли их предоставить?",
+    "options": [
+      "Sí, si se los solicita otra persona implicada",
+      "Solo después de que una aseguradora determine la culpa",
+      "No, basta con haber comunicado el nombre"
+    ],
+    "optionsRu": [
+      "Да, если их просит другой участник ДТП",
+      "Только после установления виновного страховой компанией",
+      "Нет, достаточно уже сообщённого имени"
+    ],
+    "explanationEs": "La identificación personal y la entrega de datos del vehículo a petición de otro implicado son obligaciones distintas.",
+    "explanation": "Сообщение личных данных и предоставление данных машины по просьбе другого участника — отдельные обязанности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
+    "article": "RGC, art. 129.2.g",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Отличие между личными данными и данными машины указано прямо."
+    }
+  },
+  {
+    "id": "rescue-evidence-safety-exception",
+    "chapter": 15,
+    "subtopic": "Безопасность важнее сохранения следов",
+    "es": "Hay un herido grave tras un accidente. Una pieza desprendida crea peligro inmediato para la circulación. Es posible retirarla sin ponerse en peligro, pero se modificará una prueba útil. ¿Qué criterio debe seguir?",
+    "ru": "После ДТП есть тяжелораненый. Отделившаяся деталь создаёт непосредственную опасность для движения. Её можно безопасно убрать, но при этом изменится полезное для расследования вещественное доказательство. Как поступить?",
+    "options": [
+      "Moverla únicamente si lo autoriza la aseguradora",
+      "Eliminar el peligro; la conservación de pruebas no debe comprometer la seguridad",
+      "Mantener la pieza en su sitio aunque pueda provocar otro accidente"
+    ],
+    "optionsRu": [
+      "Убрать её только с разрешения страховой компании",
+      "Устранить опасность: сохранение доказательств не должно угрожать безопасности",
+      "Оставить деталь на месте, даже если она может вызвать новое ДТП"
+    ],
+    "explanationEs": "La conservación del estado de las cosas tiene una excepción cuando perjudica la seguridad de los heridos o de la circulación. Debe evitarse un segundo siniestro.",
+    "explanation": "Сохранение обстановки ДТП имеет исключение, если оно угрожает пострадавшим или движению. Необходимо предотвратить новое происшествие.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
+    "article": "RGC, art. 129.2.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Противопоставление безопасности и доказательств задано текстом."
+    }
+  },
+  {
+    "id": "rescue-witness-necessary-aid",
+    "chapter": 15,
+    "subtopic": "Обязанность свидетеля помочь",
+    "es": "Presencia un accidente con un herido. No hay agentes ni servicios de emergencia y nadie parece haber pedido ayuda. Desde un lugar seguro puede telefonear al 112. ¿Qué debe hacer?",
+    "ru": "Вы стали свидетелем ДТП с пострадавшим. Полиции и экстренных служб нет, и, судя по всему, помощь ещё никто не вызвал. Из безопасного места можно позвонить по номеру 112. Что необходимо сделать?",
+    "options": [
+      "Solicitar ayuda y colaborar en lo que sea seguro y posible",
+      "Continuar porque solo deben ayudar los implicados",
+      "Esperar a que llegue un familiar del herido"
+    ],
+    "optionsRu": [
+      "Вызвать помощь и содействовать в безопасных и доступных пределах",
+      "Продолжить движение: помогать обязаны только участники ДТП",
+      "Ждать приезда родственника пострадавшего"
+    ],
+    "explanationEs": "El deber de auxilio no se limita a los implicados. También afecta a quienes presencian el accidente cuando su colaboración es necesaria.",
+    "explanation": "Обязанность помощи распространяется не только на участников ДТП, но и на свидетелей, когда их содействие необходимо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
+    "article": "RGC, art. 129.1 y 3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Необходимость помощи и безопасная возможность звонка указаны."
+    }
+  },
+  {
+    "id": "rescue-driveable-no-assistance",
+    "chapter": 15,
+    "subtopic": "Продолжение движения после неисправности",
+    "es": "Ha sufrido una incidencia mecánica ya resuelta. Su turismo puede continuar con total seguridad, no necesita servicio de auxilio ni queda ningún obstáculo. ¿Qué procede?",
+    "ru": "Возникшая техническая неисправность устранена. Автомобиль может совершенно безопасно продолжать движение, техническая помощь не нужна, препятствий нет. Как поступить?",
+    "options": [
+      "Esperar obligatoriamente una grúa",
+      "Mantener el turismo inmóvil hasta que llegue un agente",
+      "Reanudar la marcha de inmediato cuando pueda hacerlo con seguridad"
+    ],
+    "optionsRu": [
+      "Обязательно ждать эвакуатора",
+      "Оставаться на месте до прибытия сотрудника полиции",
+      "Незамедлительно возобновить движение, когда это безопасно"
+    ],
+    "explanationEs": "Un vehículo que puede seguir circulando con seguridad después de una avería debe reanudar la marcha sin demora innecesaria.",
+    "explanation": "Транспортное средство, способное безопасно продолжать движение после неисправности, должно возобновить его без лишней задержки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130",
+    "article": "RGC, art. 130.2",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Неисправность устранена и помощь не требуется."
+    }
+  },
+  {
+    "id": "rescue-driveable-needs-assistance",
+    "chapter": 15,
+    "subtopic": "Съезд с дороги при необходимости техпомощи",
+    "es": "En una autovía detecta una avería que requiere asistencia. Puede llegar con seguridad a la primera salida disponible y los dos arcenes están libres. ¿Por dónde debe dirigirse a esa salida?",
+    "ru": "На дороге autovía вы обнаружили неисправность, требующую технической помощи. До первого доступного съезда можно безопасно доехать, обе обочины свободны. Как следует добраться до съезда?",
+    "options": [
+      "Por el arcén izquierdo hasta encontrar un taller",
+      "Por el arcén derecho, dejando cuanto antes los carriles de circulación",
+      "Por el carril izquierdo con las luces de emergencia"
+    ],
+    "optionsRu": [
+      "По левой обочине до ближайшей мастерской",
+      "По правой обочине, как можно скорее освободив полосы движения",
+      "По левой полосе с аварийной сигнализацией"
+    ],
+    "explanationEs": "Cuando hace falta auxilio pero se puede llegar a la salida con seguridad, el reglamento dispone abandonar los carriles y usar el arcén derecho hasta la primera salida disponible. Si no puede hacerlo, debe detenerse en el arcén derecho o donde menos obstaculice la circulación.",
+    "explanation": "Если нужна техническая помощь, но можно безопасно добраться до съезда, регламент требует освободить полосы и двигаться по правой обочине до первого доступного съезда. Если это невозможно, нужно остановиться на правой обочине или там, где автомобиль создаст наименьшую помеху движению.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130",
+    "article": "RGC, art. 130.2",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указана безопасная возможность доехать до первого съезда."
+    }
+  },
+  {
+    "id": "beacon-connected-domestic",
+    "chapter": 15,
+    "subtopic": "Обязательная подключённая V-16",
+    "es": "En diciembre de 2026, un turismo matriculado en España queda inmovilizado por avería en la calzada de una carretera española. ¿Qué baliza debe utilizar el conductor para señalizarlo?",
+    "ru": "В декабре 2026 года зарегистрированный в Испании легковой автомобиль из-за поломки остановился на проезжей части в Испании и не может продолжить движение. Каким маячком водитель должен обозначить автомобиль?",
+    "options": [
+      "Una V-16 sin conexión certificada antes de 2021",
+      "Cualquier baliza que emita luz amarilla",
+      "Una V-16 conectada de modelo certificado y con servicio de conectividad vigente"
+    ],
+    "optionsRu": [
+      "Маячком V-16 без связи, сертифицированным до 2021 года",
+      "Любым маячком с жёлтым светом",
+      "Маячком V-16 сертифицированной модели с действующей услугой связи"
+    ],
+    "explanationEs": "Desde el 1 de enero de 2026 este turismo debe usar una V-16 conectada. La DGT publica la lista de modelos certificados. Una baliza sin conexión ya no cumple el requisito, aunque se hubiera certificado antes.",
+    "explanation": "С 1 января 2026 года для такого автомобиля нужен подключённый маячок V-16. DGT публикует перечень сертифицированных моделей. Прежняя сертификация маячка без связи больше не даёт права использовать его для этой цели.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16.4 y 7, anexo XII.1.a, RD 159/2021, disp. trans. 1.ª",
+    "effective": "2026-01-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Страна регистрации, тип автомобиля, дата и варианты оснащения заданы текстом."
+    }
+  },
+  {
+    "id": "beacon-high-visible-placement",
+    "chapter": 15,
+    "subtopic": "Размещение V-16",
+    "es": "Con el turismo inmovilizado, puede colocar la baliza V-16 desde el interior sobre su techo sin exponerse al tráfico. ¿Qué criterio debe guiar su colocación?",
+    "ru": "Автомобиль обездвижен. Вы можете установить маячок V-16 из салона на крыше, не подвергаясь опасности от движения. Каким критерием нужно руководствоваться при размещении?",
+    "options": [
+      "Ocultarla detrás del parabrisas para que no se moje",
+      "Colocarla en la parte más alta posible del vehículo y garantizar su máxima visibilidad",
+      "Colocarla a ras del suelo junto a una rueda"
+    ],
+    "optionsRu": [
+      "Спрятать за лобовым стеклом, чтобы не намокла",
+      "Установить на автомобиле как можно выше и обеспечить максимальную видимость",
+      "Поставить у колеса на уровне земли"
+    ],
+    "explanationEs": "La posición alta y visible permite que los demás usuarios detecten la señal. En el supuesto es posible colocarla de forma segura sin salir.",
+    "explanation": "Высокое и хорошо видимое положение помогает другим участникам заметить сигнал. В указанной ситуации маячок можно безопасно установить, не выходя из машины.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16.2",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Возможность установки на крыше без выхода описана."
+    }
+  },
+  {
+    "id": "beacon-independent-phone",
+    "chapter": 15,
+    "subtopic": "Автономная связь V-16",
+    "es": "El teléfono móvil del conductor está descargado. ¿Puede una V-16 conectada reglamentaria y operativa realizar su función de comunicación sin ese teléfono?",
+    "ru": "Телефон водителя разряжен. Может ли исправный подключённый V-16, соответствующий требованиям, передавать данные без этого телефона?",
+    "options": [
+      "No, necesita una aplicación móvil obligatoriamente",
+      "Sí, debe disponer de sus propios elementos de comunicación",
+      "No, solo transmite si está emparejada por Bluetooth"
+    ],
+    "optionsRu": [
+      "Нет, обязательно требуется мобильное приложение",
+      "Да, он должен иметь собственные средства связи",
+      "Нет, передача возможна только через Bluetooth"
+    ],
+    "explanationEs": "La V-16 incorpora sus propios elementos de comunicación. No necesita el móvil ni una aplicación para transmitir la posición. Activarla no llama al 112.",
+    "explanation": "Для передачи координат у V-16 есть собственные средства связи. Телефон и приложение не требуются. Включение маячка не вызывает экстренные службы по номеру 112.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16.6",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условие касается автономности связи, а не внешнего вида."
+    }
+  },
+  {
+    "id": "beacon-deactivation-location",
+    "chapter": 15,
+    "subtopic": "Передача местоположения V-16",
+    "es": "El vehículo averiado ya ha sido retirado a un lugar seguro y se desactiva correctamente la V-16. ¿Qué sucede con el envío periódico de la ubicación una vez comunicada la desactivación?",
+    "ru": "Неисправный автомобиль уже убран в безопасное место, маячок V-16 правильно выключен. Что происходит с периодической передачей местоположения после отправки сообщения о выключении?",
+    "options": [
+      "Cesa el envío de la ubicación",
+      "Continúa durante el resto del día",
+      "Continúa permanentemente hasta agotar la batería"
+    ],
+    "optionsRu": [
+      "Передача местоположения прекращается",
+      "Продолжается до конца дня",
+      "Продолжается до полного разряда батареи"
+    ],
+    "explanationEs": "La V-16 comunica su activación, desactivación y posición. Envía la ubicación cada 100 segundos y deja de enviarla tras comunicar la desactivación.",
+    "explanation": "Маячок V-16 сообщает о включении и выключении и передаёт координаты каждые 100 секунд. После отправки сообщения о выключении передача координат прекращается.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16.4",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Состояние устройства и момент прекращения передачи заданы."
+    }
+  },
+  {
+    "id": "beacon-service-expiry-device",
+    "chapter": 15,
+    "subtopic": "Срок действия связи V-16",
+    "es": "Al comprar una V-16 conectada quiere comprobar hasta qué fecha está incluido el servicio de conectividad. ¿Dónde exige la norma que figure esa fecha?",
+    "ru": "При покупке подключённого V-16 вы хотите проверить, до какой даты включена услуга связи. Где по правилам должна быть указана эта дата?",
+    "options": [
+      "En el envase y en el propio dispositivo",
+      "Únicamente en la factura de compra",
+      "Solo en una aplicación del fabricante"
+    ],
+    "optionsRu": [
+      "На упаковке и на самом устройстве",
+      "Только в чеке о покупке",
+      "Только в приложении производителя"
+    ],
+    "explanationEs": "El precio incluye al menos 12 años de conectividad. La fecha de caducidad del servicio debe figurar tanto en el envase como en la baliza.",
+    "explanation": "В цену включено не менее 12 лет связи. Дату окончания этой услуги обязательно указывают и на упаковке, и на самом маячке.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16.5 y 8",
+    "effective": "2022-12-22",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.27.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о местах нанесения информации, а не о конкретной модели."
+    }
   }
 ];
