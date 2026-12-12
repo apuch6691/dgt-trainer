@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Затор на трёх попутных полосах. Жёлтый автомобиль находится на средней полосе.</title>
+  <rect width="400" height="225" fill="#94b498"/>
+  <rect x="34" width="332" height="225" fill="#475560"/>
+  <path d="M56 0v225M344 0v225" stroke="#fff9ed" stroke-width="3"/>
+  <path d="M152 0v225M248 0v225" stroke="#fff9ed" stroke-width="2" stroke-dasharray="16 10"/>
+  <defs>
+    <g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g>
+    <path id="forward" d="M0 10V-9M-7 -2L0 -10L7 -2" stroke="#f8fafc" stroke-width="3" fill="none"/>
+  </defs>
+  <use href="#forward" x="104" y="16"/>
+  <use href="#forward" x="200" y="16"/>
+  <use href="#forward" x="296" y="16"/>
+  <use href="#car" x="104" y="61" fill="#c1d5e0"/>
+  <use href="#car" x="200" y="64" fill="#89b6ce"/>
+  <use href="#car" x="296" y="59" fill="#e1e6e9"/>
+  <use href="#car" x="104" y="132" fill="#8bafc7"/>
+  <use href="#car" x="200" y="137" fill="#ffcb36"/>
+  <use href="#car" x="296" y="127" fill="#b3c9d8"/>
+  <use href="#car" x="104" y="204" fill="#dee7ee"/>
+  <use href="#car" x="200" y="208" fill="#b1c9da"/>
+  <use href="#car" x="296" y="199" fill="#86b6ce"/>
+</svg>

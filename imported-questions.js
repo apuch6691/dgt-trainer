@@ -3948,5 +3948,447 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Вопрос о местах нанесения информации, а не о конкретной модели."
     }
+  },
+  {
+    "id": "general-private-public-carpark",
+    "chapter": 1,
+    "subtopic": "Сфера действия ПДД",
+    "es": "El aparcamiento de un centro comercial es de propiedad privada, pero está abierto a cualquier cliente. A falta de otras normas específicas, ¿se aplican allí las normas de circulación?",
+    "ru": "Парковка торгового центра находится в частной собственности, но открыта для любого покупателя. Действуют ли на ней правила дорожного движения при отсутствии иных специальных норм?",
+    "options": [
+      "Sí, porque la utiliza una colectividad indeterminada de usuarios",
+      "No, porque el titular es una empresa privada",
+      "Solo cuando hay un agente de tráfico presente"
+    ],
+    "optionsRu": [
+      "Да, поскольку ею пользуется неопределённый круг лиц",
+      "Нет, поскольку собственник — частная компания",
+      "Только в присутствии регулировщика"
+    ],
+    "explanationEs": "La titularidad privada no excluye por sí sola la aplicación del reglamento. Importa que el espacio esté abierto a un conjunto indeterminado de usuarios.",
+    "explanation": "Частная собственность сама по себе не исключает применение ПДД. В данном случае парковкой может пользоваться неопределённый круг лиц.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1",
+    "article": "RGC, art. 1.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Правовой статус и доступность парковки заданы словами."
+    }
+  },
+  {
+    "id": "general-emission-test-duty",
+    "chapter": 1,
+    "subtopic": "Контроль выбросов и шума",
+    "es": "Un agente encargado de la vigilancia del tráfico requiere al conductor de un turismo que colabore en una prueba reglamentaria para comprobar si el ruido del vehículo supera los límites permitidos. ¿Qué debe hacer el conductor?",
+    "ru": "Инспектор дорожной полиции требует от водителя легкового автомобиля содействовать проверке уровня шума машины на соответствие установленным нормам. Как должен поступить водитель?",
+    "options": [
+      "Colaborar únicamente si admite que el vehículo hace demasiado ruido",
+      "Colaborar en la prueba de comprobación",
+      "Negarse si la ITV está todavía en vigor"
+    ],
+    "optionsRu": [
+      "Содействовать только если признаёт, что машина шумит слишком сильно",
+      "Содействовать проведению проверки",
+      "Отказаться, если срок действия ITV ещё не истёк"
+    ],
+    "explanationEs": "El conductor debe colaborar en las comprobaciones reglamentarias, incluidas las del nivel de ruido. Una ITV vigente no elimina ese deber.",
+    "explanation": "Водитель обязан содействовать предусмотренным правилами проверкам, в том числе проверке уровня шума. Действующий техосмотр ITV не освобождает от этой обязанности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a7",
+    "article": "RGC, art. 7.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Действие сотрудника и предмет проверки описаны полностью."
+    }
+  },
+  {
+    "id": "driver-radar-detector-carriage",
+    "chapter": 9,
+    "subtopic": "Отвлечение и устройства контроля",
+    "es": "Un conductor lleva en su turismo un detector de radares apagado, distinto de un avisador basado únicamente en la ubicación de los controles. ¿Está permitido llevar el detector en el vehículo?",
+    "ru": "Водитель возит в легковой машине выключенный детектор радаров, а не устройство, которое лишь сообщает известное расположение средств контроля. Разрешено ли возить такой детектор?",
+    "options": [
+      "Sí, siempre que permanezca apagado",
+      "No, la prohibición alcanza también a llevar el detector",
+      "Sí, porque solo se prohíben los inhibidores"
+    ],
+    "optionsRu": [
+      "Да, пока он выключен",
+      "Нет, запрещено даже иметь такой детектор в машине",
+      "Да, поскольку запрещены только устройства подавления сигналов"
+    ],
+    "explanationEs": "Un detector de radar está prohibido aunque no se encuentre en uso. Un avisador que únicamente informa de la ubicación de los controles queda fuera de esta prohibición.",
+    "explanation": "В автомобиле нельзя держать радар-детектор, даже выключенный. Запрет не распространяется на устройство, которое лишь сообщает о расположении средств контроля.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18",
+    "article": "RGC, art. 18.3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Различие между типами устройств указано прямо."
+    }
+  },
+  {
+    "id": "general-snow-motorway-no-passing",
+    "chapter": 1,
+    "subtopic": "Движение при снегопаде",
+    "es": "En una autopista la nieve dificulta la circulación por el estado de la calzada. Conduce un turismo con equipamiento invernal adecuado y ve un vehículo más lento delante. ¿Puede adelantarlo?",
+    "ru": "Из-за снега на проезжей части автомагистрали движение затруднено. Вы едете на легковом автомобиле с подходящим зимним оснащением. Можно ли обогнать более медленную машину впереди?",
+    "options": [
+      "No, en esa situación está prohibido adelantar",
+      "Sí, si el turismo lleva neumáticos de invierno",
+      "Sí, siempre que utilice el carril izquierdo"
+    ],
+    "optionsRu": [
+      "Нет, в этой ситуации обгон запрещён",
+      "Да, если на машине установлены зимние шины",
+      "Да, при условии использования левой полосы"
+    ],
+    "explanationEs": "Si la nieve en la calzada dificulta la circulación en una autopista o autovía, está prohibido adelantar, incluso con neumáticos de invierno.",
+    "explanation": "Если снег на проезжей части автомагистрали или скоростной дороги затрудняет движение, обгон запрещён даже с зимними шинами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32",
+    "article": "RGC, art. 32.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия применения специального запрета полностью указаны."
+    }
+  },
+  {
+    "id": "general-fire-cigarette-verge",
+    "chapter": 1,
+    "subtopic": "Предотвращение пожаров",
+    "es": "Un pasajero del coche quiere tirar una colilla encendida hacia la vegetación del margen de la carretera, sin que caiga en la calzada. ¿Está permitido?",
+    "ru": "Пассажир хочет выбросить непотушенный окурок в растительность у края дороги так, чтобы он не попал на проезжую часть. Разрешено ли это?",
+    "options": [
+      "Sí, si no hay otros vehículos cerca",
+      "Sí, si no cae sobre la calzada",
+      "No, también está prohibido arrojar objetos capaces de provocar incendios en las inmediaciones de la vía"
+    ],
+    "optionsRu": [
+      "Да, если поблизости нет других машин",
+      "Да, если окурок не попадает на проезжую часть",
+      "Нет, выбрасывать способные вызвать пожар предметы запрещено и вблизи дороги"
+    ],
+    "explanationEs": "La prohibición protege tanto la vía como su entorno frente a objetos que pueden provocar incendios. Que la colilla caiga fuera de la calzada no la hace admisible.",
+    "explanation": "Запрет распространяется и на прилегающую к дороге территорию. То, что окурок не попадёт на проезжую часть, не устраняет риск пожара и не делает действие разрешённым.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a6",
+    "article": "RGC, art. 6.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Место падения и характер предмета прямо указаны."
+    }
+  },
+  {
+    "id": "driver-rear-curtains-mirrors",
+    "chapter": 9,
+    "subtopic": "Обзор из автомобиля",
+    "es": "Quiere circular con cortinillas contra el sol en las ventanillas laterales posteriores de su turismo. ¿Qué retrovisores necesita para poder hacerlo?",
+    "ru": "Вы хотите ездить с солнцезащитными шторками на задних боковых стёклах легкового автомобиля. Какие зеркала необходимы в этом случае?",
+    "options": [
+      "Únicamente un espejo interior de mayor tamaño",
+      "Un solo retrovisor exterior en el lado izquierdo",
+      "Dos retrovisores exteriores que cumplan las especificaciones técnicas"
+    ],
+    "optionsRu": [
+      "Только увеличенное внутреннее зеркало",
+      "Одно наружное зеркало с левой стороны",
+      "Два наружных зеркала, соответствующих техническим требованиям"
+    ],
+    "explanationEs": "Las cortinillas en las ventanillas posteriores se admiten con dos retrovisores exteriores reglamentarios. Un único espejo exterior no satisface esa condición.",
+    "explanation": "Шторки на задних боковых стёклах допустимы при наличии двух наружных зеркал, соответствующих нормам. Одного наружного зеркала недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a19",
+    "article": "RGC, art. 19.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Расположение шторок и требуемые устройства названы без пространственной неопределённости."
+    }
+  },
+  {
+    "id": "driver-alcohol-injury-medical-choice",
+    "chapter": 9,
+    "subtopic": "Освидетельствование на алкоголь",
+    "es": "Las lesiones graves de un conductor trasladado al hospital impiden realizar la prueba ordinaria de alcohol mediante aire espirado. ¿Quién decide qué pruebas deben practicarse en esa situación?",
+    "ru": "Тяжёлые травмы доставленного в больницу водителя не позволяют провести обычную проверку алкоголя в выдыхаемом воздухе. Кто решает, какие исследования необходимо выполнить в данной ситуации?",
+    "options": [
+      "El conductor, sin intervención sanitaria",
+      "El titular del vehículo",
+      "El personal facultativo del centro médico"
+    ],
+    "optionsRu": [
+      "Сам водитель без участия медицинских специалистов",
+      "Владелец автомобиля",
+      "Врачи медицинского учреждения"
+    ],
+    "explanationEs": "Cuando la gravedad de una lesión o enfermedad impide la prueba ordinaria, corresponde al personal facultativo del centro médico decidir las pruebas a realizar.",
+    "explanation": "Если тяжесть травмы или заболевания не позволяет провести обычную проверку, необходимые исследования определяют врачи учреждения, куда доставили водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a22",
+    "article": "RGC, art. 22.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ограничение способа проверки и доставка в больницу указаны явно."
+    }
+  },
+  {
+    "id": "driver-moto-certified-navigation",
+    "chapter": 9,
+    "subtopic": "Связь и навигация",
+    "es": "Un motorista utiliza un dispositivo inalámbrico certificado integrado en su casco protector, exclusivamente para recibir indicaciones de navegación, sin afectar a la seguridad de la conducción. ¿Lo permite el reglamento?",
+    "ru": "Мотоциклист использует сертифицированное беспроводное устройство, встроенное в защитный шлем, только для получения навигационных указаний, не ухудшая безопасность управления. Допускает ли это регламент?",
+    "options": [
+      "Sí, en esas condiciones",
+      "No, cualquier dispositivo de audio en un casco está prohibido sin excepción",
+      "Solo si la motocicleta está estacionada"
+    ],
+    "optionsRu": [
+      "Да, при указанных условиях",
+      "Нет, любое аудиоустройство в шлеме запрещено без исключений",
+      "Только когда мотоцикл стоит на стоянке"
+    ],
+    "explanationEs": "Los conductores de motocicletas y ciclomotores pueden usar dispositivos inalámbricos certificados u homologados integrados en el casco exclusivamente para intercomunicación o navegación si no comprometen la seguridad.",
+    "explanation": "Водителям мотоциклов и мопедов разрешено использовать встроенные в шлем сертифицированные или официально одобренные беспроводные устройства исключительно для переговоров по интеркому или навигации, если это безопасно для движения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18",
+    "article": "RGC, art. 18.2 a)",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип устройства, его назначение и условия использования определены в тексте."
+    }
+  },
+  {
+    "id": "general-container-permission",
+    "chapter": 1,
+    "subtopic": "Размещение объектов на дороге",
+    "es": "Una empresa quiere colocar durante unas horas un contenedor de obra en una calle pública. ¿Qué debe obtener antes de instalarlo?",
+    "ru": "Компания хочет на несколько часов поставить строительный контейнер на улице общего пользования. Что необходимо получить до его установки?",
+    "options": [
+      "La conformidad de cualquier conductor que circule por la calle",
+      "La autorización previa del titular de la vía",
+      "Únicamente el permiso del propietario del contenedor"
+    ],
+    "optionsRu": [
+      "Согласие любого водителя, проезжающего по улице",
+      "Предварительное разрешение владельца дороги",
+      "Только разрешение собственника контейнера"
+    ],
+    "explanationEs": "La ocupación temporal de una vía con un contenedor requiere autorización de su titular y debe ajustarse a las normas aplicables. La corta duración no elimina ese requisito.",
+    "explanation": "Для временного размещения контейнера требуется предварительное разрешение владельца дороги и соблюдение применимых норм. Краткий срок установки не отменяет этого требования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a4",
+    "article": "RGC, art. 4.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о разрешении, геометрия дороги значения не имеет."
+    }
+  },
+  {
+    "id": "general-contraflow-roadworks-trailer",
+    "chapter": 1,
+    "subtopic": "Временная организация движения",
+    "es": "Por obras en una autovía se habilita un carril en sentido contrario al habitual. Su turismo con remolque está autorizado a circular por esa vía y no existe prohibición expresa para el conjunto. ¿Puede utilizar ese carril temporal?",
+    "ru": "Из-за дорожных работ на скоростной дороге открыта полоса для движения против её обычного направления. Ваш легковой автомобиль с прицепом допущен к движению по этой дороге, отдельного запрета для состава нет. Можно ли использовать временную полосу?",
+    "options": [
+      "No, en ningún carril de sentido contrario al habitual se permiten remolques",
+      "Sí, pero solo si el remolque está vacío",
+      "Sí, al habilitarse por obras, respetando las condiciones de circulación del carril"
+    ],
+    "optionsRu": [
+      "Нет, прицепы запрещены на любой полосе с временно изменённым направлением",
+      "Да, но только с пустым прицепом",
+      "Да, поскольку полоса открыта из-за работ, при соблюдении условий движения по ней"
+    ],
+    "explanationEs": "La habilitación por obras tiene una excepción respecto de la destinada únicamente a mejorar la fluidez: pueden usarla los vehículos autorizados en la vía afectada, salvo prohibición expresa.",
+    "explanation": "При открытии полосы из-за работ действует исключение из ограничения, установленного для борьбы с заторами: допускаются транспортные средства, разрешённые на этой дороге, если нет отдельного запрета.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a41",
+    "article": "RGC, art. 41.1, párr. 6",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Причина открытия полосы, допуск состава и отсутствие отдельного запрета указаны в условии."
+    }
+  },
+  {
+    "id": "driver-obstructive-required-sticker",
+    "chapter": 9,
+    "subtopic": "Обзор из автомобиля",
+    "es": "Un distintivo exigido por una disposición se ha colocado en una zona del parabrisas donde tapa parte de la visión de la vía al conductor. ¿Es correcta esa colocación por tratarse de un distintivo obligatorio?",
+    "ru": "Обязательную наклейку разместили на лобовом стекле так, что она частично закрывает водителю обзор дороги. Допустимо ли это из-за того, что наклейка обязательна?",
+    "options": [
+      "Sí, cualquier distintivo obligatorio puede colocarse en cualquier parte del parabrisas",
+      "No, debe colocarse de modo que no impida la correcta visión",
+      "Sí, si el conductor puede inclinarse para ver alrededor"
+    ],
+    "optionsRu": [
+      "Да, обязательную наклейку можно размещать в любой части стекла",
+      "Нет, её нужно разместить так, чтобы она не мешала обзору",
+      "Да, если водитель может наклониться и посмотреть мимо неё"
+    ],
+    "explanationEs": "La obligación de colocar un distintivo no autoriza a obstaculizar la visión necesaria. Debe respetarse tanto la exigencia del distintivo como la del campo visual.",
+    "explanation": "Нужно выполнить оба требования — разместить обязательную наклейку и сохранить водителю необходимый обзор дороги.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a19",
+    "article": "RGC, art. 19.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нарушение обзора задано непосредственно; точное место наклейки не спрашивается."
+    }
+  },
+  {
+    "id": "driver-alcohol-negative-contrast-deposit",
+    "chapter": 9,
+    "subtopic": "Освидетельствование на алкоголь",
+    "es": "Un conductor solicita una prueba de contraste de alcoholemia en un centro sanitario y deposita previamente su importe. El resultado del contraste es negativo. ¿Qué ocurre con el depósito?",
+    "ru": "Водитель запросил контрольное исследование на алкоголь в медицинском учреждении и предварительно внёс его стоимость. Результат контрольного исследования отрицательный. Что происходит с внесённой суммой?",
+    "options": [
+      "Se le devuelve el depósito",
+      "Lo pierde aunque el contraste sea negativo",
+      "Se destina a pagar los gastos de traslado al centro sanitario"
+    ],
+    "optionsRu": [
+      "Внесённую сумму ему возвращают",
+      "Он теряет её даже при отрицательном результате",
+      "Сумму направляют на оплату доставки в медицинское учреждение"
+    ],
+    "explanationEs": "Con un resultado de contraste negativo se devuelve al interesado el importe depositado; el coste corresponde a la administración competente. Si es positivo, el pago se atiende con el depósito.",
+    "explanation": "При отрицательном результате контрольного исследования внесённую сумму возвращают, а расходы несёт компетентный орган. При положительном результате стоимость оплачивается из внесённой суммы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a23",
+    "article": "RGC, art. 23.4, párr. 2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о последствиях отрицательного результата, схема ничего не добавляет."
+    }
+  },
+  {
+    "id": "general-emergency-corridor-middle",
+    "chapter": 1,
+    "subtopic": "Аварийный коридор",
+    "es": "En una autovía con tres carriles en su sentido, una retención obliga a avanzar a paso de peatón. Conduce el turismo amarillo por el carril central. ¿Hacia qué lado debe orillarse para formar el carril de emergencia?",
+    "ru": "На скоростной дороге с тремя полосами в вашем направлении из-за затора движение замедлилось до скорости пешехода. Вы за рулём жёлтой машины на средней полосе. К какой стороне следует сместиться для формирования аварийного коридора?",
+    "options": [
+      "Hacia la izquierda, junto a los vehículos del carril izquierdo",
+      "Debe permanecer en el centro de su carril hasta ver una ambulancia",
+      "Hacia la derecha"
+    ],
+    "optionsRu": [
+      "Влево, к машинам левой полосы",
+      "Оставаться в центре своей полосы, пока не появится скорая помощь",
+      "Вправо"
+    ],
+    "explanationEs": "En una autopista o autovía con tres o más carriles por sentido, si la retención obliga a parar o avanzar a paso de peatón, los vehículos del carril izquierdo se apartan todo lo posible a la izquierda y los demás, incluido el del centro, todo lo posible a la derecha.",
+    "explanation": "Если на автомагистрали или скоростной дороге с тремя и более попутными полосами затор вынуждает остановиться или ехать со скоростью пешехода, машины крайней левой полосы смещаются как можно левее, а остальные, включая машину на средней полосе, — как можно правее.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32",
+    "article": "RGC, art. 32.1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.28.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/emergency-corridor-middle.svg",
+      "alt": "Затор на трёх попутных полосах. Жёлтый автомобиль находится на средней полосе.",
+      "solution": false
+    },
+    "artworkRevision": "0.28.0",
+    "visualReview": {
+      "src": "figures/emergency-corridor-middle.svg",
+      "alt": "Затор на трёх попутных полосах. Жёлтый автомобиль находится на средней полосе."
+    }
+  },
+  {
+    "id": "driver-alcohol-pedestrian-crash",
+    "chapter": 9,
+    "subtopic": "Освидетельствование на алкоголь",
+    "es": "Un peatón está directamente implicado como posible responsable en un accidente de circulación. Un agente de tráfico le requiere que se someta a una prueba de alcoholemia. ¿Está obligado a someterse a ella?",
+    "ru": "Пешеход непосредственно причастен к ДТП и считается его возможным виновником. Инспектор дорожной полиции требует пройти проверку на алкоголь. Обязан ли пешеход её пройти?",
+    "options": [
+      "Sí, la obligación alcanza también a usuarios de la vía implicados en accidentes",
+      "No, las pruebas solo son obligatorias para conductores",
+      "No, salvo que tenga un permiso de conducir vigente"
+    ],
+    "optionsRu": [
+      "Да, обязанность распространяется и на участников движения, причастных к ДТП",
+      "Нет, проверки обязательны только для водителей",
+      "Нет, за исключением случаев, когда у него есть действующее водительское удостоверение"
+    ],
+    "explanationEs": "La obligación de someterse a estas pruebas no se limita a conductores. También comprende a otros usuarios de la vía implicados en accidentes de circulación.",
+    "explanation": "Обязанность проходить освидетельствование касается не только водителей. Она распространяется и на других участников движения, причастных к ДТП.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a21",
+    "article": "RGC, art. 21, párr. 1 y letra a)",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Статус пешехода и его причастность к ДТП явно определены."
+    }
+  },
+  {
+    "id": "driver-alcohol-symptoms-second-test",
+    "chapter": 9,
+    "subtopic": "Освидетельствование на алкоголь",
+    "es": "En un control, el resultado de la primera prueba de aire espirado está por debajo del límite aplicable al conductor, pero este presenta síntomas evidentes de estar bajo la influencia del alcohol. ¿Qué prueba debe practicar el agente tras informarle?",
+    "ru": "При первой проверке содержание алкоголя в выдыхаемом воздухе оказалось ниже установленного для водителя предела, но у него явные признаки опьянения. Какую проверку обязан провести инспектор, предварительно уведомив водителя?",
+    "options": [
+      "Ninguna, porque no se ha superado el límite",
+      "Una segunda prueba de alcohol mediante aire espirado",
+      "Solo una comprobación de la documentación del vehículo"
+    ],
+    "optionsRu": [
+      "Никакую, поскольку предел не превышен",
+      "Вторую проверку алкоголя в выдыхаемом воздухе",
+      "Только проверку документов автомобиля"
+    ],
+    "explanationEs": "Si hay síntomas evidentes, el agente debe informar al conductor y realizar una segunda prueba de aire espirado aunque el primer resultado esté por debajo del límite.",
+    "explanation": "При явных признаках опьянения инспектор обязан предупредить водителя и повторить проверку выдыхаемого воздуха, даже если первый результат ниже предела.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a23",
+    "article": "RGC, art. 23.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.28.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Результат ниже предела и наличие симптомов заданы словами, схема не нужна."
+    }
   }
 ];
