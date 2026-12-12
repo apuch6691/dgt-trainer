@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">На трёхполосной дороге встречная машина обгоняет по средней полосе. Жёлтая машина едет за белой.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="48" width="304" height="225" fill="#485865"/><path d="M53 0v225M347 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M150 0v225M250 0v225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<use href="#car" fill="#ebecec" transform="translate(100 77) rotate(180) scale(0.8)"/>
+<use href="#car" fill="#8dcceb" transform="translate(200 88) rotate(180) scale(0.8)"/>
+<use href="#car" fill="#ebecec" transform="translate(300 85) rotate(0) scale(0.8)"/>
+<use href="#car" fill="#ffcb36" transform="translate(300 184) rotate(0) scale(0.8)"/>
+<g transform="translate(100 127) rotate(180)"><path d="M0 10V-9M-7 -2L0 -10L7 -2" stroke="#fffdee" stroke-width="3" fill="none"/></g>
+<g transform="translate(200 136) rotate(180)"><path d="M0 10V-9M-7 -2L0 -10L7 -2" stroke="#fffdee" stroke-width="3" fill="none"/></g>
+<g transform="translate(300 36) rotate(0)"><path d="M0 10V-9M-7 -2L0 -10L7 -2" stroke="#fffdee" stroke-width="3" fill="none"/></g>
+</svg>

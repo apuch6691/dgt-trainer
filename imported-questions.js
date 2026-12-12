@@ -4390,5 +4390,757 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Результат ниже предела и наличие симптомов заданы словами, схема не нужна."
     }
+  },
+  {
+    "id": "overtake-central-tram",
+    "chapter": 5,
+    "subtopic": "Обгон трамвая",
+    "es": "En una calle de doble sentido, alcanza a un tranvía que circula en su mismo sentido por la zona central. Existe espacio suficiente para adelantarlo por la derecha y la maniobra es segura. ¿Por qué lado corresponde adelantarlo?",
+    "ru": "На двусторонней улице вы догнали попутный трамвай, идущий в центре дороги. Справа достаточно места для безопасного обгона. С какой стороны следует его обгонять?",
+    "options": [
+      "Por la izquierda, como a cualquier otro vehículo",
+      "Por la derecha, extremando las precauciones",
+      "Por cualquiera de los lados, a elección del conductor"
+    ],
+    "optionsRu": [
+      "Слева, как любое другое транспортное средство",
+      "Справа, соблюдая особую осторожность",
+      "С любой стороны по выбору водителя"
+    ],
+    "explanationEs": "En una vía de doble sentido, si el tranvía circula por el centro y hay espacio suficiente, se le adelanta por la derecha con la máxima precaución.",
+    "explanation": "На двусторонней дороге трамвай, идущий по центру, при наличии места обгоняют справа с особой осторожностью.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a82",
+    "article": "RGC, art. 82.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pass-tram-centre.svg",
+      "alt": "Двусторонняя улица. Трамвай в центре и жёлтая машина движутся в одном направлении.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/pass-tram-centre.svg",
+      "alt": "Двусторонняя улица. Трамвай в центре и жёлтая машина движутся в одном направлении."
+    }
+  },
+  {
+    "id": "overtake-two-wheel-driver-gap",
+    "chapter": 5,
+    "subtopic": "Боковой интервал для мотоцикла",
+    "es": "Fuera de poblado, el conductor de una motocicleta de dos ruedas va a adelantar a un turismo en una carretera de un carril por sentido. ¿Qué separación lateral mínima debe dejar respecto a las partes más salientes del turismo?",
+    "ru": "Вне населённого пункта водитель двухколёсного мотоцикла собирается обогнать легковой автомобиль на дороге с одной полосой в каждом направлении. Какой минимальный боковой интервал он должен оставить до наиболее выступающих частей автомобиля?",
+    "options": [
+      "1,5 m",
+      "0,5 m",
+      "1 m"
+    ],
+    "optionsRu": [
+      "1,5 м",
+      "0,5 м",
+      "1 м"
+    ],
+    "explanationEs": "La obligación de dejar al menos metro y medio también se aplica al conductor de un vehículo de dos ruedas que adelanta fuera de poblado a cualquier otro vehículo.",
+    "explanation": "Обязанность сохранять не менее полутора метров действует и для водителя двухколёсного транспорта, обгоняющего другое транспортное средство вне населённого пункта.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85",
+    "article": "RGC, art. 85.5",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Спрашивается числовой интервал. Типы транспорта и место обгона заданы."
+    }
+  },
+  {
+    "id": "overtake-cycle-group-unit",
+    "chapter": 5,
+    "subtopic": "Группа велосипедистов при обгоне",
+    "es": "Al preparar el adelantamiento de varios ciclistas que circulan juntos formando un grupo, ¿cómo debe considerarlos a efectos de esa maniobra?",
+    "ru": "Вы собираетесь обогнать велосипедистов, которые едут группой. Как следует учитывать их при планировании обгона?",
+    "options": [
+      "Como vehículos independientes entre los que siempre puede intercalarse",
+      "Como una unidad móvil solo si circulan en fila de uno",
+      "Como una sola unidad móvil"
+    ],
+    "optionsRu": [
+      "Как отдельные транспортные средства, между которыми всегда можно вклиниться",
+      "Как единое целое только при движении в один ряд",
+      "Как единое целое"
+    ],
+    "explanationEs": "La evaluación del adelantamiento debe tener en cuenta el grupo completo. No se debe contar con un hueco dentro del grupo como si sus integrantes fueran unidades separadas.",
+    "explanation": "При оценке обгона учитывают всю группу целиком. Нельзя рассчитывать на промежутки внутри неё как на свободные места между независимыми транспортными средствами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85",
+    "article": "RGC, art. 85.4, último párrafo",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о статусе группы при обгоне, число рядов не определяет ответ."
+    }
+  },
+  {
+    "id": "overtake-middle-lane-occupied",
+    "chapter": 5,
+    "subtopic": "Общая центральная полоса",
+    "es": "Una carretera de doble sentido tiene tres carriles delimitados por líneas discontinuas. Un vehículo que viene de frente ya utiliza el central para adelantar. ¿Puede iniciar usted otro adelantamiento ocupando ese mismo carril?",
+    "ru": "На двусторонней дороге три полосы разделены прерывистыми линиями. Встречный автомобиль уже занял центральную полосу для обгона. Можно ли начать свой обгон, выезжая на ту же полосу?",
+    "options": [
+      "Sí, si pone el intermitente antes de que el otro conductor termine de adelantar",
+      "Sí, si hay una línea discontinua y cabe junto al otro vehículo",
+      "No, debe esperar a que el carril central quede disponible y sea seguro utilizarlo"
+    ],
+    "optionsRu": [
+      "Да, если подать сигнал до завершения обгона встречным автомобилем",
+      "Да, если линия прерывистая и можно поместиться рядом с другим автомобилем",
+      "Нет, нужно дождаться освобождения центральной полосы и убедиться в безопасности"
+    ],
+    "explanationEs": "La línea discontinua no reserva el carril central para uno de los sentidos. No puede iniciarse el adelantamiento por él mientras el tráfico contrario ya lo ocupa con ese fin.",
+    "explanation": "Прерывистая линия не закрепляет центральную полосу за одним направлением. Нельзя начинать обгон по ней, пока встречный транспорт уже использует её для этой цели.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a84",
+    "article": "RGC, art. 84.1, último párrafo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pass-shared-middle.svg",
+      "alt": "На трёхполосной дороге встречная машина обгоняет по средней полосе. Жёлтая машина едет за белой.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/pass-shared-middle.svg",
+      "alt": "На трёхполосной дороге встречная машина обгоняет по средней полосе. Жёлтая машина едет за белой."
+    }
+  },
+  {
+    "id": "overtake-passed-right-edge",
+    "chapter": 5,
+    "subtopic": "Положение обгоняемого",
+    "es": "Conduce un turismo por una carretera convencional y se da cuenta de que el coche que le sigue quiere adelantarle por la izquierda. No va a girar ni a parar y puede ajustar su posición sin riesgo. ¿Qué debe hacer respecto al borde de la calzada?",
+    "ru": "Вы едете на легковом автомобиле по обычной загородной дороге и замечаете, что автомобиль сзади собирается обогнать вас слева. Вы не собираетесь поворачивать или останавливаться и можете безопасно изменить положение. Какое положение нужно занять на проезжей части?",
+    "options": [
+      "Ceñirse al borde derecho de la calzada",
+      "Circular por el arcén en todo caso",
+      "Desplazarse hacia el centro para mejorar la visibilidad del otro"
+    ],
+    "optionsRu": [
+      "Прижаться к правому краю проезжей части",
+      "В любом случае выехать на обочину",
+      "Сместиться к центру для улучшения обзора другому водителю"
+    ],
+    "explanationEs": "El conductor adelantado facilita el paso situándose hacia el borde derecho en este supuesto. Esta obligación no equivale a circular necesariamente por el arcén.",
+    "explanation": "В этой ситуации обгоняемый облегчает манёвр, располагаясь у правого края проезжей части. Это не означает обязательного выезда на обочину.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a86",
+    "article": "RGC, art. 86.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется обязанность обгоняемого. Сторона обгона задана, поворот и остановка исключены."
+    }
+  },
+  {
+    "id": "overtake-passed-danger-reduce",
+    "chapter": 5,
+    "subtopic": "Обязанность снизить скорость при опасности",
+    "es": "Conduce el turismo azul. El amarillo ya le está adelantando cuando surge un peligro. El otro conductor no da señales de desistir y usted puede facilitarle el paso reduciendo la velocidad sin crear otro riesgo. ¿Qué debe hacer?",
+    "ru": "Вы за рулём синего автомобиля. Жёлтый автомобиль уже обгоняет вас, когда возникает опасность. Его водитель не показывает намерения отказаться от обгона. Вы можете без дополнительного риска облегчить ему проезд, снизив скорость. Как поступить?",
+    "options": [
+      "Acelerar para alejarse cuanto antes",
+      "Disminuir la velocidad",
+      "Mantener la velocidad sin excepción"
+    ],
+    "optionsRu": [
+      "Ускориться, чтобы быстрее отдалиться",
+      "Снизить скорость",
+      "Сохранять скорость без исключений"
+    ],
+    "explanationEs": "Si surge un peligro durante el adelantamiento, en este caso es obligatorio reducir la velocidad. Si quien adelanta frena para desistir de forma inequívoca y reducir también la marcha sería peligroso, hay que facilitarle el regreso sin esa obligación de reducir.",
+    "explanation": "В описанной ситуации обгоняемый обязан замедлиться. Если же обгоняющий явно отказывается от манёвра и снижает скорость, а ваше замедление создаст опасность, снижать скорость не обязательно. Помочь ему вернуться на полосу нужно и тогда.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a86",
+    "article": "RGC, art. 86.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/overtake.svg",
+      "alt": "Жёлтый автомобиль обгоняет синий на двусторонней дороге.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/overtake.svg",
+      "alt": "Жёлтый автомобиль обгоняет синий на двусторонней дороге."
+    }
+  },
+  {
+    "id": "overtake-heavy-facilitate",
+    "chapter": 5,
+    "subtopic": "Облегчение обгона крупногабаритного транспорта",
+    "es": "Un vehículo de grandes dimensiones lleva varios turismos detrás. La estrechez de la calzada dificulta que lo adelanten con seguridad. ¿Qué conducta exige el reglamento a su conductor?",
+    "ru": "За крупногабаритным транспортным средством скопилось несколько легковых автомобилей. Узкая проезжая часть затрудняет безопасный обгон. Какого поведения регламент требует от его водителя?",
+    "options": [
+      "Aumentar su velocidad por encima de su límite específico",
+      "Mantener su posición y velocidad hasta llegar a una población",
+      "Reducir la marcha o, si el arcén es practicable, apartarse a él cuanto antes para facilitar el paso"
+    ],
+    "optionsRu": [
+      "Увеличить скорость сверх установленного для него ограничения",
+      "Сохранять положение и скорость до ближайшего населённого пункта",
+      "Снизить скорость или при первой возможности сместиться на пригодную обочину, чтобы облегчить проезд"
+    ],
+    "explanationEs": "La norma impone a los vehículos pesados, grandes o sujetos a límites específicos una colaboración activa cuando las características de la vía dificultan adelantarlos. El arcén solo se utiliza en este supuesto si es practicable.",
+    "explanation": "Когда условия дороги затрудняют обгон тяжёлого, крупногабаритного или ограниченного по скорости транспорта, его водитель обязан облегчить проезд. Обочину в этом случае используют только если она пригодна.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a86",
+    "article": "RGC, art. 86.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решение зависит от габаритов и пригодности обочины, измерять ширину по рисунку не требуется."
+    }
+  },
+  {
+    "id": "overtake-priority-signed-junction",
+    "chapter": 5,
+    "subtopic": "Исключение на перекрёстке",
+    "es": "Se acerca a una intersección sin paso de peatones ni cruce ciclista. La señal R-3 indica que su calzada tiene prioridad en ella. Si se cumplen todos los demás requisitos y no hay otra prohibición, ¿puede adelantar allí al turismo azul?",
+    "ru": "Вы приближаетесь к перекрёстку без пешеходного или велосипедного перехода. Знак R-3 указывает на преимущество вашей дороги на этом перекрёстке. При соблюдении всех остальных требований и отсутствии других запретов можно ли там обогнать синий автомобиль?",
+    "options": [
+      "Sí, pero solo si el vehículo adelantado se detiene",
+      "Sí, la prioridad indicada expresamente es una excepción a la prohibición general en intersecciones",
+      "No, nunca se puede adelantar en ninguna intersección"
+    ],
+    "optionsRu": [
+      "Да, но лишь если обгоняемое транспортное средство остановится",
+      "Да, явно обозначенное преимущество является исключением из общего запрета на перекрёстках",
+      "Нет, на любом перекрёстке обгон всегда запрещён"
+    ],
+    "explanationEs": "Una de las excepciones del artículo 87 es la intersección en la que una señal indica expresamente que la calzada utilizada tiene prioridad. Las restantes condiciones de seguridad siguen siendo obligatorias.",
+    "explanation": "Одно из исключений статьи 87 — перекрёсток, на котором знак прямо обозначает преимущество используемой дороги. Остальные условия безопасного обгона сохраняются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a87",
+    "article": "RGC, art. 87.1 c), 3.º",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pass-junction-r3.svg",
+      "alt": "Перед перекрёстком справа установлен знак R-3. Жёлтый автомобиль следует за синим.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/pass-junction-r3.svg",
+      "alt": "Перед перекрёстком справа установлен знак R-3. Жёлтый автомобиль следует за синим."
+    }
+  },
+  {
+    "id": "overtake-blind-curve-separated",
+    "chapter": 5,
+    "subtopic": "Обгон на повороте с разделёнными направлениями",
+    "es": "Una autovía tiene dos carriles para su sentido y una mediana con vegetación separa ambos sentidos. En una curva, la visibilidad hacia el sentido contrario es reducida, pero dispone de visibilidad y espacio suficientes en sus dos carriles. No existe otra prohibición. ¿Puede adelantar sin salir de su calzada?",
+    "ru": "На скоростной дороге две полосы в вашем направлении, а встречный поток отделён зелёной разделительной полосой. На повороте встречное направление плохо просматривается, но на ваших двух полосах видимости и пространства достаточно. Других запретов нет. Можно ли обогнать, не покидая свою проезжую часть?",
+    "options": [
+      "Sí, si puede hacerlo con seguridad sin invadir el sentido contrario",
+      "No, toda curva prohíbe el adelantamiento incluso con sentidos separados",
+      "Sí, aunque no vea suficiente espacio en los carriles de su sentido"
+    ],
+    "optionsRu": [
+      "Да, если можно безопасно обогнать, не выезжая на встречное направление",
+      "Нет, любой поворот запрещает обгон даже при разделённых направлениях",
+      "Да, даже если на полосах вашего направления недостаточно обзора"
+    ],
+    "explanationEs": "La excepción exige que los sentidos estén claramente delimitados y que no se invada la zona de circulación contraria. La maniobra sigue necesitando visibilidad suficiente y seguridad.",
+    "explanation": "Исключение действует при чётком разделении направлений и отсутствии выезда на встречную часть дороги. Для самого манёвра по-прежнему нужны достаточная видимость и безопасность.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a87",
+    "article": "RGC, art. 87.1 a), párr. 1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pass-separated-bend.svg",
+      "alt": "На повороте две попутные полосы. Между проезжими частями расположена разделительная полоса.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/pass-separated-bend.svg",
+      "alt": "На повороте две попутные полосы. Между проезжими частями расположена разделительная полоса."
+    }
+  },
+  {
+    "id": "overtake-traffic-stopped-exception",
+    "chapter": 5,
+    "subtopic": "Объезд очереди и препятствия",
+    "es": "En una carretera de doble sentido con línea continua, varios coches están detenidos en su carril por un semáforo rojo. ¿Permite el artículo 88 rebasarlos ocupando el sentido contrario por el mero hecho de estar inmovilizados?",
+    "ru": "На двусторонней дороге со сплошной линией несколько машин стоят на вашей полосе перед красным светофором. Разрешает ли статья 88 объехать их по встречной полосе только потому, что они неподвижны?",
+    "options": [
+      "Sí, siempre que active las luces de emergencia",
+      "No, porque su inmovilización obedece a necesidades del tráfico",
+      "Sí, si no aparece ningún vehículo de frente"
+    ],
+    "optionsRu": [
+      "Да, если включить аварийную сигнализацию",
+      "Нет, поскольку они остановились по условиям движения",
+      "Да, если нет встречных машин"
+    ],
+    "explanationEs": "La excepción para rebasar un vehículo inmovilizado donde se prohíbe adelantar no ampara a los vehículos detenidos por las necesidades de la circulación.",
+    "explanation": "Исключение для объезда неподвижного транспорта в зоне запрета обгона не распространяется на машины, остановившиеся по условиям движения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88",
+    "article": "RGC, art. 88.2, párr. 1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решающую роль играет причина остановки перед красным светом."
+    }
+  },
+  {
+    "id": "overtake-agricultural-exception",
+    "chapter": 5,
+    "subtopic": "Исключение для сельскохозяйственной техники",
+    "es": "En una recta con prohibición de adelantamiento, un vehículo especial agrícola avanza a muy baja velocidad. La visibilidad es completa y puede adelantarlo sin riesgo para él ni para los demás, respetando las demás condiciones aplicables. ¿Contempla el reglamento una excepción para este tipo de vehículo?",
+    "ru": "На прямом участке, где обгон запрещён, специальное сельскохозяйственное транспортное средство движется очень медленно. Обзор полный, его можно обогнать без риска для него и остальных, соблюдая все другие применимые условия. Предусмотрено ли исключение для такого транспорта?",
+    "options": [
+      "Sí, cuando la maniobra reúna las condiciones de seguridad exigidas",
+      "No, la excepción solo comprende vehículos averiados",
+      "Sí, por tratarse de un vehículo lento aunque falte visibilidad"
+    ],
+    "optionsRu": [
+      "Да, когда манёвр отвечает установленным требованиям безопасности",
+      "Нет, исключение касается только неисправных машин",
+      "Да, потому что он движется медленно, даже при недостаточной видимости"
+    ],
+    "explanationEs": "Desde el 1 de octubre de 2026 el artículo 88.2 incluye los vehículos especiales agrícolas y sus conjuntos. Hay que comprobar antes que su velocidad permite adelantarlos sin riesgo para ellos ni para el resto del tráfico.",
+    "explanation": "С 1 октября 2026 года статья 88.2 прямо упоминает специальную сельхозтехнику и составы с ней. До обгона нужно убедиться, что скорость такой техники позволяет обогнать её без риска для неё и остальных участников движения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88",
+    "article": "RGC, art. 88.2, párr. 2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется применимость исключения к указанному типу техники."
+    }
+  },
+  {
+    "id": "overtake-fallen-obstacle",
+    "chapter": 5,
+    "subtopic": "Объезд предмета на дороге",
+    "es": "Una roca desprendida bloquea su carril en una carretera de doble sentido con prohibición de adelantamiento. Solo es posible pasar por el carril contrario. Puede comprobar con claridad que no existe peligro ni otra orden que impida el paso. ¿Se permite rebasar la roca en esas condiciones?",
+    "ru": "Упавший камень перекрывает вашу полосу двусторонней дороги, где обгон запрещён. Проехать можно только по встречной полосе. Вы можете достоверно убедиться в отсутствии опасности и иных запрещающих проезд указаний. Разрешено ли объехать камень в этих условиях?",
+    "options": [
+      "Sí, incluso sin comprobar el tráfico contrario",
+      "No, debe esperar siempre a que se retire el obstáculo",
+      "Sí, la norma prevé el rebasamiento seguro de obstáculos"
+    ],
+    "optionsRu": [
+      "Да, даже без проверки встречного движения",
+      "Нет, всегда необходимо дождаться устранения препятствия",
+      "Да, правила предусматривают безопасный объезд препятствий"
+    ],
+    "explanationEs": "Si el obstáculo obliga a ocupar el sentido contrario, puede rebasarlo incluso donde está prohibido adelantar, pero solo después de comprobar que puede hacerlo sin peligro.",
+    "explanation": "Если объезд препятствия требует выезда на встречную полосу, он допускается даже на участке с запретом обгона. Сначала нужно убедиться в безопасности объезда.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a89",
+    "article": "RGC, art. 89.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/pass-fallen-rock.svg",
+      "alt": "На дороге с двусторонним движением камень перекрывает полосу жёлтого автомобиля.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/pass-fallen-rock.svg",
+      "alt": "На дороге с двусторонним движением камень перекрывает полосу жёлтого автомобиля."
+    }
+  },
+  {
+    "id": "drive-efficient-roof-rack",
+    "chapter": 14,
+    "subtopic": "Экономичное вождение: багажник на крыше",
+    "es": "Ha terminado las vacaciones y ya no necesita el cofre de techo. ¿Qué conviene hacer para ahorrar combustible antes del siguiente viaje?",
+    "ru": "Отпуск закончился, и багажный бокс на крыше больше не нужен. Что рекомендуется сделать перед новой поездкой для экономичного вождения?",
+    "options": [
+      "Mantenerlo instalado para reducir la resistencia al aire",
+      "Mantenerlo vacío, porque solo influye el peso de su contenido",
+      "Retirarlo cuando no lo necesite"
+    ],
+    "optionsRu": [
+      "Оставить его установленным, чтобы уменьшить сопротивление воздуха",
+      "Оставить его пустым, поскольку влияет только вес содержимого",
+      "Снять его, когда он не нужен"
+    ],
+    "explanationEs": "Incluso vacío, el cofre puede aumentar la resistencia del aire y el consumo. Por eso conviene retirarlo cuando no se utiliza.",
+    "explanation": "Даже пустой бокс на крыше может увеличить сопротивление воздуха и расход топлива. Поэтому, когда он не нужен, его лучше снять.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2017/0213-Conduccion-eficiente-diez-claves-para-consumir-menos.shtml",
+    "article": "Recomendación / Рекомендация · 10, carga y portaequipajes",
+    "effective": "2017-03-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор касается расхода топлива с ненужным боксом на крыше."
+    }
+  },
+  {
+    "id": "drive-efficient-steady-speed",
+    "chapter": 14,
+    "subtopic": "Экономичное вождение: равномерность",
+    "es": "Dos conductores completan el mismo recorrido despejado a velocidades legales. Uno mantiene una marcha uniforme y el otro alterna aceleraciones y frenadas innecesarias. ¿Cuál aplica mejor la conducción eficiente?",
+    "ru": "Два водителя проезжают один и тот же свободный маршрут с разрешённой скоростью. Один движется равномерно, второй постоянно без необходимости разгоняется и тормозит. Кто лучше применяет принципы экономичного вождения?",
+    "options": [
+      "El que alterna aceleraciones y frenadas",
+      "El que mantiene una velocidad uniforme",
+      "Los dos necesariamente consumen lo mismo"
+    ],
+    "optionsRu": [
+      "Тот, кто чередует разгоны и торможения",
+      "Тот, кто поддерживает равномерную скорость",
+      "Оба обязательно расходуют одинаковое количество топлива"
+    ],
+    "explanationEs": "Las variaciones innecesarias de velocidad desperdician energía. Una marcha regular, compatible con la seguridad, reduce la necesidad de volver a acelerar.",
+    "explanation": "Ненужные изменения скорости приводят к потерям энергии. Равномерное движение при соблюдении безопасности уменьшает необходимость повторных разгонов.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2017/0213-Conduccion-eficiente-diez-claves-para-consumir-menos.shtml",
+    "article": "Recomendación / Рекомендация · 5, velocidad constante",
+    "effective": "2017-03-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Сопоставляются режимы движения, маршрут одинаков."
+    }
+  },
+  {
+    "id": "drive-efficient-gear-choice",
+    "chapter": 14,
+    "subtopic": "Экономичное вождение: выбор передачи",
+    "es": "En un turismo de cambio manual circula por un tramo llano y despejado. El motor puede responder bien tanto en cuarta como en quinta sin vibraciones ni esfuerzo excesivo. A la misma velocidad, ¿qué elección favorece normalmente el ahorro?",
+    "ru": "На легковой машине с механической коробкой вы едете по ровному свободному участку. Двигатель уверенно работает и на четвёртой, и на пятой передаче без вибраций и чрезмерной нагрузки. При одинаковой скорости какой выбор обычно экономичнее?",
+    "options": [
+      "La quinta, mientras conserve una respuesta adecuada",
+      "La cuarta, buscando siempre el régimen de giro más alto",
+      "El punto muerto durante todo el tramo"
+    ],
+    "optionsRu": [
+      "Пятая, пока сохраняется достаточная отзывчивость двигателя",
+      "Четвёртая, чтобы всегда поддерживать более высокие обороты",
+      "Нейтральная передача на всём участке"
+    ],
+    "explanationEs": "Una relación más larga suele reducir el régimen y el consumo, pero no se debe forzar el motor ni perder capacidad de respuesta.",
+    "explanation": "Более высокая передача обычно уменьшает обороты и расход, но нельзя перегружать двигатель или лишать себя возможности уверенно ускориться.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2017/0213-Conduccion-eficiente-diez-claves-para-consumir-menos.shtml",
+    "article": "Recomendación / Рекомендация · 4, marchas largas",
+    "effective": "2017-03-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия работы двигателя и две передачи указаны в тексте."
+    }
+  },
+  {
+    "id": "drive-efficient-engine-start",
+    "chapter": 14,
+    "subtopic": "Экономичное вождение: пуск двигателя",
+    "es": "Va a arrancar un turismo moderno de inyección electrónica cuyo fabricante no exige accionar el acelerador. ¿Qué práctica aconseja la DGT para no gastar combustible innecesariamente?",
+    "ru": "Вы запускаете современный легковой автомобиль с электронным впрыском, для которого производитель не требует нажатия педали газа. Какой способ рекомендует DGT, чтобы не расходовать топливо напрасно?",
+    "options": [
+      "Arrancar sin pisar el acelerador",
+      "Mantener el acelerador a fondo durante el arranque",
+      "Dar varias aceleraciones antes de arrancar"
+    ],
+    "optionsRu": [
+      "Запустить двигатель без нажатия педали газа",
+      "Удерживать педаль газа полностью нажатой во время запуска",
+      "Несколько раз нажать педаль газа перед запуском"
+    ],
+    "explanationEs": "En las condiciones descritas, la gestión electrónica prepara el arranque sin que el conductor necesite aportar aceleración. Se siguen siempre las indicaciones del fabricante.",
+    "explanation": "В указанных условиях электроника управляет запуском без необходимости нажимать газ. При этом всегда соблюдают указания производителя.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2017/0213-Conduccion-eficiente-diez-claves-para-consumir-menos.shtml",
+    "article": "Recomendación / Рекомендация · 1, arranque",
+    "effective": "2017-03-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о педали газа при запуске двигателя."
+    }
+  },
+  {
+    "id": "drive-understeer-definition",
+    "chapter": 14,
+    "subtopic": "Недостаточная поворачиваемость",
+    "es": "En una curva, las ruedas delanteras pierden adherencia y el coche describe una trayectoria más abierta que la indicada por el volante. ¿Cómo se llama este fenómeno?",
+    "ru": "На повороте передние колёса теряют сцепление, и автомобиль движется по более широкой траектории, чем задано рулём. Как называется это явление?",
+    "options": [
+      "Bloqueo del diferencial",
+      "Sobreviraje",
+      "Subviraje"
+    ],
+    "optionsRu": [
+      "Блокировка дифференциала",
+      "Избыточная поворачиваемость",
+      "Недостаточная поворачиваемость"
+    ],
+    "explanationEs": "La pérdida de agarre delantero hace que el vehículo gire menos de lo previsto. En el subviraje se tiende a abrir la trayectoria.",
+    "explanation": "Потеря сцепления передних колёс приводит к меньшему повороту автомобиля, чем ожидается. При недостаточной поворачиваемости траектория расширяется. В данном случае это снос передней оси.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2026/0624-N278-CM-Reaccionar-en-emergencias.shtml",
+    "article": "Definición / Определение · 1, subviraje",
+    "effective": "2026-06-24",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/drive-front-slip.svg",
+      "alt": "На правом повороте жёлтая машина движется по более широкой дуге, чем пунктирная траектория.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/drive-front-slip.svg",
+      "alt": "На правом повороте жёлтая машина движется по более широкой дуге, чем пунктирная траектория."
+    }
+  },
+  {
+    "id": "drive-oversteer-definition",
+    "chapter": 14,
+    "subtopic": "Избыточная поворачиваемость",
+    "es": "Durante una curva se pierde primero la adherencia del eje trasero. La parte posterior del coche se desplaza hacia el exterior y el vehículo gira más de lo previsto. ¿Qué fenómeno se está produciendo?",
+    "ru": "Во время поворота сцепление сначала теряет задняя ось. Задняя часть машины смещается наружу, а автомобиль поворачивает сильнее, чем планировалось. Какое явление происходит?",
+    "options": [
+      "Frenado regenerativo",
+      "Sobreviraje",
+      "Subviraje"
+    ],
+    "optionsRu": [
+      "Рекуперативное торможение",
+      "Избыточная поворачиваемость",
+      "Недостаточная поворачиваемость"
+    ],
+    "explanationEs": "En el sobreviraje el deslizamiento del eje posterior aumenta el giro del vehículo y puede terminar en una pérdida de control.",
+    "explanation": "При избыточной поворачиваемости скольжение задней оси усиливает поворот автомобиля и может привести к потере управления. В данном случае это занос задней оси.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2026/0624-N278-CM-Reaccionar-en-emergencias.shtml",
+    "article": "Definición / Определение · 2, sobreviraje",
+    "effective": "2026-06-24",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/drive-rear-slip.svg",
+      "alt": "На правом повороте задняя часть жёлтой машины смещается наружу относительно пунктирной траектории.",
+      "solution": false
+    },
+    "artworkRevision": "0.29.0",
+    "visualReview": {
+      "src": "figures/drive-rear-slip.svg",
+      "alt": "На правом повороте задняя часть жёлтой машины смещается наружу относительно пунктирной траектории."
+    }
+  },
+  {
+    "id": "drive-abs-vibration",
+    "chapter": 14,
+    "subtopic": "Экстренное торможение с ABS",
+    "es": "En una recta debe realizar una frenada de emergencia con un turismo dotado de ABS. Nota pulsaciones en el pedal mientras frena. ¿Qué aconseja la DGT para aprovechar el sistema?",
+    "ru": "На прямом участке вам необходимо экстренно затормозить на автомобиле с ABS. Во время торможения педаль пульсирует. Как рекомендует действовать DGT, чтобы использовать возможности системы?",
+    "options": [
+      "Bombear el freno voluntariamente para sustituir al ABS",
+      "Soltar el pedal cada vez que perciba una pulsación",
+      "Pisar el freno a fondo y mantener la presión"
+    ],
+    "optionsRu": [
+      "Самостоятельно нажимать и отпускать тормоз, заменяя работу ABS",
+      "Отпускать педаль при каждой пульсации",
+      "Нажать педаль тормоза до упора и удерживать её нажатой"
+    ],
+    "explanationEs": "Las pulsaciones pueden indicar que el antibloqueo está actuando. En una frenada de emergencia no se debe interrumpir la presión por ese motivo.",
+    "explanation": "Пульсация может означать работу антиблокировочной системы. При экстренном торможении по этой причине не следует ослаблять нажатие.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2026/0624-N278-CM-Reaccionar-en-emergencias.shtml",
+    "article": "Recomendación / Рекомендация · 3, frenada de emergencia",
+    "effective": "2026-06-24",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется реакция на пульсацию педали при работе ABS."
+    }
+  },
+  {
+    "id": "drive-curve-preparation",
+    "chapter": 14,
+    "subtopic": "Подготовка к повороту",
+    "es": "Se aproxima a una curva que exige disminuir la velocidad. Aún circula por un tramo recto y tiene margen suficiente. ¿Cuándo conviene realizar la reducción principal de velocidad?",
+    "ru": "Вы приближаетесь к повороту, требующему снижения скорости. Пока автомобиль на прямом участке, и расстояния достаточно. Когда предпочтительно выполнить основное замедление?",
+    "options": [
+      "Antes de entrar en la curva, con suavidad y anticipación",
+      "Solo al salir de la curva",
+      "Después de comenzar el giro, mediante una frenada brusca"
+    ],
+    "optionsRu": [
+      "До входа в поворот, плавно и заблаговременно",
+      "Только на выходе из поворота",
+      "После начала поворота резким торможением"
+    ],
+    "explanationEs": "La velocidad debe adaptarse a las condiciones de la vía. Como técnica preventiva, la DGT aconseja reducirla con antelación antes de girar para evitar maniobras bruscas en plena curva.",
+    "explanation": "Водитель обязан выбирать скорость с учётом дорожных условий. DGT рекомендует замедляться заранее, до входа в поворот, чтобы избежать резких действий на дуге.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2026/0624-N278-CM-Reaccionar-en-emergencias.shtml",
+    "article": "Recomendación / Рекомендация · 1 y 2, prevención en curva",
+    "effective": "2026-06-24",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Требуется определить момент замедления при известном запасе расстояния."
+    }
+  },
+  {
+    "id": "drive-first-rain",
+    "chapter": 14,
+    "subtopic": "Первые капли дождя",
+    "es": "Tras varios días secos empiezan a caer unas pocas gotas de lluvia. Todavía no hay charcos. ¿Puede disminuir la adherencia del pavimento en ese momento?",
+    "ru": "После нескольких сухих дней начинается небольшой дождь. Луж ещё нет. Может ли уже в этот момент уменьшиться сцепление с дорожным покрытием?",
+    "options": [
+      "No, la adherencia solo empeora cuando aparecen charcos profundos",
+      "Sí, el agua puede mezclarse con polvo y residuos presentes en el firme",
+      "No, las primeras gotas aumentan siempre la adherencia"
+    ],
+    "optionsRu": [
+      "Нет, сцепление ухудшается только при появлении глубоких луж",
+      "Да, вода может смешиваться с пылью и загрязнениями на покрытии",
+      "Нет, первые капли всегда улучшают сцепление"
+    ],
+    "explanationEs": "El inicio de la lluvia puede volver deslizante el pavimento aunque no haya agua acumulada. Conviene anticipar la pérdida de adherencia.",
+    "explanation": "Начало дождя может сделать покрытие скользким ещё до появления скоплений воды. Следует заранее учитывать ухудшение сцепления.",
+    "source": "https://revista.dgt.es/es/reportajes/2022/12DICIEMBRE/1202-INVIERNO-Lluvia.shtml",
+    "article": "Riesgo vial / Фактор риска · Lluvia, primeras gotas",
+    "effective": "2022-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Спрашивается причина потери сцепления при первых каплях дождя."
+    }
+  },
+  {
+    "id": "drive-shadow-ice",
+    "chapter": 14,
+    "subtopic": "Риск гололёда в тени",
+    "es": "En invierno circula con temperatura próxima a cero. La carretera al sol parece seca, pero va a entrar en una zona húmeda y sombreada. ¿Qué riesgo merece especial atención?",
+    "ru": "Зимой вы едете при температуре около нуля. На солнце дорога выглядит сухой, но впереди влажный участок в тени. Какой риск требует особого внимания?",
+    "options": [
+      "La presencia de placas de hielo difíciles de ver",
+      "El aquaplaning por la humedad del aire, aunque no haya agua acumulada",
+      "Solo una reducción de visibilidad, sin riesgo adicional de pérdida de adherencia"
+    ],
+    "optionsRu": [
+      "Наличие плохо заметных участков льда",
+      "Аквапланирование из-за влажности воздуха даже без слоя воды на дороге",
+      "Только ухудшение видимости, без дополнительного риска потери сцепления"
+    ],
+    "explanationEs": "El hielo puede persistir en lugares húmedos y protegidos del sol aunque otros tramos estén secos. Su presencia puede no ser evidente desde el vehículo.",
+    "explanation": "Лёд может сохраняться во влажных затенённых местах, даже если другие участки сухие. Из автомобиля его не всегда можно заметить.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2024/1217-Conduccion-invernal.shtml",
+    "article": "Riesgo vial / Фактор риска · Hielo, anticipación",
+    "effective": "2024-12-17",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Риск скрытого льда оценивается по влажности, тени и температуре."
+    }
+  },
+  {
+    "id": "drive-crosswind-tunnel",
+    "chapter": 14,
+    "subtopic": "Боковой ветер на выезде из тоннеля",
+    "es": "En un día de fuerte viento lateral se aproxima a la salida de un túnel. ¿Qué precaución es especialmente adecuada?",
+    "ru": "В день сильного бокового ветра вы приближаетесь к выезду из тоннеля. Какая мера предосторожности особенно уместна?",
+    "options": [
+      "Acelerar al salir para que el viento no afecte a la trayectoria",
+      "Girar el volante de antemano de forma brusca hacia el lado del viento",
+      "Anticipar la ráfaga, moderar la velocidad y mantener el control de la dirección"
+    ],
+    "optionsRu": [
+      "Ускориться на выезде, чтобы ветер не влиял на траекторию",
+      "Заранее резко повернуть руль в сторону ветра",
+      "Быть готовым к порыву, снизить скорость и сохранять контроль над направлением движения"
+    ],
+    "explanationEs": "Al salir de una zona protegida la fuerza lateral puede cambiar de forma repentina. Una velocidad moderada ayuda a mantener la trayectoria.",
+    "explanation": "При выезде с защищённого участка боковое воздействие ветра может внезапно измениться. Умеренная скорость помогает сохранить траекторию.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2024/1217-Conduccion-invernal.shtml",
+    "article": "Recomendación / Рекомендация · Viento lateral",
+    "effective": "2024-12-17",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Сильный боковой ветер и момент выезда указаны, траектория не выбирается."
+    }
+  },
+  {
+    "id": "drive-snow-uphill-gear",
+    "chapter": 14,
+    "subtopic": "Подъём по снегу",
+    "es": "Sube una pendiente nevada con un turismo de cambio manual y equipamiento de invierno adecuado. Puede avanzar con seguridad sin que el motor se ahogue. ¿Qué elección ayuda a evitar que patinen las ruedas motrices?",
+    "ru": "Вы поднимаетесь по заснеженному уклону на автомобиле с механической коробкой и подходящим зимним оснащением. Можно безопасно двигаться без перегрузки двигателя. Какой выбор поможет избежать пробуксовки ведущих колёс?",
+    "options": [
+      "La marcha más corta posible con aceleraciones fuertes",
+      "Una marcha lo más larga posible que permita mantener el control, acelerando suavemente",
+      "El punto muerto con el motor acelerado"
+    ],
+    "optionsRu": [
+      "Самая низкая передача с резкими разгонами",
+      "Максимально высокая подходящая передача при сохранении контроля и плавном нажатии газа",
+      "Нейтральная передача при повышенных оборотах двигателя"
+    ],
+    "explanationEs": "En una subida nevada una marcha larga compatible con el esfuerzo necesario reduce la tendencia al patinamiento. La entrega de fuerza debe ser progresiva.",
+    "explanation": "При подъёме по снегу подходящая более высокая передача уменьшает склонность колёс к пробуксовке. Тягу следует увеличивать плавно.",
+    "source": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2024/1217-Conduccion-invernal.shtml",
+    "article": "Recomendación / Рекомендация · Nieve, pendientes ascendentes",
+    "effective": "2024-12-17",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.29.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор передачи для подъёма по снегу не зависит от вида дороги на рисунке."
+    }
   }
 ];

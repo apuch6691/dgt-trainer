@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Перед перекрёстком справа установлен знак R-3. Жёлтый автомобиль следует за синим.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="112" width="176" height="225" fill="#485865"/><path d="M117 0v225M283 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M0 65H400" stroke="#485865" stroke-width="78" fill="none"/>
+<path d="M0 31H117M283 31H400M0 99H117M283 99H400" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M200 225V100M200 28V0M0 65H115M285 65H400" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<use href="#car" fill="#8dcceb" transform="translate(243 131) rotate(0) scale(0.65)"/>
+<use href="#car" fill="#ffcb36" transform="translate(243 194) rotate(0) scale(0.65)"/>
+<path d="M336 155v41" stroke="#667175" stroke-width="6" fill="none"/>
+<g transform="translate(336 143) rotate(45)"><rect x="-25" y="-25" width="50" height="50" rx="3" fill="white" stroke="#242935" stroke-width="2"/><rect x="-17" y="-17" width="34" height="34" fill="#ffce21" stroke="#242935" stroke-width="1.5"/></g>
+</svg>
