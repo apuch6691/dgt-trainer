@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+  <title id="title">Загородная дорога и отдельная велосипедная дорожка с собственной трассой за зелёной полосой</title>
+  <defs>
+    <g id="car"><g transform="translate(0 0) scale(1.42)">
+    <rect x="-13" y="-25" width="26" height="50" rx="6" fill="#f1bd5f" stroke="#263b49" stroke-width="2"/>
+    <path d="M-10 -15Q0 -20 10 -15L8 -6H-8Z M-8 12H8L10 17H-10Z" fill="#334955"/>
+    <path d="M-10 -21h4m12 0h4" stroke="#fff4cc" stroke-width="3"/>
+  </g></g>
+    <g id="cycle"><g transform="translate(0 0) scale(0.82)"><path d="M0 -21v12m0 17v13" stroke="#1b2e39" stroke-width="4" stroke-linecap="round"/><path d="M-8 -7H8m-8 0v17" stroke="#384c55" stroke-width="3"/><path d="M-7 0l1 11m12-11-1 11" stroke="#5d9bb5" stroke-width="5"/><ellipse cy="2" rx="8" ry="7" fill="#ed9364"/><circle cy="-4" r="5" fill="#fff1d2"/></g></g>
+  </defs>
+  <rect width="400" height="225" fill="#b9d1a5"/>
+  <rect x="14" width="181" height="225" fill="#53616c"/>
+  <path d="M37 0v225M172 0v225" stroke="#fff9ed" stroke-width="2"/>
+  <path d="M104 0v225" stroke="#fff9ed" stroke-width="2" stroke-dasharray="14 12"/>
+  <use href="#car" transform="translate(137 155) scale(.8)"/>
+  <use href="#car" transform="translate(70 55) rotate(180) scale(.8)"/>
+  <path d="M271 240C252 120 364 110 341 -15" fill="none" stroke="#eee5cd" stroke-width="74"/>
+  <path d="M271 240C252 120 364 110 341 -15" fill="none" stroke="#ae6656" stroke-width="64"/>
+  <path d="M271 240C252 120 364 110 341 -15" fill="none" stroke="#fff9ed" stroke-width="1.5" stroke-dasharray="9 9"/>
+  <use href="#cycle" transform="translate(294 159) rotate(30)"/>
+  <use href="#cycle" transform="translate(324 44) rotate(190)"/>
+  <g id="tree"><circle r="18" fill="#578667"/><circle cx="-4" cy="-4" r="13" fill="#739f69"/></g>
+  <use href="#tree" x="257" y="32"/>
+  <use href="#tree" x="228" y="68"/>
+  <use href="#tree" x="241" y="117"/>
+  <use href="#tree" x="356" y="182"/>
+  <use href="#tree" x="380" y="148"/>
+</svg>

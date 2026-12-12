@@ -5142,5 +5142,432 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Выбор передачи для подъёма по снегу не зависит от вида дороги на рисунке."
     }
+  },
+  {
+    "id": "general-vmp-rural-cyclepath",
+    "chapter": 1,
+    "subtopic": "СИМ на загородной велодорожке",
+    "es": "Un adulto quiere circular con un VMP certificado por la pista bici de la imagen, fuera de poblado y con trazado independiente de la carretera. Cumple los demás requisitos y ninguna señal prohíbe allí los VMP. ¿Puede usar esa pista bici?",
+    "ru": "Взрослый хочет проехать на сертифицированном средстве индивидуальной мобильности (VMP) по показанной на схеме загородной велодорожке (pista bici). Она проложена отдельно от дороги. Остальные требования соблюдены, запрещающих VMP знаков нет. Можно ли ехать по этой велодорожке?",
+    "options": [
+      "No, cualquier vía fuera de poblado está prohibida sin excepciones",
+      "Sí, esa vía ciclista está entre las excepciones previstas",
+      "Solo si la carretera paralela no tiene arcén"
+    ],
+    "optionsRu": [
+      "Нет, любые дороги вне населённых пунктов запрещены без исключений",
+      "Да, такая велосипедная дорожка относится к предусмотренным исключениям",
+      "Только если у соседней дороги нет обочины"
+    ],
+    "explanation": "С 1 октября 2026 года для VMP на загородных дорогах действует ряд исключений. По отдельной велодорожке (pista bici) ехать можно, если это не запрещено знаками. Исключение не распространяется на обычную загородную проезжую часть.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38",
+    "article": "RGC, art. 38.4.c",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.31.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/vmp-rural-cyclepath.svg",
+      "alt": "Загородная дорога и отдельная велосипедная дорожка с собственной трассой за зелёной полосой.",
+      "solution": false
+    },
+    "artworkRevision": "0.31.0",
+    "visualReview": {
+      "src": "figures/vmp-rural-cyclepath.svg",
+      "alt": "Загородная дорога и отдельная велосипедная дорожка с собственной трассой за зелёной полосой."
+    }
+  },
+  {
+    "id": "general-vmp-travesia",
+    "chapter": 1,
+    "subtopic": "СИМ на travesía",
+    "es": "Un adulto quiere circular con un VMP certificado por la calzada ordinaria de una travesía. No hay itinerario ciclista segregado. ¿Está permitido por la norma general?",
+    "ru": "Совершеннолетний хочет проехать на сертифицированном средстве индивидуальной мобильности (VMP) по обычной проезжей части travesía (участка дороги, проходящего через населённый пункт). Обособленного велосипедного маршрута нет. Разрешено ли это по общему правилу?",
+    "options": [
+      "No, la circulación de VMP por travesías está prohibida",
+      "Sí, porque se encuentra dentro de poblado",
+      "Sí, si no supera los 15 km/h"
+    ],
+    "optionsRu": [
+      "Нет, движение VMP по travesías запрещено",
+      "Да, поскольку участок находится в населённом пункте",
+      "Да, если не превышать 15 км/ч"
+    ],
+    "explanation": "Для VMP установлен отдельный запрет движения по travesías. То, что участок находится в населённом пункте, не делает его обычной разрешённой городской улицей. Снижение скорости само по себе запрет не отменяет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38",
+    "article": "RGC, art. 38.4.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Запрет зависит от статуса участка travesía, а не от расположения полос."
+    }
+  },
+  {
+    "id": "driver-radar-location-warning",
+    "chapter": 9,
+    "subtopic": "Уведомления о расположении радаров",
+    "es": "Antes de salir, configura un navegador que avisa de la ubicación de los radares fijos mediante una base de datos. No detecta emisiones ni interfiere con los equipos de vigilancia. ¿Está prohibido ese tipo de avisador por la Ley de Tráfico?",
+    "ru": "Перед поездкой вы настраиваете навигатор, который предупреждает о расположении стационарных камер контроля скорости по базе данных. Он не обнаруживает их излучение и не мешает работе оборудования. Запрещён ли такой оповещатель законом о дорожном движении?",
+    "options": [
+      "Sí, como cualquier detector de radar",
+      "Sí, aunque se configure antes de conducir",
+      "No, los avisadores de ubicación están excluidos de esa prohibición"
+    ],
+    "optionsRu": [
+      "Да, как любой радар-детектор",
+      "Да, даже если его настроить до начала движения",
+      "Нет, уведомления о расположении исключены из этого запрета"
+    ],
+    "explanation": "Предупреждение о местоположении стационарных камер по базе данных разрешено. Такой навигатор не обнаруживает сигналы радаров и не создаёт помех работе оборудования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a13",
+    "article": "LSV, art. 13.6",
+    "effective": "2022-03-21",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Достаточно описания работы навигатора без обнаружения сигналов и создания помех."
+    }
+  },
+  {
+    "id": "general-sport-event-authorisation",
+    "chapter": 1,
+    "subtopic": "Разрешение на спортивное мероприятие",
+    "es": "Un club quiere organizar una carrera ciclista cronometrada en carreteras públicas. Antes de celebrar la prueba, ¿qué trámite exige el reglamento?",
+    "ru": "Клуб хочет организовать велосипедную гонку на время по дорогам общего пользования. Что необходимо сделать до проведения соревнования?",
+    "options": [
+      "Obtener la autorización previa correspondiente",
+      "Avisar únicamente a los participantes",
+      "Contratar un seguro sin solicitar ninguna autorización"
+    ],
+    "optionsRu": [
+      "Получить соответствующее предварительное разрешение",
+      "Уведомить только участников",
+      "Оформить страховку, не запрашивая разрешения"
+    ],
+    "explanation": "Для организованных спортивных соревнований на дорогах, подпадающих под правила дорожного движения, необходимо предварительное разрешение согласно приложению II RGC. Оповещение участников или страхование не заменяет разрешение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a55",
+    "article": "RGC, art. 55.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование предварительного разрешения на соревнование."
+    }
+  },
+  {
+    "id": "alcohol-refusal-immobilisation",
+    "chapter": 9,
+    "subtopic": "Отказ от освидетельствования",
+    "es": "El conductor de su propio turismo se niega a realizar una prueba de alcoholemia que un agente de tráfico le exige legalmente. ¿Puede el agente inmovilizar el coche por la negativa aunque no haya obtenido una medición?",
+    "ru": "Водитель за рулём собственного автомобиля отказывается выполнить законное требование инспектора пройти проверку на алкоголь. Вправе ли инспектор запретить дальнейшее движение автомобиля из-за отказа, даже если результат измерения не получен?",
+    "options": [
+      "No, hace falta una medición positiva",
+      "Solo si el coche presenta una avería grave",
+      "Sí, la negativa es un supuesto de inmovilización"
+    ],
+    "optionsRu": [
+      "Нет, нужен положительный результат измерения",
+      "Только если у автомобиля имеется серьёзная неисправность",
+      "Да, сам отказ даёт основание для такой меры"
+    ],
+    "explanation": "При отказе от обязательной проверки инспектор вправе временно запретить движение автомобиля. Положительная проба для этого не нужна. Для арендованной машины закон предусматривает другую меру — запрет нарушителю пользоваться ею.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a25",
+    "article": "RGC, art. 25.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Правовое последствие отказа не зависит от дорожной обстановки."
+    }
+  },
+  {
+    "id": "general-bike-motorway-prohibition",
+    "chapter": 1,
+    "subtopic": "Велосипед на autopista",
+    "es": "Un ciclista de 30 años llega al acceso a una autopista interurbana. Tiene un arcén ancho y no hay una señal específica de prohibición para bicicletas. ¿Puede entrar por el arcén?",
+    "ru": "Велосипедист 30 лет подъезжает к въезду на загородную автомагистраль autopista. Обочина широкая, отдельного запрещающего велосипедам знака нет. Разрешено ли ему ехать по обочине этой автомагистрали?",
+    "options": [
+      "Sí, si circula exclusivamente por el arcén",
+      "Sí, porque tiene más de 14 años",
+      "No, la excepción para bicicletas no se aplica a las autopistas"
+    ],
+    "optionsRu": [
+      "Да, если будет ехать исключительно по обочине",
+      "Да, поскольку он старше 14 лет",
+      "Нет, исключение для велосипедов не распространяется на autopistas"
+    ],
+    "explanation": "Запрет для велосипедистов на автомагистрали (autopista) распространяется и на обочину. Исключение для велосипедистов старше 14 лет касается обочин скоростных дорог (autovías), если там нет специального запрета.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38",
+    "article": "RGC, art. 38.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важен тип дороги autopista, а не ширина обочины или распознавание знака."
+    }
+  },
+  {
+    "id": "alcohol-positive-replacement",
+    "chapter": 9,
+    "subtopic": "Отстранение и замена водителя",
+    "es": "Tras superar la tasa de alcohol permitida, un conductor pide que conduzca su acompañante. Este está sobrio, tiene permiso válido para ese coche y reúne las demás condiciones para conducir. No hay orden judicial ni otro impedimento. ¿Puede el agente autorizar el relevo?",
+    "ru": "Водитель превысил допустимый предел алкоголя и просит передать управление пассажиру. Пассажир трезв, имеет действующие права нужной категории и соответствует остальным требованиям. Судебных распоряжений и других препятствий нет. Вправе ли инспектор разрешить замену водителя?",
+    "options": [
+      "Sí, si el agente comprueba que puede hacerse cargo de la conducción",
+      "No, el vehículo debe quedar inmovilizado necesariamente hasta el día siguiente",
+      "No, solo el titular del vehículo puede retirarlo"
+    ],
+    "optionsRu": [
+      "Да, если инспектор убедится, что пассажир вправе и в состоянии управлять автомобилем",
+      "Нет, автомобиль обязательно должен оставаться обездвиженным до следующего дня",
+      "Нет, забрать автомобиль может только его владелец"
+    ],
+    "explanation": "Водителю, превысившему допустимый предел, продолжать движение нельзя. По его просьбе автомобиль может вести другой водитель с подходящими правами, если инспектор убедится, что тот может безопасно управлять машиной.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a25",
+    "article": "RGC, art. 25.1 y 25.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все условия допуска другого водителя перечислены в тексте."
+    }
+  },
+  {
+    "id": "alcohol-goods-exact-mass",
+    "chapter": 9,
+    "subtopic": "Граница массы грузового автомобиля",
+    "es": "Un conductor adulto con ocho años de permiso conduce una furgoneta de mercancías de exactamente 3.500 kg de MMA, sin mercancías peligrosas ni servicios sujetos a una tasa especial. ¿Se le aplica la tasa reducida de alcoholemia solo por la MMA de la furgoneta?",
+    "ru": "Совершеннолетний водитель со стажем восемь лет управляет грузовым фургоном с разрешённой максимальной массой ровно 3500 кг. Опасных грузов и иных оснований для специальной нормы нет. Действует ли пониженный предел алкоголя только из-за разрешённой максимальной массы фургона?",
+    "options": [
+      "Sí, desde 3.000 kg de MMA",
+      "No, ese supuesto exige superar los 3.500 kg de MMA",
+      "Sí, a partir de 3.500 kg de MMA, incluidos"
+    ],
+    "optionsRu": [
+      "Да, начиная с 3000 кг разрешённой максимальной массы",
+      "Нет, это основание требует массы свыше 3500 кг",
+      "Да, начиная с 3500 кг включительно"
+    ],
+    "explanation": "Для перевозки обычных грузов пониженный предел по признаку массы применяется при MMA свыше 3500 кг. Ровно 3500 кг не превышает порог. При отсутствии других оснований действует общая норма.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20",
+    "article": "RGC, art. 20, párrafo segundo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Точное значение разрешённой максимальной массы задано числом."
+    }
+  },
+  {
+    "id": "alcohol-new-driver-breath-limit",
+    "chapter": 9,
+    "subtopic": "Алкоголь у начинающего водителя",
+    "es": "Un conductor de 24 años conduce un turismo particular. Hace ocho meses obtuvo el permiso B, su primer permiso de conducción. ¿Qué tasa máxima de alcohol en aire espirado se le aplica?",
+    "ru": "Водителю личного легкового автомобиля 24 года. Восемь месяцев назад он получил своё первое водительское удостоверение — категории B. Какой максимальный уровень алкоголя в выдыхаемом воздухе установлен для него?",
+    "options": [
+      "0,25 mg/l",
+      "0,30 mg/l",
+      "0,15 mg/l"
+    ],
+    "optionsRu": [
+      "0,25 мг/л",
+      "0,30 мг/л",
+      "0,15 мг/л"
+    ],
+    "explanation": "В первые два года после получения первого водительского удостоверения для этого совершеннолетнего водителя предел составляет 0,15 мг/л в выдыхаемом воздухе или 0,3 г/л в крови.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20",
+    "article": "RGC, art. 20, párrafo tercero",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Значимы возраст и дата получения первого удостоверения."
+    }
+  },
+  {
+    "id": "general-race-public-road",
+    "chapter": 1,
+    "subtopic": "Соревнования на открытой дороге",
+    "es": "Dos conductores quieren competir para ver quién llega antes a una localidad por una carretera pública abierta al tráfico. Proponen no superar los límites de velocidad. ¿Está permitida esa competición?",
+    "ru": "Два водителя хотят посоревноваться, кто быстрее доедет до населённого пункта по открытой для движения дороге общего пользования. Они обещают не превышать ограничения скорости. Разрешено ли такое соревнование?",
+    "options": [
+      "Sí, si no exceden la velocidad máxima",
+      "Sí, si circulan por separado",
+      "No, las competiciones de velocidad requieren un tramo excepcionalmente acotado por la autoridad competente"
+    ],
+    "optionsRu": [
+      "Да, если не превышать максимальную скорость",
+      "Да, если ехать раздельно",
+      "Нет, для соревнований на скорость необходим участок, специально выделенный компетентным органом"
+    ],
+    "explanation": "На открытой для движения дороге соревнования на скорость запрещены даже при соблюдении ограничения скорости. Для исключения компетентный орган должен специально отвести и ограничить участок для соревнования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a55",
+    "article": "RGC, art. 55.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решает статус открытой дороги, схема маршрута не нужна."
+    }
+  },
+  {
+    "id": "alcohol-general-blood-limit",
+    "chapter": 9,
+    "subtopic": "Общая норма алкоголя в крови",
+    "es": "Una conductora adulta tiene el permiso B desde hace diez años y conduce su turismo particular. ¿Qué tasa máxima reglamentaria de alcohol en sangre le corresponde con carácter general?",
+    "ru": "Совершеннолетняя водительница получила права B десять лет назад и управляет личным легковым автомобилем. Какой общий максимальный уровень алкоголя в крови установлен для неё?",
+    "options": [
+      "0,3 g/l",
+      "0,5 g/l",
+      "0,25 g/l"
+    ],
+    "optionsRu": [
+      "0,3 г/л",
+      "0,5 г/л",
+      "0,25 г/л"
+    ],
+    "explanation": "Для совершеннолетнего водителя в описанных условиях общий предел в крови составляет 0,5 г/л, а в выдыхаемом воздухе — 0,25 мг/л. Рекомендация DGT для безопасности — совсем не употреблять алкоголь перед поездкой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20",
+    "article": "RGC, art. 20, párrafo primero",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нужно определить общий предел в крови по указанным условиям."
+    }
+  },
+  {
+    "id": "drug-contrast-positive-payment",
+    "chapter": 9,
+    "subtopic": "Оплата контрольной пробы на наркотики",
+    "es": "Un conductor solicita una prueba de contraste después de un control de drogas. El resultado de ese contraste es positivo. ¿A quién corresponde abonar la prueba de contraste?",
+    "ru": "После проверки на наркотики водитель просит провести контрольное исследование. Его результат положительный. Кто оплачивает это контрольное исследование?",
+    "options": [
+      "Al titular de la carretera",
+      "Al interesado que solicitó el contraste",
+      "Siempre a la Administración"
+    ],
+    "optionsRu": [
+      "Владелец дороги",
+      "Лицо, запросившее контрольное исследование",
+      "Всегда государственный орган"
+    ],
+    "explanation": "Если запрошенное водителем контрольное исследование на наркотики подтверждает положительный результат, его оплачивает сам водитель. Это правило касается именно дополнительного исследования.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a14",
+    "article": "LSV, art. 14.5",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется плательщик при положительном результате контрольной пробы."
+    }
+  },
+  {
+    "id": "alcohol-taxi-service-limit",
+    "chapter": 9,
+    "subtopic": "Алкоголь при работе в такси",
+    "es": "Un taxista de 45 años, con veinte años de permiso, está prestando un servicio de taxi. ¿Qué tasa máxima reglamentaria de alcohol en aire espirado debe respetar?",
+    "ru": "Таксист 45 лет с двадцатилетним водительским стажем выполняет заказ на такси. Какой максимальный уровень алкоголя в выдыхаемом воздухе он обязан соблюдать?",
+    "options": [
+      "0,15 mg/l",
+      "0,25 mg/l",
+      "0,50 mg/l"
+    ],
+    "optionsRu": [
+      "0,15 мг/л",
+      "0,25 мг/л",
+      "0,50 мг/л"
+    ],
+    "explanation": "Такси относится к транспорту, оказывающему публичные услуги по перевозке пассажиров. При выполнении заказа предел в выдыхаемом воздухе составляет 0,15 мг/л независимо от большого стажа водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20",
+    "article": "RGC, art. 20, párrafo segundo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Для выбора предела достаточно указания на работу в такси."
+    }
+  },
+  {
+    "id": "general-bike-autovia-alternative",
+    "chapter": 1,
+    "subtopic": "Альтернативный маршрут велосипедиста",
+    "es": "Por razones de seguridad vial se señaliza una prohibición de circular con bicicletas por una autovía. ¿Qué debe indicar el panel complementario?",
+    "ru": "На скоростной дороге (autovía) по обоснованным соображениям безопасности запрещают движение велосипедов. Что должна указывать дополнительная табличка под знаком запрета?",
+    "options": [
+      "La anchura del arcén de la autovía",
+      "El itinerario alternativo",
+      "La velocidad máxima de las bicicletas en una autopista"
+    ],
+    "optionsRu": [
+      "Ширина обочины autovía",
+      "Альтернативный маршрут",
+      "Максимальная скорость велосипедов на autopista"
+    ],
+    "explanation": "Велосипедистам старше 14 лет в общем случае разрешено ехать по обочине autovía. Если по обоснованным соображениям безопасности движение велосипедов запрещают знаком, его дополняют табличкой с альтернативным маршрутом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38",
+    "article": "RGC, art. 38.1, párrafo segundo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Спрашивается содержание таблички, её изображение раскрыло бы ответ."
+    }
+  },
+  {
+    "id": "driver-untested-tinted-glass",
+    "chapter": 9,
+    "subtopic": "Неомологированные стёкла",
+    "es": "Un taller propone instalar en su turismo cristales tintados que no están homologados. Afirma que el conductor seguirá viendo bien. ¿Es reglamentaria esa instalación?",
+    "ru": "Мастерская предлагает установить в легковой автомобиль тонированные стёкла, не имеющие официального одобрения (омологации). Мастер утверждает, что водитель будет хорошо видеть дорогу. Соответствует ли такая установка правилам?",
+    "options": [
+      "No, los cristales tintados deben estar homologados",
+      "Sí, si la visibilidad parece suficiente",
+      "Sí, si el vehículo lleva dos retrovisores exteriores"
+    ],
+    "optionsRu": [
+      "Нет, тонированные стёкла должны быть омологированы",
+      "Да, если видимость кажется достаточной",
+      "Да, если у машины два наружных зеркала"
+    ],
+    "explanation": "Устанавливать тонированные или окрашенные стёкла без официального одобрения запрещено. Хорошая видимость и наличие двух наружных зеркал этого требования не отменяют.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a19",
+    "article": "RGC, art. 19.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.31.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "По внешнему виду стекла нельзя определить наличие официального одобрения."
+    }
   }
 ];
