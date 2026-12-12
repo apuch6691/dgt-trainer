@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Варианты A, B и C слева направо. Красный треугольник, белый круг и янтарный треугольник.</title>
+
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#1c3446"/>
+<defs><pattern id="mesh" patternUnits="userSpaceOnUse" width="10" height="10"><path d="M0 5L5 0L10 5L5 10Z" fill="none" stroke="#481909" opacity=".22"/><path d="M0 5L5 0L10 5" stroke="white" opacity=".5" fill="none"/></pattern></defs>
+<g transform="translate(72 93)"><rect x="-57" y="-67" width="114" height="169" rx="16" fill="#345367"/><path d="M0 -43L44 34H-44Z" stroke="#152430" stroke-width="12" stroke-linejoin="round" fill="#f44347"/><path d="M0 -43L44 34H-44Z" stroke="#f44347" stroke-width="4" stroke-linejoin="round" fill="url(#mesh)"/><text x="0" y="82" font-size="22" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">A</text></g>
+<g transform="translate(200 93)"><rect x="-57" y="-67" width="114" height="169" rx="16" fill="#345367"/><circle cx="0" cy="0" r="42" fill="#152430"/><circle cx="0" cy="0" r="37" fill="#f7fbff"/><circle cx="0" cy="0" r="35" fill="url(#mesh)"/><text x="0" y="82" font-size="22" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">B</text></g>
+<g transform="translate(328 93)"><rect x="-57" y="-67" width="114" height="169" rx="16" fill="#345367"/><path d="M0 -43L44 34H-44Z" stroke="#152430" stroke-width="12" stroke-linejoin="round" fill="#ffb022"/><path d="M0 -43L44 34H-44Z" stroke="#ffb022" stroke-width="4" stroke-linejoin="round" fill="url(#mesh)"/><text x="0" y="82" font-size="22" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">C</text></g>
+</svg>

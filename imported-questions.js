@@ -7053,5 +7053,1440 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
     }
+  },
+  {
+    "id": "lamp-dipped-purpose",
+    "chapter": 12,
+    "subtopic": "Назначение ближнего света",
+    "es": "¿Qué función distingue a la luz de cruce de la luz de carretera?",
+    "ru": "Чем по своему назначению ближний свет отличается от дальнего?",
+    "options": [
+      "Indicar exclusivamente la anchura del vehículo",
+      "Iluminar un tramo largo de la vía por delante",
+      "Iluminar por delante sin deslumbrar a los demás usuarios"
+    ],
+    "optionsRu": [
+      "Только обозначать ширину автомобиля",
+      "Освещать дорогу на большом расстоянии впереди",
+      "Освещать дорогу впереди, не ослепляя других участников"
+    ],
+    "explanation": "Ближний свет освещает дорогу перед автомобилем, не ослепляя других участников движения и не мешая им. Дальний свет предназначен для освещения более далёких участков.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.2 y 1.3",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение света. Изображение освещённой зоны могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "lamp-rear-position-purpose",
+    "chapter": 12,
+    "subtopic": "Задние габариты",
+    "es": "Un turismo circula con las luces de posición traseras encendidas. ¿De qué informan por sí solas estas luces?",
+    "ru": "На движущемся автомобиле включены задние габаритные огни. О чём сообщают сами эти огни?",
+    "options": [
+      "De su presencia y anchura vistas desde atrás",
+      "De que se dispone a dar marcha atrás",
+      "De que está accionando el freno de servicio"
+    ],
+    "optionsRu": [
+      "О его присутствии и ширине при взгляде сзади",
+      "О намерении двигаться задним ходом",
+      "О включении рабочего тормоза"
+    ],
+    "explanation": "Задние габариты помогают распознать автомобиль и его ширину. Торможение и задний ход обозначаются другими световыми приборами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.5",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется функция задних огней, известная из условия группа приборов не требует опознания."
+    }
+  },
+  {
+    "id": "lamp-side-position-purpose",
+    "chapter": 12,
+    "subtopic": "Боковые габариты",
+    "es": "Al observar un vehículo largo de perfil, ¿para qué sirven específicamente sus luces de posición laterales?",
+    "ru": "Для чего служат боковые габаритные огни длинного автомобиля?",
+    "options": [
+      "Hacer perceptible la presencia del vehículo desde un lateral",
+      "Alumbrar el carril situado delante",
+      "Indicar que el vehículo va a girar necesariamente"
+    ],
+    "optionsRu": [
+      "Обозначать присутствие автомобиля при взгляде сбоку",
+      "Освещать полосу перед автомобилем",
+      "Указывать, что автомобиль обязательно собирается повернуть"
+    ],
+    "explanation": "Боковые габариты обозначают транспортное средство при взгляде сбоку, в том числе когда передние и задние огни плохо видны.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.6",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение уже названных боковых огней."
+    }
+  },
+  {
+    "id": "lamp-hazard-all-indicators",
+    "chapter": 12,
+    "subtopic": "Аварийная сигнализация",
+    "es": "¿Qué funcionamiento de los indicadores de dirección caracteriza a la señal de emergencia de un turismo?",
+    "ru": "Какой режим работы указателей поворота характеризует аварийную сигнализацию легкового автомобиля?",
+    "options": [
+      "Se alternan los del lado izquierdo y los del derecho",
+      "Todos funcionan simultáneamente",
+      "Solo funcionan los traseros"
+    ],
+    "optionsRu": [
+      "Левые и правые работают по очереди",
+      "Все работают одновременно",
+      "Работают только задние"
+    ],
+    "explanation": "Аварийная сигнализация — одновременная работа всех указателей поворота. Она предупреждает, что транспортное средство временно представляет опасность.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.9",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется одновременность мигания, которую не передаст статичный рисунок."
+    }
+  },
+  {
+    "id": "lamp-fog-purpose-contrast",
+    "chapter": 12,
+    "subtopic": "Различие противотуманных огней",
+    "es": "¿Qué diferencia funcional existe entre los antiniebla delanteros y el antiniebla trasero?",
+    "ru": "Чем по назначению отличаются передние и задние противотуманные огни?",
+    "options": [
+      "Los delanteros indican una frenada y el trasero ilumina la calzada",
+      "Ambos sirven principalmente para indicar un cambio de dirección",
+      "Los delanteros mejoran la iluminación de la vía y el trasero facilita que nos vean desde detrás"
+    ],
+    "optionsRu": [
+      "Передние обозначают торможение, задний освещает проезжую часть",
+      "Оба служат преимущественно для обозначения поворота",
+      "Передние улучшают освещение дороги, задний помогает заметить нас сзади"
+    ],
+    "explanation": "При плохой видимости передние противотуманные фары улучшают освещение дороги. Задний противотуманный фонарь помогает водителям сзади заметить автомобиль в густом тумане. Условия их включения различаются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.12 y 1.13",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нужно сравнить назначение приборов. Схема лучей раскроет различие."
+    }
+  },
+  {
+    "id": "lamp-parking-purpose",
+    "chapter": 12,
+    "subtopic": "Стояночные огни",
+    "es": "¿Qué alumbrado está destinado a señalar un vehículo estacionado en una zona edificada y puede sustituir a sus luces de posición cuando lo permite la norma?",
+    "ru": "Какое освещение предназначено для обозначения стоящего автомобиля в застроенной зоне и может заменять габариты в разрешённых правилами случаях?",
+    "options": [
+      "La luz de estacionamiento",
+      "La luz de carretera",
+      "La luz de marcha atrás"
+    ],
+    "optionsRu": [
+      "Стояночные огни",
+      "Дальний свет",
+      "Фонарь заднего хода"
+    ],
+    "explanation": "Стояночные огни обозначают припаркованный автомобиль в застроенной зоне. В предусмотренных правилами случаях они заменяют передние и задние габаритные огни.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.14",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нужно назвать огни по назначению, места парковки сравнивать не требуется."
+    }
+  },
+  {
+    "id": "lamp-cabin-no-dazzle",
+    "chapter": 12,
+    "subtopic": "Освещение салона",
+    "es": "Un pasajero necesita consultar un plano de papel por la noche. ¿Qué condición debe respetar el alumbrado interior del vehículo?",
+    "ru": "Ночью пассажиру нужно посмотреть бумажную карту. Какое условие должно соблюдаться при освещении салона?",
+    "options": [
+      "Debe tener la misma intensidad que las luces de carretera",
+      "No debe deslumbrar ni molestar indebidamente a los demás usuarios",
+      "Debe proyectarse hacia la calzada a través del parabrisas"
+    ],
+    "optionsRu": [
+      "Оно должно иметь ту же яркость, что и дальний свет",
+      "Оно не должно ослеплять или неоправданно мешать другим участникам движения",
+      "Оно должно направляться на проезжую часть через лобовое стекло"
+    ],
+    "explanation": "Свет в салоне не должен ослеплять других участников движения или мешать им. Направьте свет на карту, чтобы он не отражался в стёклах.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 1.18",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется допустимое воздействие света на других людей."
+    }
+  },
+  {
+    "id": "lamp-car-rear-reflector-shape",
+    "chapter": 12,
+    "subtopic": "Светоотражатели автомобиля",
+    "es": "En la parte posterior de un turismo ordinario se sustituyen los catadióptricos obligatorios. ¿Qué tipo corresponde?",
+    "ru": "На задней части обычного легкового автомобиля заменяют обязательные световозвращатели. Какие нужны?",
+    "options": [
+      "Blancos y triangulares",
+      "Rojos y no triangulares",
+      "De color amarillo auto y triangulares"
+    ],
+    "optionsRu": [
+      "Белые, треугольной формы",
+      "Красные, нетреугольной формы",
+      "Янтарные, треугольной формы"
+    ],
+    "explanation": "Для обычного автомобиля задние обязательные световозвращатели красные и нетреугольные. Красные треугольные отражатели характерны для прицепов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de automóviles",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/reflectors-car-back.svg",
+      "alt": "Варианты A, B и C слева направо. Белый треугольник, красный круг и янтарный треугольник.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/reflectors-car-back.svg",
+      "alt": "Варианты A, B и C слева направо. Белый треугольник, красный круг и янтарный треугольник."
+    }
+  },
+  {
+    "id": "lamp-trailer-rear-reflector-shape",
+    "chapter": 12,
+    "subtopic": "Светоотражатели прицепа",
+    "es": "De noche observa los dos catadióptricos obligatorios situados detrás de un remolque no agrícola. ¿Qué forma y color deben tener?",
+    "ru": "Ночью вы видите два обязательных световозвращателя сзади несельскохозяйственного прицепа. Какой формы и цвета они должны быть?",
+    "options": [
+      "Triangulares y rojos",
+      "Circulares y blancos",
+      "Triangulares de color amarillo auto"
+    ],
+    "optionsRu": [
+      "Треугольные красные",
+      "Круглые белые",
+      "Треугольные янтарные"
+    ],
+    "explanation": "На задней части несельскохозяйственного прицепа обязательны два красных треугольных световозвращателя. Они помогают распознать прицеп даже без собственного источника света.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de remolques y semirremolques",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/reflectors-trailer-back.svg",
+      "alt": "Варианты A, B и C слева направо. Красный треугольник, белый круг и янтарный треугольник.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/reflectors-trailer-back.svg",
+      "alt": "Варианты A, B и C слева направо. Красный треугольник, белый круг и янтарный треугольник."
+    }
+  },
+  {
+    "id": "lamp-trailer-front-reflectors",
+    "chapter": 12,
+    "subtopic": "Передние отражатели прицепа",
+    "es": "Revisa un remolque de equipaje no agrícola antes de engancharlo. ¿De qué color deben ser sus catadióptricos delanteros obligatorios?",
+    "ru": "Перед присоединением вы осматриваете несельскохозяйственный багажный прицеп. Какого цвета должны быть его обязательные передние световозвращатели?",
+    "options": [
+      "Amarillo auto",
+      "Rojos",
+      "Blancos"
+    ],
+    "optionsRu": [
+      "Янтарные",
+      "Красные",
+      "Белые"
+    ],
+    "explanation": "Передние обязательные световозвращатели такого прицепа белые, нетреугольные. Красный цвет используется для задних отражателей.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de remolques y semirremolques",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/reflectors-trailer-front.svg",
+      "alt": "Варианты A, B и C слева направо. Круглые отражатели янтарного, красного и белого цвета.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/reflectors-trailer-front.svg",
+      "alt": "Варианты A, B и C слева направо. Круглые отражатели янтарного, красного и белого цвета."
+    }
+  },
+  {
+    "id": "lamp-trailer-front-width-boundary",
+    "chapter": 12,
+    "subtopic": "Передние габариты прицепа",
+    "es": "Un remolque no agrícola mide exactamente 1,60 m de ancho. Según la regla general del RGV, ¿qué se establece para sus luces de posición delanteras?",
+    "ru": "Ширина несельскохозяйственного прицепа составляет ровно 1,60 м. Что по общему правилу предусмотрено для передних габаритных огней?",
+    "options": [
+      "Se prohíben",
+      "Se permiten, pero son facultativas",
+      "Son obligatorias al alcanzar 1,60 m"
+    ],
+    "optionsRu": [
+      "Они запрещены",
+      "Они разрешены, но необязательны",
+      "Они обязательны при достижении ширины 1,60 м"
+    ],
+    "explanation": "Передние габариты обязательны при ширине прицепа более 1,60 м. При ширине ровно 1,60 м установка допускается по выбору с учётом требований к конкретной модели.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a16",
+    "article": "RGV, art. 16.5 y 17.5",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решает точное значение ширины, указанное в условии."
+    }
+  },
+  {
+    "id": "lamp-front-fog-fitting",
+    "chapter": 12,
+    "subtopic": "Установка передних противотуманных фар",
+    "es": "Un turismo está homologado de origen sin faros antiniebla delanteros. El resto de su alumbrado cumple los requisitos. ¿Debe instalar estos faros solo porque va a utilizar el coche en invierno?",
+    "ru": "Легковой автомобиль изначально омологирован без передних противотуманных фар. Остальное освещение соответствует требованиям. Нужно ли устанавливать их только потому, что машина будет использоваться зимой?",
+    "options": [
+      "Sí, son obligatorios durante todo el invierno",
+      "Sí, cuando el vehículo vaya a circular de noche",
+      "No, son facultativos con carácter general"
+    ],
+    "optionsRu": [
+      "Да, они обязательны всю зиму",
+      "Да, если автомобиль будет ездить ночью",
+      "Нет, по общему правилу они необязательны"
+    ],
+    "explanation": "Передние противотуманные фары для обычного легкового автомобиля необязательны. Зимой дооснащать ими такой автомобиль не требуется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a17",
+    "article": "RGV, art. 16.1 y 17.1",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется обязательность установки, а не распознавание фары."
+    }
+  },
+  {
+    "id": "lamp-parking-length-prohibited",
+    "chapter": 12,
+    "subtopic": "Ограничения стояночных огней",
+    "es": "Un camión convencional mide 6,20 m de largo y 1,90 m de ancho. ¿Permite el artículo 17.1 instalarle luces de estacionamiento específicas?",
+    "ru": "Обычный грузовой автомобиль имеет длину 6,20 м и ширину 1,90 м. Разрешает ли статья 17.1 установить на него специальные стояночные огни?",
+    "options": [
+      "No, supera la longitud admitida",
+      "Sí, en todos los automóviles son facultativas",
+      "Sí, basta con que su anchura sea inferior a 2 m"
+    ],
+    "optionsRu": [
+      "Нет, превышена допустимая длина",
+      "Да, на всех автомобилях они необязательны",
+      "Да, достаточно ширины менее 2 м"
+    ],
+    "explanation": "Для предусмотренных статьёй 17.1 стояночных огней необходимо соблюсти одновременно ограничения длины и ширины. Длина 6,20 м превышает предел 6 м, поэтому этот прибор запрещён для описанного автомобиля.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a17",
+    "article": "RGV, art. 17.1",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Оба размера даны числами, визуальная оценка не требуется."
+    }
+  },
+  {
+    "id": "lamp-side-long-vehicle",
+    "chapter": 12,
+    "subtopic": "Боковые габариты длинного автомобиля",
+    "es": "Un camión con carrocería completa mide 6,40 m de longitud. ¿Exige el RGV luces de posición laterales por superar los 6 m?",
+    "ru": "Грузовик с установленным кузовом имеет длину 6,40 м. Обязательны ли при такой длине боковые габаритные огни?",
+    "options": [
+      "Sí",
+      "Solo si transporta mercancías peligrosas",
+      "No, nunca son obligatorias en un automóvil"
+    ],
+    "optionsRu": [
+      "Да",
+      "Только при перевозке опасных грузов",
+      "Нет, они никогда не обязательны на автомобиле"
+    ],
+    "explanation": "Боковые габаритные огни обязательны при длине свыше 6 м. Исключение для шасси с кабиной без кузова здесь не применяется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a16",
+    "article": "RGV, art. 16.1",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Длина и наличие кузова названы в условии."
+    }
+  },
+  {
+    "id": "lamp-rear-fog-single-location",
+    "chapter": 12,
+    "subtopic": "Расположение задней противотуманной фары",
+    "es": "Un turismo lleva un solo antiniebla trasero. Visto desde atrás, ¿qué posiciones permite la tabla general del RGV?",
+    "ru": "На легковом автомобиле один задний противотуманный фонарь. Где он может находиться по общей таблице RGV, если смотреть сзади?",
+    "options": [
+      "En el lado izquierdo o en el centro",
+      "Únicamente en el extremo derecho",
+      "En cualquiera de los dos extremos, pero no en el centro"
+    ],
+    "optionsRu": [
+      "Слева или по центру",
+      "Только на правом краю",
+      "С любого края, но не по центру"
+    ],
+    "explanation": "Один задний противотуманный фонарь можно установить слева или по центру. Два таких фонаря располагают по внешним краям.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de automóviles",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/fog-rear-positions.svg",
+      "alt": "Вид сзади. На бампере отмечены три места слева, по центру и справа.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/fog-rear-positions.svg",
+      "alt": "Вид сзади. На бампере отмечены три места слева, по центру и справа."
+    }
+  },
+  {
+    "id": "lamp-indicator-colour",
+    "chapter": 12,
+    "subtopic": "Цвет указателей поворота",
+    "es": "Al sustituir un indicador de dirección exterior de un turismo, ¿qué color reglamentario debe emitir?",
+    "ru": "При замене наружного указателя поворота легкового автомобиля какой цвет света требуется по правилам?",
+    "options": [
+      "Rojo",
+      "Amarillo auto",
+      "Blanco"
+    ],
+    "optionsRu": [
+      "Красный",
+      "Янтарный",
+      "Белый"
+    ],
+    "explanation": "Наружные указатели поворота легкового автомобиля излучают янтарный свет с обеих сторон.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de automóviles",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Изображение работающего указателя выдаст его цвет."
+    }
+  },
+  {
+    "id": "lamp-motorcycle-position-colour-2025",
+    "chapter": 12,
+    "subtopic": "Передний габарит мотоцикла",
+    "es": "En una motocicleta homologada sin sidecar se sustituye la luz de posición delantera. Según la tabla vigente del RGV, ¿qué colores están admitidos para este dispositivo?",
+    "ru": "На омологированном мотоцикле без коляски заменяют передний габаритный огонь. Какие цвета для этого прибора допускает действующая таблица RGV?",
+    "options": [
+      "Solo blanco",
+      "Blanco o ámbar",
+      "Blanco o rojo"
+    ],
+    "optionsRu": [
+      "Только белый",
+      "Белый или янтарный",
+      "Белый или красный"
+    ],
+    "explanation": "С 24 июля 2025 года таблица RGV допускает белый или янтарный свет переднего габарита мотоцикла. Это правило о цвете габарита, а не ближнего света. При замене прибора следует сохранять соответствие омологации конкретного мотоцикла.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, motocicletas · Orden PJC/780/2025, art. único.3.a",
+    "effective": "2025-07-24",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Цвет огня является предметом вопроса."
+    }
+  },
+  {
+    "id": "lamp-bicycle-night-colours",
+    "chapter": 12,
+    "subtopic": "Освещение велосипеда",
+    "es": "Una bicicleta está equipada para circular de noche. ¿Qué combinación de colores corresponde a sus luces de posición delantera y trasera?",
+    "ru": "Велосипед оснащён для движения ночью. Какое сочетание цветов переднего и заднего габаритных огней соответствует правилам?",
+    "options": [
+      "Rojo delante y blanco detrás",
+      "Amarillo auto en ambos extremos",
+      "Blanco delante y rojo detrás"
+    ],
+    "optionsRu": [
+      "Красный спереди, белый сзади",
+      "Янтарный с обоих концов",
+      "Белый спереди, красный сзади"
+    ],
+    "explanation": "Передний габарит велосипеда белый, задний красный. Так другие участники могут определить направление движения велосипеда.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#anx",
+    "article": "RGV, anexo X, 2, tabla de bicicletas",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Раскраска переднего и заднего огней покажет верную комбинацию."
+    }
+  },
+  {
+    "id": "lamp-bicycle-pedal-reflectors",
+    "chapter": 12,
+    "subtopic": "Отражатели на педалях велосипеда",
+    "es": "Una bicicleta ordinaria dispone de las luces delantera y trasera reglamentarias y del catadióptrico trasero exigido para circular de noche. ¿Son también obligatorios los catadióptricos de los pedales según el artículo 22.4?",
+    "ru": "У обычного велосипеда есть предусмотренные правилами передний и задний огни, а также обязательный задний отражатель для езды ночью. Обязательны ли дополнительно отражатели на педалях по статье 22.4?",
+    "options": [
+      "Sí, sustituyen a la luz trasera",
+      "Sí, pero solo si los pedales son metálicos",
+      "No, su instalación es facultativa"
+    ],
+    "optionsRu": [
+      "Да, они заменяют задний фонарь",
+      "Да, но только при металлических педалях",
+      "Нет, их установка необязательна"
+    ],
+    "explanation": "Статья 22.4 предусматривает для велосипедов возможность установки отражателей на педалях и спицах. Они повышают заметность, но не заменяют обязательное освещение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a22",
+    "article": "RGV, art. 22.4",
+    "effective": "1999-07-26",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Требуется определить обязательность оборудования, его место указано."
+    }
+  },
+  {
+    "id": "lamp-town-dark-dipped",
+    "chapter": 12,
+    "subtopic": "Освещение в населённом пункте",
+    "es": "Circula de noche con un turismo por una calle de un poblado sin iluminación suficiente. No hay niebla ni lluvia. Además de las luces de posición, ¿qué alumbrado debe usar mientras circula?",
+    "ru": "Вы едете ночью на легковом автомобиле по плохо освещённой улице населённого пункта. Тумана и дождя нет. Какой свет нужно включить в дополнение к габаритам?",
+    "options": [
+      "El de carretera como norma general",
+      "El de cruce",
+      "Basta con las luces de posición"
+    ],
+    "optionsRu": [
+      "Дальний свет по общему правилу",
+      "Ближний свет",
+      "Достаточно габаритных огней"
+    ],
+    "explanation": "В населённых пунктах ближний свет необходим ночью даже на недостаточно освещённых улицах. Правило обязательного дальнего света на загородной тёмной дороге здесь не применяется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a101",
+    "article": "RGC, art. 101.1, párrafo segundo",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип улицы и недостаточность освещения заданы явно. Изображение фар подскажет выбор."
+    }
+  },
+  {
+    "id": "tech-reaction-distance-definition",
+    "chapter": 14,
+    "subtopic": "Путь реакции",
+    "es": "Un conductor percibe una caja en su carril. Recorre varios metros antes de pisar el freno. ¿Cómo se llama ese primer tramo del recorrido?",
+    "ru": "Водитель замечает коробку на своей полосе. До нажатия педали тормоза машина проезжает несколько метров. Как называется этот первый отрезок?",
+    "options": [
+      "Distancia de reacción",
+      "Distancia de frenado",
+      "Distancia de adelantamiento"
+    ],
+    "optionsRu": [
+      "Путь реакции",
+      "Тормозной путь",
+      "Дистанция обгона"
+    ],
+    "explanation": "Путь реакции — расстояние от обнаружения опасности до начала торможения. Автомобиль в это время ещё продолжает движение.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Учебный материал · Путь реакции",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/distance-notice.svg",
+      "alt": "Три момента движения слева направо. Выделен участок от обнаружения опасности до нажатия педали.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/distance-notice.svg",
+      "alt": "Три момента движения слева направо. Выделен участок от обнаружения опасности до нажатия педали."
+    }
+  },
+  {
+    "id": "tech-reaction-distance-calculation",
+    "chapter": 14,
+    "subtopic": "Расчёт пути реакции",
+    "es": "Un turismo circula a 72 km/h y el conductor tarda 1,5 segundos en iniciar la frenada desde que percibe el peligro. Si mantiene esa velocidad durante la reacción, ¿cuántos metros recorre?",
+    "ru": "Легковой автомобиль едет со скоростью 72 км/ч. С момента обнаружения опасности до начала торможения проходит 1,5 секунды. Если скорость не меняется, сколько метров проедет машина?",
+    "options": [
+      "48 m",
+      "20 m",
+      "30 m"
+    ],
+    "optionsRu": [
+      "48 м",
+      "20 м",
+      "30 м"
+    ],
+    "explanation": "72 км/ч — это 20 м/с. За 1,5 секунды автомобиль проедет 30 метров ещё до торможения. Это расчёт для условий задачи, а не универсальная нормативная дистанция.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Расчёт · Путь реакции",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Для расчёта заданы скорость и время."
+    }
+  },
+  {
+    "id": "tech-braking-distance-definition",
+    "chapter": 14,
+    "subtopic": "Тормозной путь",
+    "es": "Desde que el conductor empieza a pisar el pedal de freno hasta que el turismo se detiene por completo, ¿qué distancia está recorriendo?",
+    "ru": "Как называется расстояние, которое проходит легковой автомобиль от начала нажатия педали тормоза до полной остановки?",
+    "options": [
+      "Distancia de seguridad",
+      "Distancia de frenado",
+      "Distancia de reacción"
+    ],
+    "optionsRu": [
+      "Дистанция безопасности",
+      "Тормозной путь",
+      "Путь реакции"
+    ],
+    "explanation": "Тормозной путь измеряется от начала торможения до остановки. Путь до нажатия тормоза учитывается отдельно как путь реакции.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Учебный материал · Тормозной путь",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/distance-braking.svg",
+      "alt": "Три момента движения слева направо. Выделен участок от нажатия педали до остановки.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/distance-braking.svg",
+      "alt": "Три момента движения слева направо. Выделен участок от нажатия педали до остановки."
+    }
+  },
+  {
+    "id": "tech-stopping-distance-sum",
+    "chapter": 14,
+    "subtopic": "Полный остановочный путь",
+    "es": "En una maniobra el turismo recorre 18 m durante la reacción y 32 m desde que el conductor acciona el freno hasta detenerse. ¿Cuál es la distancia total de detención?",
+    "ru": "После обнаружения опасности автомобиль проезжает 18 м за время реакции и 32 м от нажатия тормоза до остановки. Чему равен полный остановочный путь?",
+    "options": [
+      "50 m",
+      "32 m",
+      "14 m"
+    ],
+    "optionsRu": [
+      "50 м",
+      "32 м",
+      "14 м"
+    ],
+    "explanation": "Остановочный путь складывается из пути реакции и тормозного пути. В этом примере 18 м + 32 м = 50 м.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Расчёт · Остановочный путь",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/distance-stop.svg",
+      "alt": "Три момента движения слева направо. Участки пути до и после нажатия на тормоз составляют 18 и 32 метра.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/distance-stop.svg",
+      "alt": "Три момента движения слева направо. Участки пути до и после нажатия на тормоз составляют 18 и 32 метра."
+    }
+  },
+  {
+    "id": "tech-reaction-delay-same-braking",
+    "chapter": 14,
+    "subtopic": "Время реакции",
+    "es": "Dos conductores circulan a idéntica velocidad con vehículos iguales. Uno tarda más en reaccionar, pero ambos realizan después la misma frenada. ¿Qué componente de la distancia de detención aumenta al reaccionar más tarde?",
+    "ru": "Два водителя едут с одинаковой скоростью на одинаковых автомобилях. Один реагирует медленнее, но после начала торможения оба тормозят одинаково. Какая составляющая пути увеличивается у водителя с более поздней реакцией?",
+    "options": [
+      "Únicamente la distancia de frenado",
+      "La distancia de reacción",
+      "Ninguna de las dos"
+    ],
+    "optionsRu": [
+      "Только тормозной путь",
+      "Путь реакции",
+      "Ни одна из двух"
+    ],
+    "explanation": "При неизменной скорости более длительная реакция означает дополнительные метры до торможения. Даже при одинаковом тормозном пути полный остановочный путь будет больше.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Учебный материал · Время реакции",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нужно сравнить время реакции при прочих равных условиях."
+    }
+  },
+  {
+    "id": "tech-speed-tunnel-vision",
+    "chapter": 14,
+    "subtopic": "Поле зрения и скорость",
+    "es": "Al incrementar mucho la velocidad, un conductor tiene más dificultad para percibir a los usuarios situados en los márgenes de su campo visual. ¿Qué efecto explica ese riesgo?",
+    "ru": "При значительном увеличении скорости водителю становится труднее замечать участников движения на периферии поля зрения. Как называется этот эффект?",
+    "options": [
+      "El aumento de la adherencia",
+      "La mejora de la visión periférica",
+      "El efecto túnel"
+    ],
+    "optionsRu": [
+      "Увеличение сцепления с дорогой",
+      "Улучшение периферического зрения",
+      "Туннельный эффект"
+    ],
+    "explanation": "На высокой скорости полезное поле зрения сужается. Водитель может поздно заметить опасность сбоку. Это называется туннельным эффектом.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-exceso-de-velocidad/",
+    "article": "Учебный материал · Туннельный эффект",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется название эффекта, рисунок поля зрения подсказал бы его."
+    }
+  },
+  {
+    "id": "tech-kinetic-energy-double-speed",
+    "chapter": 14,
+    "subtopic": "Скорость и энергия столкновения",
+    "es": "Si un turismo conserva la misma masa pero duplica su velocidad, ¿qué ocurre con su energía cinética antes de una eventual colisión?",
+    "ru": "Если масса автомобиля не меняется, а его скорость удваивается, как изменяется кинетическая энергия перед возможным столкновением?",
+    "options": [
+      "Se multiplica por dos",
+      "Se multiplica por cuatro",
+      "Permanece igual"
+    ],
+    "optionsRu": [
+      "Увеличивается в два раза",
+      "Увеличивается в четыре раза",
+      "Не изменяется"
+    ],
+    "explanation": "Кинетическая энергия пропорциональна квадрату скорости. При её удвоении энергия увеличивается в четыре раза, что объясняет рост тяжести возможного удара. Это физическая закономерность, не гарантированный прогноз травм.",
+    "source": "https://revista.dgt.es/es/reportajes/2019/04ABRIL/0425-Fake-news-velocidad.shtml",
+    "article": "Физика · Кинетическая энергия",
+    "effective": "2019-04-25",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется зависимость энергии от скорости при постоянной массе."
+    }
+  },
+  {
+    "id": "tech-wet-braking-distance",
+    "chapter": 14,
+    "subtopic": "Торможение на мокром покрытии",
+    "es": "Un turismo realiza dos frenadas de emergencia desde la misma velocidad, primero sobre asfalto seco y después sobre el mismo firme mojado. Si la adherencia disminuye con el agua, ¿qué cabe esperar de la segunda frenada?",
+    "ru": "Легковой автомобиль экстренно тормозит с одной и той же скорости сначала на сухом, затем на том же мокром асфальте. Если вода уменьшает сцепление, чего следует ожидать во второй попытке?",
+    "options": [
+      "La misma distancia por mantener la velocidad inicial",
+      "Una distancia de frenado mayor",
+      "Una distancia de frenado necesariamente menor"
+    ],
+    "optionsRu": [
+      "Того же пути из-за одинаковой начальной скорости",
+      "Увеличения тормозного пути",
+      "Обязательного уменьшения тормозного пути"
+    ],
+    "explanation": "Когда сцепление хуже, шины передают меньшую тормозную силу покрытию. Даже при одинаковой начальной скорости для остановки может понадобиться больше пространства.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Учебный материал · Торможение на мокром покрытии",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Показ двух тормозных путей раскроет ответ."
+    }
+  },
+  {
+    "id": "tech-aquaplaning-mechanism",
+    "chapter": 14,
+    "subtopic": "Аквапланирование",
+    "es": "Al atravesar agua acumulada, los neumáticos dejan de evacuarla eficazmente y pierden el contacto suficiente con el pavimento. ¿Qué fenómeno describe esa situación?",
+    "ru": "При проезде глубокой лужи шины не успевают отводить воду и теряют контакт с дорожным покрытием. Как называется это явление?",
+    "options": [
+      "Aquaplaning",
+      "Fading de los frenos",
+      "Efecto túnel"
+    ],
+    "optionsRu": [
+      "Аквапланирование",
+      "Снижение эффективности тормозов от перегрева",
+      "Туннельный эффект"
+    ],
+    "explanation": "При аквапланировании слой воды отделяет шину от дорожного покрытия. Возможность передавать силы торможения и поворота резко уменьшается.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Учебный материал · Аквапланирование",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/tyre-water-film.svg",
+      "alt": "Разрез колеса над покрытием. Между шиной и асфальтом показан слой воды.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/tyre-water-film.svg",
+      "alt": "Разрез колеса над покрытием. Между шиной и асфальтом показан слой воды."
+    }
+  },
+  {
+    "id": "tech-aquaplaning-response",
+    "chapter": 14,
+    "subtopic": "Действия при аквапланировании",
+    "es": "En una recta mojada nota que el coche empieza a flotar sobre una acumulación de agua y no responde bien a la dirección. ¿Qué actuación recomienda la DGT?",
+    "ru": "На прямой мокрой дороге автомобиль начинает скользить по скоплению воды и плохо реагирует на руль. Что рекомендует DGT?",
+    "options": [
+      "Acelerar con fuerza hasta que las ruedas recuperen contacto",
+      "Girar el volante de golpe hacia el arcén",
+      "Sujetar firmemente el volante, evitar frenar a fondo y corregir suavemente la trayectoria al recuperar el agarre"
+    ],
+    "optionsRu": [
+      "Сильно ускориться до восстановления контакта колёс",
+      "Резко повернуть руль к обочине",
+      "Крепко держать руль, избегать резкого полного торможения и плавно корректировать траекторию после восстановления сцепления"
+    ],
+    "explanation": "При аквапланировании DGT рекомендует крепко держать руль, избегать резких поворотов и не нажимать тормоз до упора. После восстановления сцепления плавно скорректируйте траекторию.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Рекомендация · Аквапланирование",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия потери сцепления описаны. Вопрос о последовательности действий."
+    }
+  },
+  {
+    "id": "tech-wet-leaves-grip",
+    "chapter": 14,
+    "subtopic": "Мокрая листва",
+    "es": "Después de llover, una capa de hojas cubre la entrada a una curva. ¿Por qué conviene extremar la precaución antes de llegar a ella?",
+    "ru": "После дождя на входе в поворот лежит мокрая листва. Почему стоит проявить осторожность ещё до поворота?",
+    "options": [
+      "Aumenta la eficacia del frenado sobre el asfalto",
+      "Puede reducir mucho la adherencia de los neumáticos",
+      "Garantiza que no hay agua acumulada debajo"
+    ],
+    "optionsRu": [
+      "Она повышает эффективность торможения на асфальте",
+      "Она может значительно уменьшить сцепление шин",
+      "Она гарантирует отсутствие скопившейся воды под ней"
+    ],
+    "explanation": "Мокрая листва удерживает влагу и создаёт скользкий слой. Лучше заранее снизить скорость, чтобы не требовать большого сцепления непосредственно на нём.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Учебный материал · Мокрая листва",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Причина риска связана со свойствами мокрой листвы, а не с геометрией поворота."
+    }
+  },
+  {
+    "id": "tech-demist-air-conditioning",
+    "chapter": 14,
+    "subtopic": "Запотевание стекла",
+    "es": "Antes de salir en un día frío y lluvioso, el parabrisas está empañado por dentro. El coche dispone de climatización con aire acondicionado. ¿Qué medida ayuda a recuperar la visibilidad?",
+    "ru": "Перед выездом в холодный дождливый день лобовое стекло запотело изнутри. В машине есть климатическая система с кондиционером. Что поможет восстановить обзор?",
+    "options": [
+      "Comenzar a circular mirando solo por una pequeña zona despejada",
+      "Dirigir aire templado y deshumidificado hacia el parabrisas",
+      "Cerrar todas las salidas de aire y mantener la humedad"
+    ],
+    "optionsRu": [
+      "Начать движение, глядя через маленький незапотевший участок",
+      "Направить тёплый осушенный воздух на лобовое стекло",
+      "Закрыть все воздуховоды и сохранить влажность"
+    ],
+    "explanation": "Поток тёплого воздуха с работающим кондиционером помогает убрать влагу со стекла. Начинать движение следует после восстановления достаточного обзора.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Рекомендация · Запотевание стёкол",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Стекло запотело изнутри по условию, положение органов управления зависит от модели."
+    }
+  },
+  {
+    "id": "tech-esp-individual-braking",
+    "chapter": 14,
+    "subtopic": "Электронная стабилизация ESP",
+    "es": "Cuando el sistema ESP detecta que el vehículo se aparta de la trayectoria prevista, ¿qué intervención puede realizar para ayudar a estabilizarlo?",
+    "ru": "Когда система ESP обнаруживает отклонение автомобиля от заданной траектории, как она может помочь стабилизировать машину?",
+    "options": [
+      "Accionar selectivamente los frenos de determinadas ruedas",
+      "Bloquear de forma permanente la dirección",
+      "Aumentar siempre la potencia del motor en todas las ruedas"
+    ],
+    "optionsRu": [
+      "Избирательно тормозить отдельные колёса",
+      "Постоянно блокировать рулевое управление",
+      "Всегда увеличивать мощность двигателя на всех колёсах"
+    ],
+    "explanation": "ESP может создавать корректирующий момент с помощью торможения отдельных колёс. Система помогает сохранить устойчивость, но не отменяет физических пределов сцепления.",
+    "source": "https://www.dgt.es/comunicacion/noticias/todo-lo-que-necesitas-saber-para-circular-bajo-la-lluvia",
+    "article": "Техника · Работа ESP",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выделение колёс на рисунке раскроет принцип работы системы."
+    }
+  },
+  {
+    "id": "tech-snow-downhill-engine-brake",
+    "chapter": 14,
+    "subtopic": "Спуск по снегу",
+    "es": "En una bajada nevada transitable, con el turismo equipado para las condiciones y una marcha corta adecuada ya seleccionada, ¿cómo recomienda la DGT controlar la velocidad?",
+    "ru": "Спуск покрыт снегом, но открыт для движения. Машина подготовлена к таким условиям, включена подходящая низкая передача. Как DGT рекомендует контролировать скорость?",
+    "options": [
+      "Bajar en punto muerto y confiar solo en el freno",
+      "Acelerar antes de cada curva para mantener el impulso",
+      "Aprovechar la retención del motor y frenar con mucha suavidad si hace falta"
+    ],
+    "optionsRu": [
+      "Спускаться на нейтрали, полагаясь только на тормоз",
+      "Ускоряться перед каждым поворотом для сохранения инерции",
+      "Использовать торможение двигателем и при необходимости очень плавно тормозить"
+    ],
+    "explanation": "Подходящая низкая передача помогает контролировать скорость двигателем. На скользком спуске следует избегать резких торможений и внезапных переключений.",
+    "source": "https://www.dgt.es/comunicacion/noticias/hielo-y-nieve-con-la-adherencia-al-limite/",
+    "article": "Рекомендация · Заснеженный спуск",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Направление уклона и выбранная передача известны."
+    }
+  },
+  {
+    "id": "tech-snowplow-cleared-road",
+    "chapter": 14,
+    "subtopic": "После снегоочистителя",
+    "es": "Una máquina quitanieves acaba de pasar por una carretera de montaña. El pavimento parece más limpio. ¿Qué conviene tener en cuenta?",
+    "ru": "По горной дороге только что прошла снегоуборочная машина. Покрытие выглядит чище. Что стоит учесть?",
+    "options": [
+      "Ya se puede circular como en seco",
+      "Conviene seguir de cerca a la máquina para aprovechar su huella",
+      "Puede quedar nieve compactada o hielo con escasa adherencia"
+    ],
+    "optionsRu": [
+      "Теперь можно ехать как по сухому покрытию",
+      "Лучше держаться вплотную за машиной, чтобы ехать по её следу",
+      "Может остаться слой уплотнённого снега или льда с низким сцеплением"
+    ],
+    "explanation": "После прохода снегоочистителя на дороге может оставаться плотный снег или тонкий лёд. Не считайте внешне очищенное покрытие автоматически безопасным.",
+    "source": "https://www.dgt.es/comunicacion/noticias/hielo-y-nieve-con-la-adherencia-al-limite/",
+    "article": "Рекомендация · После снегоочистителя",
+    "effective": "2021-12-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется скрытый риск. Рисунок оставшегося льда раскроет ответ."
+    }
+  },
+  {
+    "id": "beacon-amber-all-directions",
+    "chapter": 15,
+    "subtopic": "Свет аварийного маячка",
+    "es": "¿Qué color y cobertura horizontal debe tener la señal luminosa de una baliza V-16 reglamentaria?",
+    "ru": "Какого цвета должен быть свет маячка V-16 и какой сектор по горизонтали он должен охватывать?",
+    "options": [
+      "Luz amarillo auto intermitente con cobertura de 360°",
+      "Luz blanca intermitente con cobertura de 360°",
+      "Luz amarillo auto intermitente con cobertura de 180°"
+    ],
+    "optionsRu": [
+      "Мигающий янтарный свет с охватом 360°",
+      "Мигающий белый свет с охватом 360°",
+      "Мигающий янтарный свет с охватом 180°"
+    ],
+    "explanation": "Маячок V-16 должен излучать мигающий янтарный свет во всех направлениях по горизонтали. Это соответствует охвату 360°.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16, 2, 3.a y 3.e",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Цвет и сектор света входят в ответ."
+    }
+  },
+  {
+    "id": "beacon-minimum-light-duration",
+    "chapter": 15,
+    "subtopic": "Длительность работы V-16",
+    "es": "Una baliza V-16 conectada se activa tras una avería. ¿Durante cuánto tiempo como mínimo debe poder mantener la intensidad luminosa reglamentaria?",
+    "ru": "Подключённый маячок V-16 включают после поломки. В течение какого минимального времени он должен сохранять предусмотренную нормой интенсивность света?",
+    "options": [
+      "5 minutos",
+      "10 minutos",
+      "30 minutos"
+    ],
+    "optionsRu": [
+      "5 минут",
+      "10 минут",
+      "30 минут"
+    ],
+    "explanation": "Технические требования к V-16 предусматривают сохранение нормативной интенсивности не менее 30 минут. Это минимальный показатель прибора, а не установленный срок ожидания помощи.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16, 3.b",
+    "effective": "2022-12-22",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется продолжительность работы."
+    }
+  },
+  {
+    "id": "beacon-autonomous-power",
+    "chapter": 15,
+    "subtopic": "Питание V-16",
+    "es": "El sistema eléctrico del turismo ha quedado inutilizado por una avería. ¿De dónde obtiene energía una V-16 conectada reglamentaria para cumplir su función?",
+    "ru": "Электросистема автомобиля перестала работать из-за поломки. Откуда предусмотренный правилами подключённый маячок V-16 получает энергию для выполнения своей функции?",
+    "options": [
+      "Necesariamente de la batería del turismo mediante un cable",
+      "De su propia pila o batería",
+      "Exclusivamente de la conexión USB del teléfono"
+    ],
+    "optionsRu": [
+      "Обязательно от аккумулятора автомобиля по кабелю",
+      "От собственной батарейки или аккумулятора",
+      "Исключительно через USB телефона"
+    ],
+    "explanation": "Маячок должен иметь автономное питание. Возможность подзарядки в автомобиле не означает, что во время применения устройство зависит от исправности электросети автомобиля.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16, 3, alimentación",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Разрез маячка покажет источник питания."
+    }
+  },
+  {
+    "id": "beacon-official-model-list",
+    "chapter": 15,
+    "subtopic": "Проверка сертификации V-16",
+    "es": "Dos balizas anuncian conectividad y tienen aspecto similar. ¿Qué fuente oficial permite verificar la marca y el modelo de una V-16 antes de comprarla?",
+    "ru": "Два похожих маячка рекламируют как подключённые. По какому официальному источнику можно проверить марку и модель V-16 перед покупкой?",
+    "options": [
+      "En la lista oficial de dispositivos publicada por la DGT",
+      "Únicamente en los comentarios de otros compradores",
+      "En el listado de los productos más vendidos de una tienda"
+    ],
+    "optionsRu": [
+      "В официальном перечне устройств, опубликованном DGT",
+      "Только в отзывах других покупателей",
+      "В списке самых продаваемых товаров магазина"
+    ],
+    "explanation": "DGT публикует перечень марок и моделей, отвечающих требованиям V-16. Перед покупкой полезно сверить с ним точную модель. Одного упоминания связи в рекламе недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16, 7",
+    "effective": "2021-07-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о проверке модели по перечню."
+    }
+  },
+  {
+    "id": "beacon-exclusive-function",
+    "chapter": 15,
+    "subtopic": "Назначение подключённого маячка",
+    "es": "Un fabricante anuncia que la misma baliza V-16 reglamentaria incorpora además una función de alarma antirrobo para el uso cotidiano. ¿Admite el apartado 9 esa función adicional en el dispositivo de preseñalización?",
+    "ru": "Производитель заявляет, что нормативный маячок V-16 дополнительно работает как автомобильная противоугонная сигнализация. Допускает ли пункт 9 такую дополнительную функцию в устройстве предупреждения об опасности?",
+    "options": [
+      "Sí, si la alarma funciona únicamente cuando el motor está apagado",
+      "Sí, cualquier función adicional está permitida",
+      "No, su finalidad está limitada a señalizar el vehículo y remitir su ubicación"
+    ],
+    "optionsRu": [
+      "Да, если сигнализация работает только при выключенном двигателе",
+      "Да, разрешены любые дополнительные функции",
+      "Нет, назначение ограничено обозначением автомобиля и передачей его местоположения"
+    ],
+    "explanation": "Пункт 9 ограничивает функции V-16 обозначением аварийного автомобиля и передачей его координат DGT. Противоугонная сигнализация — другое назначение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#v-16",
+    "article": "RGV, anexo XI, V-16, 9",
+    "effective": "2022-12-22",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется допустимость функции."
+    }
+  },
+  {
+    "id": "aid-pas-order",
+    "chapter": 15,
+    "subtopic": "Алгоритм PAS",
+    "es": "Como primer testigo de una colisión, puede actuar sin exponerse a un peligro inmediato. ¿En qué orden se organiza la conducta PAS?",
+    "ru": "Вы первый очевидец столкновения и можете действовать без непосредственной опасности для себя. В каком порядке построен алгоритм PAS?",
+    "options": [
+      "Proteger, avisar y socorrer",
+      "Socorrer, proteger y avisar",
+      "Avisar, socorrer y proteger"
+    ],
+    "optionsRu": [
+      "Обеспечить безопасность, вызвать помощь, оказать помощь",
+      "Оказать помощь, обеспечить безопасность, вызвать помощь",
+      "Вызвать помощь, оказать помощь, обеспечить безопасность"
+    ],
+    "explanation": "По алгоритму PAS сначала обеспечьте безопасность, затем вызовите экстренные службы и окажите посильную помощь с учётом своей подготовки.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация PAS · Порядок действий",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется последовательность действий."
+    }
+  },
+  {
+    "id": "aid-ignition-risk",
+    "chapter": 15,
+    "subtopic": "Источники возгорания",
+    "es": "En una colisión se aprecia olor a combustible. Un acompañante se dispone a encender un cigarrillo cerca de los vehículos. ¿Qué actuación es apropiada?",
+    "ru": "После столкновения чувствуется запах топлива. Пассажир собирается закурить рядом с автомобилями. Как поступить?",
+    "options": [
+      "Pedirle desde un lugar seguro que no fume y avisar al 112 del riesgo",
+      "Acercarse para localizar la fuga antes de avisar",
+      "Permitirlo mientras no se vea fuego"
+    ],
+    "optionsRu": [
+      "Из безопасного места попросить его не курить и предупредить 112 об опасности",
+      "Сначала подойти и найти место утечки, затем предупредить об опасности",
+      "Разрешить, пока не видно огня"
+    ],
+    "explanation": "Пары топлива могут воспламениться даже без видимого огня. Оставаясь в безопасном месте, предупредите окружающих об опасности и сообщите о ней в службу 112.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация PAS · Защита, п. 6",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Запах топлива и намерение пассажира указаны словами."
+    }
+  },
+  {
+    "id": "aid-unstable-vehicle",
+    "chapter": 15,
+    "subtopic": "Нестабильный автомобиль",
+    "es": "Un coche accidentado ha quedado inclinado e inestable junto a un desnivel. Usted carece de formación de rescate y ya ha alertado a emergencias. ¿Debe meterse en él para sacar por su cuenta a una persona atrapada?",
+    "ru": "Автомобиль после ДТП накренился на краю обрыва и может опрокинуться. Вы не обучены спасательным работам и уже вызвали экстренные службы. Следует ли самостоятельно залезать внутрь, чтобы извлечь застрявшего человека?",
+    "options": [
+      "Sí, si otra persona sostiene la puerta",
+      "Sí, aunque el vehículo pueda volcar",
+      "No, espere en un lugar seguro y comunique la inestabilidad"
+    ],
+    "optionsRu": [
+      "Да, если другой человек держит дверь",
+      "Да, даже если автомобиль может опрокинуться",
+      "Нет, оставайтесь в безопасном месте и сообщите о неустойчивости"
+    ],
+    "explanation": "Неустойчивый автомобиль может сместиться и травмировать очевидца и пострадавшего. Сообщите об опасности диспетчеру и дождитесь спасателей в безопасном месте.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация PAS · Помощь, п. 3",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/rescue-unstable-car.svg",
+      "alt": "Автомобиль накренился на краю обрыва. Под правой частью машины откос.",
+      "solution": false
+    },
+    "artworkRevision": "0.33.0",
+    "visualReview": {
+      "src": "figures/rescue-unstable-car.svg",
+      "alt": "Автомобиль накренился на краю обрыва. Под правой частью машины откос."
+    }
+  },
+  {
+    "id": "aid-external-bleeding-pressure",
+    "chapter": 15,
+    "subtopic": "Наружное кровотечение",
+    "es": "El lugar ya es seguro y ha avisado al 112. Una persona tiene una herida en el antebrazo que sangra abundantemente, sin objetos clavados. Tiene formación en primeros auxilios, guantes puestos y gasas limpias. ¿Qué medida inicial es adecuada para controlar el sangrado?",
+    "ru": "Место ДТП безопасно, служба 112 вызвана. У пострадавшего сильное кровотечение из раны предплечья без застрявших предметов. Вы обучены первой помощи, надели перчатки и подготовили чистую марлю. С чего начать остановку кровотечения?",
+    "options": [
+      "Retirar continuamente el apósito para comprobar si sigue sangrando",
+      "Lavar la herida durante varios minutos antes de controlar el sangrado",
+      "Aplicar presión directa sobre la herida con material limpio"
+    ],
+    "optionsRu": [
+      "Постоянно снимать повязку для проверки кровотечения",
+      "Промывать рану несколько минут до остановки кровотечения",
+      "Прижать рану чистым материалом"
+    ],
+    "explanation": "В этой ситуации прижмите рану через чистую марлю. Сохраняйте давление, не приподнимайте марлю для постоянных проверок и следуйте указаниям диспетчера 112.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Первая помощь · PAS, п. 5",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Все условия для выбора меры первой помощи заданы. Показ приёма выдаст ответ."
+    }
+  },
+  {
+    "id": "aid-cold-protection",
+    "chapter": 15,
+    "subtopic": "Защита пострадавшего от холода",
+    "es": "Una persona herida permanece inmóvil esperando al equipo sanitario. Hace frío y dispone de una manta que puede colocar sin moverla ni dificultar su respiración. ¿Es conveniente utilizarla?",
+    "ru": "Пострадавший неподвижно ожидает медиков. Холодно, и у вас есть одеяло, которое можно накинуть, не перемещая человека и не затрудняя дыхание. Стоит ли его использовать?",
+    "options": [
+      "Sí, para proteger a la víctima del frío",
+      "Solo después de sentarla",
+      "No, conviene dejarla destapada hasta que llegue el equipo sanitario"
+    ],
+    "optionsRu": [
+      "Да, чтобы защитить пострадавшего от холода",
+      "Только после того, как пострадавшего посадят",
+      "Нет, до прибытия медиков лучше оставить пострадавшего без одеяла"
+    ],
+    "explanation": "Пострадавшего следует защищать от переохлаждения, не перемещая без необходимости. Не закрывайте дыхательные пути и наблюдайте за состоянием до прибытия помощи.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Первая помощь · PAS, п. 8",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос о целесообразности укрывания. Положение пострадавшего определено."
+    }
+  },
+  {
+    "id": "aid-call-trapped-person",
+    "chapter": 15,
+    "subtopic": "Информация диспетчеру 112",
+    "es": "Al llamar al 112 ya ha indicado dónde ocurrió la colisión. Observa que una persona está atrapada en el habitáculo. ¿Debe comunicar también ese dato?",
+    "ru": "При звонке 112 вы уже сообщили место столкновения. Вы замечаете, что один человек заблокирован в салоне. Нужно ли сообщить и об этом?",
+    "options": [
+      "No, hasta que se conozca el nombre de la víctima",
+      "No, solo interesa la dirección",
+      "Sí, permite prever medios de rescate adecuados"
+    ],
+    "optionsRu": [
+      "Нет, пока неизвестно имя пострадавшего",
+      "Нет, важен только адрес",
+      "Да, это позволяет направить подходящие средства спасения"
+    ],
+    "explanation": "Информация о заблокированном человеке помогает определить необходимость специального спасательного оборудования. Сообщайте наблюдаемые факты, не подвергая себя риску.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация · 112, особые обстоятельства",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Факт блокировки известен, проверяется содержание сообщения."
+    }
+  },
+  {
+    "id": "aid-call-contact-number",
+    "chapter": 15,
+    "subtopic": "Обратная связь с 112",
+    "es": "Después de dar los datos del accidente, el operador del 112 puede necesitar aclaraciones. ¿Qué dato de contacto recomienda facilitar la DGT?",
+    "ru": "После передачи сведений о ДТП оператору 112 могут понадобиться уточнения. Какие контактные данные рекомендует предоставить DGT?",
+    "options": [
+      "Solo el número de la póliza del vehículo accidentado",
+      "Un número de teléfono por el que puedan volver a contactar",
+      "Solo el número de teléfono de la compañía de seguros"
+    ],
+    "optionsRu": [
+      "Только номер страхового полиса аварийного автомобиля",
+      "Номер телефона для обратной связи",
+      "Только номер телефона страховой компании"
+    ],
+    "explanation": "Номер для обратной связи позволяет диспетчеру запросить уточнения или дать дополнительные указания. Номер полиса или страховой компании не заменяет контакт с очевидцем.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация · 112, обратная связь",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состав контактных данных."
+    }
+  },
+  {
+    "id": "aid-call-count-observed",
+    "chapter": 15,
+    "subtopic": "Количество пострадавших",
+    "es": "Desde un lugar seguro ve dos vehículos implicados y tres personas aparentemente heridas. Al informar al 112 no puede saber aún si hay más víctimas. ¿Cómo debe transmitirlo?",
+    "ru": "Из безопасного места вы видите два автомобиля, участвовавших в ДТП, и трёх предположительно пострадавших. Пока неизвестно, есть ли ещё пострадавшие. Как сообщить это 112?",
+    "options": [
+      "Indicar lo que ha observado y aclarar que el número puede ser provisional",
+      "Esperar a conocer el número definitivo antes de dar cifras",
+      "Dar el número de vehículos y omitir los posibles heridos hasta confirmar sus lesiones"
+    ],
+    "optionsRu": [
+      "Сообщить наблюдаемые данные и уточнить, что количество может быть предварительным",
+      "Дождаться точного подсчёта и только тогда называть числа",
+      "Назвать число машин, но умолчать о возможных пострадавших до подтверждения травм"
+    ],
+    "explanation": "Диспетчеру нужны число вовлечённых автомобилей и сведения о пострадавших. Если информация неполная, обозначьте неопределённость, не придумывая фактов.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация · 112, машины и пострадавшие",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Числа даны. Вопрос о передаче предварительных данных."
+    }
+  },
+  {
+    "id": "aid-professional-handover",
+    "chapter": 15,
+    "subtopic": "Передача помощи специалистам",
+    "es": "Ya ha llegado el equipo de emergencias y ha asumido la atención a los heridos. Como testigo que estaba ayudando, ¿qué actuación recomienda la DGT?",
+    "ru": "Экстренные службы прибыли и уже помогают пострадавшим. Как DGT рекомендует действовать очевидцу, который до этого оказывал помощь?",
+    "options": [
+      "Mover a las víctimas antes de que los sanitarios las valoren",
+      "Dejar que los profesionales dirijan la intervención y colaborar según sus indicaciones",
+      "Continuar las maniobras por su cuenta aunque le pidan que se aparte"
+    ],
+    "optionsRu": [
+      "Переместить пострадавших до оценки медиками",
+      "Предоставить специалистам руководство работами и содействовать по их указаниям",
+      "Продолжать самостоятельные действия, даже если просят отойти"
+    ],
+    "explanation": "После прибытия профессиональных служб они руководят медицинской и спасательной помощью. Очевидец передаёт нужную информацию и не мешает работе.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/que-hacer-ante-un-accidente-de-trafico",
+    "article": "Рекомендация PAS · Прибытие спасателей",
+    "effective": "2022-11-30",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.33.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется роль очевидца после передачи помощи специалистам."
+    }
   }
 ];

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Три момента движения слева направо. Выделен участок от обнаружения опасности до нажатия педали.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#1c3446"/>
+<rect x="0" y="71" width="400" height="79" rx="0" fill="#485865"/>
+<path d="M0 75H400M0 146H400" stroke="#fffdee" stroke-width="2" fill="none"/>
+<g transform="translate(45 35)"><path d="M-21 0Q0 -23 21 0Q0 23 -21 0" fill="#f3fbff"/><circle cx="0" cy="0" r="9" fill="#41aad7"/><circle cx="0" cy="0" r="5" fill="#122c43"/></g><use href="#car" fill="#ffc549" transform="translate(45 111) rotate(90) scale(0.95)"/><path d="M45 153v39" stroke="#ebecec" stroke-width="2" fill="none"/>
+<g transform="translate(157 35)"><path d="M6 -19L-3 5" stroke="#ebecec" stroke-width="6" fill="none"/><rect x="-19" y="-3" width="38" height="19" rx="4" fill="#ebecec"/><path d="M-12 2V11M-4 2V11M4 2V11M12 2V11" stroke="#485865" stroke-width="3" fill="none"/></g><use href="#car" fill="#ffc549" transform="translate(157 111) rotate(90) scale(0.95)"/><path d="M157 153v39" stroke="#ebecec" stroke-width="2" fill="none"/>
+<g transform="translate(355 35)"><text x="0" y="7" font-size="16" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0 km/h</text></g><use href="#car" fill="#ffc549" transform="translate(355 111) rotate(90) scale(0.95)"/><path d="M355 153v39" stroke="#ebecec" stroke-width="2" fill="none"/>
+<path d="M48 179H154" stroke="#ffcd51" stroke-width="7" fill="none"/><text x="101" y="208" font-size="18" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">?</text>
+<path d="M160 179H352" stroke="#7491a2" stroke-width="7" fill="none"/><text x="256" y="208" font-size="18" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle"></text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Вид сзади. На бампере отмечены три места слева, по центру и справа.</title>
+
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#c8e3ed"/>
+<rect x="0" y="118" width="400" height="110" rx="0" fill="#485865"/>
+<path d="M0 123H400" stroke="#fffdee" stroke-width="2" fill="none"/>
+<rect x="66" y="156" width="39" height="50" rx="8" fill="#18212a"/>
+<rect x="295" y="156" width="39" height="50" rx="8" fill="#18212a"/>
+<rect x="48" y="68" width="304" height="16" rx="8" fill="#12324b"/>
+<path d="M66 110L92 39Q97 22 122 22H278Q303 22 308 39L334 110Z" fill="#3085af"/><path d="M88 89L109 37H291L312 89Z" fill="#203d51"/>
+<rect x="61" y="90" width="278" height="98" rx="15" fill="#388eba"/>
+<rect x="159" y="112" width="82" height="21" rx="4" fill="#f7fbff"/>
+<rect x="66" y="99" width="66" height="21" rx="6" fill="#942e44"/>
+<rect x="268" y="99" width="66" height="21" rx="6" fill="#942e44"/>
+<rect x="66" y="147" width="268" height="36" rx="9" fill="#203d51"/>
+<rect x="76" y="153" width="50" height="24" rx="9" fill="#d7e5ea"/><text x="101" y="172" font-size="19" fill="#153248" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">?</text>
+<rect x="175" y="153" width="50" height="24" rx="9" fill="#d7e5ea"/><text x="200" y="172" font-size="19" fill="#153248" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">?</text>
+<rect x="274" y="153" width="50" height="24" rx="9" fill="#d7e5ea"/><text x="299" y="172" font-size="19" fill="#153248" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">?</text>
+</svg>

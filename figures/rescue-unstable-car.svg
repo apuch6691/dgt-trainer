@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Автомобиль накренился на краю обрыва. Под правой частью машины откос.</title>
+
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#b2d8e6"/>
+<path d="M0 95L64 58L172 94L320 29L400 75V225H0Z" fill="#749991"/><path d="M0 133H205L249 192L400 213V225H0Z" fill="#796253"/><path d="M0 146H192L218 203L291 225H0Z" fill="#9e8166"/>
+<rect x="0" y="126" width="185" height="18" rx="0" fill="#485865"/>
+<path d="M0 130H158" stroke="#ebecec" stroke-width="3" fill="none"/>
+<g transform="translate(211 133) rotate(22)"><rect x="-68" y="-34" width="27" height="42" rx="5" fill="#1b2b37"/><rect x="41" y="-34" width="27" height="42" rx="5" fill="#1b2b37"/><path d="M-71 -48L-50 -86H50L71 -48Z" fill="#c05c23"/><path d="M-56 -52L-42 -79H42L56 -52Z" fill="#193846"/><rect x="-75" y="-51" width="150" height="44" rx="10" fill="#ef8635"/><rect x="-68" y="-43" width="36" height="13" rx="4" fill="#992d35"/><rect x="32" y="-43" width="36" height="13" rx="4" fill="#992d35"/><rect x="-21" y="-37" width="42" height="12" rx="3" fill="#ebecec"/><rect x="-72" y="-18" width="144" height="9" rx="3" fill="#303d4a"/></g>
+</svg>
