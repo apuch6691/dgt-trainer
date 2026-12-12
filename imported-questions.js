@@ -5569,5 +5569,1489 @@ const importedQuestions = [
     "visualReview": {
       "reason": "По внешнему виду стекла нельзя определить наличие официального одобрения."
     }
+  },
+  {
+    "id": "def-trolleybus-category",
+    "chapter": 0,
+    "subtopic": "Троллейбус",
+    "es": "Un vehículo de transporte colectivo con 40 plazas recibe electricidad de cables aéreos y circula sobre neumáticos, sin raíles. ¿En qué categoría se incluye?",
+    "ru": "Пассажирское транспортное средство на 40 мест получает питание от контактной сети и движется на колёсах с шинами без рельсов. К какой категории оно относится?",
+    "options": [
+      "Autobús",
+      "Vehículo especial agrícola",
+      "Tranvía"
+    ],
+    "optionsRu": [
+      "Автобус",
+      "Специальное сельскохозяйственное ТС",
+      "Трамвай"
+    ],
+    "explanation": "Закон относит троллейбус к автобусам. Он получает питание от контактной сети, но, в отличие от трамвая, движется без рельсов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 16",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Способ питания, наличие колёс и отсутствие рельсов описаны словами."
+    }
+  },
+  {
+    "id": "def-articulated-bus-connection",
+    "chapter": 0,
+    "subtopic": "Сочленённый автобус",
+    "es": "Un autobús tiene dos secciones rígidas unidas por una articulación y los viajeros pueden pasar de una a otra por dentro. ¿Cómo se clasifica?",
+    "ru": "Автобус состоит из двух жёстких секций, соединённых шарниром. Пассажиры могут переходить из одной секции в другую внутри салона. Как он называется?",
+    "options": [
+      "Tren de carretera",
+      "Autobús articulado",
+      "Autobús con remolque independiente"
+    ],
+    "optionsRu": [
+      "Автопоезд",
+      "Сочленённый автобус",
+      "Автобус с отдельным прицепом"
+    ],
+    "explanation": "Сочленённый автобус имеет сообщающиеся пассажирские отсеки. Его секции соединяют и разъединяют только в мастерской.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 17",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-linked-bus.svg",
+      "alt": "Две секции автобуса соединены гибким переходом между салонами.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-linked-bus.svg",
+      "alt": "Две секции автобуса соединены гибким переходом между салонами."
+    }
+  },
+  {
+    "id": "def-truck-independent-cab",
+    "chapter": 0,
+    "subtopic": "Грузовой автомобиль",
+    "es": "Un automóvil de cuatro ruedas, con tres plazas, está construido para llevar mercancías. La cabina es independiente de la carrocería de carga. ¿Qué denominación le corresponde?",
+    "ru": "Четырёхколёсный автомобиль с тремя местами предназначен для перевозки грузов. Кабина отделена от грузового кузова. Как классифицируется такой автомобиль?",
+    "options": [
+      "Turismo",
+      "Camión",
+      "Autocar"
+    ],
+    "optionsRu": [
+      "Легковой автомобиль",
+      "Грузовой автомобиль",
+      "Автобус"
+    ],
+    "explanation": "Для определения camión важны назначение для перевозки грузов, отдельная кабина, не менее четырёх колёс и не более девяти мест вместе с водителем.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 18",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение автомобиля, число колёс и мест, устройство кабины указаны в условии."
+    }
+  },
+  {
+    "id": "def-tractor-unit-purpose",
+    "chapter": 0,
+    "subtopic": "Седельный тягач",
+    "es": "En una empresa de transporte hay un automóvil diseñado principalmente para arrastrar semirremolques. Hoy circula sin ninguno. ¿Cómo se denomina el automóvil?",
+    "ru": "В транспортной компании есть автомобиль, созданный прежде всего для буксировки полуприцепов. Сегодня он едет без полуприцепа. Как называется сам автомобиль?",
+    "options": [
+      "Tren de carretera",
+      "Tractocamión",
+      "Semirremolque"
+    ],
+    "optionsRu": [
+      "Автопоезд",
+      "Седельный тягач",
+      "Полуприцеп"
+    ],
+    "explanation": "Седельный тягач предназначен прежде всего для буксировки полуприцепов. Даже при поездке без полуприцепа он остаётся тягачом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 23",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется конструктивное назначение тягача, а не распознавание внешнего вида."
+    }
+  },
+  {
+    "id": "def-articulated-combination",
+    "chapter": 0,
+    "subtopic": "Сочленённое транспортное средство",
+    "es": "Un tractocamión lleva acoplado un semirremolque. ¿Qué nombre recibe el conjunto completo?",
+    "ru": "К седельному тягачу присоединён полуприцеп. Как называется весь состав?",
+    "options": [
+      "Vehículo articulado",
+      "Tren de carretera",
+      "Vehículo mixto adaptable"
+    ],
+    "optionsRu": [
+      "Сочленённое транспортное средство",
+      "Автопоезд с прицепом",
+      "Комбинированный автомобиль с изменяемым салоном"
+    ],
+    "explanation": "Тягач с полуприцепом образует сочленённое транспортное средство. Если бы вместо полуприцепа использовался обычный прицеп, состав относился бы к автопоездам с прицепом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 24 a) y b)",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-semi-unit.svg",
+      "alt": "Полуприцеп передней частью опирается на тягач. Виден узел сцепки за кабиной.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-semi-unit.svg",
+      "alt": "Полуприцеп передней частью опирается на тягач. Виден узел сцепки за кабиной."
+    }
+  },
+  {
+    "id": "def-agricultural-trailer-exclusion",
+    "chapter": 0,
+    "subtopic": "Сельскохозяйственный прицеп",
+    "es": "Un remolque de transporte construido y destinado específicamente a ser arrastrado por un tractor agrícola tiene una MMA de 500 kg. ¿Se incluye en la definición general de remolque ligero del anexo I de la Ley de Tráfico?",
+    "ru": "Грузовой прицеп, изготовленный специально для буксировки сельскохозяйственным трактором, имеет разрешённую максимальную массу 500 кг. Относится ли он к общему определению лёгкого прицепа из приложения I к Закону о дорожном движении?",
+    "options": [
+      "No, los agrícolas quedan excluidos de esa clasificación",
+      "Sí, siempre que pese menos de 750 kg en vacío",
+      "Sí, por tener una MMA inferior a 750 kg"
+    ],
+    "optionsRu": [
+      "Нет, сельскохозяйственные прицепы исключены из этой классификации",
+      "Да, если масса без груза меньше 750 кг",
+      "Да, поскольку разрешённая максимальная масса меньше 750 кг"
+    ],
+    "explanation": "Предел 750 кг для понятия remolque ligero не распространяется на сельскохозяйственные прицепы. Для них предусмотрена отдельная категория.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 21 y 34",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип прицепа и его разрешённая максимальная масса заданы текстом."
+    }
+  },
+  {
+    "id": "def-axle-load-measurement",
+    "chapter": 0,
+    "subtopic": "Масса на ось",
+    "es": "Una báscula mide la carga que las dos ruedas de un mismo eje transmiten al pavimento. ¿Qué magnitud obtiene?",
+    "ru": "Весы измеряют нагрузку, передаваемую покрытию двумя колёсами одной оси. Как называется эта величина?",
+    "options": [
+      "Masa máxima autorizada del conjunto",
+      "Tara del vehículo",
+      "Masa por eje"
+    ],
+    "optionsRu": [
+      "Разрешённая максимальная масса состава",
+      "Собственная масса автомобиля без груза (тара)",
+      "Масса на ось"
+    ],
+    "explanation": "Масса на ось характеризует нагрузку на поверхность от всех колёс данной оси. Это не общая масса автомобиля и не установленный документами предел.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 38",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Указано, что измеряется нагрузка от колёс одной оси, без необходимости определять ось по рисунку."
+    }
+  },
+  {
+    "id": "def-pedestrian-refuge",
+    "chapter": 0,
+    "subtopic": "Островок безопасности",
+    "es": "En mitad de una calzada existe una zona protegida del tráfico rodado donde los peatones pueden esperar al cruzar. ¿Qué término la identifica?",
+    "ru": "Посреди проезжей части имеется защищённое от движения автомобилей место, где пешеходы могут подождать при переходе. Как оно называется?",
+    "options": [
+      "Arcén",
+      "Carril de deceleración",
+      "Refugio"
+    ],
+    "optionsRu": [
+      "Обочина",
+      "Полоса торможения",
+      "Островок безопасности"
+    ],
+    "explanation": "Refugio — защищённая пешеходная зона внутри проезжей части. Она позволяет переходить дорогу поэтапно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 60",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-pedestrian-island.svg",
+      "alt": "Пешеход стоит на защищённом участке между двумя частями перехода.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-pedestrian-island.svg",
+      "alt": "Пешеход стоит на защищённом участке между двумя частями перехода."
+    }
+  },
+  {
+    "id": "def-sidewalk-flat",
+    "chapter": 0,
+    "subtopic": "Тротуар",
+    "es": "En una calle, una franja longitudinal destinada al tránsito peatonal está al mismo nivel que la calzada. ¿Puede ser una acera?",
+    "ru": "Продольная зона улицы для движения пешеходов расположена на одном уровне с проезжей частью. Может ли она считаться тротуаром?",
+    "options": [
+      "No, todas las franjas a ese nivel son arcenes",
+      "No, una acera siempre debe estar elevada",
+      "Sí, no tiene que estar elevada"
+    ],
+    "optionsRu": [
+      "Нет, все зоны на этом уровне являются обочинами",
+      "Нет, тротуар всегда должен быть приподнят",
+      "Да, тротуар не обязательно приподнят"
+    ],
+    "explanation": "Определяющим признаком тротуара служит назначение для пешеходов, а не наличие перепада высоты.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 58",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Вопрос проверяет назначение тротуара независимо от его высоты."
+    }
+  },
+  {
+    "id": "def-junction-grade-level",
+    "chapter": 0,
+    "subtopic": "Перекрёсток",
+    "es": "Dos carreteras se cruzan a distinta altura mediante un puente y no existe conexión entre ellas en ese punto. ¿Es una intersección en el sentido del anexo I de la Ley de Tráfico?",
+    "ru": "Одна дорога проходит по мосту над другой. Съездов между ними нет. Считается ли такое пересечение перекрёстком по приложению I к Закону о дорожном движении?",
+    "options": [
+      "No, los cruces de trayectorias no se producen a nivel",
+      "Sí, siempre que haya dos sentidos de circulación",
+      "Sí, porque las carreteras se cruzan en el plano"
+    ],
+    "optionsRu": [
+      "Нет, траектории не пересекаются на одном уровне",
+      "Да, если движение двустороннее",
+      "Да, поскольку дороги пересекаются на плане"
+    ],
+    "explanation": "В юридическом определении intersección все возможные пересечения траекторий происходят на одном уровне. Простое пересечение дорог через мост этому не соответствует.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 62",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-bridge-levels.svg",
+      "alt": "Одна дорога проходит по мосту над другой. Съездов между дорогами нет.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-bridge-levels.svg",
+      "alt": "Одна дорога проходит по мосту над другой. Съездов между дорогами нет."
+    }
+  },
+  {
+    "id": "def-split-roundabout",
+    "chapter": 0,
+    "subtopic": "Разрезная круговая развязка",
+    "es": "Una plaza tiene una isleta central atravesada por una calzada que comunica directamente dos vías opuestas, sin rodear la isleta. ¿Es una glorieta propiamente dicha según la Ley de Tráfico?",
+    "ru": "На площади центральный остров пересечён проезжей частью, напрямую соединяющей две противоположные дороги без объезда острова. Считается ли это полноценной круговой развязкой по Закону о дорожном движении?",
+    "options": [
+      "No, se trata de una glorieta partida",
+      "Sí, por la existencia de una isleta central",
+      "Sí, si la vía que atraviesa la isleta es de doble sentido"
+    ],
+    "optionsRu": [
+      "Нет, это разрезная круговая развязка",
+      "Да, поскольку имеется центральный остров",
+      "Да, если дорога через остров имеет двустороннее движение"
+    ],
+    "explanation": "У такой развязки противоположные участки соединены напрямую через центральный остров. Закон исключает её из определения обычной круговой развязки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 63",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-divided-ring.svg",
+      "alt": "Кольцо и прямая проезжая часть между противоположными въездами проходят через одну площадь.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-divided-ring.svg",
+      "alt": "Кольцо и прямая проезжая часть между противоположными въездами проходят через одну площадь."
+    }
+  },
+  {
+    "id": "def-rail-crossing-level",
+    "chapter": 0,
+    "subtopic": "Железнодорожный переезд",
+    "es": "Una carretera cruza a la misma altura una línea ferroviaria con plataforma independiente. No hay barreras instaladas. ¿Qué tipo de cruce es?",
+    "ru": "Дорога пересекает на одном уровне железнодорожную линию с отдельным полотном. Шлагбаумов нет. Как называется такое пересечение?",
+    "options": [
+      "Intersección de dos carreteras",
+      "Paso a nivel",
+      "Paso inferior"
+    ],
+    "optionsRu": [
+      "Перекрёсток двух автомобильных дорог",
+      "Железнодорожный переезд",
+      "Подземный проезд"
+    ],
+    "explanation": "Железнодорожный переезд определяется пересечением дороги и железнодорожного полотна на одном уровне. Наличие шлагбаума не является обязательным признаком.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 64",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/rail-unguarded.svg",
+      "alt": "Пересечение дороги и железнодорожного пути без шлагбаума.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/rail-unguarded.svg",
+      "alt": "Пересечение дороги и железнодорожного пути без шлагбаума."
+    }
+  },
+  {
+    "id": "def-motorway-property-access",
+    "chapter": 0,
+    "subtopic": "Autopista и autovía",
+    "es": "Al comparar una autopista con una autovía, ¿qué diferencia establece la definición legal respecto al acceso desde las propiedades colindantes?",
+    "ru": "Как по закону различается доступ с прилегающих участков на автомагистраль (autopista) и скоростную дорогу (autovía)?",
+    "options": [
+      "En la autovía no hay acceso y en la autopista es libre",
+      "En ambas se permite libremente el acceso directo",
+      "En la autopista no hay acceso directo y en la autovía el acceso está limitado"
+    ],
+    "optionsRu": [
+      "На autovía доступа нет, на autopista он свободный",
+      "На обеих дорогах прямой доступ свободный",
+      "На autopista прямого доступа нет, на autovía доступ ограничен"
+    ],
+    "explanation": "Оба типа дороги имеют раздельные проезжие части и не имеют пересечений в одном уровне. Прямой доступ с прилегающих участков для autopista исключён, для autovía ограничен.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 66 a) y 67 a)",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Сравниваются нормативные признаки доступа, а не внешний вид дорог."
+    }
+  },
+  {
+    "id": "def-motor-vehicle-road-single",
+    "chapter": 0,
+    "subtopic": "Дорога для автомобилей",
+    "es": "Una carretera de una sola calzada está reservada exclusivamente a automóviles, tiene totalmente limitado el acceso desde las fincas colindantes y está delimitada por las señales S-3 y S-4. ¿Qué tipo de vía es?",
+    "ru": "Дорога с одной проезжей частью предназначена исключительно для автомобилей, прямой доступ с прилегающих участков полностью ограничен, а её начало и конец обозначены знаками S-3 и S-4. Какой это тип дороги?",
+    "options": [
+      "Autopista",
+      "Autovía",
+      "Vía para automóviles"
+    ],
+    "optionsRu": [
+      "Автомагистраль (autopista)",
+      "Скоростная дорога (autovía)",
+      "Дорога для автомобилей"
+    ],
+    "explanation": "Vía para automóviles имеет одну проезжую часть и обозначается специальными знаками S-3 и S-4. Autopista и autovía предусматривают раздельные проезжие части для противоположных направлений.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 68",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-road-sign-pair.svg",
+      "alt": "Знаки S-3 и S-4 с белым силуэтом автомобиля на синем фоне.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-road-sign-pair.svg",
+      "alt": "Знаки S-3 и S-4 с белым силуэтом автомобиля на синем фоне."
+    }
+  },
+  {
+    "id": "def-interurban-outside-town",
+    "chapter": 0,
+    "subtopic": "Загородная дорога",
+    "es": "Después de la señal de salida de poblado continúa por una vía pública situada íntegramente fuera de él. ¿Qué categoría territorial tiene?",
+    "ru": "После знака конца населённого пункта вы продолжаете движение по дороге общего пользования за его пределами. Как классифицируется эта дорога по месту расположения?",
+    "options": [
+      "Vía interurbana",
+      "Vía urbana",
+      "Travesía"
+    ],
+    "optionsRu": [
+      "Загородная дорога",
+      "Городская дорога",
+      "Транзитный участок дороги в населённом пункте"
+    ],
+    "explanation": "Vía interurbana — общедоступная дорога вне населённого пункта. Количество полос и покрытие сами по себе не определяют эту категорию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 72",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "В условии прямо указано расположение за границей населённого пункта."
+    }
+  },
+  {
+    "id": "def-urban-travesia-exclusion",
+    "chapter": 0,
+    "subtopic": "Городская дорога и travesía",
+    "es": "Un tramo de carretera está legalmente clasificado como travesía y atraviesa un poblado. ¿Se incluye en la definición de vía urbana del anexo I de la Ley de Tráfico?",
+    "ru": "Участок дороги в населённом пункте имеет статус travesía. Относится ли он к городским дорогам (vías urbanas) по приложению I к Закону о дорожном движении?",
+    "options": [
+      "No, las travesías están excluidas de esa definición",
+      "Solo si dispone de dos carriles",
+      "Sí, toda vía dentro de poblado es vía urbana"
+    ],
+    "optionsRu": [
+      "Нет, travesías исключены из этого определения",
+      "Только при наличии двух полос",
+      "Да, любая дорога в населённом пункте является vía urbana"
+    ],
+    "explanation": "Закон выделяет travesía отдельно. Хотя такой участок находится в населённом пункте, определение vía urbana прямо исключает travesías.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 73",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Юридическая классификация участка дана в условии."
+    }
+  },
+  {
+    "id": "def-protected-cycle-lane",
+    "chapter": 0,
+    "subtopic": "Защищённая велополоса",
+    "es": "Una vía ciclista discurre junto a la calzada y unos separadores físicos la aíslan tanto del tráfico de automóviles como de la acera. ¿Qué denominación corresponde?",
+    "ru": "Велосипедный маршрут проходит вдоль проезжей части и физическими разделителями отделена и от автомобилей, и от тротуара. Как она называется?",
+    "options": [
+      "Senda ciclable",
+      "Carril-bici protegido",
+      "Acera-bici"
+    ],
+    "optionsRu": [
+      "Пешеходно-велосипедная дорожка",
+      "Защищённая велополоса",
+      "Велодорожка на тротуаре"
+    ],
+    "explanation": "Carril-bici protegido отличается физическим отделением от остальной проезжей части и тротуара. Одна лишь нанесённая линия не является таким разделителем.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 76",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-cycle-dividers.svg",
+      "alt": "Между дорогой и тротуаром проходит велополоса с двумя рядами физических разделителей.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-cycle-dividers.svg",
+      "alt": "Между дорогой и тротуаром проходит велополоса с двумя рядами физических разделителей."
+    }
+  },
+  {
+    "id": "def-shared-cycle-path",
+    "chapter": 0,
+    "subtopic": "Пешеходно-велосипедная дорожка",
+    "es": "Un itinerario atraviesa un parque, está separado del tráfico motorizado y se destina conjuntamente a peatones y ciclos. ¿Qué denominación legal le corresponde?",
+    "ru": "Маршрут проходит через парк, отделён от моторного транспорта и предназначен одновременно для пешеходов и велосипедов. Как он называется?",
+    "options": [
+      "Carril VAO",
+      "Carril-bici protegido",
+      "Senda ciclable"
+    ],
+    "optionsRu": [
+      "Полоса для транспортных средств с высокой заполняемостью (VAO)",
+      "Защищённая велополоса",
+      "Пешеходно-велосипедная дорожка"
+    ],
+    "explanation": "Senda ciclable предназначена совместно для пешеходов и велосипедов и проходит вне потока моторного транспорта по открытым пространствам, паркам и подобным территориям.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 79",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение для двух групп участников, место и отделение от моторного транспорта указаны текстом."
+    }
+  },
+  {
+    "id": "def-single-platform-pedestrian-priority",
+    "chapter": 0,
+    "subtopic": "Единая платформа",
+    "es": "Circula por una zona legalmente acondicionada como plataforma única de calzada y acera. Un peatón cruza por un punto sin paso marcado ni semáforo. No hay un agente que regule el paso. ¿Quién tiene prioridad?",
+    "ru": "Вы едете по зоне с единой платформой проезжей части и тротуара. Пешеход пересекает проезжую часть вне обозначенного перехода. Светофора и регулировщика нет. У кого преимущество?",
+    "options": [
+      "El automóvil, por no haber paso marcado",
+      "Quien circule a mayor velocidad",
+      "El peatón"
+    ],
+    "optionsRu": [
+      "У автомобиля, поскольку нет разметки перехода",
+      "У того, кто движется быстрее",
+      "У пешехода"
+    ],
+    "explanation": "В зоне с единой платформой пешеход обладает преимуществом в любой точке проезжей части, а не только на обозначенном переходе.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 83",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/def-level-crossing-person.svg",
+      "alt": "Пешеход начал пересекать улицу с тротуаром и проезжей частью на одном уровне. Разметки перехода нет.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/def-level-crossing-person.svg",
+      "alt": "Пешеход начал пересекать улицу с тротуаром и проезжей частью на одном уровне. Разметки перехода нет."
+    }
+  },
+  {
+    "id": "def-residential-priority-zone",
+    "chapter": 0,
+    "subtopic": "Зона приоритета жителей",
+    "es": "El municipio delimita un barrio para limitar el acceso de vehículos de no residentes y favorecer el uso sostenible del espacio. ¿Qué concepto recoge esta finalidad?",
+    "ru": "Муниципалитет устанавливает границы квартала и ограничивает въезд автомобилей тех, кто там не живёт, чтобы обеспечить устойчивое использование территории. Как называется такая зона?",
+    "options": [
+      "Carril reversible",
+      "Zona o área de prioridad residencial",
+      "Zona de carga y descarga"
+    ],
+    "optionsRu": [
+      "Реверсивная полоса",
+      "Зона приоритета жителей",
+      "Зона погрузки и разгрузки"
+    ],
+    "explanation": "Муниципалитет определяет границы зоны приоритета жителей и регулирует её использование. В частности, он может ограничить въезд и движение автомобилей тех, кто не живёт в этой зоне.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#ani",
+    "article": "LSV, anexo I, 84",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Цель муниципального ограничения сформулирована в условии."
+    }
+  },
+  {
+    "id": "road-vao-occupancy-local",
+    "chapter": 1,
+    "subtopic": "Полоса VAO: число людей",
+    "es": "Quiere utilizar un carril para vehículos de alta ocupación (VAO) en otra provincia. Su turismo no está acogido a ninguna excepción. ¿Cómo sabe qué ocupación mínima se exige?",
+    "ru": "Вы хотите воспользоваться полосой для транспорта с высокой заполняемостью (VAO) в другой провинции. На ваш легковой автомобиль исключения не распространяются. Как узнать, сколько человек должно быть в машине?",
+    "options": [
+      "Consultando las condiciones establecidas para ese tramo",
+      "Aplicando siempre un mínimo de tres ocupantes",
+      "Contando únicamente las plazas del vehículo"
+    ],
+    "optionsRu": [
+      "Из условий, установленных для данного участка",
+      "Всегда исходя из минимума в три человека",
+      "Посчитав только число мест автомобиля"
+    ],
+    "explanation": "Число людей для полосы VAO определяется условиями её использования на конкретном участке. Единого обязательного числа для всех полос нет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2, primer párrafo y d)",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Число людей устанавливается для участка, конкретного числа на знаке в задаче нет."
+    }
+  },
+  {
+    "id": "road-vao-trailer-excluded",
+    "chapter": 1,
+    "subtopic": "Полоса VAO и прицеп",
+    "es": "En un carril VAO se exige un mínimo de dos ocupantes. Su turismo lleva tres personas y un remolque ligero. No hay autorizaciones excepcionales. ¿Puede usarlo?",
+    "ru": "Для полосы VAO требуется минимум два человека. В вашем легковом автомобиле три человека и присоединён лёгкий прицеп. Исключительных разрешений нет. Можно ли использовать полосу?",
+    "options": [
+      "No, los turismos con remolque están excluidos",
+      "Sí, siempre que el remolque no supere 750 kg de MMA",
+      "Sí, porque supera el número mínimo de ocupantes"
+    ],
+    "optionsRu": [
+      "Нет, автомобили с прицепом исключены",
+      "Да, если разрешённая максимальная масса прицепа не превышает 750 кг",
+      "Да, поскольку людей больше требуемого минимума"
+    ],
+    "explanation": "Обычное разрешение на VAO не распространяется на легковые автомобили с прицепом. Количество людей и малая масса прицепа не отменяют запрет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2 a), párr. 1",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решающим является наличие прицепа независимо от его размера и числа пассажиров."
+    }
+  },
+  {
+    "id": "road-vao-v15-driver-alone",
+    "chapter": 1,
+    "subtopic": "Полоса VAO: V-15",
+    "es": "Una persona con movilidad reducida conduce sola un turismo que lleva reglamentariamente la señal V-15. Ese tramo VAO admite turismos y exige normalmente dos ocupantes. ¿Puede usarlo en estas condiciones?",
+    "ru": "Водитель с ограниченной подвижностью едет один в легковом автомобиле с правомерно установленным знаком V-15. На этом участке VAO легковые автомобили допускаются обычно при наличии не менее двух человек. Может ли водитель воспользоваться полосой?",
+    "options": [
+      "No, necesita siempre un segundo ocupante",
+      "Sí, por la excepción prevista para este vehículo",
+      "Solo si circula detrás de un autobús"
+    ],
+    "optionsRu": [
+      "Нет, всегда нужен второй человек",
+      "Да, для этого автомобиля предусмотрено исключение",
+      "Только при движении за автобусом"
+    ],
+    "explanation": "Для допустимого по категории автомобиля с предусмотренным знаком V-15 разрешено использовать VAO и при одном водителе. Это специальное исключение из общего условия о числе людей.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2 a), párr. 2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/road-vao-v15.svg",
+      "alt": "Синий опознавательный знак V-15 с белой пиктограммой человека в инвалидной коляске.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/road-vao-v15.svg",
+      "alt": "Синий опознавательный знак V-15 с белой пиктограммой человека в инвалидной коляске."
+    }
+  },
+  {
+    "id": "road-vao-articulated-bus",
+    "chapter": 1,
+    "subtopic": "Полоса VAO: сочленённые автобусы",
+    "es": "Las condiciones publicadas de un tramo VAO autorizan expresamente el uso simultáneo por autobuses articulados. Uno de ellos circula vacío de pasajeros. ¿Le impide entrar ese hecho?",
+    "ru": "По опубликованным условиям на этом участке полосой VAO одновременно с другими допущенными машинами могут пользоваться сочленённые автобусы. В автобусе только водитель. Мешает ли отсутствие пассажиров въехать на полосу?",
+    "options": [
+      "Sí, solo puede entrar si transporta escolares",
+      "No, en ese supuesto no depende del número de ocupantes",
+      "Sí, debe llevar al menos dos pasajeros"
+    ],
+    "optionsRu": [
+      "Да, можно въехать только при перевозке школьников",
+      "Нет, в этом случае число людей не имеет значения",
+      "Да, необходимо хотя бы два пассажира"
+    ],
+    "explanation": "При соответствующем допуске для данного участка сочленённые автобусы могут использовать VAO независимо от числа пассажиров.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2 a), párr. 2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Для пустого автобуса важен опубликованный допуск, а не его положение на дороге."
+    }
+  },
+  {
+    "id": "road-vao-maintenance-team",
+    "chapter": 1,
+    "subtopic": "Полоса VAO: дорожная служба",
+    "es": "Un vehículo del equipo de mantenimiento de la infraestructura de la vía se dirige a realizar ese trabajo. ¿Puede utilizar el carril VAO aunque solo viaje el conductor?",
+    "ru": "Автомобиль бригады обслуживания дорожной инфраструктуры едет к месту работ. В нём только водитель. Может ли он пользоваться полосой VAO?",
+    "options": [
+      "No, únicamente pueden usarlo los servicios sanitarios",
+      "Sí, por pertenecer al equipo de mantenimiento de la vía",
+      "Solo si transporta a un segundo trabajador"
+    ],
+    "optionsRu": [
+      "Нет, полосу может использовать только медицинская служба",
+      "Да, это автомобиль бригады обслуживания дороги",
+      "Только если в машине есть второй работник"
+    ],
+    "explanation": "Помимо экстренных служб, регламент допускает на выделенные полосы VAO бригады обслуживания дорожных сооружений и инфраструктуры.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Право пользования полосой зависит от назначения бригады."
+    }
+  },
+  {
+    "id": "road-vao-temporary-schedule",
+    "chapter": 1,
+    "subtopic": "Время действия VAO",
+    "es": "La autoridad de tráfico quiere reservar un carril para VAO solo de lunes a viernes de 7 a 9. ¿Permite el reglamento ese régimen?",
+    "ru": "Орган регулирования движения планирует выделять полосу для VAO только по будням с 7 до 9 утра. Допускают ли правила такой режим?",
+    "options": [
+      "Solo cuando la vía esté cerrada al tráfico",
+      "No, una reserva VAO debe durar todo el día",
+      "Sí, la reserva puede ser temporal o permanente"
+    ],
+    "optionsRu": [
+      "Только при закрытии дороги для движения",
+      "Нет, VAO должна действовать круглосуточно",
+      "Да, резервирование может быть временным или постоянным"
+    ],
+    "explanation": "Власти могут вводить постоянное или временное резервирование VAO, в том числе по расписанию либо в зависимости от дорожной обстановки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a35",
+    "article": "RGC, art. 35.2.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется допустимость расписания, часы приведены в условии."
+    }
+  },
+  {
+    "id": "road-shoulder-emergency-slow",
+    "chapter": 1,
+    "subtopic": "Обочина при аварийном замедлении",
+    "es": "Por una avería que provoca una situación de emergencia, un turismo de 1.700 kg de MMA circula a una velocidad anormalmente reducida y perturba gravemente el tráfico. El arcén derecho es transitable y suficiente. Mientras pueda avanzar con seguridad, ¿por dónde debe circular?",
+    "ru": "Из-за аварийной неисправности легковой автомобиль с разрешённой максимальной массой 1700 кг движется необычно медленно и серьёзно мешает потоку. Правая обочина пригодна и достаточно широка. Пока возможно безопасно продолжать движение, где следует ехать?",
+    "options": [
+      "Por el arcén derecho",
+      "Por el arcén izquierdo",
+      "Por el centro de su carril ordinario"
+    ],
+    "optionsRu": [
+      "По правой обочине",
+      "По левой обочине",
+      "По центру обычной полосы"
+    ],
+    "explanation": "Если из-за аварийной ситуации машина с разрешённой максимальной массой до 3500 кг включительно едет необычно медленно и серьёзно мешает потоку, нужно использовать пригодную правую обочину достаточной ширины. Продолжать движение можно только при условии безопасности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.1, párr. 2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Направление движения и пригодность правой обочины заданы. Изображение машины на ней подсказало бы ответ."
+    }
+  },
+  {
+    "id": "road-mopeds-parallel-shoulder",
+    "chapter": 1,
+    "subtopic": "Мопеды на обочине",
+    "es": "Según el artículo 36.2 del Reglamento General de Circulación, ¿pueden dos ciclomotores circular habitualmente en paralelo por un arcén ancho, sin adelantar?",
+    "ru": "Разрешает ли статья 36.2 Общего регламента дорожного движения двум мопедам постоянно ехать по широкой обочине бок о бок, если они не совершают обгон?",
+    "options": [
+      "Sí, si no invaden la calzada",
+      "No, deben circular uno detrás de otro",
+      "Sí, cuando no haya bicicletas"
+    ],
+    "optionsRu": [
+      "Да, если не выезжают на проезжую часть",
+      "Нет, должны ехать друг за другом",
+      "Да, если нет велосипедистов"
+    ],
+    "explanation": "Разрешение велосипедистам ехать колонной по двое не относится к мопедам. При обычном движении по обочине мопеды не должны двигаться параллельно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется допустимость параллельного движения, а не расстояние между мопедами."
+    }
+  },
+  {
+    "id": "road-shoulder-overtake-duration",
+    "chapter": 1,
+    "subtopic": "Обгон ТС, движущихся по обочине",
+    "es": "Un conductor de ciclomotor calcula que, al adelantar a otro ciclomotor, ambos permanecerían en paralelo durante 18 segundos, aunque recorrerían menos de 200 m. ¿Puede efectuar ese adelantamiento?",
+    "ru": "Водитель мопеда рассчитывает, что при обгоне другого мопеда они будут двигаться параллельно 18 секунд, хотя проедут менее 200 м. Разрешён ли такой обгон?",
+    "options": [
+      "Sí, porque el recorrido es inferior a 200 m",
+      "Sí, si utiliza el intermitente",
+      "No, supera el límite de tiempo"
+    ],
+    "optionsRu": [
+      "Да, поскольку расстояние меньше 200 м",
+      "Да, если включить указатель поворота",
+      "Нет, превышен предел времени"
+    ],
+    "explanation": "Для мопедов и других транспортных средств из первого абзаца ст. 36.1, кроме велосипедов, обгон запрещён, если движение бок о бок займёт больше 15 секунд или больше 200 метров. Здесь превышен предел времени.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.5",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Оба параметра указаны числами, статичный рисунок не показывает длительность."
+    }
+  },
+  {
+    "id": "road-moto-shoulder-moving-traffic",
+    "chapter": 1,
+    "subtopic": "Мотоцикл на специально выделенной обочине",
+    "es": "Una motocicleta llega a un tramo señalizado para el uso extraordinario del arcén derecho. El tráfico de los carriles avanza lentamente, pero no está detenido. ¿Puede acogerse a esa autorización?",
+    "ru": "Мотоцикл подъезжает к участку, обозначенному для особого использования правой обочины. Поток на полосах движется медленно, но не остановился. Можно ли воспользоваться данным разрешением?",
+    "options": [
+      "Sí, basta con que el tráfico sea lento",
+      "Sí, siempre que avance más rápido que la fila",
+      "No, exige que la circulación de los carriles esté detenida por congestión"
+    ],
+    "optionsRu": [
+      "Да, достаточно медленного движения потока",
+      "Да, если двигаться быстрее очереди",
+      "Нет, требуется остановка потока на полосах из-за затора"
+    ],
+    "explanation": "Особый режим использования обочины мотоциклами применяется только на специально обозначенных участках при остановившемся из-за затора движении. Просто медленного потока недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.3, párrs. 1, 2 y 4",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решающим является продолжающееся движение очереди, которое статичная схема не передаёт."
+    }
+  },
+  {
+    "id": "road-moto-shoulder-single-file",
+    "chapter": 1,
+    "subtopic": "Мотоциклы: движение в один ряд",
+    "es": "En un tramo señalizado, el tráfico está detenido por congestión y dos motoristas utilizan legalmente el arcén derecho. Es suficientemente ancho para ambos. ¿Cómo deben circular?",
+    "ru": "На обозначенном участке поток остановился из-за затора, и два мотоциклиста законно используют правую обочину. Она достаточно широка для обоих. Как они должны двигаться?",
+    "options": [
+      "En paralelo si no superan 30 km/h",
+      "En zigzag para ganar visibilidad",
+      "En columna de a uno, extremando la precaución"
+    ],
+    "optionsRu": [
+      "Параллельно, если скорость не превышает 30 км/ч",
+      "Зигзагом для улучшения обзора",
+      "В один ряд, с особой осторожностью"
+    ],
+    "explanation": "Специальный режим для мотоциклов требует движения в один ряд. Ширина обочины не разрешает ехать бок о бок.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.3, párr. 3",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Нужно выбрать порядок движения. Расположение двух мотоциклов в ряд подсказало бы ответ."
+    }
+  },
+  {
+    "id": "road-moto-shoulder-protect-cyclist",
+    "chapter": 1,
+    "subtopic": "Безопасность на обочине",
+    "es": "En un tramo señalizado y con el tráfico detenido por congestión, un motorista utiliza legalmente el arcén derecho. Alcanza a un ciclista obligado a circular por él. No hay espacio para pasar sin ponerlo en riesgo. ¿Qué debe hacer?",
+    "ru": "На специально обозначенном участке из-за затора движение остановилось. Мотоциклист законно едет по правой обочине и догоняет велосипедиста, обязанного ехать по ней. Места для безопасного обгона нет. Как поступить?",
+    "options": [
+      "Obligarlo a pasar a la calzada",
+      "No ponerlo en riesgo y abandonar el arcén si es preciso, cuando pueda hacerlo con seguridad",
+      "Mantener su marcha porque tiene prioridad por llevar motor"
+    ],
+    "optionsRu": [
+      "Заставить велосипедиста выехать на проезжую часть",
+      "Не подвергать велосипедиста опасности и при необходимости безопасно покинуть обочину",
+      "Продолжить движение, поскольку моторное ТС имеет преимущество"
+    ],
+    "explanation": "Разрешение мотоциклу ехать по обочине не даёт ему преимущества над ТС, обязанными её использовать. Он должен исключить опасность для них и при необходимости безопасно покинуть обочину.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.3, párr. 5",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/road-shoulder-bicycle.svg",
+      "alt": "На правой обочине мотоциклист догнал велосипедиста. На проезжей части стоит очередь.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/road-shoulder-bicycle.svg",
+      "alt": "На правой обочине мотоциклист догнал велосипедиста. На проезжей части стоит очередь."
+    }
+  },
+  {
+    "id": "road-rescue-shoulder-speed",
+    "chapter": 1,
+    "subtopic": "Служба помощи на обочине",
+    "es": "Una grúa de auxilio en vía pública utiliza el arcén para acudir a un servicio de urgencia. Lleva la señalización exigida y no tiene la condición de vehículo prioritario. Sin un límite inferior, ¿qué velocidad máxima específica debe respetar?",
+    "ru": "Эвакуатор службы дорожной помощи едет по обочине к месту срочного вызова с включёнными положенными сигналами. Он не относится к приоритетным транспортным средствам. Более низких ограничений нет. Какой специальный предел скорости действует?",
+    "options": [
+      "60 km/h",
+      "30 km/h",
+      "50 km/h"
+    ],
+    "optionsRu": [
+      "60 км/ч",
+      "30 км/ч",
+      "50 км/ч"
+    ],
+    "explanation": "Для такого выезда по обочине установлен предел 30 км/ч. Исключение действует для приоритетных транспортных средств, выполняющих срочное задание. Срочность вызова сама по себе не даёт эвакуатору такого статуса.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36",
+    "article": "RGC, art. 36.4.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип службы и статус машины названы. Вопрос о числовом пределе скорости."
+    }
+  },
+  {
+    "id": "road-snow-left-lane-clear",
+    "chapter": 1,
+    "subtopic": "Снег: свободные полосы",
+    "es": "En una autovía de cuatro carriles por sentido, la nieve en la calzada dificulta la circulación. Conduce un turismo particular. ¿Qué carriles debe dejar libres para emergencias y quitanieves?",
+    "ru": "На скоростной дороге с четырьмя полосами в каждом направлении снег на проезжей части затрудняет движение. Какие полосы водитель обычного легкового автомобиля должен оставить свободными для экстренных служб и снегоуборочной техники?",
+    "options": [
+      "Los dos carriles situados más a la izquierda",
+      "Solo el arcén derecho",
+      "Los dos carriles situados más a la derecha"
+    ],
+    "optionsRu": [
+      "Две крайние левые полосы",
+      "Только правую обочину",
+      "Две крайние правые полосы"
+    ],
+    "explanation": "Если из-за снега на проезжей части автомагистрали или скоростной дороги движение затруднено, нужно ехать по крайней правой полосе. При трёх и более попутных полосах можно также использовать соседнюю с ней. Здесь свободными оставляют две левые полосы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32",
+    "article": "RGC, art. 32.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/road-snow-four-lanes.svg",
+      "alt": "Четыре попутные полосы на заснеженном участке скоростной дороги.",
+      "solution": false
+    },
+    "artworkRevision": "0.32.0",
+    "visualReview": {
+      "src": "figures/road-snow-four-lanes.svg",
+      "alt": "Четыре попутные полосы на заснеженном участке скоростной дороги."
+    }
+  },
+  {
+    "id": "road-closure-works-authority",
+    "chapter": 1,
+    "subtopic": "Закрытие дороги из-за работ",
+    "es": "Es necesario cerrar una carretera por obras que afectan a su infraestructura. ¿A quién corresponde autorizar ese cierre por dicha causa?",
+    "ru": "Необходимо закрыть дорогу из-за работ на её инфраструктуре. Кто уполномочен разрешить закрытие именно по этой причине?",
+    "options": [
+      "A la empresa contratista por sí sola",
+      "Al titular de la vía",
+      "Siempre a la Jefatura Central de Tráfico"
+    ],
+    "optionsRu": [
+      "Самому подрядчику без согласования",
+      "Владельцу дороги",
+      "Всегда центральному управлению дорожного движения"
+    ],
+    "explanation": "Если закрытие вызвано работами или физическими недостатками инфраструктуры, разрешение относится к компетенции владельца дороги. По возможности предусматривается обозначенный альтернативный маршрут.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a37",
+    "article": "RGC, art. 37.2, párr. 1",
+    "effective": "2026-06-06",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется компетенция по разрешению закрытия дороги, а не схема объезда."
+    }
+  },
+  {
+    "id": "lic-b-minimum-age",
+    "chapter": 2,
+    "subtopic": "Возраст для категории B",
+    "es": "Una persona de 17 años y 11 meses reúne los requisitos médicos y desea obtener el permiso B ordinario español. ¿Qué edad mínima debe cumplir para obtenerlo?",
+    "ru": "Заявителю 17 лет и 11 месяцев, медицинские требования выполнены. С какого возраста он может получить обычное испанское водительское удостоверение категории B?",
+    "options": [
+      "18 años",
+      "16 años",
+      "17 años"
+    ],
+    "optionsRu": [
+      "18 лет",
+      "16 лет",
+      "17 лет"
+    ],
+    "explanation": "Обычное удостоверение категории B в Испании выдаётся с 18 лет. Возраст получения удостоверения не следует путать с возможностью начинать подготовку раньше.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, B, edad mínima",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-b-moped-entitlement",
+    "chapter": 2,
+    "subtopic": "Категория B и мопед",
+    "es": "Una conductora adulta acaba de obtener el permiso B español. Quiere conducir un ciclomotor de dos ruedas. ¿Debe obtener además un AM para ese vehículo?",
+    "ru": "Водительница только что получила испанские права категории B. Нужно ли ей дополнительно получать категорию AM для управления двухколёсным мопедом?",
+    "options": [
+      "Sí, cualquiera que sea la antigüedad del B",
+      "Sí, hasta que el B tenga tres años",
+      "No, el B autoriza a conducir ciclomotores"
+    ],
+    "optionsRu": [
+      "Да, независимо от стажа B",
+      "Да, пока стаж B не достигнет трёх лет",
+      "Нет, B разрешает управлять мопедами"
+    ],
+    "explanation": "Категория B включает право управления мопедами. Условие стажа, относящееся к отдельным мотоциклам, не распространяется на обычные мопеды.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, B, punto 4",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-b-tricycle-age-power",
+    "chapter": 2,
+    "subtopic": "Категория B: мощный трицикл",
+    "es": "Un titular de 20 años tiene un B español en vigor. Quiere conducir un triciclo de motor de 18 kW. ¿Le autoriza ya el B por razón de su edad?",
+    "ru": "Водителю 20 лет, испанские права B действительны. Он хочет управлять моторным трициклом мощностью 18 кВт. Разрешает ли B это с учётом возраста?",
+    "options": [
+      "Sí, si no lleva pasajeros",
+      "Sí, desde los 18 años sin límite de potencia",
+      "No, para más de 15 kW debe haber cumplido 21 años"
+    ],
+    "optionsRu": [
+      "Да, если не перевозить пассажиров",
+      "Да, с 18 лет без ограничения мощности",
+      "Нет, для управления трициклом мощностью свыше 15 кВт нужно достичь 21 года"
+    ],
+    "explanation": "По категории B до достижения 21 года нельзя управлять моторными трициклами мощностью свыше 15 кВт. Отсутствие пассажиров этого ограничения не отменяет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, B, punto 3 y excepciones",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-b-conventional-heavy-van",
+    "chapter": 2,
+    "subtopic": "Категория B: масса автомобиля",
+    "es": "Una furgoneta convencional de gasóleo, sin remolque, tiene una MMA de 3.800 kg y tres plazas. No se aplica ninguna excepción. ¿Basta el B ordinario?",
+    "ru": "Обычный дизельный фургон без прицепа имеет разрешённую максимальную массу 3800 кг и три места. Исключения не применяются. Достаточно ли обычных прав B?",
+    "options": [
+      "Sí, por tener menos de nueve plazas",
+      "Sí, si se conduce vacío",
+      "No, requiere una categoría que autorice esa masa, como C1"
+    ],
+    "optionsRu": [
+      "Да, поскольку мест меньше девяти",
+      "Да, если фургон пуст",
+      "Нет, нужна категория, разрешающая такую массу, например C1"
+    ],
+    "explanation": "Общий предел разрешённой максимальной массы автомобиля для B — 3500 кг. Число мест и фактическая масса пустого фургона не отменяют ограничение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, B, punto 1, y C1",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-b-ten-seats-empty",
+    "chapter": 2,
+    "subtopic": "Категория B: число мест",
+    "es": "Un minibús de 3.200 kg de MMA está construido para transportar nueve pasajeros además del conductor. Hoy solo viaja el conductor. ¿Basta el B ordinario?",
+    "ru": "Микроавтобус с разрешённой максимальной массой 3200 кг конструктивно предназначен для девяти пассажиров помимо водителя. Сегодня едет только водитель. Достаточно ли обычных прав B?",
+    "options": [
+      "Sí, porque no supera 3.500 kg",
+      "No, excede el número de plazas que autoriza el B",
+      "Sí, porque hoy solo viaja una persona"
+    ],
+    "optionsRu": [
+      "Да, поскольку масса не превышает 3500 кг",
+      "Нет, превышено число мест, разрешённое категорией B",
+      "Да, поскольку сегодня едет только один человек"
+    ],
+    "explanation": "B допускает не более восьми пассажиров помимо водителя. Учитывается конструктивное назначение автомобиля, а не число людей в конкретной поездке.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, B, punto 1",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-b-special-nonfarm-boundary",
+    "chapter": 2,
+    "subtopic": "Несельскохозяйственное специальное ТС",
+    "es": "Un vehículo especial no agrícola, sin transporte de personas aparte del conductor, tiene MMA de 3.500 kg y velocidad máxima autorizada de 40 km/h. ¿Qué permiso basta según la regla específica?",
+    "ru": "Специальное несельскохозяйственное ТС без перевозки людей, кроме водителя, имеет разрешённую максимальную массу 3500 кг и разрешённую максимальную скорость 40 км/ч. Какие права достаточны по специальному правилу?",
+    "options": [
+      "C obligatoriamente",
+      "B",
+      "D1 obligatoriamente"
+    ],
+    "optionsRu": [
+      "Обязательно C",
+      "B",
+      "Обязательно D1"
+    ],
+    "explanation": "В описанном случае достаточно категории B. Разрешённая максимальная масса не должна превышать 3500 кг, а разрешённая максимальная скорость — 40 км/ч. Оба граничных значения допустимы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a5",
+    "article": "RGCon, art. 5.8, párr. 1",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-farm-fast-vehicle",
+    "chapter": 2,
+    "subtopic": "Сельскохозяйственное специальное ТС",
+    "es": "Un vehículo especial agrícola autopropulsado no excede las masas ni dimensiones ordinarias, pero tiene una velocidad máxima por construcción de 50 km/h. ¿Basta la licencia agrícola específica sin permiso B?",
+    "ru": "Самоходное сельскохозяйственное специальное ТС не превышает обычных ограничений массы и габаритов, но его максимальная конструктивная скорость составляет 50 км/ч. Достаточно ли специальной сельскохозяйственной лицензии без B?",
+    "options": [
+      "Sí, si circula a menos de 45 km/h",
+      "Sí, porque la masa es ordinaria",
+      "No, en ese caso se requiere el B"
+    ],
+    "optionsRu": [
+      "Да, если ехать медленнее 45 км/ч",
+      "Да, поскольку масса в обычных пределах",
+      "Нет, в этом случае необходима категория B"
+    ],
+    "explanation": "При конструктивной скорости сельскохозяйственного специального ТС свыше 45 км/ч требуется B. Ограничение фактической скорости поездки не заменяет требуемые права.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a5",
+    "article": "RGCon, art. 5.9, párr. 2",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-a1-power-limit",
+    "chapter": 2,
+    "subtopic": "Категория A1: мощность",
+    "es": "Una motocicleta sin sidecar tiene 125 cm³, una potencia de 12 kW y una relación potencia/peso de 0,09 kW/kg. ¿Está comprendida en la categoría A1?",
+    "ru": "Мотоцикл без коляски имеет объём двигателя 125 см³, мощность 12 кВт и отношение мощности к массе 0,09 кВт/кг. Входит ли он в категорию A1?",
+    "options": [
+      "No, supera el límite de potencia de 11 kW",
+      "Sí, basta con que no supere 125 cm³",
+      "Sí, porque la relación potencia/peso es inferior a 0,1 kW/kg"
+    ],
+    "optionsRu": [
+      "Нет, превышен предел мощности 11 кВт",
+      "Да, достаточно объёма не более 125 см³",
+      "Да, поскольку отношение мощности к массе меньше 0,1 кВт/кг"
+    ],
+    "explanation": "Для мотоцикла категории A1 действуют одновременно три предела — 125 см³, 11 кВт и 0,1 кВт/кг. Здесь мощность 12 кВт превышает допустимую, хотя остальные условия соблюдены.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, A1, punto 1",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-a2-ratio-limit",
+    "chapter": 2,
+    "subtopic": "Категория A2: отношение мощности к массе",
+    "es": "Una motocicleta tiene 30 kW y una relación potencia/peso de 0,22 kW/kg. Es un modelo de serie sin limitar. ¿La autoriza un A2 ordinario?",
+    "ru": "Серийный мотоцикл без ограничителя мощности имеет мощность 30 кВт и отношение мощности к массе 0,22 кВт/кг. Достаточно ли категории A2 для управления им?",
+    "options": [
+      "No, excede la relación máxima de 0,2 kW/kg",
+      "Sí, su potencia es inferior a 35 kW",
+      "Sí, si se usa solo en poblado"
+    ],
+    "optionsRu": [
+      "Нет, превышено максимальное отношение 0,2 кВт/кг",
+      "Да, мощность меньше 35 кВт",
+      "Да, если ездить только в населённом пункте"
+    ],
+    "explanation": "Для A2 мощность не должна превышать 35 кВт, а отношение мощности к массе — 0,2 кВт/кг. Здесь превышен второй предел. Кроме того, мотоцикл не должен быть получен из модели, мощность которой более чем вдвое выше его мощности.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, A2",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-am-minimum-age",
+    "chapter": 2,
+    "subtopic": "Возраст для AM",
+    "es": "Una adolescente quiere obtener el permiso AM ordinario para ciclomotores. ¿Cuál es la edad mínima reglamentaria?",
+    "ru": "Подросток хочет получить обычные права AM для мопедов. Каков минимальный возраст по регламенту?",
+    "options": [
+      "16 años",
+      "15 años",
+      "14 años"
+    ],
+    "optionsRu": [
+      "16 лет",
+      "15 лет",
+      "14 лет"
+    ],
+    "explanation": "Обычное удостоверение категории AM можно получить с 15 лет. Это отдельная категория, которую не следует путать с лицензией на управление транспортом для людей с ограниченной подвижностью.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.2, AM",
+    "effective": "2020-11-12",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-mobility-passenger-age",
+    "chapter": 2,
+    "subtopic": "Лицензия для ТС ограниченной подвижности",
+    "es": "Un joven de 15 años posee la licencia específica para vehículos para personas de movilidad reducida. El vehículo tiene plaza homologada para un acompañante. ¿Puede transportarlo con esa licencia a su edad?",
+    "ru": "Юноше 15 лет. У него есть специальная лицензия на управление транспортом для людей с ограниченной подвижностью. В машине предусмотрено сертифицированное пассажирское место. Разрешает ли лицензия перевозить пассажира в этом возрасте?",
+    "options": [
+      "Solo si el acompañante es adulto",
+      "Sí, desde que obtiene la licencia a los 14 años",
+      "No, hasta cumplir 16 años"
+    ],
+    "optionsRu": [
+      "Только если пассажир совершеннолетний",
+      "Да, с момента получения лицензии в 14 лет",
+      "Нет, до достижения 16 лет"
+    ],
+    "explanation": "Данная лицензия может быть получена с 14 лет, но до достижения 16 лет она не разрешает перевозить пассажиров. Наличие пассажирского места не отменяет возрастного условия.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a6",
+    "article": "RGCon, art. 6.1.a",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 2,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-eu-voluntary-exchange",
+    "chapter": 2,
+    "subtopic": "Обмен европейского удостоверения",
+    "es": "Una titular de un permiso alemán vigente ha establecido su residencia normal en España. Desea canjearlo por uno español equivalente sin esperar a que caduque. ¿Puede solicitar el canje?",
+    "ru": "Владелица действующего немецкого водительского удостоверения теперь постоянно живёт в Испании. Может ли она подать заявление об обмене на эквивалентное испанское удостоверение до окончания срока действия немецкого?",
+    "options": [
+      "Sí, puede solicitarlo en cualquier momento",
+      "No, debe esperar a la caducidad",
+      "Solo después de perder todos los puntos"
+    ],
+    "optionsRu": [
+      "Да, может подать заявление в любое время",
+      "Нет, нужно дождаться окончания срока действия",
+      "Только после потери всех баллов"
+    ],
+    "explanation": "Резидент Испании с действующим удостоверением ЕС или ЕЭЗ может добровольно обратиться за обменом на эквивалентное испанское удостоверение. Выдача зависит от проверки документа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a18",
+    "article": "RGCon, art. 18.1",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-eu-lost-resident-duplicate",
+    "chapter": 2,
+    "subtopic": "Утрата европейского удостоверения",
+    "es": "Un residente normal en España pierde su permiso de conducción italiano vigente. ¿Puede solicitar su sustitución ante una Jefatura Provincial de Tráfico española?",
+    "ru": "Водитель, обычно проживающий в Испании, потерял действующее итальянское водительское удостоверение. Может ли он запросить замену в испанском провинциальном управлении дорожного движения?",
+    "options": [
+      "Sí, en cualquier Jefatura Provincial de Tráfico",
+      "No, debe repetir el examen teórico español",
+      "No, necesariamente debe viajar a Italia"
+    ],
+    "optionsRu": [
+      "Да, в любом провинциальном управлении дорожного движения",
+      "Нет, обязательно заново сдавать испанскую теорию",
+      "Нет, обязательно нужно ехать в Италию"
+    ],
+    "explanation": "Если обычное место жительства водителя находится в Испании, при потере удостоверения ЕС или ЕЭЗ он может обратиться за заменой в любое провинциальное управление дорожного движения. Используются данные реестра, а при необходимости — справка от органа страны выдачи.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a17",
+    "article": "RGCon, art. 17.1",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-multiple-classes-one-document",
+    "chapter": 2,
+    "subtopic": "Несколько категорий в одном удостоверении",
+    "es": "Una persona ya tiene B español y obtiene posteriormente A2. ¿Cómo deben figurar las clases de permiso de las que es titular?",
+    "ru": "Владелец испанского удостоверения категории B получил также категорию A2. Как должны быть оформлены его категории?",
+    "options": [
+      "En un único documento de permiso de conducción",
+      "Solo debe figurar la última clase obtenida",
+      "En una tarjeta independiente por cada clase"
+    ],
+    "optionsRu": [
+      "В одном водительском удостоверении",
+      "Должна быть указана только последняя полученная категория",
+      "В отдельной карточке для каждой категории"
+    ],
+    "explanation": "Все имеющиеся категории указываются в едином водительском удостоверении. Получение новой категории не требует носить отдельную карточку для каждой категории.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4",
+    "article": "RGCon, art. 4.1",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 0,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
+  },
+  {
+    "id": "lic-damaged-card-duplicate",
+    "chapter": 2,
+    "subtopic": "Повреждённое удостоверение",
+    "es": "La tarjeta de un permiso B español en vigor está deteriorada y parte de los datos ya no se lee. ¿Qué trámite está previsto por ese deterioro?",
+    "ru": "Карточка действующего испанского водительского удостоверения категории B повреждена. Часть данных не читается. Что можно сделать в этом случае?",
+    "options": [
+      "Obtener de nuevo la categoría mediante todos los exámenes",
+      "Solicitar un duplicado",
+      "Esperar obligatoriamente a que caduque"
+    ],
+    "optionsRu": [
+      "Заново получать категорию со сдачей всех экзаменов",
+      "Запросить дубликат",
+      "Обязательно ждать истечения срока действия"
+    ],
+    "explanation": "Повреждение оригинала является основанием для выдачи дубликата. Это замена документа, а не повторное получение водительской категории.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a11",
+    "article": "RGCon, art. 11.1",
+    "effective": "2009-12-08",
+    "reviewed": "2026-12-12",
+    "answer": 1,
+    "revision": "0.32.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется юридическое условие допуска к управлению или оформления документов; нужные данные заданы текстом."
+    }
   }
 ];

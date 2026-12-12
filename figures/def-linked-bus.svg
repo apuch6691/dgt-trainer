@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Две секции автобуса соединены гибким переходом между салонами.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d7eaf6"/><rect x="0" y="123" width="400" height="30" rx="0" fill="#99bb90"/><rect x="0" y="153" width="400" height="72" rx="0" fill="#485865"/><path d="M0 192H400" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<rect x="22" y="76" width="151" height="69" rx="6" fill="#e2a04b"/>
+<rect x="196" y="76" width="182" height="69" rx="6" fill="#e2a04b"/>
+<rect x="170" y="80" width="29" height="60" rx="0" fill="#4d626d"/>
+<path d="M174 81v58m6-58v58m6-58v58m6-58v58" stroke="#90a3af" stroke-width="3" fill="none"/>
+<rect x="28" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M34 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="62" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M68 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="96" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M102 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="130" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M136 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="205" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M211 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="239" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M245 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="273" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M279 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="307" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M313 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/><rect x="345" y="87" width="27" height="26" rx="3" fill="#223e52"/><path d="M351 105l8-13" stroke="#52758c" stroke-width="3" fill="none"/>
+<rect x="23" y="118" width="146" height="6" rx="0" fill="#ebecec"/>
+<rect x="200" y="118" width="177" height="6" rx="0" fill="#ebecec"/>
+<rect x="344" y="86" width="30" height="57" rx="2" fill="#254056"/>
+<path d="M359 86v56" stroke="#95b3ba" stroke-width="2" fill="none"/>
+<circle cx="63" cy="146" r="14" fill="#263444"/><circle cx="63" cy="146" r="7" fill="#c7d4da"/><circle cx="63" cy="146" r="3" fill="#485865"/><circle cx="238" cy="146" r="14" fill="#263444"/><circle cx="238" cy="146" r="7" fill="#c7d4da"/><circle cx="238" cy="146" r="3" fill="#485865"/><circle cx="321" cy="146" r="14" fill="#263444"/><circle cx="321" cy="146" r="7" fill="#c7d4da"/><circle cx="321" cy="146" r="3" fill="#485865"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Между дорогой и тротуаром проходит велополоса с двумя рядами физических разделителей.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#e1d7c6"/>
+<rect x="0" y="0" width="204" height="225" rx="0" fill="#485865"/>
+<path d="M100 0V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<use href="#car" fill="#ffcb36" transform="translate(148 145) rotate(0) scale(0.8)"/>
+<use href="#car" fill="#8dcceb" transform="translate(50 53) rotate(180) scale(0.8)"/>
+<rect x="219" y="0" width="73" height="225" rx="0" fill="#af6056"/>
+<defs><g id="cycle"><g transform="translate(0 0) scale(0.82)"><path d="M0 -21v12m0 17v13" stroke="#1b2e39" stroke-width="4" stroke-linecap="round"/><path d="M-8 -7H8m-8 0v17" stroke="#384c55" stroke-width="3"/><path d="M-7 0l1 11m12-11-1 11" stroke="#5d9bb5" stroke-width="5"/><ellipse cy="2" rx="8" ry="7" fill="#ed9364"/><circle cy="-4" r="5" fill="#fff1d2"/></g></g></defs>
+<use href="#cycle" transform="translate(256 105) scale(1.38)"/>
+<rect x="203" y="0" width="16" height="225" rx="0" fill="#697780"/><path d="M209 0v225" stroke="#dae0dd" stroke-width="11" fill="none" stroke-dasharray="30 3"/>
+<rect x="292" y="0" width="16" height="225" rx="0" fill="#697780"/><path d="M298 0v225" stroke="#dae0dd" stroke-width="11" fill="none" stroke-dasharray="30 3"/>
+<g transform="translate(356 68)"><path d="M-3 6l-4 9M3 6l4 9" stroke="#152e47" stroke-width="5" fill="none"/><rect x="-10" y="-5" width="20" height="15" rx="6" fill="#ed803c"/><circle cx="0" cy="-4" r="7" fill="#573e31"/></g>
+<g transform="translate(340 174)"><path d="M-3 6l-4 9M3 6l4 9" stroke="#152e47" stroke-width="5" fill="none"/><rect x="-10" y="-5" width="20" height="15" rx="6" fill="#ed803c"/><circle cx="0" cy="-4" r="7" fill="#573e31"/></g>
+</svg>

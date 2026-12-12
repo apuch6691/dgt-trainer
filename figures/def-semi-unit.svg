@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Полуприцеп передней частью опирается на тягач. Виден узел сцепки за кабиной.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d7eaf6"/><rect x="0" y="123" width="400" height="30" rx="0" fill="#99bb90"/><rect x="0" y="153" width="400" height="72" rx="0" fill="#485865"/><path d="M0 192H400" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<rect x="210" y="123" width="161" height="20" rx="0" fill="#263444"/>
+<rect x="24" y="62" width="250" height="57" rx="4" fill="#367ca7"/>
+<rect x="25" y="112" width="248" height="5" rx="0" fill="#a8d1df"/>
+<rect x="32" y="119" width="124" height="11" rx="0" fill="#303e4d"/>
+<rect x="231" y="118" width="32" height="8" rx="0" fill="#202d3f"/>
+<rect x="282" y="64" width="69" height="75" rx="6" fill="#efaa43"/>
+<path d="M330 76h22l20 40v24h-42Z" fill="#efaa43"/><path d="M319 81h30l14 28h-44Z" fill="#233e54"/>
+<rect x="359" y="127" width="13" height="6" rx="0" fill="#fffdee"/>
+<circle cx="54" cy="146" r="14" fill="#263444"/><circle cx="54" cy="146" r="7" fill="#c7d4da"/><circle cx="54" cy="146" r="3" fill="#485865"/><circle cx="85" cy="146" r="14" fill="#263444"/><circle cx="85" cy="146" r="7" fill="#c7d4da"/><circle cx="85" cy="146" r="3" fill="#485865"/><circle cx="116" cy="146" r="14" fill="#263444"/><circle cx="116" cy="146" r="7" fill="#c7d4da"/><circle cx="116" cy="146" r="3" fill="#485865"/><circle cx="245" cy="146" r="14" fill="#263444"/><circle cx="245" cy="146" r="7" fill="#c7d4da"/><circle cx="245" cy="146" r="3" fill="#485865"/><circle cx="342" cy="146" r="14" fill="#263444"/><circle cx="342" cy="146" r="7" fill="#c7d4da"/><circle cx="342" cy="146" r="3" fill="#485865"/>
+</svg>

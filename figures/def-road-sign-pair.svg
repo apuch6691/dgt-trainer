@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Знаки S-3 и S-4 с белым силуэтом автомобиля на синем фоне.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#e8eef1"/>
+<g transform="translate(104 112)"><rect x="-76" y="-76" width="152" height="152" rx="12" fill="#1b528e"/><rect x="-73" y="-73" width="146" height="146" rx="10" fill="white"/><rect x="-67" y="-67" width="134" height="134" rx="7" fill="#1556a2"/><path fill="white" fill-rule="evenodd" d="M-44 24V-7L-34-31Q-33-36-25-36H25Q33-36 34-31L44-7V24H39V35H27V24H-27V35H-39V24ZM-27-29L-34-9H34L27-29Z"/><circle cx="-30" cy="7" r="6" fill="#1556a2"/><circle cx="30" cy="7" r="6" fill="#1556a2"/></g><g transform="translate(296 112)"><rect x="-76" y="-76" width="152" height="152" rx="12" fill="#1b528e"/><rect x="-73" y="-73" width="146" height="146" rx="10" fill="white"/><rect x="-67" y="-67" width="134" height="134" rx="7" fill="#1556a2"/><path fill="white" fill-rule="evenodd" d="M-44 24V-7L-34-31Q-33-36-25-36H25Q33-36 34-31L44-7V24H39V35H27V24H-27V35H-39V24ZM-27-29L-34-9H34L27-29Z"/><circle cx="-30" cy="7" r="6" fill="#1556a2"/><circle cx="30" cy="7" r="6" fill="#1556a2"/><path d="M-65 65L65 -65" stroke="#cc1d31" stroke-width="12" fill="none"/></g>
+</svg>
