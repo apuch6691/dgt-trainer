@@ -888,3 +888,60 @@
 | `aid-call-contact-number` | Проверяется состав контактных данных. |
 | `aid-call-count-observed` | Числа даны. Вопрос о передаче предварительных данных. |
 | `aid-professional-handover` | Проверяется роль очевидца после передачи помощи специалистам. |
+
+## 0.34.0 · Манёвры, приоритет и разметка
+
+34 новые авторские схемы проекта, одна схема повторно использована и 15 текстовых заданий. Вопрос о цвете новой разметки в зоне ремонта оставлен без цветовой подсказки. В остальных 18 заданиях серии marking показана разметка. С [графическими таблицами BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani) сопоставлены, в частности, [переход M-4.3b](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15792240_7.png), [окончание полосы](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15792240_16.png), [стрелка возврата](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15792240_17.png), [жёлтые линии](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15792240_35.png), [аварийный карман и отметка дистанции](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15792240_36.png). Иллюстрации учебные, без привязки к масштабу. Для жестов показаны сразу три варианта без выделения ключа. После просмотра в Chrome уточнены траектория направляющих, положение стрелок и ориентация ладони.
+
+| ID | Визуальная проверка |
+|---|---|
+| `signrule-temporary-before-signal` | Новая схема. [Зелёный сигнал светофора и поперечное временное ограждение у дорожных работ.](figures/works-signal-barrier.svg) |
+| `signrule-vertical-over-mark` | Новая схема. [Вертикальный знак 40 и белая разметка 60 на одном поперечном сечении дороги.](figures/limit-sign-and-mark.svg) |
+| `signrule-same-type-strict` | Заданы одновременно действующие ограничения одного типа. Рисунок с разными местами установки ввёл бы лишнее условие. |
+| `signrule-left-straight-conflict` | Новая схема. [Слева горит красный сигнал, справа зелёный. Автомобиль подъезжает снизу.](figures/two-side-lights.svg) |
+| `signrule-panel-period` | Новая схема. [Знак запрета стоянки и табличка LUNES 8–14 h.](figures/parking-hours-panel.svg) |
+| `signrule-advertising-obscures` | Факт частичного закрытия знака задан. Распознавать его тип для ответа не нужно. |
+| `marking-roadworks-new-yellow` | Цвет будущей разметки и есть предмет вопроса. Изображение готовой линии выдало бы ответ. |
+| `marking-dashed-straddle` | Новая схема. [Автомобиль движется вдоль прерывистой линии между двумя широкими полосами.](figures/dashed-straddle.svg) |
+| `marking-double-continuous-equivalence` | Новая схема. [Две дороги с противоположными направлениями движения. Слева одна осевая линия, справа две.](figures/solid-line-pair.svg) |
+| `marking-edge-emergency-crossing` | Новая схема. [Справа от жёлтого автомобиля проходит сплошная краевая линия. За ней широкая обочина.](figures/solid-edge-shoulder.svg) |
+| `marking-paired-return-after-pass` | Новая схема. [Жёлтый автомобиль обгоняет синий. Слева от оси сплошная линия, справа прерывистая. Оба едут вверх.](figures/paired-return.svg) |
+| `marking-guide-access-interruption` | Новая схема. [У въезда справа сплошная краевая линия сменяется короткими штрихами.](figures/access-gap.svg) |
+| `marking-raised-crosswalk-triangles` | Новая схема. [Белые полосы перехода имеют треугольные продолжения со стороны приближающихся машин.](figures/raised-stripes.svg) |
+| `marking-arrow-straight-lane-change` | Новая схема. [В обеих попутных полосах стрелки прямо. Полосы разделены прерывистой линией.](figures/arrows-through-lanes.svg) |
+| `marking-lane-ending-no-priority` | Новая схема. [Правая полоса заканчивается, на ней стрелка влево. Рядом с жёлтым автомобилем слева едет синий.](figures/lane-taper-left.svg) |
+| `marking-return-arrow-no-start` | Новая схема. [Между встречными полосами изогнутая белая стрелка. Дальше начинается сплошная осевая линия.](figures/return-ahead.svg) |
+| `marking-stop-single-lane` | Новая схема. [Две попутные полосы. Стоп-линия и надпись STOP находятся справа. Автомобиль едет слева.](figures/stop-right-only.svg) |
+| `marking-speed-single-lane` | Новая схема. [Белая разметка 80 в правой полосе. Жёлтое транспортное средство движется в левой полосе.](figures/limit-right-only.svg) |
+| `marking-chevron-zone-shortcut` | Новая схема. [Между прямым направлением и съездом справа находится заштрихованная зона в сплошном контуре.](figures/exit-hatched-gore.svg) |
+| `marking-yellow-dashed-brief-stop` | Новая схема. [Вдоль правого бордюра проходит жёлтая прерывистая линия.](figures/kerb-broken.svg) |
+| `marking-yellow-solid-dropoff` | Новая схема. [Вдоль правого бордюра проходит жёлтая сплошная линия.](figures/kerb-continuous.svg) |
+| `marking-zigzag-private-parking` | Новая схема. [Вдоль правого бордюра проходит жёлтая зигзагообразная линия.](figures/kerb-zigzag.svg) |
+| `marking-escape-bed-rest` | Новая схема. [Справа от дороги виден въезд с красно-белой шахматной разметкой и гравийным покрытием.](figures/braking-bed-checker.svg) |
+| `marking-distance-reference` | Новая схема. [На оси полосы между автомобилями видна вытянутая белая отметка в форме угла.](figures/gap-reference-chevron.svg) |
+| `marking-advanced-reserved-car` | Повторное использование. [Красный сигнал и зона с символом велосипеда между двумя стоп-линиями.](figures/cycle-wait-box.svg) |
+| `junction-stop-blocked-cycle-crossing` | Новая схема. [Синий автомобиль стоит сразу за велопереездом, по которому слева приближается велосипедист.](figures/cycle-crossing-queue.svg) |
+| `junction-cycle-near-turn` | Новая схема. [Жёлтый автомобиль у правого поворота. Справа в том же направлении движется велосипедист.](figures/right-turn-beside-cycle.svg) |
+| `junction-pedestrian-driveway-crossing` | Новая схема. [Справа за тротуаром въезд в гараж. По тротуару к въезду подходит пешеход.](figures/garage-pavement.svg) |
+| `junction-pedestrian-shoulder` | Новая схема. [На обочине у въезда на участок находится пешеход. Жёлтый автомобиль подъезжает снизу.](figures/access-shoulder-pedestrian.svg) |
+| `junction-school-group-priority` | Проверяется статус организованной школьной колонны. Траектории пересекаются по условию. |
+| `junction-livestock-marked-cattleway` | Новая схема. [Стадо пересекает дорогу. Справа знак с силуэтом коровы и табличкой CAÑADA.](figures/cattle-track-crossing.svg) |
+| `junction-animals-shoulder-crossing` | Новая схема. [На обочине у въезда на участок находится скот. Жёлтый автомобиль подъезжает снизу.](figures/access-shoulder-livestock.svg) |
+| `junction-narrow-heavy-caravan` | Масса прицепа и неизвестная очерёдность въезда заданы словами. По виду прицепа массу не определить. |
+| `junction-narrow-car-motorcycle` | Определяющим является класс транспорта. Геометрия ровного сужения и отсутствие регулирования заданы. |
+| `junction-narrow-animal-bus` | Проверяется место двух категорий в очередности. Рисунок мог бы создать впечатление, что кто-то въехал первым. |
+| `manoeuvre-acceleration-no-gap` | Новая схема. [Автомобиль в начале полосы разгона. По основной полосе рядом движется плотный поток.](figures/accel-no-gap.svg) |
+| `manoeuvre-exit-no-deceleration-lane` | Новая схема. [Две попутные полосы, справа прямой съезд без дополнительной полосы.](figures/exit-direct-right.svg) |
+| `manoeuvre-uturn-underpass` | Тип сооружения известен. Оценивается запрет независимо от ширины и наличия транспорта. |
+| `manoeuvre-uturn-express-authorisation` | Прямое разрешение разворота в конкретном месте дано. Проверяется действие исключения. |
+| `manoeuvre-arm-same-side` | Новая схема. [Вид сзади. Варианты A, B и C. Горизонтально ладонью назад, согнутая рука с кулаком, горизонтально ладонью вниз.](figures/hand-choices-left.svg) |
+| `manoeuvre-left-turn-guided-centre` | Новая схема. [Автомобиль приближается снизу. Внутри перекрёстка короткие штрихи образуют коридор левого поворота.](figures/junction-guided-left.svg) |
+| `manoeuvre-arm-reverse-no-lamp` | Новая схема. [Вид сзади. Варианты A, B и C. Горизонтально ладонью вниз, согнутая вверх рука, горизонтально ладонью назад.](figures/hand-choices-reversing.svg) |
+| `manoeuvre-arm-braking` | Новая схема. [Вид сзади. Варианты A, B и C. Движение вверх и вниз, неподвижная согнутая рука, горизонтальная рука ладонью вниз.](figures/hand-choices-slowing.svg) |
+| `manoeuvre-horn-blind-curve-danger` | Задана конкретная опасность. Проверяется цель подачи звукового сигнала. |
+| `manoeuvre-horn-urban-overtaking` | Решающие условия — населённый пункт и цель сигнала. Изображение манёвра не передаст его цель. |
+| `manoeuvre-horn-impatience` | Мотив и продолжительность сигнала заданы словами. Светофор опознавать не требуется. |
+| `manoeuvre-light-warning-no-glare` | Проверяется кратковременное мигание без ослепления. Статичная схема не показывает частоту и длительность. |
+| `manoeuvre-late-indicator` | Проверяется время подачи сигнала относительно начала манёвра, а не его сторона. |
+| `manoeuvre-indicator-side-shift` | Новая схема. [Жёлтый автомобиль в левой полосе. Обе полосы ведут прямо.](figures/lane-change-right-straight.svg) |
+| `manoeuvre-reverse-heard-warning` | Опасность обозначена голосом. Изображение препятствия противоречило бы условию. |

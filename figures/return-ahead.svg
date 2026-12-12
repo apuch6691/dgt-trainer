@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Между встречными полосами изогнутая белая стрелка. Дальше начинается сплошная осевая линия.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="110" width="180" height="225" fill="#485865"/><path d="M115 0v225M285 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M200 0V37" stroke="#fffdee" stroke-width="3" fill="none"/>
+<path d="M200 42V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<g transform="translate(-7 0) rotate(0) scale(1)"><path d="M189 151Q186 117 193 84L189 79L205 48L200 91L197 88Q191 118 194 151Z" fill="#fffdee"/></g>
+<use href="#car" fill="#ffcb36" transform="translate(242 179) rotate(0) scale(1)"/>
+<use href="#car" fill="#8dcceb" transform="translate(242 54) rotate(0) scale(0.9)"/>
+</svg>

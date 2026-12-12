@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Жёлтый автомобиль у правого поворота. Справа в том же направлении движется велосипедист.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d6d2c2"/>
+<rect x="95" y="0" width="199" height="225" rx="0" fill="#485865"/>
+<rect x="293" y="25" width="107" height="91" rx="0" fill="#485865"/>
+<path d="M193 0V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<use href="#car" fill="#ffcb36" transform="translate(230 151) rotate(0) scale(0.94)"/>
+<g transform="translate(273 159) rotate(0) scale(1.36)"><g id="cycle"><g transform="translate(0 0) scale(0.82)"><path d="M0 -21v12m0 17v13" stroke="#1b2e39" stroke-width="4" stroke-linecap="round"/><path d="M-8 -7H8m-8 0v17" stroke="#384c55" stroke-width="3"/><path d="M-7 0l1 11m12-11-1 11" stroke="#5d9bb5" stroke-width="5"/><ellipse cy="2" rx="8" ry="7" fill="#ed9364"/><circle cy="-4" r="5" fill="#fff1d2"/></g></g></g>
+</svg>

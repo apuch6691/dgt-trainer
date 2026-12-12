@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Между прямым направлением и съездом справа находится заштрихованная зона в сплошном контуре.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<path d="M82 0H191V125L284 0H391L207 225H82Z" fill="#485865"/>
+<path d="M87 0V225M185 0V151L288 0M383 0L200 225" stroke="#fffdee" stroke-width="3" fill="none"/>
+<clipPath id="w"><path d="M185 0V151L288 0Z"/></clipPath><g clip-path="url(#w)"><path d="M185 0l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 22l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 44l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 66l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 88l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 110l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 132l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 154l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/><path d="M185 176l110 -76" stroke="#fffdee" stroke-width="7" fill="none"/></g>
+<use href="#car" fill="#ffcb36" transform="translate(138 119) rotate(0) scale(1)"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Зелёный сигнал светофора и поперечное временное ограждение у дорожных работ.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d6d2c2"/>
+<rect x="129" y="0" width="142" height="225" rx="0" fill="#485865"/>
+<rect x="129" y="0" width="142" height="55" rx="0" fill="#ac9272"/>
+<circle cx="155" cy="20" r="8" fill="#7c6856"/><circle cx="184" cy="33" r="8" fill="#7c6856"/><circle cx="213" cy="20" r="8" fill="#7c6856"/><circle cx="242" cy="33" r="8" fill="#7c6856"/>
+<g transform="translate(304 8) rotate(0) scale(1)"><rect x="-17" y="0" width="34" height="88" rx="8" fill="#152436"/><circle cx="0" cy="17" r="11" fill="#445562"/><circle cx="0" cy="44" r="11" fill="#445562"/><circle cx="0" cy="71" r="11" fill="#41ed97"/></g>
+<path d="M129 103H271" stroke="#fffdee" stroke-width="5" fill="none"/>
+<rect x="139" y="67" width="122" height="19" rx="0" fill="#ebecec"/>
+<rect x="140" y="67" width="19" height="19" rx="0" fill="#d82030"/><rect x="165" y="67" width="19" height="19" rx="0" fill="#d82030"/><rect x="190" y="67" width="19" height="19" rx="0" fill="#d82030"/><rect x="215" y="67" width="19" height="19" rx="0" fill="#d82030"/><rect x="240" y="67" width="19" height="19" rx="0" fill="#d82030"/>
+<use href="#car" fill="#ffcb36" transform="translate(200 177) rotate(0) scale(1)"/>
+</svg>

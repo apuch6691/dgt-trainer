@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Белые полосы перехода имеют треугольные продолжения со стороны приближающихся машин.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d6d2c2"/>
+<rect x="88" y="0" width="224" height="225" rx="0" fill="#485865"/>
+<path d="M200 0V45M200 153V225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<g transform="translate(96 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(112 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(128 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(144 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(160 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(176 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(192 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 0L0 -16L4 0Z" fill="#fffdee"/></g><g transform="translate(208 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(224 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(240 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(256 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(272 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(288 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g><g transform="translate(304 65) rotate(0) scale(1)"><rect x="-4" y="0" width="8" height="64" rx="0" fill="#fffdee"/><path d="M-4 64L0 80L4 64Z" fill="#fffdee"/></g>
+<use href="#car" fill="#ffcb36" transform="translate(255 187) rotate(0) scale(0.8)"/>
+<use href="#car" fill="#8dcceb" transform="translate(145 24) rotate(180) scale(0.66)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">На обочине у въезда на участок находится пешеход. Жёлтый автомобиль подъезжает снизу.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="277" y="42" width="123" height="59" rx="0" fill="#cbaf88"/><rect x="365" y="19" width="39" height="106" rx="4" fill="#a06748"/><rect x="367" y="35" width="33" height="74" rx="3" fill="#c27d58"/>
+<rect x="57" y="0" width="236" height="225" rx="0" fill="#697580"/>
+<rect x="64" y="0" width="161" height="225" rx="0" fill="#485865"/>
+<path d="M69 0V225M225 0V41M225 103V225" stroke="#fffdee" stroke-width="3" fill="none"/>
+<path d="M142 0V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<path d="M225 43V100" stroke="#fffdee" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<use href="#car" fill="#ffcb36" transform="translate(186 134) rotate(0) scale(1)"/>
+<g transform="translate(259 29) rotate(180) scale(1)"><path d="M-3 6l-4 9M3 6l4 9" stroke="#152e47" stroke-width="5" fill="none"/><rect x="-10" y="-5" width="20" height="15" rx="6" fill="#ed803c"/><circle cx="0" cy="-4" r="7" fill="#573e31"/></g>
+</svg>

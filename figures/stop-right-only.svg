@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Две попутные полосы. Стоп-линия и надпись STOP находятся справа. Автомобиль едет слева.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d6d2c2"/>
+<rect x="102" y="0" width="196" height="225" rx="0" fill="#485865"/>
+<path d="M298 0H400V61H298Z" fill="#485865"/>
+<path d="M200 0V225" stroke="#fffdee" stroke-width="3" fill="none"/>
+<path d="M204 64H298" stroke="#fffdee" stroke-width="6" fill="none"/>
+<g transform="translate(251 106) rotate(0) scale(1)"><g transform="scale(.82 1.45)"><text x="0" y="9" font-size="28" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">STOP</text></g></g>
+<use href="#car" fill="#ffcb36" transform="translate(151 177) rotate(0) scale(1)"/>
+</svg>

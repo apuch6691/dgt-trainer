@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Вертикальный знак 40 и белая разметка 60 на одном поперечном сечении дороги.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="123" width="154" height="225" fill="#485865"/><path d="M128 0v225M272 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<use href="#car" fill="#ffcb36" transform="translate(200 177) rotate(0) scale(1)"/>
+<g transform="translate(200 72) rotate(0) scale(1)"><g transform="scale(1 1.84)"><circle r="26" fill="none" stroke="#fffdee" stroke-width="4"/><text x="0" y="9" font-size="26" fill="#fffdee" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">60</text></g></g>
+<g transform="translate(326 72) rotate(0) scale(1)"><circle cx="0" cy="0" r="34" fill="#ebecec"/><circle cx="0" cy="0" r="32" fill="#d82030"/><circle cx="0" cy="0" r="25" fill="white"/><text x="0" y="10" font-size="29" fill="black" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">40</text></g>
+</svg>

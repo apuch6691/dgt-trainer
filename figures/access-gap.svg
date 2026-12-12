@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">У въезда справа сплошная краевая линия сменяется короткими штрихами.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="277" y="42" width="123" height="59" rx="0" fill="#cbaf88"/><rect x="365" y="19" width="39" height="106" rx="4" fill="#a06748"/><rect x="365" y="35" width="33" height="74" rx="3" fill="#c27d58"/><path d="M364 40V100" stroke="#664435" stroke-width="5" fill="none" stroke-dasharray="4 4"/>
+<rect x="112" y="0" width="172" height="225" rx="0" fill="#485865"/>
+<path d="M116 0V225M281 0V42M281 101V225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M281 43V100" stroke="#fffdee" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<path d="M200 0V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<use href="#car" fill="#ffcb36" transform="translate(242 179) rotate(0) scale(1)"/>
+</svg>

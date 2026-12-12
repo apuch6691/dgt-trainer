@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Правая полоса заканчивается, на ней стрелка влево. Рядом с жёлтым автомобилем слева едет синий.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<path d="M110 0H212L290 125V225H110Z" fill="#485865"/>
+<path d="M116 0V225M206 0L284 127V225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M200 0V225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<path d="M215 61l19 9v12l18 25v22l-18 -31v13Z" fill="#fffdee"/>
+<use href="#car" fill="#ffcb36" transform="translate(242 179) rotate(0) scale(1)"/>
+<use href="#car" fill="#8dcceb" transform="translate(157 179) rotate(0) scale(1)"/>
+</svg>

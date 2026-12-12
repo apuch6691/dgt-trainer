@@ -8488,5 +8488,1650 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Проверяется роль очевидца после передачи помощи специалистам."
     }
+  },
+  {
+    "id": "signrule-temporary-before-signal",
+    "chapter": 8,
+    "subtopic": "Приоритет временных знаков",
+    "es": "En unas obras, una barrera provisional cierra el paso aunque el semáforo sigue en verde. No hay agente. ¿Qué indicación prevalece?",
+    "ru": "На участке дорожных работ временное ограждение закрывает проезд, хотя светофор показывает зелёный. Регулировщика нет. Какое указание имеет приоритет?",
+    "options": [
+      "El semáforo verde en todo caso",
+      "La del semáforo si no hay operarios en la calzada",
+      "La del balizamiento circunstancial"
+    ],
+    "optionsRu": [
+      "Зелёному светофору в любом случае",
+      "Светофора, если на проезжей части нет рабочих",
+      "Временного ограждения"
+    ],
+    "explanation": "Временное ограждение, меняющее обычный порядок движения, имеет приоритет перед светофором. Даже при зелёном сигнале въезжать на закрытый участок нельзя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133",
+    "article": "RGC, art. 133.1.b–c y 133.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/works-signal-barrier.svg",
+      "alt": "Зелёный сигнал светофора и поперечное временное ограждение у дорожных работ.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/works-signal-barrier.svg",
+      "alt": "Зелёный сигнал светофора и поперечное временное ограждение у дорожных работ."
+    }
+  },
+  {
+    "id": "signrule-vertical-over-mark",
+    "chapter": 8,
+    "subtopic": "Знак и разметка",
+    "es": "Fuera de poblado, una señal vertical fija de 40 y una marca vial blanca de 60 coinciden en el mismo punto y se aplican al mismo carril. Sin otra limitación, ¿qué máximo rige para un turismo?",
+    "ru": "За городом в одном месте на одной полосе действуют постоянный вертикальный знак 40 и белая разметка 60. Других ограничений нет. Какова максимальная скорость легкового автомобиля?",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "40 km/h"
+    ],
+    "optionsRu": [
+      "50 км/ч",
+      "60 км/ч",
+      "40 км/ч"
+    ],
+    "explanation": "При противоречии вертикального знака и обычной дорожной разметки приоритет имеет вертикальный знак. Действует ограничение 40 км/ч.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133",
+    "article": "RGC, art. 133.1.d–e y 133.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/limit-sign-and-mark.svg",
+      "alt": "Вертикальный знак 40 и белая разметка 60 на одном поперечном сечении дороги.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/limit-sign-and-mark.svg",
+      "alt": "Вертикальный знак 40 и белая разметка 60 на одном поперечном сечении дороги."
+    }
+  },
+  {
+    "id": "signrule-same-type-strict",
+    "chapter": 8,
+    "subtopic": "Противоречие однотипных знаков",
+    "es": "Dos señales verticales fijas del mismo tipo se contradicen. Ambas son aplicables a la vez al mismo carril fuera de poblado. Una limita a 50 y la otra a 70 km/h. Sin otras restricciones, ¿qué límite prevalece?",
+    "ru": "Два постоянных вертикальных знака одного типа за городом противоречат друг другу. Оба одновременно относятся к одной полосе. Один ограничивает скорость до 50 км/ч, другой до 70 км/ч. Других ограничений нет. Какой предел действует?",
+    "options": [
+      "70 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "optionsRu": [
+      "70 км/ч",
+      "50 км/ч",
+      "60 км/ч"
+    ],
+    "explanation": "При противоречии сигналов одного типа применяется более строгое требование. В данном случае это 50 км/ч.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133",
+    "article": "RGC, art. 133.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Заданы одновременно действующие ограничения одного типа. Рисунок с разными местами установки ввёл бы лишнее условие."
+    }
+  },
+  {
+    "id": "signrule-left-straight-conflict",
+    "chapter": 8,
+    "subtopic": "Сигналы по сторонам дороги",
+    "es": "Se dispone a seguir de frente en un cruce. Los semáforos circulares situados inmediatamente a su izquierda y derecha muestran rojo y verde respectivamente. No hay agente ni señales elevadas sobre la calzada. ¿Qué señal le corresponde obedecer?",
+    "ru": "Вы собираетесь ехать прямо на перекрёстке. Слева от вас горит круглый красный сигнал светофора, справа — круглый зелёный. Над проезжей частью сигналов нет, регулировщика нет. Какому светофору подчиниться?",
+    "options": [
+      "Al de la derecha, que está verde",
+      "A cualquiera de los dos al seguir de frente",
+      "Al de la izquierda, que está rojo"
+    ],
+    "optionsRu": [
+      "Правому, показывающему зелёный",
+      "Любому из двух при движении прямо",
+      "Левому, показывающему красный"
+    ],
+    "explanation": "Если правый и левый светофоры дают разные указания, для движения прямо или налево соблюдают указание слева. Для правого поворота в этой ситуации применяется правый сигнал.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a132",
+    "article": "RGC, art. 132.3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/two-side-lights.svg",
+      "alt": "Слева горит красный сигнал, справа зелёный. Автомобиль подъезжает снизу.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/two-side-lights.svg",
+      "alt": "Слева горит красный сигнал, справа зелёный. Автомобиль подъезжает снизу."
+    }
+  },
+  {
+    "id": "signrule-panel-period",
+    "chapter": 8,
+    "subtopic": "Табличка времени действия",
+    "es": "Una señal de prohibición de estacionar lleva un panel que limita expresamente su aplicación a los lunes de 8 a 14 h. Es martes a las 10 h. No hay ninguna otra restricción. ¿Prohíbe esa señal estacionar ahora?",
+    "ru": "Под знаком запрета стоянки табличка прямо ограничивает его действие понедельником с 8 до 14 часов. Сейчас вторник, 10 утра. Других ограничений нет. Запрещает ли этот знак стоянку сейчас?",
+    "options": [
+      "Sí, la señal siempre prohíbe estacionar",
+      "No, está fuera del período indicado",
+      "Sí, porque son las diez"
+    ],
+    "optionsRu": [
+      "Да, знак запрещает стоянку постоянно",
+      "Нет, сейчас запрет не действует",
+      "Да, поскольку сейчас десять часов"
+    ],
+    "explanation": "Дополнительная табличка может ограничивать действие знака определёнными днями и часами. Во вторник указанное ограничение не действует, но общие правила стоянки сохраняются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a137",
+    "article": "RGC, art. 137.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/parking-hours-panel.svg",
+      "alt": "Знак запрета стоянки и табличка LUNES 8–14 h.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/parking-hours-panel.svg",
+      "alt": "Знак запрета стоянки и табличка LUNES 8–14 h."
+    }
+  },
+  {
+    "id": "signrule-advertising-obscures",
+    "chapter": 8,
+    "subtopic": "Видимость сигнализации",
+    "es": "El dueño de un comercio quiere colocar un anuncio que tapa parcialmente una señal oficial de tráfico. ¿Puede hacerlo si el anuncio no ocupa espacio de la calzada?",
+    "ru": "Владелец магазина хочет установить рекламу, частично закрывающую официальный дорожный знак. Можно ли это сделать, если реклама не занимает проезжую часть?",
+    "options": [
+      "Sí, si el anuncio solo se ilumina de día",
+      "Sí, porque no invade la calzada",
+      "No, no debe reducir la visibilidad de la señal"
+    ],
+    "optionsRu": [
+      "Да, если реклама освещается только днём",
+      "Да, поскольку она не занимает проезжую часть",
+      "Нет, нельзя ухудшать видимость знака"
+    ],
+    "explanation": "Нельзя размещать предметы и объявления, которые делают дорожные сигналы хуже видимыми или создают путаницу. Наличие свободной проезжей части не отменяет запрета.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a140",
+    "article": "RGC, art. 140.3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Факт частичного закрытия знака задан. Распознавать его тип для ответа не нужно."
+    }
+  },
+  {
+    "id": "marking-roadworks-new-yellow",
+    "chapter": 8,
+    "subtopic": "Разметка при ремонте",
+    "es": "En una carretera en obras van a pintar nuevas marcas para organizar el tráfico provisionalmente. ¿De qué color deben ser esas nuevas marcas según el catálogo?",
+    "ru": "На ремонтируемой дороге наносят новую разметку для временной организации движения. Какого цвета она должна быть согласно каталогу?",
+    "options": [
+      "Azul",
+      "Amarillo",
+      "Blanco obligatoriamente"
+    ],
+    "optionsRu": [
+      "Синего",
+      "Жёлтого",
+      "Обязательно белого"
+    ],
+    "explanation": "В зоне дорожных работ новую разметку наносят жёлтым цветом. Прежняя белая разметка может остаться, если продолжает действовать.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Цвет будущей разметки и есть предмет вопроса. Изображение готовой линии выдало бы ответ."
+    }
+  },
+  {
+    "id": "marking-dashed-straddle",
+    "chapter": 8,
+    "subtopic": "Движение по прерывистой линии",
+    "es": "Su carril es suficientemente ancho. Quiere continuar durante varios kilómetros pisando la línea discontinua que lo separa del siguiente carril, sin realizar ninguna maniobra. ¿Es correcto?",
+    "ru": "Ваша полоса достаточно широкая. Вы хотите несколько километров ехать по прерывистой линии между полосами, не выполняя манёвр. Правильно ли это?",
+    "options": [
+      "No, debe circular dentro de su carril",
+      "Sí, porque la línea no es continua",
+      "Sí, si no hay vehículos detrás"
+    ],
+    "optionsRu": [
+      "Нет, нужно ехать в пределах своей полосы",
+      "Да, потому что линия прерывистая",
+      "Да, если сзади нет машин"
+    ],
+    "explanation": "Прерывистую линию можно пересечь при разрешённом манёвре. Ехать по ней можно лишь тогда, когда это необходимо из-за ширины полос и безопасно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.1 M-1.1–M-1.3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/dashed-straddle.svg",
+      "alt": "Автомобиль движется вдоль прерывистой линии между двумя широкими полосами.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/dashed-straddle.svg",
+      "alt": "Автомобиль движется вдоль прерывистой линии между двумя широкими полосами."
+    }
+  },
+  {
+    "id": "marking-double-continuous-equivalence",
+    "chapter": 8,
+    "subtopic": "Двойная сплошная",
+    "es": "¿Qué diferencia existe, en cuanto a su significado general, entre dos líneas longitudinales continuas paralelas y una sola línea longitudinal continua que separa sentidos?",
+    "ru": "Различается ли общее значение одинарной и двойной сплошных линий, разделяющих встречные направления?",
+    "options": [
+      "Tienen el mismo significado general",
+      "La doble se aplica únicamente a camiones",
+      "La doble permite adelantar a motos"
+    ],
+    "optionsRu": [
+      "Имеют одинаковое общее значение",
+      "Двойная относится только к грузовикам",
+      "Двойная разрешает обгонять мотоциклы"
+    ],
+    "explanation": "У одинарной и двойной сплошных линий одинаковое значение. Пересекать их можно лишь в предусмотренных правилами исключительных случаях.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.1 M-2.1–M-2.3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/solid-line-pair.svg",
+      "alt": "Две дороги с противоположными направлениями движения. Слева одна осевая линия, справа две.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/solid-line-pair.svg",
+      "alt": "Две дороги с противоположными направлениями движения. Слева одна осевая линия, справа две."
+    }
+  },
+  {
+    "id": "marking-edge-emergency-crossing",
+    "chapter": 8,
+    "subtopic": "Краевая сплошная",
+    "es": "Una avería obliga a sacar el turismo de la calzada. Puede hacerlo con seguridad hacia el arcén, delimitado por una línea continua de borde. ¿Puede cruzar esa línea por la emergencia?",
+    "ru": "Поломка требует вывести автомобиль с проезжей части. Можно безопасно съехать на обочину, отделённую сплошной краевой линией. Разрешено ли пересечь её в аварийной ситуации?",
+    "options": [
+      "No, nunca puede cruzar una línea de borde continua",
+      "Solo si se convierte en discontinua",
+      "Sí, si es necesario por la emergencia"
+    ],
+    "optionsRu": [
+      "Нет, сплошную краевую линию нельзя пересекать никогда",
+      "Только если она становится прерывистой",
+      "Да, если это необходимо из-за аварийной ситуации"
+    ],
+    "explanation": "Сплошная краевая линия не равнозначна осевой сплошной. Её можно пересечь при необходимости занять обочину из-за аварийной ситуации. Это не разрешает обычную езду по обочине.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.1 M-2.1–M-2.3 y M-2.5–M-2.7",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/solid-edge-shoulder.svg",
+      "alt": "Справа от жёлтого автомобиля проходит сплошная краевая линия. За ней широкая обочина.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/solid-edge-shoulder.svg",
+      "alt": "Справа от жёлтого автомобиля проходит сплошная краевая линия. За ней широкая обочина."
+    }
+  },
+  {
+    "id": "marking-paired-return-after-pass",
+    "chapter": 8,
+    "subtopic": "Возвращение после обгона",
+    "es": "El turismo amarillo inició legalmente un adelantamiento desde el lado discontinuo de una marca formada por una línea continua y otra discontinua que separan sentidos. Al terminar, el conductor debe atravesar la línea continua para regresar. ¿Está permitido atravesarla si el regreso es seguro?",
+    "ru": "Жёлтый автомобиль законно начал обгон со стороны прерывистой линии комбинированной разметки, разделяющей встречные направления. Для возвращения в свою полосу после обгона нужно пересечь сплошную. Разрешено ли это, если возвращение безопасно?",
+    "options": [
+      "No, debe seguir en sentido contrario hasta otra marca",
+      "Sí, para volver al carril tras ese adelantamiento",
+      "Solo cuando otro conductor le haga señales"
+    ],
+    "optionsRu": [
+      "Нет, нужно продолжать движение по встречной полосе до другой разметки",
+      "Да, чтобы вернуться в свою полосу после этого обгона",
+      "Только если другой водитель подаст сигнал"
+    ],
+    "explanation": "При таком сочетании линий разрешено вернуться в исходную полосу после обгона, законно начатого со стороны прерывистой. То же относится к отказу от начатого обгона. Возвращение должно быть безопасным.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.1 M-3.1–M-3.3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/paired-return.svg",
+      "alt": "Жёлтый автомобиль обгоняет синий. Слева от оси сплошная линия, справа прерывистая. Оба едут вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/paired-return.svg",
+      "alt": "Жёлтый автомобиль обгоняет синий. Слева от оси сплошная линия, справа прерывистая. Оба едут вверх."
+    }
+  },
+  {
+    "id": "marking-guide-access-interruption",
+    "chapter": 8,
+    "subtopic": "Разрыв сплошной для въезда",
+    "es": "Una marca discontinua de interrupción de línea continua M-1.12 está dispuesta en el acceso a una finca. El giro hacia la finca está permitido y es seguro. ¿Puede atravesarla para girar?",
+    "ru": "Короткие штрихи M-1.12 заменяют сплошную линию у въезда на частный участок. Поворот разрешён и безопасен. Можно ли пересечь эту разметку для поворота?",
+    "options": [
+      "No, todo el tramo se considera continuo",
+      "Solo para adelantar, no para girar",
+      "Sí, permite atravesar la marca para ese giro"
+    ],
+    "optionsRu": [
+      "Нет, весь участок считается сплошной линией",
+      "Только для обгона, но не для поворота",
+      "Да, эта разметка позволяет пересечь её для такого поворота"
+    ],
+    "explanation": "Специальные прерывания сплошной могут обозначать разрешённый въезд или выезд. Они не означают, что весь участок дороги открыт для любого манёвра.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.1 M-1.12",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/access-gap.svg",
+      "alt": "У въезда справа сплошная краевая линия сменяется короткими штрихами.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/access-gap.svg",
+      "alt": "У въезда справа сплошная краевая линия сменяется короткими штрихами."
+    }
+  },
+  {
+    "id": "marking-raised-crosswalk-triangles",
+    "chapter": 8,
+    "subtopic": "Приподнятый переход",
+    "es": "En un paso peatonal, cada franja blanca se prolonga con un triángulo según la marca M-4.3b. ¿Qué característica del paso indica esa marca?",
+    "ru": "На пешеходном переходе каждая белая полоса продолжена треугольником согласно разметке M-4.3b. Какую особенность перехода она обозначает?",
+    "options": [
+      "Que los peatones pierden su prioridad",
+      "Que el paso está sobreelevado",
+      "Que es de uso exclusivo para bicicletas"
+    ],
+    "optionsRu": [
+      "Что пешеходы теряют преимущество",
+      "Что переход приподнят над проезжей частью",
+      "Что он предназначен только для велосипедов"
+    ],
+    "explanation": "Треугольные продолжения полос обозначают приподнятый пешеходный переход. Водителю следует заранее адаптировать скорость и соблюдать приоритет пешеходов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.2 M-4.3b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/raised-stripes.svg",
+      "alt": "Белые полосы перехода имеют треугольные продолжения со стороны приближающихся машин.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/raised-stripes.svg",
+      "alt": "Белые полосы перехода имеют треугольные продолжения со стороны приближающихся машин."
+    }
+  },
+  {
+    "id": "marking-arrow-straight-lane-change",
+    "chapter": 8,
+    "subtopic": "Стрелка прямо",
+    "es": "La flecha pintada en su carril indica seguir de frente. El carril contiguo también permite seguir de frente, la separación es discontinua y puede cambiar sin peligro. ¿Prohíbe esa flecha por sí sola el cambio de carril?",
+    "ru": "Стрелка на вашей полосе указывает движение прямо. Соседняя полоса также позволяет ехать прямо, разделительная линия прерывистая, перестроение безопасно. Запрещает ли сама стрелка перестроение?",
+    "options": [
+      "No, si mantiene la dirección y respeta las marcas",
+      "Sí, desde la primera flecha de frente",
+      "Sí, salvo al acercarse a una intersección"
+    ],
+    "optionsRu": [
+      "Нет, если сохранять направление и соблюдать разметку",
+      "Да, начиная с первой стрелки прямо",
+      "Да, кроме случая приближения к перекрёстку"
+    ],
+    "explanation": "Стрелка прямо не запрещает перестроение, если направление движения сохраняется, а продольная разметка и дорожная обстановка позволяют манёвр. Приоритет остаётся за транспортом на занимаемой полосе.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.3 M-5.1, M-5.2 y M-5.6",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/arrows-through-lanes.svg",
+      "alt": "В обеих попутных полосах стрелки прямо. Полосы разделены прерывистой линией.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/arrows-through-lanes.svg",
+      "alt": "В обеих попутных полосах стрелки прямо. Полосы разделены прерывистой линией."
+    }
+  },
+  {
+    "id": "marking-lane-ending-no-priority",
+    "chapter": 8,
+    "subtopic": "Окончание полосы",
+    "es": "La flecha de fin de carril le indica que se desplace a la izquierda. Un turismo circula a su altura por el carril izquierdo. ¿Le concede la flecha prioridad para incorporarse delante de él?",
+    "ru": "Стрелка окончания полосы указывает перестроение налево. По левой полосе на вашем уровне едет автомобиль. Даёт ли стрелка преимущество для перестроения перед ним?",
+    "options": [
+      "Sí, porque su carril termina",
+      "No, debe respetar la prioridad del otro vehículo",
+      "Sí, en cuanto activa el intermitente"
+    ],
+    "optionsRu": [
+      "Да, поскольку ваша полоса заканчивается",
+      "Нет, нужно соблюдать преимущество другого автомобиля",
+      "Да, как только включите поворотник"
+    ],
+    "explanation": "Стрелка показывает, в какую сторону нужно покинуть заканчивающуюся полосу. При перестроении уступите транспорту на соседней полосе и дождитесь безопасного промежутка.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.3 M-5.4",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/lane-taper-left.svg",
+      "alt": "Правая полоса заканчивается, на ней стрелка влево. Рядом с жёлтым автомобилем слева едет синий.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/lane-taper-left.svg",
+      "alt": "Правая полоса заканчивается, на ней стрелка влево. Рядом с жёлтым автомобилем слева едет синий."
+    }
+  },
+  {
+    "id": "marking-return-arrow-no-start",
+    "chapter": 8,
+    "subtopic": "Стрелка возврата",
+    "es": "En una carretera de doble sentido ve una flecha de retorno M-5.5 que anuncia una próxima línea continua. Todavía no ha iniciado el adelantamiento previsto por el carril contrario. ¿Qué debe hacer?",
+    "ru": "На дороге с двусторонним движением вы видите стрелку возврата M-5.5, предупреждающую о приближении сплошной линии. Запланированный обгон с выездом на встречную полосу ещё не начат. Что сделать?",
+    "options": [
+      "Empezar si aún ve una línea discontinua",
+      "Desistir de iniciar el adelantamiento",
+      "Empezar si el vehículo de delante reduce la velocidad"
+    ],
+    "optionsRu": [
+      "Начать, если пока видна прерывистая линия",
+      "Отказаться от начала обгона",
+      "Начать, если автомобиль впереди снижает скорость"
+    ],
+    "explanation": "Стрелка возврата предупреждает о близком начале сплошной. Не начинайте обгон. Если он уже начат, завершите его или безопасно откажитесь от него как можно скорее.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.3 M-5.5",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/return-ahead.svg",
+      "alt": "Между встречными полосами изогнутая белая стрелка. Дальше начинается сплошная осевая линия.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/return-ahead.svg",
+      "alt": "Между встречными полосами изогнутая белая стрелка. Дальше начинается сплошная осевая линия."
+    }
+  },
+  {
+    "id": "marking-stop-single-lane",
+    "chapter": 8,
+    "subtopic": "STOP на одной полосе",
+    "es": "En una calzada de dos carriles delimitados, solo el carril derecho lleva una inscripción STOP. Usted sigue por el izquierdo, que dispone de una ordenación independiente y no tiene ninguna señal de detención. ¿Le obliga a detenerse esa inscripción del carril derecho?",
+    "ru": "На дороге две попутные полосы. Надпись STOP и стоп-линия нанесены только на правой. Вы едете по левой, где нет других требований остановиться. Обязывает ли вас остановиться надпись справа?",
+    "options": [
+      "Sí, pero solo si hay otro turismo en el carril derecho",
+      "Sí, afecta siempre a toda la calzada",
+      "No, afecta al carril donde está pintada"
+    ],
+    "optionsRu": [
+      "Да, но только если на правой полосе есть автомобиль",
+      "Да, она всегда относится ко всей проезжей части",
+      "Нет, она относится к полосе, на которой нанесена"
+    ],
+    "explanation": "Горизонтальный STOP действует на полосу, где нанесён. Другие применимые знаки и общие правила приоритета всё равно необходимо соблюдать.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.4 M-6.3 y M-6.4",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/stop-right-only.svg",
+      "alt": "Две попутные полосы. Стоп-линия и надпись STOP находятся справа. Автомобиль едет слева.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/stop-right-only.svg",
+      "alt": "Две попутные полосы. Стоп-линия и надпись STOP находятся справа. Автомобиль едет слева."
+    }
+  },
+  {
+    "id": "marking-speed-single-lane",
+    "chapter": 8,
+    "subtopic": "Ограничение на полосе",
+    "es": "Conduce un vehículo mixto adaptable sin remolque por una autovía fuera de poblado. Al adelantar por la izquierda ve una marca de 80 solo en el carril derecho. Sin otras restricciones, ¿qué máximo rige en el izquierdo?",
+    "ru": "Вы обгоняете по левой полосе загородной скоростной дороги (autovía) на грузопассажирском автомобиле (vehículo mixto adaptable) без прицепа. Разметка 80 нанесена только на правой полосе. Других ограничений нет. Какая максимальная скорость действует на левой?",
+    "options": [
+      "100 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "optionsRu": [
+      "100 км/ч",
+      "80 км/ч",
+      "90 км/ч"
+    ],
+    "explanation": "Разметка 80 действует только на правой полосе. Для указанного типа грузопассажирского автомобиля на левой сохраняется общий предел 100 км/ч. Обгон не разрешает превышать этот предел.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.4 M-6.6 y M-6.7 · art. 48.1.a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/limit-right-only.svg",
+      "alt": "Белая разметка 80 в правой полосе. Жёлтое транспортное средство движется в левой полосе.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/limit-right-only.svg",
+      "alt": "Белая разметка 80 в правой полосе. Жёлтое транспортное средство движется в левой полосе."
+    }
+  },
+  {
+    "id": "marking-chevron-zone-shortcut",
+    "chapter": 8,
+    "subtopic": "Заштрихованная зона",
+    "es": "En una bifurcación, una zona de franjas oblicuas está rodeada por una línea continua. Conduce un turismo sin ninguna emergencia. ¿Puede atravesarla para tomar una salida más directamente?",
+    "ru": "На развилке зона косой штриховки обведена сплошной линией. Вы едете на легковом автомобиле, аварийной ситуации нет. Можно ли пересечь её, чтобы напрямую попасть на съезд?",
+    "options": [
+      "Sí, si usa el intermitente",
+      "Sí, si no hay otros vehículos",
+      "No, debe seguir por la zona habilitada para circular"
+    ],
+    "optionsRu": [
+      "Да, если включить поворотник",
+      "Да, если нет других автомобилей",
+      "Нет, нужно двигаться по предназначенной для движения зоне"
+    ],
+    "explanation": "Въезд на заштрихованную зону, ограниченную сплошной, обычно запрещён. Исключение для обязанных двигаться по обочине к обычному автомобилю в этой ситуации не относится.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.6 M-7.1 y M-7.2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/exit-hatched-gore.svg",
+      "alt": "Между прямым направлением и съездом справа находится заштрихованная зона в сплошном контуре.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/exit-hatched-gore.svg",
+      "alt": "Между прямым направлением и съездом справа находится заштрихованная зона в сплошном контуре."
+    }
+  },
+  {
+    "id": "marking-yellow-dashed-brief-stop",
+    "chapter": 8,
+    "subtopic": "Жёлтая прерывистая у бордюра",
+    "es": "Junto al bordillo hay una línea longitudinal amarilla discontinua. No hay otras restricciones y puede dejar a un pasajero sin obstaculizar ni crear peligro. ¿Prohíbe esa marca por sí sola una parada de 30 segundos sin abandonar el puesto de conducción?",
+    "ru": "У бордюра жёлтая продольная прерывистая линия. Других ограничений нет, высадка пассажира не создаст опасности или помех. Запрещает ли эта разметка сама по себе остановку на 30 секунд без ухода с места водителя?",
+    "options": [
+      "Sí, salvo que sea una parada para recoger a un pasajero",
+      "Sí, prohíbe tanto parada como estacionamiento",
+      "No, prohíbe el estacionamiento, no toda parada"
+    ],
+    "optionsRu": [
+      "Да, кроме остановки для посадки пассажира",
+      "Да, она запрещает и остановку, и стоянку",
+      "Нет, она запрещает стоянку, а не любую остановку"
+    ],
+    "explanation": "Жёлтая прерывистая линия запрещает стоянку. Высадка за 30 секунд без ухода водителя считается остановкой и допустима при соблюдении остальных требований.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 M-7.7",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/kerb-broken.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая прерывистая линия.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/kerb-broken.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая прерывистая линия."
+    }
+  },
+  {
+    "id": "marking-yellow-solid-dropoff",
+    "chapter": 8,
+    "subtopic": "Жёлтая сплошная у бордюра",
+    "es": "Una línea longitudinal amarilla continua está junto al bordillo. No hay excepción aplicable. ¿Puede detenerse voluntariamente diez segundos para recoger a una persona?",
+    "ru": "У бордюра нанесена жёлтая продольная сплошная линия. Применимых исключений нет. Можно ли добровольно остановиться на десять секунд для посадки пассажира?",
+    "options": [
+      "No, también está prohibida la parada",
+      "Sí, si no se baja del coche",
+      "Sí, si dura menos de dos minutos"
+    ],
+    "optionsRu": [
+      "Нет, остановка также запрещена",
+      "Да, если не выходить из автомобиля",
+      "Да, если это длится менее двух минут"
+    ],
+    "explanation": "Жёлтая сплошная линия указанного типа запрещает и остановку, и стоянку. Малое время посадки не делает добровольную остановку разрешённой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 M-7.8",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/kerb-continuous.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая сплошная линия.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/kerb-continuous.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая сплошная линия."
+    }
+  },
+  {
+    "id": "marking-zigzag-private-parking",
+    "chapter": 8,
+    "subtopic": "Жёлтый зигзаг",
+    "es": "Una zona de la calzada tiene una marca amarilla en zigzag reservada a un uso especial. No existe autorización para su turismo particular. ¿Puede estacionarlo allí?",
+    "ru": "Участок проезжей части с жёлтой зигзагообразной разметкой предназначен для специального использования. У вашего легкового автомобиля нет соответствующего разрешения. Можно ли оставить его на стоянке?",
+    "options": [
+      "No, el estacionamiento general está prohibido",
+      "Sí, con las luces de emergencia encendidas",
+      "Sí, si no se aproxima ningún autobús"
+    ],
+    "optionsRu": [
+      "Нет, обычная стоянка запрещена",
+      "Да, с включённой аварийной сигнализацией",
+      "Да, если автобус не приближается"
+    ],
+    "explanation": "Жёлтый зигзаг обозначает место для специального использования, например для погрузки или остановки автобуса. В период действия ограничения обычная стоянка запрещена даже с включённой аварийной сигнализацией.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 M-7.9",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/kerb-zigzag.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая зигзагообразная линия.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/kerb-zigzag.svg",
+      "alt": "Вдоль правого бордюра проходит жёлтая зигзагообразная линия."
+    }
+  },
+  {
+    "id": "marking-escape-bed-rest",
+    "chapter": 8,
+    "subtopic": "Аварийный тормозной карман",
+    "es": "En una bajada ve un acceso a un lecho de frenado señalizado mediante cuadrados blancos y rojos. Su turismo funciona correctamente. ¿Puede entrar para descansar unos minutos?",
+    "ru": "На спуске виден въезд в аварийный тормозной карман, обозначенный белыми и красными квадратами. Автомобиль исправен. Можно ли заехать туда отдохнуть несколько минут?",
+    "options": [
+      "Sí, cuando no se acerca ningún camión",
+      "Sí, si deja libre la parte central",
+      "No, está reservado para la frenada de emergencia"
+    ],
+    "optionsRu": [
+      "Да, когда не приближается грузовик",
+      "Да, если оставить свободной середину",
+      "Нет, он предназначен для аварийного торможения"
+    ],
+    "explanation": "Аварийный тормозной карман предназначен для вынужденного экстренного торможения. Его нельзя использовать для отдыха, остановки, стоянки или других целей.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 M-7.11",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/braking-bed-checker.svg",
+      "alt": "Справа от дороги виден въезд с красно-белой шахматной разметкой и гравийным покрытием.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/braking-bed-checker.svg",
+      "alt": "Справа от дороги виден въезд с красно-белой шахматной разметкой и гравийным покрытием."
+    }
+  },
+  {
+    "id": "marking-distance-reference",
+    "chapter": 8,
+    "subtopic": "Разметка дистанции",
+    "es": "¿Para qué sirve la marca blanca en forma de ángulo (M-7.12) que se repite en el centro del carril?",
+    "ru": "Для чего служит белая разметка в форме угла (M-7.12), которая повторяется посередине полосы?",
+    "options": [
+      "Indicar plazas de estacionamiento temporal",
+      "Señalar dónde termina cada carril",
+      "Servir de referencia para conservar la separación de seguridad"
+    ],
+    "optionsRu": [
+      "Обозначать места временной стоянки",
+      "Обозначать окончание каждой полосы",
+      "Служить ориентиром для соблюдения безопасной дистанции"
+    ],
+    "explanation": "Такие отметки помогают оценивать расстояние до впереди идущей машины. Водитель всё равно обязан учитывать дорожные условия и соблюдать необходимую дистанцию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 M-7.12",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/gap-reference-chevron.svg",
+      "alt": "На оси полосы между автомобилями видна вытянутая белая отметка в форме угла.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/gap-reference-chevron.svg",
+      "alt": "На оси полосы между автомобилями видна вытянутая белая отметка в форме угла."
+    }
+  },
+  {
+    "id": "marking-advanced-reserved-car",
+    "chapter": 8,
+    "subtopic": "Зона ожидания перед светофором",
+    "es": "Ante un semáforo rojo hay una zona entre dos líneas de detención con el pictograma de una bicicleta. Conduce un turismo particular. ¿Puede ocupar ese espacio mientras espera?",
+    "ru": "Перед красным светофором между двумя стоп-линиями нанесён символ велосипеда. Можно ли занять это место на легковом автомобиле в ожидании зелёного сигнала?",
+    "options": [
+      "No, debe respetar la línea de detención que le corresponde",
+      "Sí, si va a girar a la derecha",
+      "Sí, si la zona está vacía"
+    ],
+    "optionsRu": [
+      "Нет, нужно соблюдать относящуюся к вам стоп-линию",
+      "Да, если собираетесь повернуть направо",
+      "Да, если зона пуста"
+    ],
+    "explanation": "При красном сигнале эту зону могут занимать только обозначенные категории транспорта. Водитель легкового автомобиля должен остановиться перед первой по ходу движения стоп-линией.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani",
+    "article": "RGC, anexo I, 5.2, § 4.7 Avanza-bici/avanza-motos",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/cycle-wait-box.svg",
+      "alt": "Красный сигнал и зона с символом велосипеда между двумя стоп-линиями.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/cycle-wait-box.svg",
+      "alt": "Красный сигнал и зона с символом велосипеда между двумя стоп-линиями."
+    }
+  },
+  {
+    "id": "junction-stop-blocked-cycle-crossing",
+    "chapter": 7,
+    "subtopic": "Не блокировать велопереезд",
+    "es": "Circula por una vía con prioridad. Aunque todavía no hay nadie en el paso para ciclistas, la cola le obligaría a quedarse detenido sobre él y bloquearlo. ¿Debe entrar en el paso?",
+    "ru": "Вы едете по главной дороге. На велопереезде пока никого нет, но из-за затора вам придётся остановиться прямо на нём и перекрыть его. Следует ли въезжать на велопереезд?",
+    "options": [
+      "Sí, porque tiene prioridad",
+      "No, espere hasta disponer de espacio para dejarlo libre",
+      "Sí, si aún no hay ciclistas sobre el paso"
+    ],
+    "optionsRu": [
+      "Да, поскольку у вас преимущество",
+      "Нет, дождитесь свободного места для проезда без блокирования",
+      "Да, если велосипедисты ещё не находятся на переезде"
+    ],
+    "explanation": "Преимущество не разрешает въезжать на перекрёсток или переход, если предполагаемая остановка заблокирует поперечное движение. Это относится и к велопереездам.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a59",
+    "article": "RGC, art. 59.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/cycle-crossing-queue.svg",
+      "alt": "Синий автомобиль стоит сразу за велопереездом, по которому слева приближается велосипедист.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/cycle-crossing-queue.svg",
+      "alt": "Синий автомобиль стоит сразу за велопереездом, по которому слева приближается велосипедист."
+    }
+  },
+  {
+    "id": "junction-cycle-near-turn",
+    "chapter": 7,
+    "subtopic": "Поворот рядом с велосипедистом",
+    "es": "Va a girar a la derecha con su turismo para entrar en otra calle. A su derecha se aproxima una bicicleta muy próxima que circula por la calzada en su mismo sentido, cuya trayectoria recta cortaría con el giro. No hay señal que modifique la prioridad. ¿A quién corresponde el paso?",
+    "ru": "Вы поворачиваете направо на другую улицу. Рядом справа по проезжей части в том же направлении едет велосипедист, прямую траекторию которого пересечёт ваш поворот. Знаков, меняющих приоритет, нет. Кто имеет преимущество?",
+    "options": [
+      "Al turismo por llevar intermitente",
+      "Al vehículo de mayor tamaño",
+      "A la bicicleta"
+    ],
+    "optionsRu": [
+      "Автомобиль, поскольку включён поворотник",
+      "Транспортное средство большего размера",
+      "Велосипедист"
+    ],
+    "explanation": "При разрешённом повороте моторного транспорта на другую дорогу велосипедист поблизости имеет преимущество. Указатель поворота предупреждает о манёвре, но не даёт права пересечь его путь.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a64",
+    "article": "RGC, art. 64.2.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/right-turn-beside-cycle.svg",
+      "alt": "Жёлтый автомобиль у правого поворота. Справа в том же направлении движется велосипедист.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/right-turn-beside-cycle.svg",
+      "alt": "Жёлтый автомобиль у правого поворота. Справа в том же направлении движется велосипедист."
+    }
+  },
+  {
+    "id": "junction-pedestrian-driveway-crossing",
+    "chapter": 7,
+    "subtopic": "Пересечение тротуара",
+    "es": "Para entrar en un garaje debe cruzar la acera por un acceso habilitado. Una peatona camina por la acera hacia ese acceso. ¿Quién tiene prioridad?",
+    "ru": "Для въезда в гараж нужно пересечь тротуар по оборудованному въезду. По тротуару к этому месту приближается пешеход. Кто имеет преимущество?",
+    "options": [
+      "La peatona",
+      "El turismo, si ya ha puesto el intermitente",
+      "El turismo, porque tiene un acceso habilitado"
+    ],
+    "optionsRu": [
+      "Пешеход",
+      "Автомобиль, если уже включён поворотник",
+      "Автомобиль, поскольку въезд оборудован"
+    ],
+    "explanation": "Разрешённый въезд через тротуар не отменяет преимущество пешеходов. Водитель обязан пропустить их перед пересечением пешеходной зоны.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a65",
+    "article": "RGC, art. 65.1.a y 65.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/garage-pavement.svg",
+      "alt": "Справа за тротуаром въезд в гараж. По тротуару к въезду подходит пешеход.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/garage-pavement.svg",
+      "alt": "Справа за тротуаром въезд в гараж. По тротуару к въезду подходит пешеход."
+    }
+  },
+  {
+    "id": "junction-pedestrian-shoulder",
+    "chapter": 7,
+    "subtopic": "Пешеход на обочине",
+    "es": "Quiere entrar en una propiedad desde una carretera y para ello cruzará el arcén. Por ese arcén camina una persona que no dispone de zona peatonal. Sus trayectorias se cortan. ¿Quién debe ceder?",
+    "ru": "Вы хотите въехать на участок с дороги и для этого пересечь обочину. По ней идёт человек, у которого нет доступной пешеходной зоны. Траектории пересекаются. Кто должен уступить?",
+    "options": [
+      "El que circule más despacio",
+      "El conductor del turismo",
+      "El peatón siempre"
+    ],
+    "optionsRu": [
+      "Тот, кто движется медленнее",
+      "Водитель автомобиля",
+      "Всегда пешеход"
+    ],
+    "explanation": "Если у пешехода нет пешеходной зоны и он идёт по обочине, водитель, пересекающий эту обочину, обязан уступить ему дорогу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a65",
+    "article": "RGC, art. 65.1.c",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/access-shoulder-pedestrian.svg",
+      "alt": "На обочине у въезда на участок находится пешеход. Жёлтый автомобиль подъезжает снизу.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/access-shoulder-pedestrian.svg",
+      "alt": "На обочине у въезда на участок находится пешеход. Жёлтый автомобиль подъезжает снизу."
+    }
+  },
+  {
+    "id": "junction-school-group-priority",
+    "chapter": 7,
+    "subtopic": "Организованная группа школьников",
+    "es": "Una fila escolar organizada cruza su trayectoria por una vía sin semáforo ni señal que altere la prioridad. ¿Debe dejarla pasar aunque no exista un paso peatonal marcado?",
+    "ru": "Организованная колонна школьников пересекает вашу траекторию на дороге без светофора и знаков, меняющих приоритет. Нужно ли пропустить её, даже если нет обозначенного перехода?",
+    "options": [
+      "Sí, la fila escolar tiene prioridad",
+      "No, solo en pasos marcados",
+      "No, salvo si un agente ordena detenerse"
+    ],
+    "optionsRu": [
+      "Да, колонна школьников имеет преимущество",
+      "Нет, только на обозначенных переходах",
+      "Нет, кроме случая, когда регулировщик требует остановиться"
+    ],
+    "explanation": "Организованные школьные колонны относятся к особым случаям преимущества пешеходов. При необходимости остановитесь и пропустите всю группу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a65",
+    "article": "RGC, art. 65.1.e",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется статус организованной школьной колонны. Траектории пересекаются по условию."
+    }
+  },
+  {
+    "id": "junction-livestock-marked-cattleway",
+    "chapter": 7,
+    "subtopic": "Обозначенный перегон скота",
+    "es": "Un rebaño atraviesa la carretera por una cañada debidamente señalizada. Conduce un turismo y no hay agente ni semáforo que altere la prioridad. ¿A quién corresponde el paso?",
+    "ru": "Стадо пересекает дорогу по надлежащим образом обозначенному перегону скота. Вы едете на автомобиле. Регулировщика и светофора, меняющих приоритет, нет. Кто имеет преимущество?",
+    "options": [
+      "Al rebaño",
+      "Al turismo si aún no ha llegado el resto del rebaño",
+      "Al turismo porque circula por la calzada"
+    ],
+    "optionsRu": [
+      "Стадо",
+      "Автомобиль, если подошло ещё не всё стадо",
+      "Автомобиль, поскольку он едет по проезжей части"
+    ],
+    "explanation": "На обозначенном скотопрогонном пути животные имеют преимущество. На такой переход указывает предупреждающий знак с табличкой «CAÑADA». При необходимости остановитесь и пропустите стадо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a66",
+    "article": "RGC, art. 66.1.a y 66.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/cattle-track-crossing.svg",
+      "alt": "Стадо пересекает дорогу. Справа знак с силуэтом коровы и табличкой CAÑADA.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/cattle-track-crossing.svg",
+      "alt": "Стадо пересекает дорогу. Справа знак с силуэтом коровы и табличкой CAÑADA."
+    }
+  },
+  {
+    "id": "junction-animals-shoulder-crossing",
+    "chapter": 7,
+    "subtopic": "Животные на обочине",
+    "es": "Al acceder a una finca va a cruzar un arcén por el que circula ganado sin disponer de cañada. ¿Debe dejarlo pasar?",
+    "ru": "При въезде на участок вы собираетесь пересечь обочину, по которой идёт скот, не имеющий доступного скотопрогонного пути. Нужно ли его пропустить?",
+    "options": [
+      "No, los animales nunca tienen prioridad en el arcén",
+      "Sí, cuando cruza ese arcén",
+      "Solo si el ganado ya ha entrado en la calzada"
+    ],
+    "optionsRu": [
+      "Нет, животные никогда не имеют преимущества на обочине",
+      "Да, при пересечении этой обочины",
+      "Только если скот уже вышел на проезжую часть"
+    ],
+    "explanation": "Если скот движется по обочине из-за отсутствия скотопрогонного пути, водитель при пересечении этой обочины должен пропустить животных.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a66",
+    "article": "RGC, art. 66.1.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/access-shoulder-livestock.svg",
+      "alt": "На обочине у въезда на участок находится скот. Жёлтый автомобиль подъезжает снизу.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/access-shoulder-livestock.svg",
+      "alt": "На обочине у въезда на участок находится скот. Жёлтый автомобиль подъезжает снизу."
+    }
+  },
+  {
+    "id": "junction-narrow-heavy-caravan",
+    "chapter": 7,
+    "subtopic": "Разъезд с тяжёлым прицепом",
+    "es": "En un estrechamiento llano se encuentran un turismo con remolque de 1.200 kg de MMA y un autobús. No pueden cruzarse, se desconoce quién entró primero y no hay señalización ni regulación del paso. ¿Quién tiene preferencia por su clase?",
+    "ru": "На ровном сужении встретились автобус и легковой автомобиль с прицепом. Разрешённая максимальная масса прицепа 1200 кг. Разъехаться невозможно, кто въехал первым, неизвестно. Знаков и регулирования нет. Кто имеет преимущество по типу транспорта?",
+    "options": [
+      "El que tenga más pasajeros",
+      "El conjunto formado por el turismo y el remolque",
+      "El autobús"
+    ],
+    "optionsRu": [
+      "Тот, у кого больше пассажиров",
+      "Состав из легкового автомобиля и прицепа",
+      "Автобус"
+    ],
+    "explanation": "Прицеп с разрешённой максимальной массой 1200 кг превышает порог 750 кг. Такой состав относится к пункту b и имеет преимущество перед автобусом из пункта e. Для легковых автомобилей с прицепом до 750 кг включительно предусмотрен отдельный пункт d.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1.b, d, e y 60.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Масса прицепа и неизвестная очерёдность въезда заданы словами. По виду прицепа массу не определить."
+    }
+  },
+  {
+    "id": "junction-narrow-car-motorcycle",
+    "chapter": 7,
+    "subtopic": "Разъезд автомобиля и мотоцикла",
+    "es": "En un paso estrecho y llano se encuentran un turismo y una motocicleta de dos ruedas. Es imposible cruzarse, no hay señales ni regulación y no se sabe cuál entró primero. ¿Cuál tiene prioridad por su clase?",
+    "ru": "На ровном сужении без знаков и регулирования встретились легковой автомобиль и двухколёсный мотоцикл. Разъехаться невозможно, кто въехал первым, неизвестно. У кого преимущество по типу транспорта?",
+    "options": [
+      "El turismo",
+      "El que circule más cerca del borde",
+      "La motocicleta"
+    ],
+    "optionsRu": [
+      "Легковой автомобиль",
+      "Тот, кто едет ближе к краю дороги",
+      "Мотоцикл"
+    ],
+    "explanation": "Если на ровном сужении нет регулирования и неизвестно, кто въехал первым, легковой автомобиль имеет преимущество перед двухколёсным мотоциклом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1.g, j y 60.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Определяющим является класс транспорта. Геометрия ровного сужения и отсутствие регулирования заданы."
+    }
+  },
+  {
+    "id": "junction-narrow-animal-bus",
+    "chapter": 7,
+    "subtopic": "Разъезд с гужевым транспортом",
+    "es": "Un autobús y un vehículo de tracción animal se encuentran en un paso estrecho llano. No caben a la vez, se desconoce quién entró primero y no hay regulación ni señales. ¿Cuál tiene preferencia en el orden reglamentario?",
+    "ru": "На ровном сужении встречаются автобус и гужевое транспортное средство. Одновременно они не помещаются, неизвестно, кто въехал первым, знаков и регулирования нет. Кто имеет преимущество по установленной очередности?",
+    "options": [
+      "El que lleve más personas",
+      "El autobús",
+      "El vehículo de tracción animal"
+    ],
+    "optionsRu": [
+      "Тот, кто перевозит больше людей",
+      "Автобус",
+      "Гужевое транспортное средство"
+    ],
+    "explanation": "Если на ровном сужении нет регулирования и неизвестно, кто въехал первым, гужевое транспортное средство имеет преимущество перед автобусом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a62",
+    "article": "RGC, art. 62.1.c, e y 60.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется место двух категорий в очередности. Рисунок мог бы создать впечатление, что кто-то въехал первым."
+    }
+  },
+  {
+    "id": "manoeuvre-acceleration-no-gap",
+    "chapter": 4,
+    "subtopic": "Въезд на полосу разгона",
+    "es": "Al principio de un carril de aceleración comprueba que la corriente de tráfico no ofrece ninguna posibilidad segura de incorporación y es necesario esperar. ¿Qué permite el reglamento en ese momento?",
+    "ru": "В начале полосы разгона вы установили, что поток не позволяет безопасно влиться и требуется подождать. Что разрешают правила в этот момент?",
+    "options": [
+      "Detenerse si es necesario",
+      "Entrar en la calzada y obligar a frenar a los demás",
+      "Acelerar sin comprobar de nuevo el tráfico"
+    ],
+    "optionsRu": [
+      "Остановиться при необходимости",
+      "Выехать на дорогу, заставив других тормозить",
+      "Ускоряться без повторной проверки потока"
+    ],
+    "explanation": "В начале полосы разгона водитель должен проверить, можно ли безопасно влиться в поток. Если нужно подождать, остановитесь в начале полосы. Затем разгонитесь до подходящей для въезда скорости.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a72",
+    "article": "RGC, art. 72.4",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/accel-no-gap.svg",
+      "alt": "Автомобиль в начале полосы разгона. По основной полосе рядом движется плотный поток.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/accel-no-gap.svg",
+      "alt": "Автомобиль в начале полосы разгона. По основной полосе рядом движется плотный поток."
+    }
+  },
+  {
+    "id": "manoeuvre-exit-no-deceleration-lane",
+    "chapter": 4,
+    "subtopic": "Подготовка съезда без полосы торможения",
+    "es": "En una vía de varios carriles para su sentido quiere tomar una salida situada a la derecha que no dispone de carril de deceleración. ¿Dónde debe situarse con suficiente antelación?",
+    "ru": "На дороге с несколькими полосами вашего направления вы хотите воспользоваться съездом справа, у которого нет полосы торможения. Где нужно расположиться заблаговременно?",
+    "options": [
+      "En cualquier carril hasta llegar a la salida",
+      "En el carril más alejado de la salida",
+      "En el carril más próximo a la salida"
+    ],
+    "optionsRu": [
+      "На любой полосе вплоть до самого съезда",
+      "На самой дальней от съезда полосе",
+      "На ближайшей к съезду полосе"
+    ],
+    "explanation": "Перед выездом с дороги нужно заблаговременно занять ближайшую к съезду полосу. Если полосы торможения нет, это требование всё равно действует. Перестраиваться следует безопасно и с соблюдением приоритета.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a77",
+    "article": "RGC, art. 77",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/exit-direct-right.svg",
+      "alt": "Две попутные полосы, справа прямой съезд без дополнительной полосы.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/exit-direct-right.svg",
+      "alt": "Две попутные полосы, справа прямой съезд без дополнительной полосы."
+    }
+  },
+  {
+    "id": "manoeuvre-uturn-underpass",
+    "chapter": 4,
+    "subtopic": "Разворот в подземном проезде",
+    "es": "En un paso inferior con espacio suficiente no viene ningún otro vehículo. Quiere invertir el sentido de marcha de su turismo. ¿Está permitido hacerlo dentro del paso inferior?",
+    "ru": "В подземном проезде достаточно места, других автомобилей нет. Вы хотите развернуться. Разрешён ли разворот внутри подземного проезда?",
+    "options": [
+      "Sí, si activa las luces de emergencia",
+      "No, el cambio de sentido está prohibido allí",
+      "Sí, siempre que no haya tráfico"
+    ],
+    "optionsRu": [
+      "Да, если включить аварийную сигнализацию",
+      "Нет, разворот там запрещён",
+      "Да, если нет движения"
+    ],
+    "explanation": "Разворот запрещён в туннелях и подземных проездах независимо от того, есть ли сейчас встречный транспорт. Следует найти разрешённое место.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a79",
+    "article": "RGC, art. 79.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Тип сооружения известен. Оценивается запрет независимо от ширины и наличия транспорта."
+    }
+  },
+  {
+    "id": "manoeuvre-uturn-express-authorisation",
+    "chapter": 4,
+    "subtopic": "Разрешённое исключение для разворота",
+    "es": "En un tramo donde está prohibido adelantar existe un lugar expresamente señalizado y autorizado para cambiar de sentido. La maniobra es segura. ¿Impide la prohibición de adelantar utilizar ese lugar?",
+    "ru": "На участке с запретом обгона есть специально обозначенное место, где разворот прямо разрешён. Манёвр безопасен. Мешает ли запрет обгона развернуться в этом месте?",
+    "options": [
+      "No, el cambio de sentido está expresamente autorizado",
+      "Sí, excepto para motocicletas",
+      "Sí, nunca se puede cambiar de sentido si no se puede adelantar"
+    ],
+    "optionsRu": [
+      "Нет, разворот прямо разрешён",
+      "Да, кроме мотоциклов",
+      "Да, разворот невозможен везде, где запрещён обгон"
+    ],
+    "explanation": "Общий запрет разворота на участке запрета обгона имеет исключение, если разворот прямо разрешён. Водитель всё равно должен соблюдать безопасность и остальные ограничения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a79",
+    "article": "RGC, art. 79.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Прямое разрешение разворота в конкретном месте дано. Проверяется действие исключения."
+    }
+  },
+  {
+    "id": "manoeuvre-arm-same-side",
+    "chapter": 4,
+    "subtopic": "Сигнал рукой в сторону руки",
+    "es": "Un conductor sin intermitentes va a advertir con el brazo izquierdo un desplazamiento hacia la izquierda. ¿Qué posición corresponde a esa maniobra?",
+    "ru": "При отсутствии указателей поворота водитель предупреждает левой рукой о смещении влево. Какой жест соответствует этому манёвру?",
+    "options": [
+      "Horizontal, con la palma hacia atrás",
+      "Doblado hacia arriba con el puño cerrado",
+      "Horizontal, con la palma extendida hacia abajo"
+    ],
+    "optionsRu": [
+      "Горизонтально, ладонью назад",
+      "Согнуть вверх со сжатым кулаком",
+      "Горизонтально, с раскрытой ладонью вниз"
+    ],
+    "explanation": "Для смещения в сторону выставленной руки её вытягивают горизонтально ладонью вниз. Сигнал должен быть хорошо виден окружающим и подаваться заблаговременно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/hand-choices-left.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Горизонтально ладонью назад, согнутая рука с кулаком, горизонтально ладонью вниз.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/hand-choices-left.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Горизонтально ладонью назад, согнутая рука с кулаком, горизонтально ладонью вниз."
+    }
+  },
+  {
+    "id": "manoeuvre-left-turn-guided-centre",
+    "chapter": 4,
+    "subtopic": "Особая организация поворота налево",
+    "es": "El turismo amarillo va a girar a la izquierda en esta intersección acondicionada con marcas de guía. ¿Cómo debe efectuar el giro?",
+    "ru": "Жёлтый автомобиль поворачивает налево на перекрёстке с направляющей разметкой. Как выполнить поворот?",
+    "options": [
+      "La trayectoria señalizada, dejando el centro a la derecha",
+      "La trayectoria ordinaria, dejando siempre el centro a la izquierda",
+      "Cualquiera de las dos, aunque contradiga las marcas"
+    ],
+    "optionsRu": [
+      "Обозначенную траекторию, оставляя центр справа",
+      "Обычную траекторию, всегда оставляя центр слева",
+      "Любую из двух, даже если она противоречит разметке"
+    ],
+    "explanation": "Обычно при левом повороте центр перекрёстка оставляют слева. Здесь разметка задаёт другой путь. Следуя между направляющими линиями, водитель оставит центр справа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a75",
+    "article": "RGC, art. 75.1.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/junction-guided-left.svg",
+      "alt": "Автомобиль приближается снизу. Внутри перекрёстка короткие штрихи образуют коридор левого поворота.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/junction-guided-left.svg",
+      "alt": "Автомобиль приближается снизу. Внутри перекрёстка короткие штрихи образуют коридор левого поворота."
+    }
+  },
+  {
+    "id": "manoeuvre-arm-reverse-no-lamp",
+    "chapter": 4,
+    "subtopic": "Задний ход без фонаря",
+    "es": "Un vehículo autorizado que no dispone de luz de marcha atrás va a efectuar una maniobra de retroceso permitida. ¿Cómo puede advertirla su conductor con el brazo?",
+    "ru": "Допущенное к движению транспортное средство не имеет фонаря заднего хода и выполняет разрешённый манёвр задним ходом. Как водитель может обозначить его рукой?",
+    "options": [
+      "Con el brazo horizontal y la palma hacia abajo",
+      "Doblándolo hacia arriba con la palma extendida",
+      "Extendiendo el brazo horizontalmente con la palma hacia atrás"
+    ],
+    "optionsRu": [
+      "Вытянув руку горизонтально ладонью вниз",
+      "Согнув руку вверх с раскрытой ладонью",
+      "Вытянув руку горизонтально ладонью назад"
+    ],
+    "explanation": "Если фонарь заднего хода отсутствует, предусмотренный сигнал — горизонтально вытянутая рука ладонью назад. Нужно также убедиться в безопасности манёвра.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.2.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/hand-choices-reversing.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Горизонтально ладонью вниз, согнутая вверх рука, горизонтально ладонью назад.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/hand-choices-reversing.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Горизонтально ладонью вниз, согнутая вверх рука, горизонтально ладонью назад."
+    }
+  },
+  {
+    "id": "manoeuvre-arm-braking",
+    "chapter": 4,
+    "subtopic": "Сигнал рукой при замедлении",
+    "es": "Un conductor puede advertir con el brazo que va a reducir considerablemente la velocidad. ¿Qué movimiento corresponde a esta advertencia?",
+    "ru": "Водитель может предупредить рукой о значительном снижении скорости. Какое движение соответствует этому сигналу?",
+    "options": [
+      "Movimientos cortos y rápidos alternativamente de arriba abajo",
+      "Doblar el brazo hacia arriba y mantenerlo fijo",
+      "Mantener el brazo horizontal con la palma hacia abajo"
+    ],
+    "optionsRu": [
+      "Короткие быстрые движения попеременно вверх и вниз",
+      "Согнуть руку вверх и держать неподвижно",
+      "Держать руку горизонтально ладонью вниз"
+    ],
+    "explanation": "По возможности предупредите о значительном замедлении или остановке. Для этого можно несколько раз включить стоп-сигналы или сделать рукой короткие быстрые движения вверх и вниз.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.2.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/hand-choices-slowing.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Движение вверх и вниз, неподвижная согнутая рука, горизонтальная рука ладонью вниз.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/hand-choices-slowing.svg",
+      "alt": "Вид сзади. Варианты A, B и C. Движение вверх и вниз, неподвижная согнутая рука, горизонтальная рука ладонью вниз."
+    }
+  },
+  {
+    "id": "manoeuvre-horn-blind-curve-danger",
+    "chapter": 4,
+    "subtopic": "Звуковое предупреждение об опасности",
+    "es": "Circula por una carretera estrecha con curvas cerradas. Existe un riesgo concreto de accidente y un aviso acústico puede ayudar a evitarlo. ¿Está permitido usar brevemente el claxon?",
+    "ru": "Вы едете по узкой дороге с крутыми поворотами. Есть конкретная опасность ДТП, которую может помочь предотвратить звуковой сигнал. Можно ли кратко посигналить?",
+    "options": [
+      "No, el claxon está siempre prohibido",
+      "Sí, para evitar un posible accidente",
+      "Solo si conduce un vehículo prioritario"
+    ],
+    "optionsRu": [
+      "Нет, звуковой сигнал всегда запрещён",
+      "Да, чтобы предотвратить возможное ДТП",
+      "Только если управляете приоритетным транспортом"
+    ],
+    "explanation": "Обычный водитель вправе кратко использовать звуковой сигнал для предотвращения возможной аварии. Беспричинные и чрезмерные сигналы запрещены.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110",
+    "article": "RGC, art. 110.1 y 110.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Задана конкретная опасность. Проверяется цель подачи звукового сигнала."
+    }
+  },
+  {
+    "id": "manoeuvre-horn-urban-overtaking",
+    "chapter": 4,
+    "subtopic": "Звуковой сигнал при обгоне в городе",
+    "es": "En una calle urbana quiere adelantar legalmente a otro turismo. No hay ningún riesgo que requiera un aviso acústico. ¿Puede tocar el claxon solo para anunciar el adelantamiento?",
+    "ru": "На городской улице вы хотите законно обогнать другой автомобиль. Опасности, требующей звукового предупреждения, нет. Можно ли посигналить исключительно для предупреждения об обгоне?",
+    "options": [
+      "Sí, si lo hace antes de poner el intermitente",
+      "No, ese motivo se admite fuera de poblado",
+      "Sí, siempre que sea un adelantamiento permitido"
+    ],
+    "optionsRu": [
+      "Да, если посигналить до включения поворотника",
+      "Нет, по этой причине сигнал разрешён вне населённого пункта",
+      "Да, если обгон разрешён"
+    ],
+    "explanation": "Звуковое предупреждение исключительно о намерении обогнать допускается вне населённого пункта. В городе оно не разрешено по одному этому основанию. Предупреждение об опасности — отдельный случай.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110",
+    "article": "RGC, art. 110.2.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Решающие условия — населённый пункт и цель сигнала. Изображение манёвра не передаст его цель."
+    }
+  },
+  {
+    "id": "manoeuvre-horn-impatience",
+    "chapter": 4,
+    "subtopic": "Необоснованный звуковой сигнал",
+    "es": "El turismo que tiene delante tarda en arrancar tras abrirse el semáforo. No existe riesgo de accidente ni otra causa legal de aviso acústico. ¿Puede mantener pulsado el claxon para expresar su impaciencia?",
+    "ru": "Автомобиль впереди задержался с началом движения после зелёного сигнала. Опасности ДТП и иных законных оснований для звукового сигнала нет. Можно ли долго сигналить, выражая нетерпение?",
+    "options": [
+      "No, el uso inmotivado o exagerado está prohibido",
+      "Sí, porque el semáforo ya está verde",
+      "Sí, si hay una fila detrás de usted"
+    ],
+    "optionsRu": [
+      "Нет, необоснованное или чрезмерное использование запрещено",
+      "Да, поскольку светофор уже зелёный",
+      "Да, если за вами очередь машин"
+    ],
+    "explanation": "Клаксон не предназначен для выражения недовольства или принуждения других водителей к движению. Необоснованные и чрезмерные звуковые сигналы запрещены.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110",
+    "article": "RGC, art. 110.1 y 110.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Мотив и продолжительность сигнала заданы словами. Светофор опознавать не требуется."
+    }
+  },
+  {
+    "id": "manoeuvre-light-warning-no-glare",
+    "chapter": 4,
+    "subtopic": "Световое предупреждение об опасности",
+    "es": "En poblado detecta un riesgo de accidente que puede advertir mediante señales luminosas breves, sin deslumbrar. ¿Puede utilizar destellos de los faros con esa finalidad?",
+    "ru": "В населённом пункте вы обнаружили опасность ДТП, о которой можно предупредить короткими световыми сигналами, не ослепляя окружающих. Можно ли для этого кратко мигать фарами?",
+    "options": [
+      "Sí, manteniendo las largas encendidas continuamente",
+      "Sí, incluso en poblado, evitando deslumbrar",
+      "No, los avisos luminosos solo se permiten fuera de poblado"
+    ],
+    "optionsRu": [
+      "Да, постоянно удерживая дальний свет включённым",
+      "Да, даже в населённом пункте, не ослепляя",
+      "Нет, световые предупреждения разрешены только вне населённых пунктов"
+    ],
+    "explanation": "Для предупреждения об опасности вместо звукового сигнала можно подать короткие световые сигналы даже в городе. Используйте ближний или дальний свет либо чередуйте их через очень короткие промежутки, не ослепляя окружающих.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.3 y 110.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется кратковременное мигание без ослепления. Статичная схема не показывает частоту и длительность."
+    }
+  },
+  {
+    "id": "manoeuvre-late-indicator",
+    "chapter": 4,
+    "subtopic": "Заблаговременное предупреждение",
+    "es": "Va a iniciar un desplazamiento lateral autorizado. Los indicadores funcionan correctamente. ¿Cuándo debe encender el correspondiente intermitente?",
+    "ru": "Вы собираетесь начать разрешённое боковое смещение. Указатели исправны. Когда нужно включить соответствующий поворотник?",
+    "options": [
+      "Con suficiente antelación al inicio del desplazamiento",
+      "Justo cuando empieza a mover el volante",
+      "Al empezar a cruzar la línea que separa los carriles"
+    ],
+    "optionsRu": [
+      "Заблаговременно до начала смещения",
+      "Одновременно с началом поворота руля",
+      "В момент начала пересечения линии между полосами"
+    ],
+    "explanation": "Другие участники должны узнать о манёвре заблаговременно. Если включить указатель только в момент начала смещения, времени на предупреждение уже не останется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется время подачи сигнала относительно начала манёвра, а не его сторона."
+    }
+  },
+  {
+    "id": "manoeuvre-indicator-side-shift",
+    "chapter": 4,
+    "subtopic": "Направление перестроения",
+    "es": "Conduce un turismo por el carril izquierdo de una calzada de sentido único y necesita pasar al carril derecho para continuar recto. ¿Con qué intermitente debe anunciar ese desplazamiento lateral?",
+    "ru": "Вы едете по левой полосе односторонней проезжей части и должны перестроиться на правую для продолжения движения прямо. Каким указателем нужно заранее обозначить это смещение?",
+    "options": [
+      "Ninguno, porque seguirá de frente",
+      "El derecho",
+      "El izquierdo, porque procede del carril izquierdo"
+    ],
+    "optionsRu": [
+      "Никакой, поскольку продолжите движение прямо",
+      "Правый",
+      "Левый, поскольку вы едете с левой полосы"
+    ],
+    "explanation": "Поворотник указывает сторону смещения, а не конечное направление маршрута. При перестроении направо включают правый указатель, даже если после этого продолжают ехать прямо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109",
+    "article": "RGC, art. 109.2.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/lane-change-right-straight.svg",
+      "alt": "Жёлтый автомобиль в левой полосе. Обе полосы ведут прямо.",
+      "solution": false
+    },
+    "artworkRevision": "0.34.0",
+    "visualReview": {
+      "src": "figures/lane-change-right-straight.svg",
+      "alt": "Жёлтый автомобиль в левой полосе. Обе полосы ведут прямо."
+    }
+  },
+  {
+    "id": "manoeuvre-reverse-heard-warning",
+    "chapter": 4,
+    "subtopic": "Предупреждение при заднем ходе",
+    "es": "Mientras retrocede legalmente para estacionar oye un aviso de peligro de una persona que le guía. Todavía no ve el obstáculo. ¿Qué debe hacer de inmediato?",
+    "ru": "Во время разрешённого заднего хода для парковки вы слышите предупреждение об опасности от человека, помогающего маневрировать. Препятствие пока не видно. Что сделать немедленно?",
+    "options": [
+      "Acelerar para acabar la maniobra",
+      "Detener el vehículo rápidamente",
+      "Seguir hasta ver personalmente el obstáculo"
+    ],
+    "optionsRu": [
+      "Ускориться, чтобы закончить манёвр",
+      "Немедленно остановить автомобиль",
+      "Продолжить движение до момента, когда сами увидите препятствие"
+    ],
+    "explanation": "Услышав предупреждение об опасности при движении задним ходом, сразу остановитесь, даже если препятствие пока не видно. Продолжайте только после проверки безопасности. При необходимости откажитесь от манёвра.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a81",
+    "article": "RGC, art. 81.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.34.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Опасность обозначена голосом. Изображение препятствия противоречило бы условию."
+    }
   }
 ];
