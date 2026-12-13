@@ -1157,3 +1157,60 @@
 | `practice017-helmet-passenger-moto` | Проверяется требование к ношению шлема, без распознавания экипировки. |
 | `practice017-pedestrian-no-crosswalk` | Проверяется общая обязанность до выхода на дорогу, без расчёта дистанции. |
 | `practice017-crash-help-request` | Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий. |
+
+## 0.39.0 · Вертикальные знаки и дополнительные таблички
+
+13.12.2026 · Глава 9. Каждому из 50 заданий нужен рисунок. Созданы 50 отдельных авторских цветных SVG размером 400 × 225, повторно использовано 0 готовых файлов. Сверены форма, окантовка, цвет, символы, направления стрелок, числа и сочетания табличек с основными знаками по листам каталога BOE. Для R-112 выбран вариант без числа, для R-120 показан пример условий въезда. S-28 сопровождается ограничением 10 км/ч. На схемах нет выделения ответа. После просмотра в Chrome увеличены отступы от рамки и уточнены цифры на R-308c/d и разделение полос на S-1c. Прежние адреса сохранены. Всего у 340 вопросов есть иллюстрации, для них используются 326 разных файлов.
+
+| ID | Авторская схема | Лист каталога |
+|---|---|---|
+| `vertical-018-p-20b` | [Треугольный знак с красной каймой. Силуэт идущего человека.](figures/catalog-p-20b.svg) | [BOE 8](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_8.png) |
+| `vertical-018-p-20c` | [Треугольный знак с красной каймой. Две фигуры над полосами.](figures/catalog-p-20c.svg) | [BOE 8](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_8.png) |
+| `vertical-018-p-21b` | [Треугольный знак с красной каймой. Два пешехода с опорами.](figures/catalog-p-21b.svg) | [BOE 9](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_9.png) |
+| `vertical-018-p-24a` | [Треугольный знак с красной каймой. Силуэт животного в профиль.](figures/catalog-p-24a.svg) | [BOE 9](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_9.png) |
+| `vertical-018-p-26` | [Треугольный знак с красной каймой. Тёмный склон справа и отдельные камни.](figures/catalog-p-26.svg) | [BOE 10](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_10.png) |
+| `vertical-018-p-27` | [Треугольный знак с красной каймой. Автомобиль, край площадки и волны.](figures/catalog-p-27.svg) | [BOE 10](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_10.png) |
+| `vertical-018-p-29` | [Треугольный знак с красной каймой. Полосатый конус на стойке.](figures/catalog-p-29.svg) | [BOE 10](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_10.png) |
+| `vertical-018-p-30` | [Треугольный знак с красной каймой. Наклонённая машина и ступенька справа.](figures/catalog-p-30.svg) | [BOE 10](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_10.png) |
+| `vertical-018-p-31` | [Треугольный знак с красной каймой. Несколько машин одна за другой.](figures/catalog-p-31.svg) | [BOE 10](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_10.png) |
+| `vertical-018-p-32` | [Треугольный знак с красной каймой. Машина под углом, вид сверху.](figures/catalog-p-32.svg) | [BOE 11](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_11.png) |
+| `vertical-018-p-33` | [Треугольный знак с красной каймой. Часть машины закрыта горизонтальными штрихами.](figures/catalog-p-33.svg) | [BOE 11](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_11.png) |
+| `vertical-018-p-34` | [Треугольный знак с красной каймой. Шестилучевой символ.](figures/catalog-p-34.svg) | [BOE 11](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_11.png) |
+| `vertical-018-p-35` | [Треугольный знак с красной каймой. Два автомобиля и пересекающиеся стрелки.](figures/catalog-p-35.svg) | [BOE 11](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_11.png) |
+| `vertical-018-p-50` | [Треугольный знак с красной каймой. Восклицательный знак.](figures/catalog-p-50.svg) | [BOE 11](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_11.png) |
+| `vertical-018-r-4` | [Жёлтый ромб с чёрной диагональной полосой.](figures/catalog-r-4.svg) | [BOE 13](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_13.png) |
+| `vertical-018-r-5` | [Круглый знак с красной каймой. Слева чёрная стрелка вниз, справа красная вверх.](figures/catalog-r-5.svg) | [BOE 13](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_13.png) |
+| `vertical-018-r-6` | [Синий щит. Слева красная стрелка вниз, справа белая вверх.](figures/catalog-r-6.svg) | [BOE 14](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_14.png) |
+| `vertical-018-r-112` | [Круглый знак с красной каймой. Сцепленные транспортные средства без обозначения массы.](figures/catalog-r-112.svg) | [BOE 18](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_18.png) |
+| `vertical-018-r-118` | [Круглый знак с красной каймой. Контур самоката с электрической вилкой.](figures/catalog-r-118.svg) | [BOE 19](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_19.png) |
+| `vertical-018-r-119` | [Круглый знак с красной каймой. Два символа по обе стороны красной горизонтальной полосы.](figures/catalog-r-119.svg) | [BOE 19](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_19.png) |
+| `vertical-018-r-120` | [Автомобиль и точки справа. Внизу надпись Excepto ECO y 0.](figures/catalog-r-120.svg) | [BOE 19](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_19.png) |
+| `vertical-018-r-202` | [Круглый знак с красной каймой. Надпись 2,4 t над стрелкой и парой колёс.](figures/catalog-r-202.svg) | [BOE 21](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_21.png) |
+| `vertical-018-r-300` | [Круглый знак с красной каймой. Надпись 70 m над двумя фрагментами силуэтов машин.](figures/catalog-r-300.svg) | [BOE 23](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_23.png) |
+| `vertical-018-r-305` | [Круглый знак с красной каймой. Рядом два легковых автомобиля, красный слева и чёрный справа.](figures/catalog-r-305.svg) | [BOE 24](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_24.png) |
+| `vertical-018-r-306` | [Круглый знак с красной каймой. Красный грузовик слева и чёрный автомобиль справа.](figures/catalog-r-306.svg) | [BOE 24](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_24.png) |
+| `vertical-018-r-307` | [Круглый знак с красной каймой. Синее поле с красным крестом.](figures/catalog-r-307.svg) | [BOE 24](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_24.png) |
+| `vertical-018-r-308` | [Круглый знак с красной каймой. На синем поле одна красная диагональ.](figures/catalog-r-308.svg) | [BOE 25](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_25.png) |
+| `vertical-018-r-308c` | [Круглый знак с красной каймой. Диагональная полоса и белые цифры 1–15 сверху.](figures/catalog-r-308c.svg) | [BOE 25](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_25.png) |
+| `vertical-018-r-308d` | [Круглый знак с красной каймой. Диагональная полоса и белые цифры 16–31 снизу.](figures/catalog-r-308d.svg) | [BOE 25](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_25.png) |
+| `vertical-018-r-412b` | [Синий круг. Слева шина с протектором, справа горные вершины со снежинкой.](figures/catalog-r-412b.svg) | [BOE 32](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_32.png) |
+| `vertical-018-r-420` | [Синий круг. Белый контур самоката и электрической вилки.](figures/catalog-r-420.svg) | [BOE 34](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_34.png) |
+| `vertical-018-r-500` | [Белый круг с тонкими чёрными диагоналями. Поле без цифр и машин.](figures/catalog-r-500.svg) | [BOE 36](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_36.png) |
+| `vertical-018-r-501` | [Белый круг с тонкими чёрными диагоналями. Под полосами число 70.](figures/catalog-r-501.svg) | [BOE 36](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_36.png) |
+| `vertical-018-r-502` | [Белый круг с тонкими чёрными диагоналями. Два легковых автомобиля.](figures/catalog-r-502.svg) | [BOE 36](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_36.png) |
+| `vertical-018-r-503` | [Белый круг с тонкими чёрными диагоналями. Грузовой и легковой автомобили.](figures/catalog-r-503.svg) | [BOE 36](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_36.png) |
+| `vertical-018-s-1c` | [Белый щит с надписью CARRETERA 2+1 и тремя полосами.](figures/catalog-s-1c.svg) | [BOE 40](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_40.png) |
+| `vertical-018-s-19` | [Синий щит. В белом поле транспорт с колёсами, вид сбоку.](figures/catalog-s-19.svg) | [BOE 46](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_46.png) |
+| `vertical-018-s-20` | [Синий щит. В белом поле вагон с токоприёмником.](figures/catalog-s-20.svg) | [BOE 46](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_46.png) |
+| `vertical-018-s-22` | [Синий щит. Изогнутая белая стрелка и надпись 150 m.](figures/catalog-s-22.svg) | [BOE 47](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_47.png) |
+| `vertical-018-s-25` | [Синий щит. Белая стрелка вверх и боковая петля со стрелкой вниз.](figures/catalog-s-25.svg) | [BOE 47](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_47.png) |
+| `vertical-018-s-26b` | [Синий щит. Надпись 200 m над двумя наклонными полосами.](figures/catalog-s-26b.svg) | [BOE 47](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_47.png) |
+| `vertical-018-s-27` | [Синий щит. Надпись SOS и стрелка влево.](figures/catalog-s-27.svg) | [BOE 48](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_48.png) |
+| `vertical-018-s-28` | [Синий знак с домом, людьми, мячом и автомобилем. Выше круглый знак 10.](figures/catalog-s-28.svg) | [BOE 48](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_48.png) |
+| `vertical-018-s-840` | [Перевёрнутый треугольник, ниже табличка STOP 150 m.](figures/catalog-s-840.svg) | [BOE 107](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_107.png) |
+| `vertical-018-s-870a` | [Под числом 70 стрелка вправо вверх.](figures/catalog-s-870a.svg) | [BOE 108](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_108.png) |
+| `vertical-018-s-880b` | [Число 70 и табличка с силуэтом сцепленных транспортных средств.](figures/catalog-s-880b.svg) | [BOE 109](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_109.png) |
+| `vertical-018-s-890b` | [Число 70 и табличка с облаком и косыми штрихами.](figures/catalog-s-890b.svg) | [BOE 110](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_110.png) |
+| `vertical-018-s-890c` | [Число 70, ниже силуэт автомобиля и горизонтальные штрихи.](figures/catalog-s-890c.svg) | [BOE 110](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_110.png) |
+| `vertical-018-s-892` | [Число 70, ниже наклонённый прибор на креплении.](figures/catalog-s-892.svg) | [BOE 110](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_110.png) |
+| `vertical-018-s-960` | [Синий квадрат с белым полем, чёрной трубкой и буквами S.O.S.](figures/catalog-s-960.svg) | [BOE 113](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_113.png) |
