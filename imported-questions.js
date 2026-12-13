@@ -19282,5 +19282,964 @@ const importedQuestions = [
       "src": "figures/catalog-s-106.svg",
       "alt": "Синий щит. Два белых поля с инструментом и колонкой."
     }
+  },
+  {
+    "id": "signal020-fixed",
+    "chapter": 8,
+    "subtopic": "Ограждающие устройства",
+    "es": "¿Puede cruzar la delimitación fija de la figura para acortar un giro?",
+    "ru": "Можно ли пересечь обозначенную на рисунке границу, чтобы сократить путь при повороте?",
+    "options": [
+      "Sí, si no hay tráfico.",
+      "No, el paso está prohibido.",
+      "Sí, si se circula despacio."
+    ],
+    "optionsRu": [
+      "Да, если нет движения.",
+      "Нет, проезд запрещён.",
+      "Да, на малой скорости."
+    ],
+    "explanation": "Стационарное ограждение запрещает проезд на отделённую им дорогу или её часть.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.1, 1.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-fixed.svg",
+      "alt": "Секция из чередующихся красных и белых блоков.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-fixed.svg",
+      "alt": "Секция из чередующихся красных и белых блоков."
+    }
+  },
+  {
+    "id": "signal020-mobile",
+    "chapter": 8,
+    "subtopic": "Ограждающие устройства",
+    "es": "La barrera móvil de acceso a un recinto está bajada. ¿Cómo debe actuar?",
+    "ru": "Шлагбаум на въезде на территорию опущен. Как поступить?",
+    "options": [
+      "Esperar a que permita el paso.",
+      "Pasar por el hueco lateral.",
+      "Avanzar si no se ve ningún empleado."
+    ],
+    "optionsRu": [
+      "Дождаться открытия проезда.",
+      "Проехать через боковой просвет.",
+      "Проехать, если не видно сотрудника."
+    ],
+    "explanation": "Опущенный поперёк проезжей части шлагбаум временно запрещает проезд.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.1, 2.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-mobile.svg",
+      "alt": "Поперечная красно-белая планка на въезде.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-mobile.svg",
+      "alt": "Поперечная красно-белая планка на въезде."
+    }
+  },
+  {
+    "id": "signal020-temporary-panel",
+    "chapter": 8,
+    "subtopic": "Ограждающие устройства",
+    "es": "¿Qué indica el panel provisional de la imagen?",
+    "ru": "Что означает временный щит на рисунке?",
+    "options": [
+      "Recomienda un itinerario alternativo.",
+      "Permite pasar por cualquiera de los dos lados.",
+      "Prohíbe pasar de frente e indica por dónde continuar."
+    ],
+    "optionsRu": [
+      "Рекомендует альтернативный маршрут.",
+      "Разрешает объезд с любой стороны.",
+      "Запрещает проезд прямо и указывает, куда ехать."
+    ],
+    "explanation": "Временный направляющий щит запрещает проезд через перекрытый участок и показывает направление движения. Здесь нужно объехать его слева.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.1, 3.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-temporary-panel.svg",
+      "alt": "На белом щите четыре красных угла вершинами влево.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-temporary-panel.svg",
+      "alt": "На белом щите четыре красных угла вершинами влево."
+    }
+  },
+  {
+    "id": "signal020-yellow-lights",
+    "chapter": 8,
+    "subtopic": "Ограждающие устройства",
+    "es": "En una obra, varias luces amarillas delimitan una zona. ¿Puede cruzar la línea imaginaria que las une?",
+    "ru": "На ремонтируемом участке ряд жёлтых огней ограничивает зону. Можно ли пересечь воображаемую линию между ними?",
+    "options": [
+      "Sí, cuando sean fijas.",
+      "Sí, cuando sean intermitentes.",
+      "No, tanto si son fijas como si parpadean."
+    ],
+    "optionsRu": [
+      "Да, если огни горят постоянно.",
+      "Да, если огни мигают.",
+      "Нет, ни при постоянном свете, ни при мигании."
+    ],
+    "explanation": "И постоянные, и мигающие жёлтые огни такого ограждения запрещают пересечение линии между ними.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.1, 6.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-yellow-lights.svg",
+      "alt": "Ряд оградительных стоек с жёлтыми огнями.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-yellow-lights.svg",
+      "alt": "Ряд оградительных стоек с жёлтыми огнями."
+    }
+  },
+  {
+    "id": "signal020-vertex",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Qué punto de la vía identifica el dispositivo de la imagen?",
+    "ru": "Какое место обозначает устройство на рисунке?",
+    "options": [
+      "La separación de dos corrientes de circulación.",
+      "El comienzo de una zona de estacionamiento.",
+      "El punto de control de velocidad."
+    ],
+    "optionsRu": [
+      "Разделение двух транспортных потоков.",
+      "Начало зоны стоянки.",
+      "Место контроля скорости."
+    ],
+    "explanation": "Полукруглый указатель с двумя симметричными световозвращающими треугольниками обозначает точку разделения двух транспортных потоков.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 1.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-vertex.svg",
+      "alt": "Зелёный полукруглый указатель с белыми треугольниками.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-vertex.svg",
+      "alt": "Зелёный полукруглый указатель с белыми треугольниками."
+    }
+  },
+  {
+    "id": "signal020-edge",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Para qué sirven principalmente estos postes reflectantes en una carretera de noche?",
+    "ru": "Для чего ночью служат изображённые на рисунке световозвращающие столбики?",
+    "options": [
+      "Para señalar el límite de velocidad.",
+      "Para reconocer los bordes de la carretera.",
+      "Para identificar las salidas de emergencia."
+    ],
+    "optionsRu": [
+      "Для обозначения ограничения скорости.",
+      "Для обозначения краёв дороги.",
+      "Для обозначения аварийных выходов."
+    ],
+    "explanation": "Краевые столбики улучшают восприятие границ дороги при плохой видимости.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 2.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-edge.svg",
+      "alt": "Белые столбики с чёрными вставками по обе стороны дороги.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-edge.svg",
+      "alt": "Белые столбики с чёрными вставками по обе стороны дороги."
+    }
+  },
+  {
+    "id": "signal020-curve-panels",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Qué indican los paneles permanentes de la imagen?",
+    "ru": "На что указывают постоянные направляющие щиты на рисунке?",
+    "options": [
+      "La distancia hasta el final de las obras.",
+      "El trazado de la curva y la reducción de velocidad necesaria.",
+      "El límite obligatorio de velocidad en la curva."
+    ],
+    "optionsRu": [
+      "Расстояние до конца дорожных работ.",
+      "Направление поворота и необходимое снижение скорости.",
+      "Обязательное ограничение скорости на повороте."
+    ],
+    "explanation": "Щиты показывают направление и очертания поворота, помогая оценить необходимое снижение скорости.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 3.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-curve-panels.svg",
+      "alt": "Белые углы на синих щитах у изгиба дороги.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-curve-panels.svg",
+      "alt": "Белые углы на синих щитах у изгиба дороги."
+    }
+  },
+  {
+    "id": "signal020-road-studs",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Para qué sirven principalmente los captafaros retrorreflectantes del pavimento?",
+    "ru": "Для чего прежде всего нужны световозвращатели на дорожном покрытии?",
+    "options": [
+      "Para distinguir el trazado cuando hay poca luz.",
+      "Para prohibir cualquier cambio de carril.",
+      "Para indicar la distancia hasta una salida."
+    ],
+    "optionsRu": [
+      "Чтобы различать очертания дороги при слабом освещении.",
+      "Чтобы запретить любые перестроения.",
+      "Чтобы показать расстояние до съезда."
+    ],
+    "explanation": "Отражённый свет улучшает зрительное ориентирование по дороге.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 4.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-road-studs.svg",
+      "alt": "Небольшие световозвращатели на покрытии ночью.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-road-studs.svg",
+      "alt": "Небольшие световозвращатели на покрытии ночью."
+    }
+  },
+  {
+    "id": "signal020-vertical-panels",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Qué puede indicar el panel de franjas diagonales junto a la entrada de un túnel?",
+    "ru": "Что может обозначать щит с наклонными полосами у въезда в тоннель?",
+    "options": [
+      "Un obstáculo próximo o un estrechamiento.",
+      "Una obligación de detener el motor.",
+      "Una zona de descanso."
+    ],
+    "optionsRu": [
+      "Близкое препятствие или сужение.",
+      "Обязанность заглушить двигатель.",
+      "Зону отдыха."
+    ],
+    "explanation": "Вертикальные щиты помогают заметить препятствия около дорожного полотна и сужения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 6.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-vertical-panels.svg",
+      "alt": "Щиты с белыми и синими полосами у портала тоннеля.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-vertical-panels.svg",
+      "alt": "Щиты с белыми и синими полосами у портала тоннеля."
+    }
+  },
+  {
+    "id": "signal020-cylinders",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Para qué sirven las balizas cilíndricas de la imagen?",
+    "ru": "Для чего служат цилиндрические столбики на рисунке?",
+    "options": [
+      "Indicar una velocidad máxima concreta.",
+      "Conceder prioridad a quien sale.",
+      "Orientar y servir de referencia a los conductores."
+    ],
+    "optionsRu": [
+      "Указывать конкретную максимальную скорость.",
+      "Предоставлять приоритет выезжающим.",
+      "Направлять водителей и служить ориентиром."
+    ],
+    "explanation": "Цилиндрические элементы помогают ориентироваться в местах разделения и слияния потоков.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 7.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-cylinders.svg",
+      "alt": "Зелёные цилиндры с белыми полосами у развилки.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-cylinders.svg",
+      "alt": "Зелёные цилиндры с белыми полосами у развилки."
+    }
+  },
+  {
+    "id": "signal020-fog-amber",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "¿Qué indica la luz ámbar fija de este sistema de balizamiento para niebla intensa?",
+    "ru": "Что означает постоянный янтарный огонь специальной системы ориентирования в густом тумане?",
+    "options": [
+      "El paso de un vehículo por el detector.",
+      "El sentido y la delimitación de la vía.",
+      "Una orden general de detenerse."
+    ],
+    "optionsRu": [
+      "Проезд автомобиля через датчик.",
+      "Направление движения и границы дороги.",
+      "Общую команду остановиться."
+    ],
+    "explanation": "В густом тумане янтарный огонь обозначает направление и границы дороги. Такая система помогает водителю выбирать безопасную дистанцию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 8.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-fog-amber.svg",
+      "alt": "У дороги в тумане устройство с янтарным световым полем.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-fog-amber.svg",
+      "alt": "У дороги в тумане устройство с янтарным световым полем."
+    }
+  },
+  {
+    "id": "signal020-fog-red",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "En el balizamiento especial para niebla intensa, ¿qué indica la luz roja fija del dispositivo de la figura?",
+    "ru": "Что означает постоянный красный огонь показанного устройства специальной системы ориентирования в густом тумане?",
+    "options": [
+      "El cierre total de la calzada.",
+      "La delimitación de la vía.",
+      "El paso de un vehículo."
+    ],
+    "optionsRu": [
+      "Полное закрытие проезжей части.",
+      "Границы дороги.",
+      "Проезд автомобиля."
+    ],
+    "explanation": "В этой системе красный огонь отмечает проезд автомобиля и помогает оценить дистанцию до него.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 8.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-fog-red.svg",
+      "alt": "У дороги в тумане устройство с красным световым полем.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-fog-red.svg",
+      "alt": "У дороги в тумане устройство с красным световым полем."
+    }
+  },
+  {
+    "id": "signal020-snow-poles",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "Tras una nevada, ¿para qué sirven los jalones altos de la imagen?",
+    "ru": "Для чего после снегопада нужны высокие вехи на рисунке?",
+    "options": [
+      "Para delimitar la plataforma cubierta de nieve.",
+      "Para señalar la altura máxima de los vehículos.",
+      "Para marcar la distancia a la siguiente curva."
+    ],
+    "optionsRu": [
+      "Для обозначения границ заснеженного полотна.",
+      "Для обозначения предельной высоты транспорта.",
+      "Для обозначения расстояния до поворота."
+    ],
+    "explanation": "Вехи позволяют ориентироваться, когда снег скрывает границы дороги.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 9.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-snow-poles.svg",
+      "alt": "Красно-белые вехи над слоем снега.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-snow-poles.svg",
+      "alt": "Красно-белые вехи над слоем снега."
+    }
+  },
+  {
+    "id": "signal020-rumble",
+    "chapter": 8,
+    "subtopic": "Направляющие устройства",
+    "es": "Al pisar una guía sonora longitudinal nota vibraciones. ¿Cuál es su finalidad?",
+    "ru": "При наезде на продольную шумовую полосу чувствуется вибрация. Для чего нужна такая полоса?",
+    "options": [
+      "Marcar un punto de frenado obligatorio.",
+      "Advertir de una desviación involuntaria de la trayectoria.",
+      "Señalar el comienzo de un carril reservado."
+    ],
+    "optionsRu": [
+      "Обозначить место обязательного торможения.",
+      "Предупредить о непреднамеренном отклонении от траектории.",
+      "Указать начало выделенной полосы."
+    ],
+    "explanation": "Шум или вибрация привлекают внимание при непреднамеренном смещении автомобиля.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.2, 10.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-rumble.svg",
+      "alt": "У кромки покрытия виден ряд коротких углублений.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-rumble.svg",
+      "alt": "У кромки покрытия виден ряд коротких углублений."
+    }
+  },
+  {
+    "id": "signal020-windsock",
+    "chapter": 8,
+    "subtopic": "Средства ориентирования на дороге",
+    "es": "¿Qué información añade la manga de viento a la señal de peligro por viento transversal?",
+    "ru": "Что показывает ветроуказатель, дополняющий знак опасного бокового ветра?",
+    "options": [
+      "La presencia, dirección e intensidad del viento.",
+      "La distancia hasta el final del tramo expuesto.",
+      "La velocidad máxima legal."
+    ],
+    "optionsRu": [
+      "Наличие, направление и силу ветра.",
+      "Расстояние до конца открытого участка.",
+      "Разрешённую максимальную скорость."
+    ],
+    "explanation": "Ветроуказатель позволяет оценить ветер, в том числе порывистый.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.3, 1.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-windsock.svg",
+      "alt": "Полосатый тканевый конус на мачте у дороги.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-windsock.svg",
+      "alt": "Полосатый тканевый конус на мачте у дороги."
+    }
+  },
+  {
+    "id": "signal020-clearance",
+    "chapter": 8,
+    "subtopic": "Средства ориентирования на дороге",
+    "es": "¿Para qué sirve el pórtico de la imagen antes de pasar bajo un puente?",
+    "ru": "Для чего перед проездом под мостом установлена такая рама?",
+    "options": [
+      "Para comprobar la masa por eje.",
+      "Para limitar la anchura de los vehículos.",
+      "Para advertir o impedir el paso a vehículos demasiado altos."
+    ],
+    "optionsRu": [
+      "Чтобы проверить нагрузку на ось.",
+      "Чтобы ограничить ширину машин.",
+      "Чтобы предупредить водителей слишком высоких машин или преградить им путь."
+    ],
+    "explanation": "Рама предупреждает о недостаточном запасе высоты или не даёт слишком высокому транспортному средству проехать под сооружением.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.3, 2.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-clearance.svg",
+      "alt": "Красно-белая рама перед проездом под мостом.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-clearance.svg",
+      "alt": "Красно-белая рама перед проездом под мостом."
+    }
+  },
+  {
+    "id": "signal020-green-studs",
+    "chapter": 8,
+    "subtopic": "Средства ориентирования на дороге",
+    "es": "En una línea de balizas luminosas del pavimento que restringe los cambios de carril, ¿qué color permite cruzarla si se cumplen las demás normas?",
+    "ru": "Световые элементы в покрытии ограничивают перестроения. При каком цвете можно пересекать их линию, если остальные правила соблюдены?",
+    "options": [
+      "Naranja.",
+      "Verde.",
+      "Rojo."
+    ],
+    "optionsRu": [
+      "Оранжевый.",
+      "Зелёный.",
+      "Красный."
+    ],
+    "explanation": "Пересекать линию таких световых элементов можно только при зелёном свете. Оранжевый и красный этого не разрешают.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.4, 1.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-green-studs.svg",
+      "alt": "Три примера цвета огней в покрытии крупным планом.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-green-studs.svg",
+      "alt": "Три примера цвета огней в покрытии крупным планом."
+    }
+  },
+  {
+    "id": "signal020-bridge-parapet",
+    "chapter": 8,
+    "subtopic": "Удерживающие устройства",
+    "es": "¿Cómo se llama el sistema de contención que protege el borde del tablero de un puente?",
+    "ru": "Как называется удерживающее ограждение на краю мостового полотна?",
+    "options": [
+      "Un pretil.",
+      "Un hito de vértice.",
+      "Un jalón de nieve."
+    ],
+    "optionsRu": [
+      "Парапет.",
+      "Указатель разделения потоков.",
+      "Снеговая веха."
+    ],
+    "explanation": "Мостовое ограждение защищает от съезда за край моста. Такие ограждения также применяют на других подобных сооружениях.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.2, 2.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-bridge-parapet.svg",
+      "alt": "Ограждение вдоль края моста над водой.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-bridge-parapet.svg",
+      "alt": "Ограждение вдоль края моста над водой."
+    }
+  },
+  {
+    "id": "signal020-motorcyclist-barrier",
+    "chapter": 8,
+    "subtopic": "Удерживающие устройства",
+    "es": "¿A quién protege específicamente la pantalla inferior añadida a la barrera de la imagen?",
+    "ru": "Кого специально защищает нижний экран, установленный под дорожным ограждением на рисунке?",
+    "options": [
+      "A los usuarios de vehículos de dos ruedas.",
+      "A los conductores de autobuses.",
+      "A los conductores de maquinaria agrícola."
+    ],
+    "optionsRu": [
+      "Пользователей двухколёсного транспорта.",
+      "Водителей автобусов.",
+      "Водителей сельскохозяйственной техники."
+    ],
+    "explanation": "Нижний экран ограждения защищает людей на двухколёсных транспортных средствах, в частности мотоциклистов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.2, 3.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-motorcyclist-barrier.svg",
+      "alt": "Под металлическим барьером закреплён сплошной нижний экран.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-motorcyclist-barrier.svg",
+      "alt": "Под металлическим барьером закреплён сплошной нижний экран."
+    }
+  },
+  {
+    "id": "signal020-impact-cushion",
+    "chapter": 8,
+    "subtopic": "Удерживающие устройства",
+    "es": "¿Qué función tiene el dispositivo situado al inicio de esta bifurcación?",
+    "ru": "Для чего служит чёрно-жёлтое устройство в начале развилки на рисунке?",
+    "options": [
+      "Separar los sentidos en un carril reversible.",
+      "Indicar qué ramal tiene prioridad.",
+      "Contener el vehículo que impacte contra el dispositivo."
+    ],
+    "optionsRu": [
+      "Разделять направления движения на реверсивной полосе.",
+      "Указывать, у какой ветви дороги преимущество.",
+      "Удержать машину при столкновении с устройством."
+    ],
+    "explanation": "В начале развилки установлен гаситель удара. Он рассчитан на удержание транспортного средства при столкновении с ним.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.2, 4.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-impact-cushion.svg",
+      "alt": "Многосекционное устройство с чёрно-жёлтым торцом на развилке.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-impact-cushion.svg",
+      "alt": "Многосекционное устройство с чёрно-жёлтым торцом на развилке."
+    }
+  },
+  {
+    "id": "signal020-agent-other",
+    "chapter": 8,
+    "subtopic": "Сигналы регулировщиков",
+    "es": "Ante un derrumbe, un agente le da una indicación clara con un gesto distinto de los habituales. ¿Puede emplearlo si la situación lo exige?",
+    "ru": "Из-за обвала регулировщик даёт вам понятное указание нестандартным жестом. Вправе ли он так поступить, если обстановка этого требует?",
+    "options": [
+      "Solo si lo acompaña de un silbido.",
+      "Sí, si la indicación es clara.",
+      "No, solo puede utilizar las señales habituales."
+    ],
+    "optionsRu": [
+      "Только одновременно со свистком.",
+      "Да, если указание однозначно.",
+      "Нет, он обязан ограничиться стандартными сигналами."
+    ],
+    "explanation": "Если этого требуют обстоятельства, регулировщик может дать другое ясно выраженное указание.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
+    "article": "RGC, anexo I, 1.1.f",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяются условия применения нестандартного жеста. Конкретное движение руки не задано."
+    }
+  },
+  {
+    "id": "signal020-agent-line",
+    "chapter": 8,
+    "subtopic": "Сигналы регулировщиков",
+    "es": "Fuera de una intersección, un agente levanta el brazo verticalmente. Puede parar con seguridad y hay una línea de detención antes del agente. Si no le indica otro lugar, ¿dónde debe detenerse?",
+    "ru": "Вне перекрёстка регулировщик поднял руку вертикально. Перед ним есть стоп-линия, остановиться безопасно. Где нужно остановиться, если он не указал другое место?",
+    "options": [
+      "Después de la línea, a mitad de camino entre esta y el agente.",
+      "Junto al agente, rebasando la línea.",
+      "Antes de la línea de detención."
+    ],
+    "optionsRu": [
+      "За стоп-линией, посередине между ней и регулировщиком.",
+      "У регулировщика, проехав за линию.",
+      "Перед стоп-линией."
+    ],
+    "explanation": "При таком жесте остановитесь перед ближайшей стоп-линией. Если её нет, вне перекрёстка останавливаются непосредственно перед регулировщиком. Затем он может указать другое место.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
+    "article": "RGC, anexo I, 1.1.a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-agent-line.svg",
+      "alt": "Сотрудник с поднятой рукой, перед ним поперечная белая линия.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-agent-line.svg",
+      "alt": "Сотрудник с поднятой рукой, перед ним поперечная белая линия."
+    }
+  },
+  {
+    "id": "signal020-patrol-flash",
+    "chapter": 8,
+    "subtopic": "Сигналы регулировщиков",
+    "es": "Desde el vehículo policial que le sigue, un agente le dirige una luz roja intermitente hacia delante. Hay espacio seguro a la derecha. ¿Dónde debe detener su turismo?",
+    "ru": "Из следующей за вами полицейской машины сотрудник направляет вперёд мигающий красный свет. Справа есть безопасное место. Где остановить автомобиль?",
+    "options": [
+      "A la izquierda, delante del vehículo policial.",
+      "A la derecha, después de dejar que le adelante.",
+      "A la derecha, delante del vehículo policial."
+    ],
+    "optionsRu": [
+      "Слева перед полицейской машиной.",
+      "Справа, пропустив полицейскую машину вперёд.",
+      "Справа перед полицейской машиной."
+    ],
+    "explanation": "Остановитесь справа впереди полицейской машины там, где это не создаст дополнительных помех или опасности. Следуйте указаниям сотрудника по громкоговорителю.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
+    "article": "RGC, anexo I, 1.2.e",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-patrol-flash.svg",
+      "alt": "Вид сверху. За легковым автомобилем едет полицейская машина с мигающим красным огнём впереди.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-patrol-flash.svg",
+      "alt": "Вид сверху. За легковым автомобилем едет полицейская машина с мигающим красным огнём впереди."
+    }
+  },
+  {
+    "id": "signal020-auxiliary-event",
+    "chapter": 8,
+    "subtopic": "Сигналы регулировщиков",
+    "es": "En una actividad no deportiva en la vía pública, ¿puede un auxiliar habilitado encargado de la seguridad usar una bandera amarilla para advertir de un peligro?",
+    "ru": "Вправе ли уполномоченный помощник, отвечающий за безопасность на неспортивном мероприятии на дороге, предупредить об опасности жёлтым флагом?",
+    "options": [
+      "Sí, también en actividades no deportivas.",
+      "No, solo en competiciones deportivas.",
+      "No, solo en marchas ciclistas."
+    ],
+    "optionsRu": [
+      "Да, в том числе на неспортивных мероприятиях.",
+      "Нет, только на спортивных соревнованиях.",
+      "Нет, только на велопробегах."
+    ],
+    "explanation": "Использовать жёлтый флаг могут и уполномоченные помощники, обеспечивающие порядок, контроль или безопасность. Это допускается и на неспортивных мероприятиях.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1",
+    "article": "RGC, anexo I, 1.2.c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны полномочия помощника и вид мероприятия. Цвет флага задан."
+    }
+  },
+  {
+    "id": "signal020-pedestrian-phase",
+    "chapter": 8,
+    "subtopic": "Светофоры",
+    "es": "En un paso con semáforo para peatones, ¿qué luz debe preceder, como norma general, al amarillo intermitente para vehículos?",
+    "ru": "На переходе с отдельным пешеходным светофором какой сигнал по общему правилу должен предшествовать мигающему жёлтому на светофоре для водителей?",
+    "options": [
+      "La verde fija.",
+      "La roja fija.",
+      "La amarilla fija."
+    ],
+    "optionsRu": [
+      "Постоянный зелёный.",
+      "Постоянный красный.",
+      "Постоянный жёлтый."
+    ],
+    "explanation": "По общему правилу перед мигающим жёлтым для машин должен гореть постоянный красный. Мигающий жёлтый для машин не должен совпадать с постоянным зелёным для пешеходов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A4",
+    "article": "RGC, anexo I, 4.2.d",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется последовательность фаз. Один кадр не передаёт смену сигналов."
+    }
+  },
+  {
+    "id": "signal020-closure-red",
+    "chapter": 8,
+    "subtopic": "Ограждающие устройства",
+    "es": "De noche ve luces rojas fijas en un dispositivo delimitador de obras. ¿Qué indican respecto a esa calzada?",
+    "ru": "Ночью вы видите постоянные красные огни на ограждении места дорожных работ. Что они означают для этой проезжей части?",
+    "options": [
+      "La calzada está totalmente cerrada al tráfico.",
+      "Solo está cerrado el arcén.",
+      "Se permite el paso por turnos."
+    ],
+    "optionsRu": [
+      "Проезжая часть полностью закрыта для движения.",
+      "Закрыта только обочина.",
+      "Разрешён поочерёдный проезд."
+    ],
+    "explanation": "Постоянный красный огонь именно в составе такого ограждения означает полное закрытие проезжей части. У красного индикатора специальной системы для тумана другое назначение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A3",
+    "article": "RGC, anexo I, 3.1.1, 5.º",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-closure-red.svg",
+      "alt": "У дорожного ограждения в темноте видны постоянные красные огни.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-closure-red.svg",
+      "alt": "У дорожного ограждения в темноте видны постоянные красные огни."
+    }
+  },
+  {
+    "id": "signal020-lane-normal-priority",
+    "chapter": 8,
+    "subtopic": "Светофоры",
+    "es": "Una flecha verde hacia abajo permite usar su carril. En el cruce no hay agente ni señal o marca que regule la prioridad. ¿Qué regla se aplica?",
+    "ru": "Зелёная стрелка вниз разрешает ехать по вашей полосе. На перекрёстке нет регулировщика, знаков, сигналов или разметки, определяющих очерёдность проезда. Как поступить?",
+    "options": [
+      "Pasar primero por tener la flecha verde.",
+      "Aplicar las normas generales de prioridad.",
+      "Ceder siempre a todos los vehículos de la otra vía."
+    ],
+    "optionsRu": [
+      "Проехать первым благодаря зелёной стрелке.",
+      "Применить общие правила приоритета.",
+      "Всегда уступать всем на пересекаемой дороге."
+    ],
+    "explanation": "Стрелка разрешает пользоваться полосой и сама по себе не даёт преимущества. Если очерёдность не регулируется отдельно, действуют общие правила приоритета.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A4",
+    "article": "RGC, anexo I, 4.3.b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-lane-normal-priority.svg",
+      "alt": "Над полосой видна направленная вниз зелёная стрелка.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-lane-normal-priority.svg",
+      "alt": "Над полосой видна направленная вниз зелёная стрелка."
+    }
+  },
+  {
+    "id": "signal020-taxi-white",
+    "chapter": 8,
+    "subtopic": "Светофоры",
+    "es": "Un taxi circula legalmente por un carril reservado a autobuses y taxis. El semáforo de ese carril muestra una franja blanca vertical fija sobre fondo circular negro. ¿Qué permite al taxista?",
+    "ru": "Такси законно движется по полосе для автобусов и такси. На светофоре этой полосы горит постоянная вертикальная белая полоса на круглом чёрном фоне. Что разрешено таксисту?",
+    "options": [
+      "Nada, la indicación solo sirve para autobuses.",
+      "Girar solo a la izquierda.",
+      "Seguir de frente."
+    ],
+    "optionsRu": [
+      "Ничего, сигнал действует только на автобусы.",
+      "Повернуть только налево.",
+      "Продолжить движение прямо."
+    ],
+    "explanation": "На выделенной полосе этот светофор относится к движущимся по ней транспортным средствам, включая допущенное сюда такси. Постоянная вертикальная белая полоса разрешает ехать прямо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A4",
+    "article": "RGC, anexo I, 4.4.2.b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.41.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/signal020-taxi-white.svg",
+      "alt": "Круглый чёрный сигнал с вертикальной белой полосой над полосой BUS TAXI.",
+      "solution": false
+    },
+    "artworkRevision": "0.41.0",
+    "visualReview": {
+      "src": "figures/signal020-taxi-white.svg",
+      "alt": "Круглый чёрный сигнал с вертикальной белой полосой над полосой BUS TAXI."
+    }
   }
 ];

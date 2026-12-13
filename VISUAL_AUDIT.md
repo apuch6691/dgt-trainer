@@ -1271,3 +1271,38 @@
 | `vertical-019-s-105e` | [Синий щит. Зелёная стойка с буквами EV и вилкой.](figures/catalog-s-105e.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
 | `vertical-019-s-105f` | [Синий щит. Три символа, буквы GLP и EV.](figures/catalog-s-105f.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
 | `vertical-019-s-106` | [Синий щит. Два белых поля с инструментом и колонкой.](figures/catalog-s-106.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+
+## 0.41.0 · Ограждения, ориентиры и управление движением
+
+13.12.2026 · 28 индивидуальных решений главы 9. У входящих черновиков отсутствовали схемы. Созданы 25 авторских цветных SVG проекта 400 × 225. Ещё в трёх заданиях достаточно условий. Положение щитов, цвета, отличия ограждающих и направляющих элементов, назначение сигналов сопоставлены с приложением I RGC. Рисунки передают исходное положение, без выделения ключа. Для световых элементов покрытия показаны три независимых образца. В Chrome уточнено положение постоянных щитов вне траектории поворота и углублений рядом с краевой линией. Все прежние адреса сохранены. Всего у 415 вопросов есть изображения, используются 401 уникальный файл.
+
+| ID | Иллюстрация или причина отсутствия | Сверка BOE |
+|---|---|---|
+| `signal020-fixed` | [Секция из чередующихся красных и белых блоков.](figures/signal020-fixed.svg) | [RGC, anexo I, 3.1.1, 1.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_3.png) |
+| `signal020-mobile` | [Поперечная красно-белая планка на въезде.](figures/signal020-mobile.svg) | [RGC, anexo I, 3.1.1, 2.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_3.png) |
+| `signal020-temporary-panel` | [На белом щите четыре красных угла вершинами влево.](figures/signal020-temporary-panel.svg) | [RGC, anexo I, 3.1.1, 3.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_3.png) |
+| `signal020-yellow-lights` | [Ряд оградительных стоек с жёлтыми огнями.](figures/signal020-yellow-lights.svg) | [RGC, anexo I, 3.1.1, 6.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_3.png) |
+| `signal020-vertex` | [Зелёный полукруглый указатель с белыми треугольниками.](figures/signal020-vertex.svg) | [RGC, anexo I, 3.1.2, 1.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-edge` | [Белые столбики с чёрными вставками по обе стороны дороги.](figures/signal020-edge.svg) | [RGC, anexo I, 3.1.2, 2.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-curve-panels` | [Белые углы на синих щитах у изгиба дороги.](figures/signal020-curve-panels.svg) | [RGC, anexo I, 3.1.2, 3.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-road-studs` | [Небольшие световозвращатели на покрытии ночью.](figures/signal020-road-studs.svg) | [RGC, anexo I, 3.1.2, 4.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-vertical-panels` | [Щиты с белыми и синими полосами у портала тоннеля.](figures/signal020-vertical-panels.svg) | [RGC, anexo I, 3.1.2, 6.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-cylinders` | [Зелёные цилиндры с белыми полосами у развилки.](figures/signal020-cylinders.svg) | [RGC, anexo I, 3.1.2, 7.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_4.png) |
+| `signal020-fog-amber` | [У дороги в тумане устройство с янтарным световым полем.](figures/signal020-fog-amber.svg) | [RGC, anexo I, 3.1.2, 8.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_5.png) |
+| `signal020-fog-red` | [У дороги в тумане устройство с красным световым полем.](figures/signal020-fog-red.svg) | [RGC, anexo I, 3.1.2, 8.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_5.png) |
+| `signal020-snow-poles` | [Красно-белые вехи над слоем снега.](figures/signal020-snow-poles.svg) | [RGC, anexo I, 3.1.2, 9.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_5.png) |
+| `signal020-rumble` | [У кромки покрытия виден ряд коротких углублений.](figures/signal020-rumble.svg) | [RGC, anexo I, 3.1.2, 10.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_5.png) |
+| `signal020-windsock` | [Полосатый тканевый конус на мачте у дороги.](figures/signal020-windsock.svg) | [RGC, anexo I, 3.1.3, 1.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_6.png) |
+| `signal020-clearance` | [Красно-белая рама перед проездом под мостом.](figures/signal020-clearance.svg) | [RGC, anexo I, 3.1.3, 2.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_6.png) |
+| `signal020-green-studs` | [Три примера цвета огней в покрытии крупным планом.](figures/signal020-green-studs.svg) | [RGC, anexo I, 3.1.4, 1.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_7.png) |
+| `signal020-bridge-parapet` | [Ограждение вдоль края моста над водой.](figures/signal020-bridge-parapet.svg) | [RGC, anexo I, 3.2, 2.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_8.png) |
+| `signal020-motorcyclist-barrier` | [Под металлическим барьером закреплён сплошной нижний экран.](figures/signal020-motorcyclist-barrier.svg) | [RGC, anexo I, 3.2, 3.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_8.png) |
+| `signal020-impact-cushion` | [Многосекционное устройство с чёрно-жёлтым торцом на развилке.](figures/signal020-impact-cushion.svg) | [RGC, anexo I, 3.2, 4.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_8.png) |
+| `signal020-agent-other` | Проверяются условия применения нестандартного жеста. Конкретное движение руки не задано. | [RGC, anexo I, 1.1.f](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1) |
+| `signal020-agent-line` | [Сотрудник с поднятой рукой, перед ним поперечная белая линия.](figures/signal020-agent-line.svg) | [RGC, anexo I, 1.1.a](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_1.png) |
+| `signal020-patrol-flash` | [Вид сверху. За легковым автомобилем едет полицейская машина с мигающим красным огнём впереди.](figures/signal020-patrol-flash.svg) | [RGC, anexo I, 1.2.e](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_2.png) |
+| `signal020-auxiliary-event` | Важны полномочия помощника и вид мероприятия. Цвет флага задан. | [RGC, anexo I, 1.2.c](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A1) |
+| `signal020-pedestrian-phase` | Проверяется последовательность фаз. Один кадр не передаёт смену сигналов. | [RGC, anexo I, 4.2.d](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A4) |
+| `signal020-closure-red` | [У дорожного ограждения в темноте видны постоянные красные огни.](figures/signal020-closure-red.svg) | [RGC, anexo I, 3.1.1, 5.º](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_3.png) |
+| `signal020-lane-normal-priority` | [Над полосой видна направленная вниз зелёная стрелка.](figures/signal020-lane-normal-priority.svg) | [RGC, anexo I, 4.3.b](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_11.png) |
+| `signal020-taxi-white` | [Круглый чёрный сигнал с вертикальной белой полосой над полосой BUS TAXI.](figures/signal020-taxi-white.svg) | [RGC, anexo I, 4.4.2.b](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15779007_12.png) |

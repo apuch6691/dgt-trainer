@@ -202,3 +202,23 @@ test('training and mistake feedback show only the Russian explanation for every 
     }
   }
 });
+
+test('leaving a linked question clears its ID after completion or exit and preserves the query', () => {
+  for (const complete of [true,false]) {
+    const {run,button,answers} = openApp();
+    run(`window.location = new URL('https://example.org/dgt/?from=test#' + Q[0].id);
+      globalThis.history = {replaceState(state,title,url) {
+        window.location = new URL(url,window.location);
+      }};
+      openLocation();`);
+    assert.equal(run('items.length'),1);
+    if (complete) {
+      answers[0].onclick();
+      button('next').onclick();
+      button('back').onclick();
+    } else button('exit').onclick();
+    assert.equal(run('window.location.href'),'https://example.org/dgt/?from=test');
+    run('openLocation()');
+    assert.ok(button('exam'));
+  }
+});
