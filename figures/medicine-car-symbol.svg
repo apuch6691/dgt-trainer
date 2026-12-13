@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Фрагмент маркировки на упаковке лекарства. В красном треугольнике на белом фоне изображён чёрный автомобиль.</title>
+
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#e1ecef"/>
+<rect x="70" y="8" width="260" height="209" rx="9" fill="white"/>
+<path d="M200 25L103 193H297Z" fill="white" stroke="#dc172b" stroke-width="12" stroke-linejoin="round"/>
+<g transform="translate(200 150) rotate(0) scale(1.21)"><path d="M-34 10V-6L-28 -11L-21 -31Q-20 -34 -15 -34H15Q20 -34 21 -31L28 -11L34 -6V10H30V16H20V10H-20V16H-30V10Z" fill="#080808"/><path d="M-22 -11L-16 -29H16L22 -11Z" fill="white"/><circle cx="-24" cy="0" r="4" fill="white"/><circle cx="24" cy="0" r="4" fill="white"/></g>
+</svg>

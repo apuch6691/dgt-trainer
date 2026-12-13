@@ -11848,5 +11848,1433 @@ const importedQuestions = [
       "src": "figures/catalog-s-17a.svg",
       "alt": "Белая буква P, зелёный крест, часы и табличка 15 min."
     }
+  },
+  {
+    "id": "risk015-fragmented-sleep",
+    "chapter": 9,
+    "subtopic": "Качество сна",
+    "es": "Un conductor ha pasado ocho horas en la cama, pero ha dormido de forma interrumpida. ¿Cómo puede afectar esto al viaje?",
+    "ru": "Водитель провёл восемь часов в постели, но спал с перерывами. Как это может отразиться на поездке?",
+    "options": [
+      "Puede tener somnolencia durante el día.",
+      "Solo afecta a la conducción nocturna.",
+      "Ocho horas en la cama bastan para mantener la atención."
+    ],
+    "optionsRu": [
+      "Днём может появиться сонливость.",
+      "Это влияет только на ночное вождение.",
+      "Восьми часов в постели достаточно для сохранения внимания."
+    ],
+    "explanation": "Прерывистый сон может не обеспечить полноценного восстановления даже при достаточном времени в постели.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Учебный материал · El sueño fragmentado",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-shift-change",
+    "chapter": 9,
+    "subtopic": "Смена режима сна",
+    "es": "Un conductor acaba de pasar del turno de día al de noche. ¿Qué debe tener en cuenta al volver a casa?",
+    "ru": "Водитель перешёл с дневной смены на ночную. Что стоит учесть по дороге домой?",
+    "options": [
+      "El trayecto habitual compensa la falta de descanso.",
+      "El organismo se adapta por completo en la primera noche.",
+      "El cambio de horario puede aumentar la somnolencia."
+    ],
+    "optionsRu": [
+      "Привычный маршрут компенсирует нехватку отдыха.",
+      "Организм полностью адаптируется за первую ночь.",
+      "Смена режима может усилить сонливость."
+    ],
+    "explanation": "Нарушение привычного режима сна и бодрствования может снизить бдительность.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Учебный материал · Cambios en el horario de sueño",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-midafternoon",
+    "chapter": 9,
+    "subtopic": "Суточный ритм",
+    "es": "Según la DGT, ¿en qué franja diurna aparece el sueño con más facilidad?",
+    "ru": "По данным DGT, в какие часы днём чаще возникает сонливость?",
+    "options": [
+      "Entre las 10 y las 12 horas.",
+      "Entre las 14 y las 16 horas.",
+      "Entre las 18 y las 20 horas."
+    ],
+    "optionsRu": [
+      "С 10 до 12 часов.",
+      "С 14 до 16 часов.",
+      "С 18 до 20 часов."
+    ],
+    "explanation": "В начале второй половины дня сонливость может усиливаться вследствие суточного ритма.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Учебный материал · La hora del día · 14–16 h",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-night-window",
+    "chapter": 9,
+    "subtopic": "Суточный ритм",
+    "es": "Según la DGT, ¿en qué franja de la noche es más fácil sentir sueño al volante?",
+    "ru": "По данным DGT, в какие часы ночной поездки особенно вероятна сонливость?",
+    "options": [
+      "De las 23:00 a la 1:00.",
+      "De las 3:00 a las 5:00.",
+      "De la 1:00 a las 3:00."
+    ],
+    "optionsRu": [
+      "С 23:00 до 1:00.",
+      "С 3:00 до 5:00.",
+      "С 1:00 до 3:00."
+    ],
+    "explanation": "В предрассветные часы естественная склонность ко сну особенно выражена.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Учебный материал · La hora del día · 3–5 h",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-planned-rest",
+    "chapter": 9,
+    "subtopic": "Профилактические перерывы",
+    "es": "En un viaje largo en coche particular y en condiciones normales, ¿qué pauta de descanso recomienda la DGT?",
+    "ru": "Какие перерывы DGT рекомендует для дальней поездки на личном автомобиле в обычных условиях?",
+    "options": [
+      "Cada tres horas o 300 km, al menos 20 minutos.",
+      "Cada dos horas o 200 km, unos cinco minutos.",
+      "Cada dos horas o 200 km, al menos 20–30 minutos."
+    ],
+    "optionsRu": [
+      "Каждые три часа или 300 км, минимум на 20 минут.",
+      "Каждые два часа или 200 км, примерно на пять минут.",
+      "Каждые два часа или 200 км, минимум на 20–30 минут."
+    ],
+    "explanation": "DGT советует прерывать поездку каждые два часа или 200 км, смотря что наступит раньше, и отдыхать хотя бы 20–30 минут. При сонливости остановитесь раньше в безопасном месте.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Pausas · 2 h o 200 km",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-earlier-rest",
+    "chapter": 9,
+    "subtopic": "Перерывы в сложных условиях",
+    "es": "Si una ruta larga transcurre con niebla y de noche, ¿cómo conviene adaptar las pausas previstas?",
+    "ru": "Если длительная поездка проходит ночью и в тумане, как лучше изменить запланированные перерывы?",
+    "options": [
+      "Espaciarlas más si hay poco tráfico.",
+      "Conservar la misma frecuencia que de día con buen tiempo.",
+      "Hacerlas con mayor frecuencia."
+    ],
+    "optionsRu": [
+      "Увеличить интервалы, если машин мало.",
+      "Делать перерывы так же часто, как днём в хорошую погоду.",
+      "Делать их чаще."
+    ],
+    "explanation": "Сложные условия требуют дополнительных усилий, поэтому план отдыха следует адаптировать.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Pausas · noche o niebla",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-heavy-meal",
+    "chapter": 9,
+    "subtopic": "Питание перед поездкой",
+    "es": "Antes de conducir varias horas, ¿qué hábito alimentario es menos aconsejable?",
+    "ru": "Какой пищевой привычки лучше избегать перед многочасовой поездкой?",
+    "options": [
+      "Tomar una comida muy abundante.",
+      "Elegir una comida ligera.",
+      "Repartir las comidas en cantidades moderadas."
+    ],
+    "optionsRu": [
+      "Очень обильно поесть.",
+      "Выбрать лёгкую пищу.",
+      "Распределить питание на умеренные порции."
+    ],
+    "explanation": "Обильная еда может усилить сонливость.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Comidas copiosas",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-caffeine-rebound",
+    "chapter": 9,
+    "subtopic": "Стимуляторы",
+    "es": "Tras tomar café para combatir el sueño, ¿qué puede esperar un conductor?",
+    "ru": "Чего ожидать водителю, выпившему кофе, чтобы взбодриться?",
+    "options": [
+      "Recuperar la misma capacidad de reacción que tras dormir.",
+      "Compensar el sueño perdido con varias tazas.",
+      "Un efecto temporal, tras el cual puede volver el sueño."
+    ],
+    "optionsRu": [
+      "Такой же реакции, как после сна.",
+      "Возможности восполнить недосып несколькими чашками.",
+      "Временного эффекта, после которого сонливость может вернуться."
+    ],
+    "explanation": "Кофеин может ненадолго взбодрить. Когда его действие ослабевает, сонливость иногда возвращается с ещё большей силой.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Estimulantes · efecto rebote",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-apnea-day",
+    "chapter": 9,
+    "subtopic": "Апноэ сна",
+    "es": "Una persona presenta pausas respiratorias durante el sueño y mucha somnolencia diurna. ¿Qué es prudente hacer antes de conducir?",
+    "ru": "У человека возникают остановки дыхания во сне и выраженная дневная сонливость. Что разумно сделать перед вождением?",
+    "options": [
+      "Conducir solo por carreteras conocidas.",
+      "No conducir con sueño y consultar al médico.",
+      "Reducir las pausas para mantener la concentración."
+    ],
+    "optionsRu": [
+      "Ездить только по знакомым дорогам.",
+      "Не садиться за руль при сонливости и обратиться к врачу.",
+      "Сократить перерывы для поддержания внимания."
+    ],
+    "explanation": "Паузы в дыхании могут нарушать сон и вызывать сонливость днём. Обсудите симптомы с врачом до поездки.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Síndrome de apnea obstructiva del sueño",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-heat-cabin",
+    "chapter": 9,
+    "subtopic": "Микроклимат",
+    "es": "En un habitáculo excesivamente caluroso, ¿qué medida ayuda a prevenir la somnolencia?",
+    "ru": "Какая мера помогает предотвратить сонливость в слишком жарком салоне?",
+    "options": [
+      "Mantener cerradas las entradas de aire durante todo el viaje.",
+      "Ventilar y mantener una temperatura confortable.",
+      "Mantener el calor para evitar cambios de temperatura."
+    ],
+    "optionsRu": [
+      "Всю поездку держать воздуховоды закрытыми.",
+      "Проветривать салон и поддерживать комфортную температуру.",
+      "Сохранять жару, чтобы избежать перепадов температуры."
+    ],
+    "explanation": "Душный и перегретый салон может способствовать снижению бодрости.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+    "article": "Рекомендация · Ventilación del habitáculo",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-prior-exertion",
+    "chapter": 9,
+    "subtopic": "Утомление до поездки",
+    "es": "Después de realizar un trabajo físico agotador, ¿qué conviene hacer antes de un trayecto largo?",
+    "ru": "Что рекомендуется сделать перед длительной поездкой после изнурительной физической работы?",
+    "options": [
+      "Empezar el viaje y hacer más corta la primera pausa.",
+      "Comenzar de inmediato y descansar al llegar.",
+      "Descansar antes de iniciar la marcha."
+    ],
+    "optionsRu": [
+      "Выехать и сократить первый перерыв.",
+      "Сразу выехать и отдохнуть по прибытии.",
+      "Отдохнуть до начала движения."
+    ],
+    "explanation": "Утомление, накопленное до поездки, также влияет на безопасность вождения.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Рекомендация · Factores del conductor · actividades previas",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-novice-effort",
+    "chapter": 9,
+    "subtopic": "Опыт и утомление",
+    "es": "¿Por qué un conductor novel puede fatigarse antes que uno experimentado en un recorrido semejante?",
+    "ru": "Почему начинающий водитель может утомиться раньше опытного на аналогичном маршруте?",
+    "options": [
+      "Porque suele realizar más tareas de forma automática.",
+      "Porque dedica menos atención consciente a cada maniobra.",
+      "Porque debe concentrarse en tareas que aún no ha automatizado."
+    ],
+    "optionsRu": [
+      "Обычно он выполняет больше действий автоматически.",
+      "Он уделяет меньше внимания каждому манёвру.",
+      "Ему нужно сосредоточиться на действиях, ещё не доведённых до автоматизма."
+    ],
+    "explanation": "При небольшом опыте многие операции ещё требуют повышенной концентрации.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Учебный материал · Factores del conductor · noveles",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-fatigue-vision",
+    "chapter": 9,
+    "subtopic": "Зрение при утомлении",
+    "es": "Durante una conducción prolongada, ¿qué cambio visual puede ser señal de fatiga?",
+    "ru": "Какое изменение зрения при длительной поездке может свидетельствовать об утомлении?",
+    "options": [
+      "Dificultad para enfocar los objetos.",
+      "Aumento estable de la agudeza visual.",
+      "Mayor facilidad para distinguir detalles lejanos."
+    ],
+    "optionsRu": [
+      "Затруднение фокусировки на предметах.",
+      "Устойчивое повышение остроты зрения.",
+      "Улучшение различения удалённых деталей."
+    ],
+    "explanation": "Усталость может ухудшить фокусировку и чёткость зрения.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Учебный материал · Visión · enfoque",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-fatigue-movement",
+    "chapter": 9,
+    "subtopic": "Координация",
+    "es": "¿Qué alteración de los movimientos puede producir la fatiga al volante?",
+    "ru": "Как утомление за рулём может повлиять на движения водителя?",
+    "options": [
+      "Correcciones más precisas del volante.",
+      "Mayor coordinación de brazos y piernas.",
+      "Menor precisión en las maniobras."
+    ],
+    "optionsRu": [
+      "Более точные движения рулём.",
+      "Улучшение координации рук и ног.",
+      "Снижение точности манёвров."
+    ],
+    "explanation": "При утомлении движения становятся медленнее и менее точными, например при работе рулём.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Учебный материал · Movimientos · precisión",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-fatigue-hearing",
+    "chapter": 9,
+    "subtopic": "Слуховое восприятие",
+    "es": "¿Cómo puede afectar la fatiga a la percepción de un aviso acústico en la carretera?",
+    "ru": "Как усталость может повлиять на восприятие звукового сигнала на дороге?",
+    "options": [
+      "Puede disminuir la sensibilidad auditiva.",
+      "Solo se ve afectada la percepción visual.",
+      "Mejora la capacidad de distinguir el aviso del ruido de fondo."
+    ],
+    "optionsRu": [
+      "Слуховая чувствительность может снизиться.",
+      "Меняется только зрительное восприятие.",
+      "Становится легче различать сигнал на фоне шума."
+    ],
+    "explanation": "При утомлении водитель может не заметить часть звуков, в том числе сигнал другого автомобиля.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Учебный материал · Sensibilidad auditiva",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-fatigue-risk",
+    "chapter": 9,
+    "subtopic": "Оценка риска",
+    "es": "¿Cómo puede cambiar la valoración del riesgo cuando el conductor está fatigado?",
+    "ru": "Как может измениться оценка риска у утомлённого водителя?",
+    "options": [
+      "Puede aceptar maniobras que normalmente consideraría peligrosas.",
+      "Distingue mejor qué maniobras son peligrosas.",
+      "Conserva su criterio aunque reaccione más despacio."
+    ],
+    "optionsRu": [
+      "Он может решиться на манёвры, которые обычно считал бы опасными.",
+      "Он лучше различает, какие манёвры опасны.",
+      "Даже при замедленной реакции его оценка остаётся прежней."
+    ],
+    "explanation": "Утомление способно ухудшать самоконтроль и критическую оценку решений.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/conducir-con-fatiga/",
+    "article": "Учебный материал · Conducta · asunción de riesgos",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-stress-time",
+    "chapter": 9,
+    "subtopic": "Планирование времени",
+    "es": "Para reducir el estrés habitual en el trayecto al trabajo, ¿qué medida es aconsejable?",
+    "ru": "Какую меру рекомендуется принять для снижения постоянного стресса по дороге на работу?",
+    "options": [
+      "Calcular la salida sin margen para imprevistos.",
+      "Salir con un margen de tiempo razonable.",
+      "Recuperar los retrasos acelerando entre cruces."
+    ],
+    "optionsRu": [
+      "Рассчитывать выезд без запаса на непредвиденные обстоятельства.",
+      "Выезжать с разумным запасом времени.",
+      "Компенсировать опоздания ускорением между перекрёстками."
+    ],
+    "explanation": "Запас времени помогает справиться с неожиданными задержками без спешки.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-estres",
+    "article": "Рекомендация · Prevención del estrés · tiempo de salida",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-stress-impulse",
+    "chapter": 9,
+    "subtopic": "Эмоциональная саморегуляция",
+    "es": "¿Cómo puede reaccionar un conductor sometido a mucho estrés ante una pequeña demora?",
+    "ru": "Как водитель в состоянии сильного стресса может отреагировать на небольшую задержку?",
+    "options": [
+      "Puede responder de forma impulsiva y agresiva.",
+      "El estrés le ayuda a conservar la calma en el atasco.",
+      "El enfado mejora su capacidad de anticipar riesgos."
+    ],
+    "optionsRu": [
+      "Может отреагировать импульсивно и агрессивно.",
+      "Стресс помогает ему сохранять спокойствие в пробке.",
+      "Раздражение помогает ему лучше предвидеть опасности."
+    ],
+    "explanation": "Сильный стресс может нарушать самоконтроль и способствовать агрессивному поведению.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-estres",
+    "article": "Учебный материал · Estrés · impulsividad",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-stress-critical",
+    "chapter": 9,
+    "subtopic": "Сильный стресс",
+    "es": "Si una situación personal provoca un estrés tan intenso que cuesta concentrarse, ¿qué es preferible?",
+    "ru": "Если личная ситуация вызывает настолько сильный стресс, что трудно сосредоточиться, что предпочтительнее?",
+    "options": [
+      "Aplazar la conducción si es posible.",
+      "Conducir para intentar olvidar el problema.",
+      "Escoger una ruta más exigente para mantener la atención."
+    ],
+    "optionsRu": [
+      "По возможности отложить поездку за рулём.",
+      "Сесть за руль, чтобы забыть о проблеме.",
+      "Выбрать более сложный маршрут для поддержания внимания."
+    ],
+    "explanation": "При выраженном стрессе разумно отказаться от управления до восстановления способности концентрироваться.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-estres",
+    "article": "Рекомендация · Fase crítica del estrés",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется состояние водителя или мера профилактики. Геометрия дороги на ответ не влияет."
+    }
+  },
+  {
+    "id": "risk015-familiar-road",
+    "chapter": 9,
+    "subtopic": "Знакомый маршрут",
+    "es": "En una carretera que recorre a diario, ¿qué riesgo específico debe evitar el conductor?",
+    "ru": "Какого риска следует избегать водителю на дороге, по которой он ездит ежедневно?",
+    "options": [
+      "Prestar menos atención por conocer bien la vía.",
+      "Aumentar la vigilancia de los cruces conocidos.",
+      "Prever la presencia de usuarios habituales."
+    ],
+    "optionsRu": [
+      "Снизить внимание из-за хорошего знания дороги.",
+      "Повышения бдительности на знакомых перекрёстках.",
+      "Ожидания появления привычных участников движения."
+    ],
+    "explanation": "Знакомая обстановка может создавать ложное ощущение безопасности.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Учебный материал · Factores externos · vías familiares",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-radio-passenger",
+    "chapter": 9,
+    "subtopic": "Управление оборудованием",
+    "es": "Si viaja acompañado y desea buscar otra emisora de radio, ¿qué opción reduce la distracción?",
+    "ru": "Водитель едет с пассажиром и хочет сменить радиостанцию. Как меньше отвлекаться от дороги?",
+    "options": [
+      "Mirar la pantalla durante varios segundos seguidos.",
+      "Buscarla personalmente mientras circula.",
+      "Pedir al acompañante que la seleccione."
+    ],
+    "optionsRu": [
+      "Несколько секунд подряд смотреть на экран.",
+      "Искать станцию самостоятельно в движении.",
+      "Попросить пассажира выбрать станцию."
+    ],
+    "explanation": "Передача второстепенной задачи пассажиру помогает сохранить внимание на дороге.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Рекомендация · Manejo de la radio",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-handsfree-attention",
+    "chapter": 9,
+    "subtopic": "Когнитивное отвлечение",
+    "es": "Una conversación telefónica por manos libres, ¿puede afectar a la conducción aunque no se toque el teléfono?",
+    "ru": "Может ли разговор по громкой связи повлиять на вождение, даже если водитель не касается телефона?",
+    "options": [
+      "Sí, la conversación puede restar atención al tráfico.",
+      "No, si la llamada se inicia antes de arrancar.",
+      "No, porque ambas manos quedan disponibles."
+    ],
+    "optionsRu": [
+      "Да, разговор может отвлекать от дорожной обстановки.",
+      "Нет, если разговор начался ещё до поездки.",
+      "Нет, поскольку обе руки свободны."
+    ],
+    "explanation": "Даже со свободными руками водитель может пропустить важный сигнал, пока обдумывает разговор. DGT рекомендует воздерживаться от звонков за рулём.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Рекомендация · Teléfono móvil · manos libres",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-rubberneck",
+    "chapter": 9,
+    "subtopic": "Отвлечение при ДТП",
+    "es": "Al pasar por un accidente ya atendido y sin necesidad de intervenir, ¿qué conducta debe evitarse?",
+    "ru": "Проезжая мимо ДТП, где помощь уже оказывается и вмешательство не требуется, чего следует избегать?",
+    "options": [
+      "Mantener la atención en la trayectoria.",
+      "Desviar la mirada para observar los daños.",
+      "Respetar las indicaciones de los agentes."
+    ],
+    "optionsRu": [
+      "Следить за собственной траекторией.",
+      "Отводить взгляд, чтобы рассмотреть повреждения.",
+      "Выполнять указания регулировщиков."
+    ],
+    "explanation": "Разглядывание чужого ДТП отвлекает от управления и может привести к новому происшествию.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Рекомендация · Buscar objetos · accidentes",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-glovebox",
+    "chapter": 9,
+    "subtopic": "Поиск предметов",
+    "es": "Necesita buscar un objeto en la guantera durante un desplazamiento. Si viaja solo, ¿qué es más seguro?",
+    "ru": "Во время поездки нужно найти предмет в бардачке. Что безопаснее, если водитель едет один?",
+    "options": [
+      "Buscarlo al tacto en un tramo recto.",
+      "Buscarlo mientras avanza lentamente.",
+      "Buscarlo tras estacionar en un lugar adecuado."
+    ],
+    "optionsRu": [
+      "Искать на ощупь на прямом участке.",
+      "Искать при медленном движении.",
+      "Искать его после парковки в подходящем месте."
+    ],
+    "explanation": "Поиск предметов отвлекает взгляд и руки от управления.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Рекомендация · Buscar objetos · guantera",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-eating-moving",
+    "chapter": 9,
+    "subtopic": "Приём пищи",
+    "es": "¿Cuándo es preferible comer un bocadillo durante un viaje por carretera?",
+    "ru": "Когда предпочтительнее съесть бутерброд во время поездки?",
+    "options": [
+      "Mientras se circula por un tramo recto.",
+      "Durante una pausa en un lugar adecuado.",
+      "Al atravesar una retención en movimiento."
+    ],
+    "optionsRu": [
+      "При движении по прямому участку.",
+      "Во время перерыва в подходящем месте.",
+      "При движении в заторе."
+    ],
+    "explanation": "Приём пищи в движении может отвлекать и ограничивать действия водителя.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/distracciones-al-conducir/",
+    "article": "Рекомендация · Comer o beber dentro del vehículo",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Выбор зависит от того, чем занят водитель. Положение машин несущественно."
+    }
+  },
+  {
+    "id": "risk015-dose-change",
+    "chapter": 9,
+    "subtopic": "Изменение дозы лекарства",
+    "es": "El médico le ha aumentado la dosis de un medicamento. ¿Qué precaución recomienda la DGT?",
+    "ru": "Врач увеличил дозу лекарства. Какую меру предосторожности рекомендует DGT?",
+    "options": [
+      "Suponer que los efectos serán idénticos a los de la dosis anterior.",
+      "Evitar conducir al cambiar la dosis y consultar las dudas.",
+      "Conducir normalmente porque ya conoce el medicamento."
+    ],
+    "optionsRu": [
+      "Считать эффекты полностью одинаковыми с прежней дозой.",
+      "Воздержаться от вождения при смене дозы и уточнить возможные риски у специалиста.",
+      "Ездить как обычно, поскольку лекарство уже знакомо."
+    ],
+    "explanation": "При изменении дозы побочные эффекты могут усилиться. DGT советует временно воздержаться от вождения и уточнить возможные последствия у врача или фармацевта.",
+    "source": "https://revista.dgt.es/es/salud-vial/2021/0408-Interactuacion-medicamentos.shtml",
+    "article": "Рекомендация · Cambios de dosis",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется влияние вещества на водителя, без распознавания маркировки."
+    }
+  },
+  {
+    "id": "risk015-otc-effects",
+    "chapter": 9,
+    "subtopic": "Безрецептурные лекарства",
+    "es": "¿Puede un medicamento adquirido sin receta afectar a la capacidad de conducir?",
+    "ru": "Может ли лекарство, приобретённое без рецепта, влиять на способность управлять автомобилем?",
+    "options": [
+      "Sí, incluso a la dosis recomendada.",
+      "Solo si se supera la dosis recomendada.",
+      "No, los medicamentos sin receta carecen de efectos sobre la atención."
+    ],
+    "optionsRu": [
+      "Да, даже при соблюдении рекомендованной дозы.",
+      "Только при превышении рекомендованной дозы.",
+      "Нет, безрецептурные средства не влияют на внимание."
+    ],
+    "explanation": "Отсутствие требования рецепта не гарантирует безопасность при управлении транспортом.",
+    "source": "https://revista.dgt.es/es/salud-vial/2021/0408-Interactuacion-medicamentos.shtml",
+    "article": "Учебный материал · Medicamentos sin receta",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется влияние вещества на водителя, без распознавания маркировки."
+    }
+  },
+  {
+    "id": "risk015-med-pictogram",
+    "chapter": 9,
+    "subtopic": "Маркировка лекарств",
+    "es": "¿Qué significa este símbolo en el envase de un medicamento?",
+    "ru": "Что означает этот символ на упаковке лекарства?",
+    "options": [
+      "Prohíbe automáticamente conducir a cualquier persona que lo tome.",
+      "Indica que el riesgo solo existe si se combina con alcohol.",
+      "Advierte de un posible riesgo y remite a la información del prospecto."
+    ],
+    "optionsRu": [
+      "Автоматически запрещает вождение любому принимающему препарат.",
+      "Указывает на риск только при сочетании лекарства с алкоголем.",
+      "Предупреждает о возможном риске и отсылает к инструкции."
+    ],
+    "explanation": "Символ предупреждает о возможном влиянии лекарства на вождение. Прочитайте инструкцию. Сам по себе знак не устанавливает общего запрета на вождение.",
+    "source": "https://revista.dgt.es/es/salud-vial/2021/0408-Interactuacion-medicamentos.shtml",
+    "article": "Учебный материал · Pictograma de conducción",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/medicine-car-symbol.svg",
+      "alt": "Фрагмент маркировки на упаковке лекарства. В красном треугольнике на белом фоне изображён чёрный автомобиль.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/medicine-car-symbol.svg",
+      "alt": "Фрагмент маркировки на упаковке лекарства. В красном треугольнике на белом фоне изображён чёрный автомобиль."
+    }
+  },
+  {
+    "id": "risk015-alcohol-glare",
+    "chapter": 9,
+    "subtopic": "Алкоголь и зрение",
+    "es": "Al conducir de noche, ¿cómo puede afectar el alcohol a la visión ante los faros de otro vehículo?",
+    "ru": "Как алкоголь может повлиять на зрение при свете встречных фар ночью?",
+    "options": [
+      "Aumenta la sensibilidad al deslumbramiento.",
+      "Mejora la tolerancia a las luces intensas.",
+      "No influye en la percepción visual."
+    ],
+    "optionsRu": [
+      "Повышает чувствительность к ослеплению.",
+      "Улучшает переносимость яркого света.",
+      "Не влияет на зрительное восприятие."
+    ],
+    "explanation": "Алкоголь затрудняет адаптацию глаз к смене освещения, поэтому свет фар легче ослепляет водителя.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/index.html",
+    "article": "Учебный материал · Percepción · deslumbramiento",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется влияние вещества на водителя, без распознавания маркировки."
+    }
+  },
+  {
+    "id": "risk015-alcohol-judgement",
+    "chapter": 9,
+    "subtopic": "Алкоголь и восприятие",
+    "es": "¿Puede el alcohol afectar a la precisión con la que se calcula la distancia hasta otro vehículo?",
+    "ru": "Может ли алкоголь повлиять на точность оценки расстояния до другого автомобиля?",
+    "options": [
+      "No, si se circula a baja velocidad.",
+      "No, si se tiene suficiente experiencia al volante.",
+      "Sí, la estimación puede ser menos precisa."
+    ],
+    "optionsRu": [
+      "Нет, если ехать с небольшой скоростью.",
+      "Нет, если у водителя большой стаж.",
+      "Да, оценка может стать менее точной."
+    ],
+    "explanation": "Для оценки расстояния важна согласованная работа глаз. Под действием алкоголя она может нарушиться.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/index.html",
+    "article": "Учебный материал · Convergencia ocular y distancias",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется влияние вещества на водителя, без распознавания маркировки."
+    }
+  },
+  {
+    "id": "risk015-isa-purpose",
+    "chapter": 11,
+    "subtopic": "ISA",
+    "es": "¿Cuál es la función del sistema ISA?",
+    "ru": "Для чего предназначена система ISA?",
+    "options": [
+      "Ayuda a respetar el límite de velocidad de la vía.",
+      "Mantiene la distancia seleccionada con el vehículo precedente.",
+      "Avisa si el coche sale del carril sin señalizar."
+    ],
+    "optionsRu": [
+      "Помогает соблюдать ограничение скорости на дороге.",
+      "Поддерживает заданную дистанцию до машины впереди.",
+      "Предупреждает о выходе из полосы без сигнала поворота."
+    ],
+    "explanation": "Интеллектуальный ассистент скорости помогает водителю соблюдать ограничение на данном участке дороги.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · ISA",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-bsm-purpose",
+    "chapter": 11,
+    "subtopic": "BSM",
+    "es": "¿Para qué sirve el sistema de monitorización BSM?",
+    "ru": "Для чего предназначена система BSM?",
+    "options": [
+      "Para avisar de vehículos en los ángulos muertos.",
+      "Para advertir de la salida involuntaria de carril.",
+      "Para detectar el nivel de somnolencia."
+    ],
+    "optionsRu": [
+      "Для предупреждения о машинах в слепых зонах.",
+      "Для предупреждения о непреднамеренном выходе из полосы.",
+      "Для определения уровня сонливости."
+    ],
+    "explanation": "Система BSM предупреждает о машине в слепой зоне, которую водитель может не увидеть в зеркалах.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · BSM",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-ldw-alert",
+    "chapter": 11,
+    "subtopic": "LDW",
+    "es": "El turismo amarillo se desvía de su carril sin activar el intermitente. ¿Qué sistema avisa de esa salida involuntaria?",
+    "ru": "Жёлтый автомобиль смещается за границу полосы без включённого поворотника. Какая система предупреждает о таком непреднамеренном выезде?",
+    "options": [
+      "TSR.",
+      "LDW.",
+      "RCTA."
+    ],
+    "optionsRu": [
+      "TSR.",
+      "LDW.",
+      "RCTA."
+    ],
+    "explanation": "LDW предупреждает о непреднамеренном выходе из полосы. TSR распознаёт знаки, а RCTA следит за поперечным движением сзади.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · LDW",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/car-lane-edge.svg",
+      "alt": "Жёлтый автомобиль смещается из правой полосы к прерывистой линии между попутными полосами.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/car-lane-edge.svg",
+      "alt": "Жёлтый автомобиль смещается из правой полосы к прерывистой линии между попутными полосами."
+    }
+  },
+  {
+    "id": "risk015-tsr-purpose",
+    "chapter": 11,
+    "subtopic": "TSR",
+    "es": "¿Qué información muestra el sistema TSR en el cuadro de instrumentos?",
+    "ru": "Какие сведения система TSR выводит на приборную панель?",
+    "options": [
+      "La distancia al vehículo que circula delante.",
+      "Las señales de tráfico que ha reconocido.",
+      "La posición del coche respecto a las líneas del carril."
+    ],
+    "optionsRu": [
+      "Расстояние до автомобиля впереди.",
+      "Распознанные дорожные знаки.",
+      "Положение автомобиля относительно границ полосы."
+    ],
+    "explanation": "TSR помогает распознавать знаки и отображать информацию о них.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · TSR",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-ddr-warning",
+    "chapter": 11,
+    "subtopic": "DDR",
+    "es": "Durante el viaje, el sistema DDR muestra este símbolo. ¿Qué significa el aviso?",
+    "ru": "Во время поездки система DDR выводит на дисплей этот символ. Что означает предупреждение?",
+    "options": [
+      "Se ha detectado una velocidad superior a la permitida.",
+      "El conductor podría estar perdiendo la concentración.",
+      "La distancia al vehículo precedente es insuficiente."
+    ],
+    "optionsRu": [
+      "Зафиксировано превышение разрешённой скорости.",
+      "У водителя, возможно, снижается концентрация внимания.",
+      "Дистанция до автомобиля впереди слишком мала."
+    ],
+    "explanation": "DDR может заметить признаки потери внимания, например из-за усталости. Найдите безопасное место для остановки и отдохните до восстановления бдительности.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · DDR",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/instrument-cup.svg",
+      "alt": "Фрагмент приборной панели с жёлтым символом чашки и струйками пара.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/instrument-cup.svg",
+      "alt": "Фрагмент приборной панели с жёлтым символом чашки и струйками пара."
+    }
+  },
+  {
+    "id": "risk015-aeb-vulnerable",
+    "chapter": 11,
+    "subtopic": "AEB с распознаванием уязвимых участников",
+    "es": "En la denominación AEB + P + C, ¿a qué usuarios se refiere la detección adicional?",
+    "ru": "На обнаружение каких участников движения указывает дополнение P + C в обозначении AEB + P + C?",
+    "options": [
+      "A peatones y ciclistas.",
+      "A peatones y conductores de ciclomotores.",
+      "A ciclistas y motociclistas."
+    ],
+    "optionsRu": [
+      "Пешеходов и велосипедистов.",
+      "Пешеходов и водителей мопедов.",
+      "Велосипедистов и мотоциклистов."
+    ],
+    "explanation": "Эта версия системы экстренного торможения распознаёт пешеходов и велосипедистов. При непосредственной угрозе наезда она может затормозить, чтобы избежать удара или ослабить его.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · AEB + P + C",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-rev-detection",
+    "chapter": 11,
+    "subtopic": "REV",
+    "es": "El turismo amarillo entra marcha atrás en una plaza. ¿Qué hace la función REV descrita por la DGT?",
+    "ru": "Жёлтая машина заезжает на парковочное место задним ходом. Что делает система REV в описании DGT?",
+    "options": [
+      "Gira el volante para centrar el coche en la plaza.",
+      "Advierte de personas u objetos situados detrás.",
+      "Frena por sí sola al detectar un obstáculo."
+    ],
+    "optionsRu": [
+      "Поворачивает руль, чтобы поставить машину по центру места.",
+      "Предупреждает о людях или предметах позади.",
+      "Самостоятельно тормозит при обнаружении препятствия."
+    ],
+    "explanation": "REV подаёт световой или звуковой сигнал, если позади есть люди или предметы. Сама эта функция не управляет рулём и тормозами.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · REV",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/car-into-space.svg",
+      "alt": "Жёлтый автомобиль въезжает задним ходом на место между двумя машинами.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/car-into-space.svg",
+      "alt": "Жёлтый автомобиль въезжает задним ходом на место между двумя машинами."
+    }
+  },
+  {
+    "id": "risk015-fcw-vs-braking",
+    "chapter": 11,
+    "subtopic": "FCW",
+    "es": "¿Cuál es la función del FCW ante un riesgo de colisión?",
+    "ru": "Что делает система FCW при угрозе столкновения?",
+    "options": [
+      "Iniciar una frenada de emergencia.",
+      "Avisar del tráfico transversal al salir marcha atrás.",
+      "Alertar de un peligro de colisión por delante."
+    ],
+    "optionsRu": [
+      "Начинает экстренное торможение.",
+      "Предупреждает о поперечном движении при выезде задним ходом.",
+      "Предупреждает об угрозе столкновения впереди."
+    ],
+    "explanation": "FCW предупреждает об угрозе столкновения впереди. За автоматическое торможение отвечает отдельная функция, даже если обе входят в одну систему.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · FCW + P + C · aviso frontal",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-aeb-rear-end",
+    "chapter": 11,
+    "subtopic": "AEB",
+    "es": "El coche azul frena y el conductor del amarillo no reacciona al aviso de riesgo de alcance. ¿Qué puede hacer el AEB?",
+    "ru": "Синяя машина тормозит. Водитель жёлтой не реагирует на предупреждение об угрозе столкновения. Что может сделать AEB?",
+    "options": [
+      "Iniciar una frenada de emergencia.",
+      "Cambiar de carril para esquivar el vehículo.",
+      "Aumentar la velocidad para facilitar la maniobra."
+    ],
+    "optionsRu": [
+      "Начать экстренное торможение.",
+      "Перестроиться, чтобы объехать автомобиль.",
+      "Увеличить скорость для выполнения манёвра."
+    ],
+    "explanation": "Система экстренного торможения может сама затормозить, если водитель не реагирует. Предотвратить столкновение удаётся не всегда.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · AEB · riesgo de alcance",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/two-cars-ahead.svg",
+      "alt": "Перед жёлтым автомобилем в той же полосе тормозит синий. У него горят стоп-сигналы.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/two-cars-ahead.svg",
+      "alt": "Перед жёлтым автомобилем в той же полосе тормозит синий. У него горят стоп-сигналы."
+    }
+  },
+  {
+    "id": "risk015-rcta-cross",
+    "chapter": 11,
+    "subtopic": "RCTA",
+    "es": "El turismo amarillo sale marcha atrás de una plaza en batería. ¿Qué sistema avisa del coche que se aproxima por el pasillo y va a cruzar por detrás?",
+    "ru": "Жёлтая машина выезжает задним ходом с перпендикулярной парковки. Какая система предупредит о машине, приближающейся сбоку по проезду позади неё?",
+    "options": [
+      "DDR.",
+      "RCTA.",
+      "ISA."
+    ],
+    "optionsRu": [
+      "DDR.",
+      "RCTA.",
+      "ISA."
+    ],
+    "explanation": "RCTA следит за поперечным движением позади машины при выезде задним ходом. Система может предупредить о приближении транспорта сбоку, когда обзор закрыт соседними машинами.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · RCTA",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/car-parking-crossing.svg",
+      "alt": "Жёлтый автомобиль выезжает задним ходом между двумя машинами. По проезду слева приближается другой автомобиль.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/car-parking-crossing.svg",
+      "alt": "Жёлтый автомобиль выезжает задним ходом между двумя машинами. По проезду слева приближается другой автомобиль."
+    }
+  },
+  {
+    "id": "risk015-lka-steer",
+    "chapter": 11,
+    "subtopic": "LKA",
+    "es": "El LKA detecta que el turismo amarillo está saliendo involuntariamente de su carril. ¿Cómo puede intervenir?",
+    "ru": "LKA обнаруживает, что жёлтый автомобиль непреднамеренно пересекает границу полосы. Как система может вмешаться?",
+    "options": [
+      "Corrigiendo suavemente la dirección.",
+      "Completando el cambio al carril contiguo.",
+      "Activando el intermitente para avisar del cambio."
+    ],
+    "optionsRu": [
+      "Плавно скорректировать направление движения рулём.",
+      "Завершить перестроение в соседнюю полосу.",
+      "Включить поворотник для предупреждения о перестроении."
+    ],
+    "explanation": "LKA может слегка повернуть руль, чтобы помочь автомобилю вернуться к центру полосы. Водитель сохраняет контроль над управлением.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · LKA",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/car-lane-edge.svg",
+      "alt": "Жёлтый автомобиль смещается из правой полосы к прерывистой линии между попутными полосами.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/car-lane-edge.svg",
+      "alt": "Жёлтый автомобиль смещается из правой полосы к прерывистой линии между попутными полосами."
+    }
+  },
+  {
+    "id": "risk015-ess-warning",
+    "chapter": 11,
+    "subtopic": "ESS",
+    "es": "¿A quién va dirigido principalmente el aviso luminoso ESS durante una frenada intensa?",
+    "ru": "Для кого в первую очередь предназначен световой сигнал ESS при резком торможении?",
+    "options": [
+      "A los conductores que circulan detrás.",
+      "A los conductores que circulan en sentido contrario.",
+      "A los conductores que circulan delante."
+    ],
+    "optionsRu": [
+      "Водителям, движущимся сзади.",
+      "Водителям встречных автомобилей.",
+      "Водителям, движущимся впереди."
+    ],
+    "explanation": "Сигнал экстренного торможения помогает следующим сзади водителям быстрее заметить резкое замедление.",
+    "source": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+    "article": "Описание ADAS · ESS",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-assist-responsibility",
+    "chapter": 11,
+    "subtopic": "Ответственность при использовании ADAS",
+    "es": "En un turismo con asistencia para mantener el carril y la distancia, ¿quién debe vigilar el tráfico mientras funcionan ambas ayudas?",
+    "ru": "В автомобиле включены ассистенты удержания полосы и дистанции. Кто обязан следить за дорожной обстановкой, пока они работают?",
+    "options": [
+      "El conductor, solo cuando recibe un aviso.",
+      "El sistema, mientras reconoce las líneas del carril.",
+      "El conductor, de forma permanente."
+    ],
+    "optionsRu": [
+      "Водитель, только когда поступает предупреждение.",
+      "Система, пока она распознаёт границы полосы.",
+      "Водитель, постоянно."
+    ],
+    "explanation": "Водитель обязан постоянно следить за дорогой. Ассистенты удержания полосы и дистанции не снимают с него эту обязанность.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18",
+    "article": "RGC, art. 18.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется назначение функции или роль водителя. Демонстрация работы системы могла бы выдать ответ."
+    }
+  },
+  {
+    "id": "risk015-tyre-load",
+    "chapter": 11,
+    "subtopic": "Давление при нагрузке",
+    "es": "Antes de viajar con el maletero lleno, ¿qué referencia debe utilizar para comprobar la presión de los neumáticos?",
+    "ru": "На что следует ориентироваться при проверке давления в шинах перед поездкой с полным багажником?",
+    "options": [
+      "La presión indicada para el vehículo sin carga.",
+      "Las indicaciones del fabricante del vehículo para esa carga.",
+      "El valor máximo inscrito en el flanco del neumático."
+    ],
+    "optionsRu": [
+      "На давление, указанное для незагруженного автомобиля.",
+      "Указания производителя автомобиля для данной нагрузки.",
+      "На максимальное значение на боковине шины."
+    ],
+    "explanation": "У одной машины рекомендуемое давление может отличаться в зависимости от загрузки. Выберите значение для фактической нагрузки в инструкции или на табличке автомобиля.",
+    "source": "https://revista.dgt.es/es/motor/noticias/2017/0727Desgaste-neumaticos.shtml",
+    "article": "Рекомендация · Valores · plena carga",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
+    }
+  },
+  {
+    "id": "risk015-tyre-hot",
+    "chapter": 11,
+    "subtopic": "Температура шин",
+    "es": "Tras circular durante un trayecto largo, la presión medida es superior a la que había en frío. ¿Qué explica normalmente esa diferencia?",
+    "ru": "После длительной поездки измеренное давление выше, чем на холодных шинах. Чем обычно объясняется разница?",
+    "options": [
+      "La disminución de la masa del vehículo.",
+      "El calentamiento del neumático y del aire interior.",
+      "La disminución de la profundidad del dibujo durante el viaje."
+    ],
+    "optionsRu": [
+      "Уменьшением массы автомобиля.",
+      "Нагревом шины и воздуха внутри неё.",
+      "Уменьшением глубины протектора за время поездки."
+    ],
+    "explanation": "Давление растёт при нагреве, поэтому контроль рекомендуют проводить на холодных шинах.",
+    "source": "https://revista.dgt.es/es/motor/noticias/2019/07JULIO/0701-Neumaticos.shtml",
+    "article": "Рекомендация · Presión en frío",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
+    }
+  },
+  {
+    "id": "risk015-tyre-irregular",
+    "chapter": 11,
+    "subtopic": "Неравномерный износ",
+    "es": "Un neumático presenta desgaste irregular que no aparece en los demás. ¿Qué conviene hacer?",
+    "ru": "Одна шина изношена неравномерно, в отличие от остальных. Что рекомендуется сделать?",
+    "options": [
+      "Esperar a que todas las ruedas tengan el mismo desgaste.",
+      "Revisar el neumático y las posibles causas mecánicas.",
+      "Subir la presión sin comprobar la recomendada."
+    ],
+    "optionsRu": [
+      "Ждать, пока все колёса износятся одинаково.",
+      "Проверить шину и возможные механические причины.",
+      "Повысить давление, не сверяясь с рекомендацией производителя."
+    ],
+    "explanation": "Неравномерный износ может быть связан с неправильным давлением, нарушением углов установки колёс или неисправностью подвески. По одному виду шины точную причину не определить.",
+    "source": "https://revista.dgt.es/es/motor/noticias/2017/0727Desgaste-neumaticos.shtml",
+    "article": "Рекомендация · Desgastes irregulares",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/tyre-shoulder-wear.svg",
+      "alt": "Две шины. У правой шины рисунок протектора с одного края заметно стёрт.",
+      "solution": false
+    },
+    "artworkRevision": "0.36.0",
+    "visualReview": {
+      "src": "figures/tyre-shoulder-wear.svg",
+      "alt": "Две шины. У правой шины рисунок протектора с одного края заметно стёрт."
+    }
+  },
+  {
+    "id": "risk015-tyre-low-heat",
+    "chapter": 11,
+    "subtopic": "Недостаточное давление",
+    "es": "¿Qué consecuencia puede tener circular mucho tiempo con una presión de inflado demasiado baja?",
+    "ru": "Какое последствие может иметь длительная езда со слишком низким давлением в шинах?",
+    "options": [
+      "Una menor temperatura del neumático.",
+      "Una mayor resistencia del neumático al desgaste.",
+      "Un calentamiento excesivo del neumático."
+    ],
+    "optionsRu": [
+      "Снижение температуры шины.",
+      "Повышение износостойкости шины.",
+      "Чрезмерный нагрев шины."
+    ],
+    "explanation": "При недостаточном давлении шина сильнее деформируется и нагревается.",
+    "source": "https://revista.dgt.es/es/motor/noticias/2019/07JULIO/0701-Neumaticos.shtml",
+    "article": "Учебный материал · Baja presión · sobrecalentamiento",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
+    }
+  },
+  {
+    "id": "risk015-tyre-low-consumption",
+    "chapter": 11,
+    "subtopic": "Сопротивление качению",
+    "es": "En las mismas condiciones de marcha, ¿cómo afecta una presión insuficiente de los neumáticos al consumo de combustible?",
+    "ru": "Как недостаточное давление в шинах при прочих равных влияет на расход топлива?",
+    "options": [
+      "No lo modifica si se mantiene la velocidad.",
+      "Lo reduce al aumentar la superficie de contacto.",
+      "Lo aumenta al elevar la resistencia a la rodadura."
+    ],
+    "optionsRu": [
+      "Не меняет расход при постоянной скорости.",
+      "Снижает расход из-за большей площади контакта.",
+      "Увеличивает расход из-за роста сопротивления качению."
+    ],
+    "explanation": "Шина с недостаточным давлением сильнее деформируется. Сопротивление качению растёт, и для движения требуется больше топлива.",
+    "source": "https://revista.dgt.es/es/motor/noticias/2017/0727Desgaste-neumaticos.shtml",
+    "article": "Учебный материал · Presión inferior · consumo",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
+    }
+  },
+  {
+    "id": "risk015-tyre-spare-pretrip",
+    "chapter": 11,
+    "subtopic": "Запасное колесо",
+    "es": "El coche lleva rueda de repuesto. ¿Qué conviene hacer antes del viaje?",
+    "ru": "В машине есть запасное колесо. Что стоит сделать перед поездкой?",
+    "options": [
+      "Dejar la comprobación de la presión para el momento de montarla.",
+      "Comprobar la presión indicada para esa rueda y verificar el inflado.",
+      "Igualar siempre su presión a la de las ruedas delanteras."
+    ],
+    "optionsRu": [
+      "Отложить проверку давления до установки запасного колеса.",
+      "Сверить давление в запаске с указанным для неё значением.",
+      "Обязательно накачать запаску до давления в передних шинах."
+    ],
+    "explanation": "Перед поездкой сверьте давление в запасном колесе со значением, предусмотренным для него. Так вы убедитесь, что колесо накачано правильно.",
+    "source": "https://www.dgt.es/conoce-el-estado-del-trafico/recomendaciones-de-trafico",
+    "article": "Рекомендация · Antes de salir de viaje · rueda de repuesto",
+    "effective": "2026-12-13",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.36.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
+    }
   }
 ];

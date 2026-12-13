@@ -1,6 +1,13 @@
-const C='dgt-v0350';
+const C='dgt-v0360';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./imported-questions.js',
+  './figures/medicine-car-symbol.svg',
+  './figures/car-lane-edge.svg',
+  './figures/instrument-cup.svg',
+  './figures/car-into-space.svg',
+  './figures/two-cars-ahead.svg',
+  './figures/car-parking-crossing.svg',
+  './figures/tyre-shoulder-wear.svg',
   './figures/catalog-p-13a.svg',
   './figures/catalog-p-13b.svg',
   './figures/catalog-p-14a.svg',
