@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Две попутные машины перед плавным изгибом дороги вправо. За краевой линией справа проходит обочина.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<path d="M177 240V150Q177 45 387 -83" stroke="#485865" stroke-width="206" fill="none"/>
+<path d="M177 240V150Q177 45 317 -38" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="12 10"/>
+<path d="M252 240V150Q252 85 373 10M102 240V150Q102 40 195 -30" stroke="#fffdee" stroke-width="2" fill="none"/>
+<use href="#car" fill="#ffcb36" transform="translate(215 122) rotate(10) scale(0.9)"/>
+<use href="#car" fill="#8dcceb" transform="translate(215 192) rotate(0) scale(0.9)"/>
+</svg>

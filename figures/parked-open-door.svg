@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Левая дверь припаркованной машины открыта в сторону проезжей части. Сзади приближается другой автомобиль.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#dcdad0"/>
+<rect x="61" width="276" height="225" fill="#485865"/><path d="M66 0v225M332 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M162 0v225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<path d="M259 0v225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="10 5"/>
+<use href="#car" fill="#8dcceb" transform="translate(297 66) rotate(0) scale(1.26)"/>
+<path d="M278 52l-43 23" stroke="#1a2e3b" stroke-width="10" fill="none"/>
+<path d="M278 52l-43 23" stroke="#8dcceb" stroke-width="6" fill="none"/>
+<use href="#car" fill="#ffcb36" transform="translate(217 180) rotate(0) scale(1.12)"/>
+</svg>

@@ -1,6 +1,19 @@
-const C='dgt-v0370';
+const C='dgt-v0380';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./imported-questions.js',
+  './figures/plaza-entry-view.svg',
+  './figures/white-cane-kerb.svg',
+  './figures/roof-board-side.svg',
+  './figures/narrow-mutual-entry.svg',
+  './figures/bridge-single-r6.svg',
+  './figures/garage-street-entry.svg',
+  './figures/turn-left-sidewalk.svg',
+  './figures/passing-opposing-approach.svg',
+  './figures/bend-shoulder-overtaken.svg',
+  './figures/rail-motorcycle-car.svg',
+  './figures/rail-exit-queue.svg',
+  './figures/distant-pedestrian-night.svg',
+  './figures/parked-open-door.svg',
   './figures/medicine-car-symbol.svg',
   './figures/car-lane-edge.svg',
   './figures/instrument-cup.svg',

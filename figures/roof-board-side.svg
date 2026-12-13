@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Легковая машина сверху. Край доски выступает за боковой габарит справа.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#d7e3e3"/>
+<use href="#car" fill="#ffcb36" transform="translate(178 113) rotate(0) scale(3.35)"/>
+<path d="M116 88h124M116 140h124" stroke="#1a2e3b" stroke-width="7" fill="none"/>
+<rect x="144" y="68" width="155" height="90" rx="3" fill="#804929"/>
+<rect x="147" y="71" width="149" height="84" rx="2" fill="#e1ae6d"/>
+<path d="M155 82q40 4 77 0t55 1" stroke="#bd894f" stroke-width="1.8" fill="none"/><path d="M155 98q40 4 77 0t55 1" stroke="#bd894f" stroke-width="1.8" fill="none"/><path d="M155 114q40 4 77 0t55 1" stroke="#bd894f" stroke-width="1.8" fill="none"/><path d="M155 130q40 4 77 0t55 1" stroke="#bd894f" stroke-width="1.8" fill="none"/><path d="M155 146q40 4 77 0t55 1" stroke="#bd894f" stroke-width="1.8" fill="none"/>
+<path d="M175 58V168M216 58V168" stroke="#28566e" stroke-width="6" fill="none"/>
+</svg>

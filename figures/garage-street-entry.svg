@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Жёлтая машина у выезда из гаража. Снизу по улице приближается синий автомобиль.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="0" width="400" height="225" rx="0" fill="#dcdad0"/>
+<rect x="57" width="150" height="225" fill="#485865"/><path d="M62 0v225M202 0v225" stroke="#fffdee" stroke-width="2" fill="none"/>
+<path d="M132 0v225" stroke="#fffdee" stroke-width="2" fill="none" stroke-dasharray="13 9"/>
+<rect x="253" y="0" width="147" height="225" rx="0" fill="#aa978e"/>
+<rect x="253" y="61" width="147" height="99" rx="0" fill="#737881"/>
+<path d="M252 0V61H400M252 225V160H400" stroke="#1a2e3b" stroke-width="5" fill="none"/>
+<use href="#car" fill="#ffcb36" transform="translate(295 110) rotate(-90) scale(1.06)"/>
+<use href="#car" fill="#8dcceb" transform="translate(171 176) rotate(0) scale(1.12)"/>
+</svg>

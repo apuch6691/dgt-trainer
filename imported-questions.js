@@ -14676,5 +14676,1111 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
     }
+  },
+  {
+    "id": "practice017-additional-lane-lights",
+    "chapter": 1,
+    "subtopic": "Дополнительная полоса",
+    "es": "De día y con buena visibilidad, el turismo amarillo circula por el carril adicional circunstancial. ¿Qué luces debe llevar encendidas como mínimo?",
+    "ru": "Днём при хорошей видимости жёлтая машина едет по временной дополнительной полосе. Какой свет она обязана использовать как минимум?",
+    "options": [
+      "Solo las de posición",
+      "Las de posición y las de cruce",
+      "Solo las de circulación diurna"
+    ],
+    "optionsRu": [
+      "Только габаритные огни",
+      "Габаритные огни и ближний свет",
+      "Только дневные ходовые огни"
+    ],
+    "explanation": "На временной дополнительной полосе и на используемых для движения обочинах обязателен как минимум ближний свет, в том числе днём.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a42",
+    "article": "RGC, art. 42.1 y 104.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/layout-temporary-width.svg",
+      "alt": "Временная дополнительная полоса на двусторонней дороге с использованием обеих обочин.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/layout-temporary-width.svg",
+      "alt": "Временная дополнительная полоса на двусторонней дороге с использованием обеих обочин."
+    }
+  },
+  {
+    "id": "practice017-square-centre",
+    "chapter": 1,
+    "subtopic": "Объезд центра площади",
+    "es": "Al rodear el centro de esta plaza sin señales que indiquen otra cosa, ¿a qué lado del turismo debe quedar el centro?",
+    "ru": "С какой стороны от машины должен оставаться центр этой площади при его объезде, если нет иных указаний?",
+    "options": [
+      "A la derecha",
+      "A cualquiera de los dos lados si no hay tráfico",
+      "A la izquierda"
+    ],
+    "optionsRu": [
+      "Справа",
+      "С любой стороны, если других машин нет",
+      "Слева"
+    ],
+    "explanation": "Общее правило движения вокруг центра площади — оставлять его слева.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a43",
+    "article": "RGC, art. 43.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/plaza-entry-view.svg",
+      "alt": "Машина подъезжает к площади с круглой клумбой в центре. Других машин на площади нет.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/plaza-entry-view.svg",
+      "alt": "Машина подъезжает к площади с круглой клумбой в центре. Других машин на площади нет."
+    }
+  },
+  {
+    "id": "practice017-market-speed",
+    "chapter": 3,
+    "subtopic": "Скорость у рынка",
+    "es": "Se acerca a un mercado junto a la calzada. Los clientes aún están en la acera. ¿Cómo debe circular?",
+    "ru": "Вы приближаетесь к рынку у дороги. Покупатели пока на тротуаре. Как следует ехать?",
+    "options": [
+      "Al límite permitido hasta que alguien empiece a cruzar",
+      "A velocidad moderada solo si hay un paso de peatones",
+      "A velocidad moderada, deteniéndose si es preciso"
+    ],
+    "optionsRu": [
+      "С разрешённой максимальной скоростью, пока кто-нибудь не начнёт переходить",
+      "С умеренной скоростью только при наличии перехода",
+      "С умеренной скоростью, при необходимости остановиться"
+    ],
+    "explanation": "При приближении к рынку нужно ехать с умеренной скоростью и при необходимости остановиться, даже если на проезжей части пока никого нет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a46",
+    "article": "RGC, art. 46.1.b",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-blind-person",
+    "chapter": 3,
+    "subtopic": "Пешеход с белой тростью",
+    "es": "Una persona con bastón blanco se acerca al bordillo y es previsible que entre en la calzada. ¿Qué debe hacer el conductor?",
+    "ru": "Человек с белой тростью подходит к краю тротуара и, судя по его движению, может выйти на дорогу. Что обязан сделать водитель?",
+    "options": [
+      "Mantener la velocidad hasta que entre en la calzada",
+      "Avisar con el claxon en vez de moderar la velocidad",
+      "Circular a velocidad moderada y detenerse si es preciso"
+    ],
+    "optionsRu": [
+      "Сохранять скорость до выхода человека на дорогу",
+      "Посигналить вместо того, чтобы умерить скорость",
+      "Ехать с умеренной скоростью и при необходимости остановиться"
+    ],
+    "explanation": "Когда можно предвидеть выход пешехода на проезжую часть, водитель обязан ехать с умеренной скоростью и при необходимости остановиться. Особой осторожности требуют незрячие пешеходы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a46",
+    "article": "RGC, art. 46.1.a y 17.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/white-cane-kerb.svg",
+      "alt": "У края тротуара справа от дороги стоит человек с белой тростью. Приближается жёлтая машина.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/white-cane-kerb.svg",
+      "alt": "У края тротуара справа от дороги стоит человек с белой тростью. Приближается жёлтая машина."
+    }
+  },
+  {
+    "id": "practice017-tunnel-engine-position",
+    "chapter": 12,
+    "subtopic": "Затор в тоннеле",
+    "es": "Una retención le mantiene detenido en un túnel desde hace tres minutos. ¿Cómo deben estar el motor y las luces de posición?",
+    "ru": "Из-за затора вы уже три минуты стоите в тоннеле. В каком состоянии должны быть двигатель и габаритные огни?",
+    "options": [
+      "Ambos apagados",
+      "Ambos encendidos",
+      "Motor apagado y luces de posición encendidas"
+    ],
+    "optionsRu": [
+      "И двигатель, и габариты выключены",
+      "И двигатель, и габариты включены",
+      "Двигатель выключен, габариты включены"
+    ],
+    "explanation": "При остановке в тоннеле из-за затора двигатель выключают, габариты оставляют включёнными и временно включают аварийную сигнализацию. Ждать две минуты перед выключением двигателя не нужно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a115",
+    "article": "RGC, art. 115.2 y 97.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется действие с оборудованием при заданных условиях. Изображение включённого прибора могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "practice017-refuelling-radio",
+    "chapter": 14,
+    "subtopic": "Радио при заправке",
+    "es": "Va a repostar gasolina en un surtidor sin personal. ¿Qué debe hacer con la radio del coche?",
+    "ru": "Вы собираетесь заправить машину бензином на колонке самообслуживания без персонала. Что сделать с радиоприёмником автомобиля?",
+    "options": [
+      "Bajar el volumen únicamente",
+      "Apagarla",
+      "Dejarla encendida si el motor está parado"
+    ],
+    "optionsRu": [
+      "Только уменьшить громкость",
+      "Выключить",
+      "Оставить включённым, если двигатель заглушён"
+    ],
+    "explanation": "При заправке радиоприёмник должен быть выключен. На заправке без персонала за соблюдение этого требования отвечает тот, кто заправляет машину.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a115",
+    "article": "RGC, art. 115.3–4",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется действие с оборудованием при заданных условиях. Изображение включённого прибора могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "practice017-load-fall",
+    "chapter": 13,
+    "subtopic": "Предотвращение падения груза",
+    "es": "Una caja puede caer de un remolque ligero al pasar por un bache. ¿Basta con circular despacio?",
+    "ru": "При проезде неровности ящик может выпасть из лёгкого прицепа. Достаточно ли ехать медленно?",
+    "options": [
+      "Sí, en vías urbanas",
+      "No, hay que asegurar la carga",
+      "Sí, si nadie circula detrás"
+    ],
+    "optionsRu": [
+      "Да, на городских улицах",
+      "Нет, необходимо закрепить груз",
+      "Да, если сзади никто не едет"
+    ],
+    "explanation": "Нужно разместить и при необходимости закрепить груз так, чтобы исключить его падение. Малой скорости для этого недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a14",
+    "article": "RGC, art. 14.1.a",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-load-lateral-car",
+    "chapter": 13,
+    "subtopic": "Боковой выступ груза",
+    "es": "En un turismo de 1,80 m de ancho, ¿puede una tabla sujeta a la baca sobresalir por el lateral como en la imagen?",
+    "ru": "Легковая машина имеет ширину 1,80 м. Может ли закреплённая на верхнем багажнике доска выступать сбоку, как на рисунке?",
+    "options": [
+      "No",
+      "Sí, hasta 40 cm por cada lado",
+      "Sí, si lleva un panel V-20"
+    ],
+    "optionsRu": [
+      "Нет",
+      "Да, до 40 см с каждой стороны",
+      "Да, с табличкой V-20"
+    ],
+    "explanation": "Для такой легковой машины допускается выступ груза только сзади в установленных пределах. Щит V-20 не разрешает боковой выступ.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a15",
+    "article": "RGC, art. 15.1–4",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/roof-board-side.svg",
+      "alt": "Легковая машина сверху. Край доски выступает за боковой габарит справа.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/roof-board-side.svg",
+      "alt": "Легковая машина сверху. Край доски выступает за боковой габарит справа."
+    }
+  },
+  {
+    "id": "practice017-load-width-front-night",
+    "chapter": 13,
+    "subtopic": "Свет при переднем выступе груза",
+    "es": "Una furgoneta de mercancías lleva una viga indivisible que sobresale legalmente por delante. De noche, ¿de qué color debe ser la luz que marca el extremo delantero?",
+    "ru": "На грузовом фургоне везут неделимую балку с разрешённым выступом вперёд. Каким цветом должен светить огонь, обозначающий её передний конец ночью?",
+    "options": [
+      "Blanca",
+      "Roja",
+      "Amarilla"
+    ],
+    "optionsRu": [
+      "Белого",
+      "Красного",
+      "Жёлтого"
+    ],
+    "explanation": "Передний выступ ночью обозначают белым огнём. Это правило маркировки само по себе не разрешает выступ груза вперёд у обычной легковой машины.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a15",
+    "article": "RGC, art. 15.6 y 15.2.a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Передний конец груза задан в условии. Цвет фонаря — предмет вопроса."
+    }
+  },
+  {
+    "id": "practice017-unload-noise",
+    "chapter": 13,
+    "subtopic": "Шум при разгрузке",
+    "es": "Es imprescindible descargar en la vía y está permitido hacerlo allí. ¿Qué precaución exige el reglamento respecto al ruido?",
+    "ru": "Разгрузка на дороге неизбежна и в этом месте разрешена. Какое требование к шуму нужно соблюдать?",
+    "options": [
+      "Evitar el ruido solo en horario nocturno",
+      "Limitarlo solo si hay viviendas junto a la vía",
+      "Procurar evitar ruidos y molestias innecesarias"
+    ],
+    "optionsRu": [
+      "Избегать шума только в ночное время",
+      "Ограничивать шум только рядом с жилыми домами",
+      "Стараться избегать лишнего шума и неудобств"
+    ],
+    "explanation": "Даже при разрешённой разгрузке нужно стараться избегать лишнего шума и неудобств для окружающих.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a16",
+    "article": "RGC, art. 16.c",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-control-animals",
+    "chapter": 9,
+    "subtopic": "Проезд рядом со всадником",
+    "es": "Al acercarse a un jinete, el caballo se inquieta. Sin peligro inmediato que justifique un aviso acústico, ¿cómo debe actuar el conductor?",
+    "ru": "Вы приближаетесь к всаднику. Лошадь беспокоится, но непосредственной угрозы, требующей звукового сигнала, нет. Как действовать?",
+    "options": [
+      "Mantener el control del coche y extremar la precaución",
+      "Dar varios toques de claxon para que el jinete se aparte",
+      "Acelerar para pasar antes"
+    ],
+    "optionsRu": [
+      "Сохранять контроль над машиной и проявить особую осторожность",
+      "Несколько раз посигналить, чтобы всадник уступил дорогу",
+      "Ускориться, чтобы быстрее проехать"
+    ],
+    "explanation": "Водитель обязан сохранять контроль над машиной и принимать меры для безопасности других участников. Не стоит пугать лошадь необоснованными звуковыми сигналами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a17",
+    "article": "RGC, art. 17.1 y 110.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-driver-shoes",
+    "chapter": 9,
+    "subtopic": "Обувь и управление педалями",
+    "es": "Al elegir calzado para conducir un turismo, ¿qué importa para cumplir la obligación de conservar la libertad de movimientos?",
+    "ru": "Что важно при выборе обуви для вождения легкового автомобиля с учётом требования о свободе движений?",
+    "options": [
+      "Que sea de un material homologado para conducir turismos",
+      "Que permita accionar los pedales con seguridad",
+      "Que la suela tenga el grosor fijado por el reglamento"
+    ],
+    "optionsRu": [
+      "Чтобы материал был одобрен специально для вождения легкового автомобиля",
+      "Чтобы обувь позволяла безопасно пользоваться педалями",
+      "Чтобы толщина подошвы соответствовала величине, установленной регламентом"
+    ],
+    "explanation": "Водителю нужна свобода движений, чтобы безопасно работать педалями. Для легкового автомобиля этот пункт не задаёт материал обуви или толщину подошвы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18",
+    "article": "RGC, art. 18.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-windscreen-damage",
+    "chapter": 11,
+    "subtopic": "Обзор через лобовое стекло",
+    "es": "Una grieta en el parabrisas dificulta ver parte de la vía. ¿Qué exige el reglamento sobre la visibilidad?",
+    "ru": "Трещина на лобовом стекле мешает видеть часть дороги. Какое требование к обзору устанавливают правила?",
+    "options": [
+      "Basta con ver el centro del carril",
+      "Basta con ver el tramo que queda justo delante del coche",
+      "Hay que ver con claridad toda la vía"
+    ],
+    "optionsRu": [
+      "Достаточно видеть середину своей полосы",
+      "Достаточно видеть участок непосредственно перед машиной",
+      "Необходимо чётко видеть всю дорогу"
+    ],
+    "explanation": "Остекление должно обеспечивать водителю чёткий обзор всей дороги. Здесь трещина этому мешает.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a19",
+    "article": "RGC, art. 19.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-gap-braking-capability",
+    "chapter": 14,
+    "subtopic": "Тормозные возможности и дистанция",
+    "es": "Dos turismos circulan a la misma velocidad. El suyo necesita más distancia para frenar. ¿Cómo influye esto en la separación que debe dejar con el de delante?",
+    "ru": "Две легковые машины едут с одинаковой скоростью. У вашей тормозной путь длиннее. Как это влияет на выбор дистанции до машины впереди?",
+    "options": [
+      "La separación depende solo de la velocidad",
+      "Puede reducirla si el otro coche frena mejor",
+      "Debe prever un margen mayor para frenar"
+    ],
+    "optionsRu": [
+      "Дистанция зависит только от скорости",
+      "Её можно сократить, если машина впереди тормозит лучше",
+      "Нужно предусмотреть больший запас для торможения"
+    ],
+    "explanation": "При выборе дистанции учитывайте тормозные возможности своей машины, скорость и сцепление. Места должно хватить даже при резком торможении впереди.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a54",
+    "article": "RGC, art. 54.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-event-road",
+    "chapter": 1,
+    "subtopic": "Организованный велопробег",
+    "es": "En una marcha ciclista organizada y autorizada, sin instrucciones especiales de seguridad, ¿pueden los participantes ocupar cualquier carril por estar inscritos?",
+    "ru": "Велопробег организован и разрешён. Особых указаний по безопасности нет. Даёт ли регистрация участникам право занимать любую полосу?",
+    "options": [
+      "Sí, si el grupo permanece unido",
+      "No, deben mantenerse en su carril",
+      "Sí, si no se acerca nadie de frente"
+    ],
+    "optionsRu": [
+      "Да, если группа движется вместе",
+      "Нет, они должны оставаться в своей полосе",
+      "Да, если нет встречных машин"
+    ],
+    "explanation": "Участники могут группироваться в пределах своей полосы. В целях безопасности руководитель мероприятия или компетентный орган может дать иное указание.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20-2",
+    "article": "RGC, art. 20 del anexo II, sección 2.ª y 55.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-yield-visible",
+    "chapter": 7,
+    "subtopic": "Намерение уступить дорогу",
+    "es": "Al aproximarse a un cruce en el que debe ceder el paso, ¿cómo debe mostrar su intención al conductor que tiene prioridad?",
+    "ru": "Приближаясь к перекрёстку, как показать водителю с преимуществом, что вы уступите дорогу?",
+    "options": [
+      "Reduciendo la velocidad poco a poco y con antelación",
+      "Manteniendo la velocidad hasta el último momento",
+      "Haciendo una señal con la mano sin reducir la velocidad"
+    ],
+    "optionsRu": [
+      "Плавно и заблаговременно снижая скорость",
+      "Сохраняя скорость до последнего момента",
+      "Подав знак рукой без снижения скорости"
+    ],
+    "explanation": "Покажите намерение уступить заблаговременно, прежде всего плавным снижением скорости. Водитель с преимуществом не должен резко менять скорость или траекторию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a58",
+    "article": "RGC, art. 58.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-narrow-unknown-first",
+    "chapter": 7,
+    "subtopic": "Неизвестная очерёдность въезда",
+    "es": "En un estrechamiento llano, sin señales ni agentes, dos vehículos no pueden cruzarse. Se duda de cuál entró primero. ¿Qué criterio se aplica en primer lugar?",
+    "ru": "На ровном сужении без знаков и регулировщиков две машины не могут разъехаться. Кто въехал первым, неизвестно. Какой критерий применяют в первую очередь?",
+    "options": [
+      "La velocidad de entrada",
+      "La mayor dificultad de maniobra, según el orden reglamentario",
+      "La distancia recorrida desde el inicio del viaje"
+    ],
+    "optionsRu": [
+      "Скорость при въезде",
+      "Большая сложность маневрирования по установленному порядку",
+      "Расстояние, пройденное с начала поездки"
+    ],
+    "explanation": "Если очерёдность въезда установить нельзя, преимущество определяют по сложности маневрирования в порядке статьи 62. Для машин одного типа предусмотрены дополнительные критерии.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a60",
+    "article": "RGC, art. 60.1 y 62.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/narrow-mutual-entry.svg",
+      "alt": "Две встречные машины в узком месте. Знаков приоритета нет. Порядок въезда на схеме не показан.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/narrow-mutual-entry.svg",
+      "alt": "Две встречные машины в узком месте. Знаков приоритета нет. Порядок въезда на схеме не показан."
+    }
+  },
+  {
+    "id": "practice017-bridge-width",
+    "chapter": 7,
+    "subtopic": "Приоритет на узком мосту",
+    "es": "Los dos turismos llegan a la vez a un puente donde no caben juntos. ¿Debe respetarse la señal de la entrada del turismo amarillo aunque el azul sea más pequeño?",
+    "ru": "Две машины одновременно подъехали к мосту, где невозможно разъехаться. Нужно ли соблюдать знак со стороны жёлтой машины, если синяя меньше?",
+    "options": [
+      "No, pasa primero el vehículo más pequeño",
+      "Sí, el tamaño no cambia la prioridad señalizada",
+      "No, tiene preferencia el vehículo que pueda retroceder menos metros"
+    ],
+    "optionsRu": [
+      "Нет, первой едет меньшая машина",
+      "Да, размер не меняет установленный знаком приоритет",
+      "Нет, преимущество у того, кому сдавать назад ближе"
+    ],
+    "explanation": "Очерёдность проезда по узкому мосту определяют знаки. В этой ситуации преимущество у жёлтой машины. Размер встречной машины не отменяет действие знака.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a61",
+    "article": "RGC, art. 61.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/bridge-single-r6.svg",
+      "alt": "Жёлтая машина перед узким мостом. Справа от неё показан знак с двумя стрелками. С другой стороны подъезжает синяя машина.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/bridge-single-r6.svg",
+      "alt": "Жёлтая машина перед узким мостом. Справа от неё показан знак с двумя стрелками. С другой стороны подъезжает синяя машина."
+    }
+  },
+  {
+    "id": "practice017-emerge-garage",
+    "chapter": 4,
+    "subtopic": "Выезд из гаража",
+    "es": "El coche amarillo sale de un garaje para incorporarse a la calle. ¿Quién debe comprobar antes de iniciar la salida que puede hacerlo sin peligro?",
+    "ru": "Жёлтая машина выезжает из гаража на улицу. Кто до начала выезда обязан убедиться, что он безопасен?",
+    "options": [
+      "El conductor del turismo amarillo",
+      "El conductor del turismo azul",
+      "El propietario del garaje"
+    ],
+    "optionsRu": [
+      "Водитель жёлтой машины",
+      "Водитель синей машины",
+      "Владелец гаража"
+    ],
+    "explanation": "Водитель, выезжающий из гаража, проверяет безопасность для всех участников и уступает транспорту на улице. Он учитывает положение, траекторию и скорость машин.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a72",
+    "article": "RGC, art. 72.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/garage-street-entry.svg",
+      "alt": "Жёлтая машина у выезда из гаража. Снизу по улице приближается синий автомобиль.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/garage-street-entry.svg",
+      "alt": "Жёлтая машина у выезда из гаража. Снизу по улице приближается синий автомобиль."
+    }
+  },
+  {
+    "id": "practice017-turn-adjust-speed",
+    "chapter": 4,
+    "subtopic": "Скорость на повороте",
+    "es": "Se acerca a un giro cerrado por una calzada mojada. ¿Cómo debe elegir la velocidad para realizarlo?",
+    "ru": "Вы приближаетесь к крутому повороту на мокрой дороге. Как выбрать скорость для поворота?",
+    "options": [
+      "Mantener la máxima señalizada si no hay tráfico",
+      "Adaptarla al firme y al tramo de vía que se ve",
+      "Mantener la velocidad de entrada hasta terminar el giro"
+    ],
+    "optionsRu": [
+      "Ехать с разрешённым максимумом, если других машин нет",
+      "Учитывать состояние покрытия и видимый участок дороги",
+      "Сохранять скорость въезда до конца поворота"
+    ],
+    "explanation": "Скорость выбирают с учётом состояния дороги и обзора. Нужно суметь остановиться в пределах видимого участка перед возможным препятствием.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a45",
+    "article": "RGC, art. 45",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-passing-right-space",
+    "chapter": 5,
+    "subtopic": "Обгон справа у тротуара",
+    "es": "En una calle de doble sentido, el turismo azul indica que va a girar a la izquierda. A su derecha solo cabe otro coche si sube a la acera. ¿Puede adelantarlo así?",
+    "ru": "На двусторонней улице синяя машина обозначила поворот налево. Обогнать её справа можно только с заездом на тротуар. Разрешён ли такой обгон?",
+    "options": [
+      "Sí, si no hay peatones",
+      "Sí, si se circula despacio",
+      "No, el turismo no puede circular por la acera"
+    ],
+    "optionsRu": [
+      "Да, если нет пешеходов",
+      "Да, при медленном движении",
+      "Нет, легковой машине нельзя ехать по тротуару"
+    ],
+    "explanation": "Для обгона справа должно хватать места на проезжей части. Легковой машине нельзя ехать по тротуару, даже если на нём нет пешеходов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a1-5",
+    "article": "RGC, art. 152.1 y 82.2",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/turn-left-sidewalk.svg",
+      "alt": "У синей машины включён левый указатель. Между ней и бордюром нет места для второй машины. Справа тротуар.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/turn-left-sidewalk.svg",
+      "alt": "У синей машины включён левый указатель. Между ней и бордюром нет места для второй машины. Справа тротуар."
+    }
+  },
+  {
+    "id": "practice017-passing-oncoming-distance",
+    "chapter": 5,
+    "subtopic": "Встречное движение при обгоне",
+    "es": "Para adelantar al turismo azul tendría que usar el carril contrario. El coche blanco se acerca de frente. ¿Qué debe comprobar antes de salir de su carril?",
+    "ru": "Чтобы обогнать синюю машину, придётся выехать на встречную полосу. Навстречу едет белая машина. Что нужно проверить до выезда?",
+    "options": [
+      "Solo que la línea que separa los sentidos sea discontinua",
+      "Que haya espacio para adelantar sin entorpecer al coche blanco",
+      "Solo que el coche blanco no esté a la altura del azul"
+    ],
+    "optionsRu": [
+      "Только то, что осевая линия прерывистая",
+      "Хватит ли места для обгона без помех белой машине",
+      "Только то, что белая машина ещё не поравнялась с синей"
+    ],
+    "explanation": "Оцените свободное пространство с учётом своей скорости и скорости встречного транспорта. Если придётся вынудить встречного водителя тормозить или уклоняться, обгон начинать нельзя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a84",
+    "article": "RGC, art. 84.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/passing-opposing-approach.svg",
+      "alt": "За синим автомобилем следует жёлтый. Навстречу по левой полосе приближается белый автомобиль.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/passing-opposing-approach.svg",
+      "alt": "За синим автомобилем следует жёлтый. Навстречу по левой полосе приближается белый автомобиль."
+    }
+  },
+  {
+    "id": "practice017-passing-lateral-wind",
+    "chapter": 5,
+    "subtopic": "Боковой ветер при обгоне",
+    "es": "Fuera de poblado, un turismo adelanta a otro turismo con viento lateral fuerte. ¿Qué separación lateral debe mantener?",
+    "ru": "За городом одна легковая машина обгоняет другую при сильном боковом ветре. Какой боковой интервал нужно выдержать?",
+    "options": [
+      "Una separación suficiente para adelantar con seguridad pese al viento",
+      "Exactamente 1,5 m, aunque el viento exija más margen",
+      "La separación mínima que permita no tocar el otro coche"
+    ],
+    "optionsRu": [
+      "Достаточный для безопасного обгона с учётом ветра",
+      "Ровно 1,5 м, даже если ветер требует большего запаса",
+      "Минимальный, лишь бы не задеть другую машину"
+    ],
+    "explanation": "При обгоне одной легковой машины другой интервал должен обеспечивать безопасность с учётом ветра. Специальный минимум для обгона велосипедиста к этой паре не применяется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85",
+    "article": "RGC, art. 85.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-passed-narrow-bend",
+    "chapter": 5,
+    "subtopic": "Обочина при обгоне",
+    "es": "En esta carretera de doble sentido, el coche de detrás quiere adelantarle antes de una curva a la derecha. Si no hay emergencia, ¿debe circular por el arcén para facilitarle el paso?",
+    "ru": "На двусторонней дороге перед правым изгибом вас хотят обогнать. Экстренной ситуации нет. Должны ли вы на легковой машине ехать по обочине, чтобы облегчить обгон?",
+    "options": [
+      "Sí, si el arcén está asfaltado",
+      "Sí, si el coche de detrás ha señalizado el adelantamiento",
+      "No, debe mantenerse en la calzada"
+    ],
+    "optionsRu": [
+      "Да, если обочина асфальтирована",
+      "Да, если водитель сзади обозначил обгон",
+      "Нет, нужно оставаться на проезжей части"
+    ],
+    "explanation": "При обычном обгоне слева держитесь у правого края проезжей части. Само намерение другого водителя обогнать не разрешает легковой машине ехать по обочине.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a30",
+    "article": "RGC, art. 30.1 y 86.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/bend-shoulder-overtaken.svg",
+      "alt": "Две попутные машины перед плавным изгибом дороги вправо. За краевой линией справа проходит обочина.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/bend-shoulder-overtaken.svg",
+      "alt": "Две попутные машины перед плавным изгибом дороги вправо. За краевой линией справа проходит обочина."
+    }
+  },
+  {
+    "id": "practice017-rail-crossing-motorcycle",
+    "chapter": 5,
+    "subtopic": "Обгон на переезде",
+    "es": "En este paso a nivel la barrera está levantada y hay buena visibilidad. ¿Puede adelantar a la motocicleta en el propio paso?",
+    "ru": "Шлагбаум поднят, обзор хороший. Можно ли обогнать мотоцикл непосредственно на железнодорожном переезде?",
+    "options": [
+      "Sí, si la moto no impide ver la vía férrea",
+      "No, el adelantamiento está prohibido en el paso",
+      "Sí, si no se invade el sentido contrario"
+    ],
+    "optionsRu": [
+      "Да, если мотоцикл не закрывает обзор путей",
+      "Нет, на переезде обгон запрещён",
+      "Да, если не выезжать на встречную полосу"
+    ],
+    "explanation": "На переездах и вблизи них обгон запрещён. В действующей редакции исключения для обгона двухколёсного транспорта здесь нет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a87",
+    "article": "RGC, art. 87.1.b",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/rail-motorcycle-car.svg",
+      "alt": "На открытом переезде впереди жёлтой машины движется двухколёсный мотоцикл.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/rail-motorcycle-car.svg",
+      "alt": "На открытом переезде впереди жёлтой машины движется двухколёсный мотоцикл."
+    }
+  },
+  {
+    "id": "practice017-parking-safe",
+    "chapter": 6,
+    "subtopic": "Самопроизвольное движение",
+    "es": "En una calle con ligera pendiente va a estacionar y alejarse del turismo. ¿Qué debe garantizar antes de irse?",
+    "ru": "Вы паркуетесь на улице с небольшим уклоном и собираетесь уйти. В чём нужно убедиться перед уходом?",
+    "options": [
+      "Que el turismo no pueda ponerse en movimiento por sí solo",
+      "Solo que haya espacio libre delante del turismo",
+      "Que las luces de emergencia queden encendidas hasta su regreso"
+    ],
+    "optionsRu": [
+      "Что машина не сможет самопроизвольно покатиться",
+      "Только в том, что перед машиной есть свободное место",
+      "Что аварийная сигнализация будет работать до вашего возвращения"
+    ],
+    "explanation": "При стоянке нужно принять меры, чтобы машина не покатилась в отсутствие водителя. Это требование действует и на небольшом уклоне.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91",
+    "article": "RGC, art. 91.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
+  },
+  {
+    "id": "practice017-tunnel-reverse",
+    "chapter": 15,
+    "subtopic": "Задний ход в тоннеле",
+    "es": "Dentro de un túnel se ha pasado unos metros de una salida de emergencia. Sin orden de un agente, ¿puede retroceder con su turismo para volver a su altura?",
+    "ru": "В тоннеле вы на несколько метров проехали аварийный выход. Можно ли без указания регулировщика подать машину назад, чтобы остановиться напротив выхода?",
+    "options": [
+      "Sí, con las luces de emergencia",
+      "No, está prohibido dar marcha atrás en el túnel",
+      "Sí, si la distancia es menor de 15 metros"
+    ],
+    "optionsRu": [
+      "Да, с аварийной сигнализацией",
+      "Нет, в тоннеле задний ход запрещён",
+      "Да, если расстояние меньше 15 метров"
+    ],
+    "explanation": "В тоннеле движение задним ходом запрещено. Небольшое расстояние не даёт разрешения на такой манёвр.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a95",
+    "article": "RGC, art. 95.6",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется запрет манёвра в тоннеле независимо от расстояния до выхода."
+    }
+  },
+  {
+    "id": "practice017-rail-no-exit",
+    "chapter": 15,
+    "subtopic": "Затор за переездом",
+    "es": "La barrera está completamente levantada y ningún semáforo prohíbe pasar. La cola de vehículos no deja espacio al otro lado. ¿Puede entrar en el paso a nivel?",
+    "ru": "Шлагбаум полностью поднят, запрещающего сигнала нет. За переездом из-за затора нет места для вашей машины. Можно ли въехать на переезд?",
+    "options": [
+      "Sí, mientras la barrera esté levantada",
+      "Sí, si el tren no es visible",
+      "No, debe esperar antes del paso"
+    ],
+    "optionsRu": [
+      "Да, пока шлагбаум поднят",
+      "Да, если поезд не виден",
+      "Нет, нужно подождать перед переездом"
+    ],
+    "explanation": "До въезда нужно убедиться, что удастся без задержки освободить переезд. Если есть риск застрять на путях, подождите перед ними.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a95",
+    "article": "RGC, art. 95.3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/rail-exit-queue.svg",
+      "alt": "За открытым переездом стоит очередь машин. Последняя остановилась сразу за рельсами.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/rail-exit-queue.svg",
+      "alt": "За открытым переездом стоит очередь машин. Последняя остановилась сразу за рельсами."
+    }
+  },
+  {
+    "id": "practice017-tunnel-breakdown-phone",
+    "chapter": 15,
+    "subtopic": "Связь SOS в тоннеле",
+    "es": "Una avería le obliga a detenerse en un túnel. Hay postes SOS accesibles. ¿Cómo debe solicitar auxilio?",
+    "ru": "Из-за поломки вы вынуждены остановиться в тоннеле. Есть доступные пункты связи SOS. Как вызвать помощь?",
+    "options": [
+      "Usar sin demora el poste SOS más cercano",
+      "Esperar a que llegue una patrulla al lugar",
+      "Avisar únicamente con ráfagas de luz"
+    ],
+    "optionsRu": [
+      "Сразу воспользоваться ближайшим пунктом SOS",
+      "Дождаться прибытия патруля",
+      "Ограничиться миганием фарами"
+    ],
+    "explanation": "Без промедления свяжитесь с оператором через ближайший пункт SOS, если он имеется, и следуйте полученным указаниям.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a97",
+    "article": "RGC, art. 97.3.d",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется действие с оборудованием при заданных условиях. Изображение включённого прибора могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "practice017-night-position-only",
+    "chapter": 12,
+    "subtopic": "Ближний свет при малой скорости",
+    "es": "De noche, en una carretera interurbana insuficientemente iluminada, circula a 35 km/h sin usar la luz de carretera. ¿Bastan las luces de posición?",
+    "ru": "Ночью на плохо освещённой загородной дороге вы едете со скоростью 35 км/ч без дальнего света. Достаточно ли одних габаритов?",
+    "options": [
+      "No, debe llevar también la luz de cruce",
+      "Sí, si no se cruza con otros vehículos",
+      "Sí, a menos de 40 km/h"
+    ],
+    "optionsRu": [
+      "Нет, нужно включить и ближний свет",
+      "Да, если нет встречных машин",
+      "Да, на скорости менее 40 км/ч"
+    ],
+    "explanation": "На такой дороге при скорости не выше 40 км/ч, если дальний свет не используется, вместе с габаритными огнями обязателен ближний свет.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a101",
+    "article": "RGC, art. 101.2.b y 99.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется действие с оборудованием при заданных условиях. Изображение включённого прибора могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "practice017-glare-pedestrians",
+    "chapter": 12,
+    "subtopic": "Ослепление пешехода",
+    "es": "Conduce con luz de carretera y puede deslumbrar a un peatón que camina por el borde de la vía. ¿Debe cambiar a la luz de cruce?",
+    "ru": "Вы едете с дальним светом и можете ослепить пешехода, идущего по краю дороги. Нужно ли переключиться на ближний?",
+    "options": [
+      "No, solo si se acerca otro vehículo",
+      "Solo si el peatón entra en el carril",
+      "Sí, en cuanto exista riesgo de deslumbrarlo"
+    ],
+    "optionsRu": [
+      "Нет, только при приближении другой машины",
+      "Только если пешеход выйдет на полосу",
+      "Да, как только возникнет риск ослепления"
+    ],
+    "explanation": "Переключайтесь на ближний свет, как только возникает риск ослепить другого участника движения. Это относится и к пешеходам.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a102",
+    "article": "RGC, art. 102.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/distant-pedestrian-night.svg",
+      "alt": "Ночью навстречу автомобилю по краю дороги идёт пешеход.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/distant-pedestrian-night.svg",
+      "alt": "Ночью навстречу автомобилю по краю дороги идёт пешеход."
+    }
+  },
+  {
+    "id": "practice017-fog-position",
+    "chapter": 12,
+    "subtopic": "Габаритные огни в тумане",
+    "es": "De día, la niebla reduce sensiblemente la visibilidad y lleva encendidas las luces antiniebla delanteras. ¿Deben estar encendidas también las de posición?",
+    "ru": "Днём туман заметно ухудшает видимость. Передние противотуманные фары уже включены. Нужны ли также габаритные огни?",
+    "options": [
+      "Sí, aunque sea de día",
+      "No, las antiniebla sustituyen a las de posición",
+      "Solo si la anchura del coche supera los 2,10 m"
+    ],
+    "optionsRu": [
+      "Да, даже днём",
+      "Нет, противотуманные фары заменяют габариты",
+      "Только если машина шире 2,10 м"
+    ],
+    "explanation": "При существенном ухудшении видимости габаритные огни обязательны и днём. Передние противотуманные фары их не заменяют.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a99",
+    "article": "RGC, art. 99.1 y 106.1–2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется действие с оборудованием при заданных условиях. Изображение включённого прибора могло бы подсказать ответ."
+    }
+  },
+  {
+    "id": "practice017-door-unattended",
+    "chapter": 13,
+    "subtopic": "Открытая дверь при разгрузке",
+    "es": "Tras estacionar, el conductor quiere dejar abierta la puerta del lado de la circulación mientras descarga. Si invade la trayectoria de otros vehículos, ¿puede dejarla así?",
+    "ru": "После парковки водитель хочет оставить дверь со стороны проезжей части открытой на время разгрузки. Можно ли так поступить, если дверь мешает проезду других машин?",
+    "options": [
+      "No, debe evitar el peligro y el entorpecimiento",
+      "Sí, si se han encendido los intermitentes",
+      "Sí, durante menos de dos minutos"
+    ],
+    "optionsRu": [
+      "Нет, нельзя создавать опасность или помехи",
+      "Да, если включены поворотники",
+      "Да, менее двух минут"
+    ],
+    "explanation": "Водитель не должен создавать опасность или помеху открытой дверью. Предупреждающие сигналы не устраняют препятствие.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a114",
+    "article": "RGC, art. 114.1 y 91.1",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/parked-open-door.svg",
+      "alt": "Левая дверь припаркованной машины открыта в сторону проезжей части. Сзади приближается другой автомобиль.",
+      "solution": false
+    },
+    "artworkRevision": "0.38.0",
+    "visualReview": {
+      "src": "figures/parked-open-door.svg",
+      "alt": "Левая дверь припаркованной машины открыта в сторону проезжей части. Сзади приближается другой автомобиль."
+    }
+  },
+  {
+    "id": "practice017-helmet-passenger-moto",
+    "chapter": 10,
+    "subtopic": "Шлем пассажира мотоцикла",
+    "es": "Un adulto viaja de pasajero en una motocicleta convencional sin estructura de autoprotección. Sin exención aplicable, ¿qué se exige respecto al casco en un trayecto urbano?",
+    "ru": "Взрослый пассажир едет по городу на обычном мотоцикле без защитной конструкции. Исключения не применяются. Какое требование действует в отношении шлема?",
+    "options": [
+      "Es obligatorio solo para el conductor",
+      "Debe llevar un casco homologado y bien abrochado",
+      "Para el pasajero es obligatorio solo fuera de poblado"
+    ],
+    "optionsRu": [
+      "Шлем обязателен только для водителя",
+      "Нужно надеть и правильно застегнуть одобренный шлем",
+      "Для пассажира он обязателен только за городом"
+    ],
+    "explanation": "На любых дорогах пассажиру такого мотоцикла нужен правильно застёгнутый шлем, одобренный по Правилам ООН № 22.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118",
+    "article": "RGC, art. 118.1.a",
+    "effective": "2026-10-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к ношению шлема, без распознавания экипировки."
+    }
+  },
+  {
+    "id": "practice017-pedestrian-no-crosswalk",
+    "chapter": 10,
+    "subtopic": "Вне пешеходного перехода",
+    "es": "En un tramo recto sin pasos de peatones en la zona, ¿qué debe comprobar un peatón antes de cruzar la calzada?",
+    "ru": "На прямом участке поблизости нет пешеходных переходов. В чём должен убедиться пешеход перед выходом на проезжую часть?",
+    "options": [
+      "Solo que los conductores puedan verlo",
+      "Que los vehículos tengan espacio para frenar bruscamente",
+      "Que pueda cruzar sin riesgo ni entorpecimiento indebido"
+    ],
+    "optionsRu": [
+      "Только в том, что водители могут его видеть",
+      "Что машинам хватит места для резкого торможения",
+      "Что можно перейти без риска и неоправданных помех"
+    ],
+    "explanation": "Перед переходом вне пешеходного перехода нужно убедиться, что это безопасно и не создаст неоправданных помех движению.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a124",
+    "article": "RGC, art. 124.2",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется общая обязанность до выхода на дорогу, без расчёта дистанции."
+    }
+  },
+  {
+    "id": "practice017-crash-help-request",
+    "chapter": 15,
+    "subtopic": "Обязанности свидетеля ДТП",
+    "es": "Presencia un accidente con heridos sin estar implicado. Otros transeúntes intentan ayudar y aún no han llegado los agentes. ¿Qué debe valorar antes de seguir su camino?",
+    "ru": "Вы стали свидетелем ДТП с пострадавшими, но сами в нём не участвовали. Прохожие пытаются помочь, полиции ещё нет. Что нужно оценить, прежде чем ехать дальше?",
+    "options": [
+      "Si resulta evidente que su colaboración ya no es necesaria",
+      "Solo si hay más testigos que personas heridas",
+      "Solo si algún herido le ha pedido ayuda expresamente"
+    ],
+    "optionsRu": [
+      "Очевидно ли, что ваша помощь больше не нужна",
+      "Только то, больше ли свидетелей, чем пострадавших",
+      "Только то, попросил ли вас кто-то из пострадавших о помощи"
+    ],
+    "explanation": "До прибытия властей свидетель обязан по возможности содействовать, кроме случаев, когда его помощь явно не нужна. Одного присутствия других людей для такого вывода недостаточно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129",
+    "article": "RGC, art. 129.1 y 3",
+    "effective": "2004-01-23",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.38.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Условия заданы словами. Ответ не зависит от распознавания сигналов, расположения участников или траекторий."
+    }
   }
 ];

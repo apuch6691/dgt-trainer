@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Жёлтая машина перед узким мостом. Справа от неё показан знак с двумя стрелками. С другой стороны подъезжает синяя машина.</title>
+<defs><g id="car">
+      <rect x="-16" y="-30" width="32" height="60" rx="8" stroke="#263641" stroke-width="2"/>
+      <path d="M-13 -17Q0 -23 13 -17L10 -8H-10Z M-10 12H10L12 20H-12Z M-13 -11V12L-11 5V-5Z M13 -11V12L11 5V-5Z" fill="#263e50"/>
+      <path d="M-12 -25h7m10 0h7" stroke="#fffbe4" stroke-width="4"/>
+      <path d="M-13 25h8m10 0h8" stroke="#cf3636" stroke-width="4"/>
+    </g></defs>
+<rect width="400" height="225" fill="#a5c6a9"/>
+<rect x="0" y="74" width="400" height="76" rx="0" fill="#73bed6"/><path d="M127 0H273V26L230 71V154L273 199V225H127V199L170 154V71L127 26Z" fill="#485865"/><path d="M166 70v88M234 70v88" stroke="#1a2e3b" stroke-width="6" fill="none"/>
+<use href="#car" fill="#ffcb36" transform="translate(226 194) rotate(0) scale(0.93)"/>
+<use href="#car" fill="#8dcceb" transform="translate(173 25) rotate(180) scale(0.73)"/>
+<g transform="translate(321 161) rotate(0) scale(1)"><rect x="-37" y="-37" width="74" height="74" rx="5" fill="#204675"/><rect x="-35" y="-35" width="70" height="70" rx="4" fill="white"/><rect x="-32" y="-32" width="64" height="64" rx="3" fill="#1059a2"/><path d="M7 25V-9H0L12 -27L25 -9H17V25Z" fill="white"/><path d="M-18 -14H-11V2H-5L-14 16L-24 2H-18Z" fill="#ff4145"/></g>
+</svg>
