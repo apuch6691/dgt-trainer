@@ -13276,5 +13276,1405 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Проверяется принцип контроля или изменения давления без считывания показаний прибора."
     }
+  },
+  {
+    "id": "legal016-identify-number",
+    "chapter": 2,
+    "subtopic": "Обязанности владельца",
+    "es": "Tráfico pide al titular de un turismo que identifique al conductor que cometió una infracción. Si el conductor figura en el registro de la DGT, ¿qué número debe incluir el titular en su respuesta?",
+    "ru": "DGT требует от зарегистрированного владельца машины указать, кто был за рулём при нарушении. Водитель есть в реестре DGT. Какой номер владелец должен сообщить?",
+    "options": [
+      "El del permiso de circulación del turismo",
+      "El de la póliza de seguro del turismo",
+      "El del permiso de conducción del conductor"
+    ],
+    "optionsRu": [
+      "Номер свидетельства о регистрации автомобиля",
+      "Номер страхового полиса автомобиля",
+      "Номер водительского удостоверения"
+    ],
+    "explanation": "Номер водительского удостоверения нужен для идентификации водителя в реестре DGT.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a11",
+    "article": "LSV, art. 11.1.a, párr. 1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-foreign-copy",
+    "chapter": 2,
+    "subtopic": "Обязанности владельца",
+    "es": "Tras una infracción, el titular particular identifica a un conductor que no figura en el Registro de Conductores e Infractores. ¿De qué documento debe disponer de una copia para entregarla si se la piden?",
+    "ru": "После нарушения частный владелец сообщил данные водителя, которого нет в реестре водителей и нарушителей. Копию какого документа он должен иметь и предъявить по требованию?",
+    "options": [
+      "Del permiso de circulación del turismo",
+      "De la póliza en la que figura el conductor",
+      "De la autorización que habilita al conductor para conducir en España"
+    ],
+    "optionsRu": [
+      "Свидетельства о регистрации автомобиля",
+      "Полиса, в который вписан водитель",
+      "Документа, дающего водителю право управлять автомобилем в Испании"
+    ],
+    "explanation": "Владелец должен иметь копию действительного разрешения на управление в Испании и предоставить её по требованию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a11",
+    "article": "LSV, art. 11.1.a, párr. 2",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-never-licensed",
+    "chapter": 2,
+    "subtopic": "Обязанности владельца",
+    "es": "Un amigo adulto nunca ha obtenido permiso de conducir. ¿Puede el titular dejarle conducir su turismo por una vía pública?",
+    "ru": "Совершеннолетний друг никогда не получал водительских прав. Может ли владелец разрешить ему вести легковую машину по общественной дороге?",
+    "options": [
+      "Sí, si el trayecto es corto",
+      "Sí, si el titular viaja a su lado",
+      "No, debe impedir que conduzca"
+    ],
+    "optionsRu": [
+      "Да, если поездка короткая",
+      "Да, если владелец едет рядом",
+      "Нет, он обязан не допустить его к управлению"
+    ],
+    "explanation": "Владелец обязан не допускать к управлению человека, никогда не получавшего соответствующего удостоверения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a11",
+    "article": "LSV, art. 11.1.b",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-habitual-registration",
+    "chapter": 2,
+    "subtopic": "Обязанности владельца",
+    "es": "En una familia, la hija conduce habitualmente el turismo de su padre. ¿Debe el titular inscribirla como conductora habitual en el Registro de Vehículos?",
+    "ru": "В семье дочь регулярно водит машину отца. Обязан ли отец как зарегистрированный владелец внести её в реестр транспорта в качестве постоянного водителя?",
+    "options": [
+      "Sí, desde que ella lo usa más que él",
+      "No, puede comunicarlo voluntariamente",
+      "Sí, al renovar el seguro del turismo"
+    ],
+    "optionsRu": [
+      "Да, как только она стала пользоваться машиной чаще отца",
+      "Нет, он может сообщить это добровольно",
+      "Да, при продлении страховки автомобиля"
+    ],
+    "explanation": "Владелец вправе сообщить данные постоянного водителя. При регистрации на этого водителя переходят обязанности, перечисленные в пункте 1 статьи 11.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a11",
+    "article": "LSV, art. 11.2",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-leasing-owner",
+    "chapter": 2,
+    "subtopic": "Обязанности владельца",
+    "es": "Al contratar el alquiler a largo plazo de un coche, ¿quién debe comunicar al Registro de Vehículos la identidad del arrendatario?",
+    "ru": "Кто при долгосрочной аренде автомобиля обязан сообщить в реестр транспортных средств данные арендатора?",
+    "options": [
+      "El arrendatario",
+      "El titular del vehículo",
+      "La aseguradora del vehículo"
+    ],
+    "optionsRu": [
+      "Арендатор",
+      "Зарегистрированный владелец автомобиля",
+      "Страховая компания"
+    ],
+    "explanation": "Данные арендатора сообщает зарегистрированный владелец. После внесения в реестр обязанность указывать, кто управлял машиной при нарушении, возлагается на долгосрочного арендатора.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a11",
+    "article": "LSV, art. 11.4 y 11.3",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-direct-author",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "Un conductor se salta un semáforo rojo con un coche prestado y es identificado en el acto. Como regla general, ¿quién responde por esa infracción?",
+    "ru": "Водитель одолжил машину у знакомого и проехал на красный свет. Инспектор сразу установил личность водителя. Кто по общему правилу отвечает за нарушение?",
+    "options": [
+      "El titular del vehículo",
+      "El conductor del vehículo",
+      "El tomador del seguro"
+    ],
+    "optionsRu": [
+      "Зарегистрированный владелец автомобиля",
+      "Водитель автомобиля",
+      "Страхователь"
+    ],
+    "explanation": "За нарушение обычно отвечает непосредственно совершивший его человек.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82, párr. 1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-passenger-helmet",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "Un conductor lleva a un pasajero adulto en una moto prestada. El pasajero no usa el casco obligatorio. ¿Quién responde por esa infracción?",
+    "ru": "На одолженном мотоцикле водитель везёт взрослого пассажира без обязательного шлема. Кто отвечает за отсутствие шлема у пассажира?",
+    "options": [
+      "El conductor",
+      "El titular que prestó la moto",
+      "El pasajero adulto"
+    ],
+    "optionsRu": [
+      "Водитель",
+      "Владелец, давший мотоцикл в пользование",
+      "Совершеннолетний пассажир"
+    ],
+    "explanation": "Ответственность за отсутствие обязательного шлема у пассажира возложена на водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.a, párr. 1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-child-restraint",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "En un viaje familiar, el padre conduce un turismo prestado y la madre va junto a su hijo. El niño viaja sin el sistema de retención infantil obligatorio. ¿Quién responde por esa infracción?",
+    "ru": "Отец ведёт взятую у знакомого машину, мать сидит рядом с ребёнком. Ребёнок едет без обязательного удерживающего устройства. Кто отвечает за это нарушение?",
+    "options": [
+      "La madre que acompaña al niño",
+      "El titular que prestó el coche",
+      "El conductor"
+    ],
+    "optionsRu": [
+      "Мать, сидящая с ребёнком",
+      "Владелец, давший машину",
+      "Водитель"
+    ],
+    "explanation": "В семейной поездке отвечает водитель. Для профессиональных водителей, оказывающих услуги общественного транспорта третьим лицам, предусмотрено отдельное исключение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.a, párr. 2 y 13.4",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-minor-fine",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "Un joven de 16 años comete una infracción de tráfico. Si sus padres incumplieron su deber de prevenirla, ¿qué responsabilidad tienen respecto de la multa?",
+    "ru": "Подросток 16 лет нарушил ПДД. Какую ответственность за уплату штрафа несут родители, если они не выполнили обязанность предотвратить нарушение?",
+    "options": [
+      "Responden solo si son titulares del vehículo",
+      "Responden en lugar del menor",
+      "Responden solidariamente con el menor"
+    ],
+    "optionsRu": [
+      "Отвечают, только если они владельцы машины",
+      "Отвечают вместо подростка",
+      "Отвечают солидарно с подростком"
+    ],
+    "explanation": "Нарушителю ещё нет 18 лет. При невыполнении обязанности предотвратить нарушение родители отвечают за уплату штрафа солидарно с ним.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.b",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-habitual-other",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "Un radar registra un exceso de velocidad y no se detiene el vehículo. ¿Puede el conductor habitual inscrito evitar responder por la infracción si acredita que conducía otra persona?",
+    "ru": "Камера зафиксировала превышение скорости, машину не остановили. Может ли зарегистрированный постоянный водитель избежать ответственности за это нарушение, доказав, что за рулём был другой человек?",
+    "options": [
+      "No, la inscripción determina la responsabilidad en todo caso",
+      "Sí, la ley admite esa prueba",
+      "Solo si el otro conductor ya figuraba en la póliza"
+    ],
+    "optionsRu": [
+      "Нет, запись в реестре всегда определяет ответственность",
+      "Да, закон допускает такое доказательство",
+      "Только если другой водитель уже был вписан в полис"
+    ],
+    "explanation": "Если машину не остановили, зарегистрированный постоянный водитель освобождается от ответственности за это нарушение, если докажет, что за рулём был другой человек или что машину похитили.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.c",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-itv-owner",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "El titular presta su turismo con la ITV periódica caducada. No hay arrendatario a largo plazo inscrito. ¿Quién responde por la infracción relativa a esa inspección?",
+    "ru": "Владелец передал знакомому машину с просроченным техосмотром. Долгосрочный арендатор в реестре не указан. Кто отвечает за нарушение срока техосмотра?",
+    "options": [
+      "El conductor que recibió el coche prestado",
+      "El titular",
+      "La estación que realizó la última ITV"
+    ],
+    "optionsRu": [
+      "Водитель, взявший машину",
+      "Владелец",
+      "Станция последнего техосмотра"
+    ],
+    "explanation": "Ответственность за периодический техосмотр в этом случае несёт владелец.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.f",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-workshop-custody",
+    "chapter": 2,
+    "subtopic": "Ответственность",
+    "es": "Su coche está depositado en un taller. Durante una prueba en carretera un radar registra una infracción. ¿A quién corresponde identificar al conductor si el titular del taller no conducía?",
+    "ru": "Вы сдали машину в мастерскую. Во время пробной поездки камера зафиксировала нарушение. Кто должен указать водителя, если сам владелец мастерской не был за рулём?",
+    "options": [
+      "Al titular del taller",
+      "Al cliente que dejó el coche",
+      "Al tomador del seguro del coche"
+    ],
+    "optionsRu": [
+      "Владелец мастерской",
+      "Клиент, сдавший машину",
+      "Страхователь автомобиля"
+    ],
+    "explanation": "Если во время нахождения машины в мастерской нарушение совершил другой водитель, его данные по требованию сообщает владелец мастерской.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a82",
+    "article": "LSV, art. 82.e",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Ответ зависит от статуса и обязанностей участников. Положение на дороге роли не играет."
+    }
+  },
+  {
+    "id": "legal016-itv-insurance",
+    "chapter": 2,
+    "subtopic": "Страхование и ITV",
+    "es": "En una ITV ordinaria no se puede acreditar el seguro obligatorio del turismo. ¿Puede la inspección obtener resultado favorable mientras falte esa comprobación?",
+    "ru": "При очередном техосмотре не удаётся подтвердить обязательное страхование машины. Может ли результат быть положительным до такой проверки?",
+    "options": [
+      "Sí, si el titular promete presentar el seguro al día siguiente",
+      "Sí, si el turismo supera todas las pruebas técnicas",
+      "No, debe verificarse que el turismo está asegurado"
+    ],
+    "optionsRu": [
+      "Да, если владелец обещает представить страховку на следующий день",
+      "Да, если машина прошла все технические проверки",
+      "Нет, необходимо проверить наличие страховки"
+    ],
+    "explanation": "Положительный результат ITV невозможен, пока не подтверждено обязательное страхование.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a78",
+    "article": "LSV, art. 78.2",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-minor-fine-limit",
+    "chapter": 2,
+    "subtopic": "Штрафы",
+    "es": "Sin aplicar incrementos ni reducciones, ¿cuál es el límite general de la multa por una infracción leve de tráfico?",
+    "ru": "Каков общий верхний предел штрафа за лёгкое нарушение ПДД без повышения суммы и скидок?",
+    "options": [
+      "100 euros",
+      "200 euros",
+      "500 euros"
+    ],
+    "optionsRu": [
+      "100 евро",
+      "200 евро",
+      "500 евро"
+    ],
+    "explanation": "За лёгкое нарушение базовый штраф составляет до 100 евро. При наличии оснований статья 81 допускает повышение суммы на 30 %.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80",
+    "article": "LSV, art. 80.1 y 81, párr. 1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-serious-fine",
+    "chapter": 2,
+    "subtopic": "Штрафы",
+    "es": "¿Cuál es la multa base por una infracción grave de tráfico sin una cuantía especial?",
+    "ru": "Каков базовый штраф за серьёзное нарушение ПДД, если для него не установлена особая сумма?",
+    "options": [
+      "200 euros",
+      "100 euros",
+      "500 euros"
+    ],
+    "optionsRu": [
+      "200 евро",
+      "100 евро",
+      "500 евро"
+    ],
+    "explanation": "Базовая сумма составляет 200 евро. Для превышения скорости предусмотрена отдельная таблица штрафов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80",
+    "article": "LSV, art. 80.1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-very-serious-fine",
+    "chapter": 2,
+    "subtopic": "Штрафы",
+    "es": "¿Cuál es la multa base por una infracción muy grave de tráfico sin una cuantía especial?",
+    "ru": "Каков базовый штраф за очень серьёзное нарушение ПДД, если для него не установлена особая сумма?",
+    "options": [
+      "200 euros",
+      "500 euros",
+      "100 euros"
+    ],
+    "optionsRu": [
+      "200 евро",
+      "500 евро",
+      "100 евро"
+    ],
+    "explanation": "Общая ставка составляет 500 евро. Для некоторых нарушений закон устанавливает особые суммы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80",
+    "article": "LSV, art. 80.1",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-identify-double",
+    "chapter": 2,
+    "subtopic": "Штрафы",
+    "es": "Tras recibir el requerimiento, el titular obligado a identificar al conductor no lo hace en plazo. La infracción inicial era leve. ¿Qué multa se impone por no identificarlo?",
+    "ru": "Владелец обязан сообщить данные водителя, но после официального требования не сделал этого в срок. Исходное нарушение было лёгким. Каков отдельный штраф за непредоставление данных?",
+    "options": [
+      "El doble de la multa originaria",
+      "El triple de la multa originaria",
+      "La mitad de la multa originaria"
+    ],
+    "optionsRu": [
+      "Двойной размер первоначального штрафа",
+      "Тройной размер первоначального штрафа",
+      "Половина первоначального штрафа"
+    ],
+    "explanation": "За неисполнение требования назначают отдельный штраф в двойном размере суммы, предусмотренной за исходное лёгкое нарушение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80",
+    "article": "LSV, art. 80.2.b y 77.j",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-identify-triple",
+    "chapter": 2,
+    "subtopic": "Штрафы",
+    "es": "El titular obligado a identificar al conductor no responde en plazo a un requerimiento válido. Si la infracción inicial era grave, ¿a cuánto asciende la multa por no identificarlo?",
+    "ru": "Владелец обязан сообщить данные водителя, но не ответил на официальное требование в срок. Каков отдельный штраф за это, если исходное нарушение было серьёзным?",
+    "options": [
+      "Al doble de la multa prevista inicialmente",
+      "Al triple de la multa prevista inicialmente",
+      "Al mismo importe que la multa inicial"
+    ],
+    "optionsRu": [
+      "Двойная сумма исходного штрафа",
+      "Тройная сумма исходного штрафа",
+      "Та же сумма, что за исходное нарушение"
+    ],
+    "explanation": "Если исходное нарушение серьёзное или очень серьёзное, за непредоставление данных водителя назначают отдельный штраф в тройном размере исходного.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80",
+    "article": "LSV, art. 80.2.b y 77.j",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-complaint-time",
+    "chapter": 2,
+    "subtopic": "Уведомления",
+    "es": "Al describir una infracción de circulación en la denuncia, ¿qué debe indicar el agente además del lugar o tramo?",
+    "ru": "Что помимо места или участка дороги инспектор должен указать в протоколе при описании нарушения ПДД?",
+    "options": [
+      "La fecha y la hora del hecho",
+      "Solo la fecha, salvo en infracciones nocturnas",
+      "La hora de entrega de la notificación en lugar de la del hecho"
+    ],
+    "optionsRu": [
+      "Дату и время нарушения",
+      "Только дату, кроме нарушений в ночное время",
+      "Время вручения уведомления вместо времени нарушения"
+    ],
+    "explanation": "Описание нарушения включает место, дату и время.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a87",
+    "article": "LSV, art. 87.2.c",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-agent-evidence",
+    "chapter": 2,
+    "subtopic": "Уведомления",
+    "es": "Un agente de tráfico en servicio denuncia una infracción. ¿Qué valor tienen los hechos que recoge en la denuncia?",
+    "ru": "Инспектор при исполнении обязанностей составил протокол о нарушении ПДД. Какое значение имеют указанные в нём факты?",
+    "options": [
+      "Los hechos no se pueden rebatir",
+      "Tienen valor probatorio, salvo prueba en contrario",
+      "Solo tienen valor si hay una fotografía"
+    ],
+    "optionsRu": [
+      "Описанные факты нельзя оспорить",
+      "Они имеют доказательственную силу, пока не доказано обратное",
+      "Они имеют силу только при наличии фотографии"
+    ],
+    "explanation": "Протокол инспектора служит доказательством. Водитель вправе представить доказательства обратного.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a88",
+    "article": "LSV, art. 88",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-later-risk",
+    "chapter": 2,
+    "subtopic": "Уведомления",
+    "es": "Detener inmediatamente un vehículo infractor crearía un riesgo para la circulación. ¿Puede notificarse después la denuncia?",
+    "ru": "Остановка машины на месте нарушения создала бы опасность для движения. Можно ли уведомить водителя о нарушении позже?",
+    "options": [
+      "Solo si otro agente confirma la infracción",
+      "No, la notificación debe hacerse en el acto",
+      "Sí, indicando el motivo concreto de no detenerlo"
+    ],
+    "optionsRu": [
+      "Только если другой инспектор подтвердит нарушение",
+      "Нет, уведомить нужно на месте",
+      "Да, с указанием конкретной причины отказа от остановки"
+    ],
+    "explanation": "Уведомить водителя можно позже. Инспектор обязан указать конкретные причины, по которым остановка была опасна.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a89",
+    "article": "LSV, art. 89.2.a",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-discount",
+    "chapter": 2,
+    "subtopic": "Оплата штрафов",
+    "es": "En una infracción que admite el procedimiento abreviado, ¿qué reducción tiene la multa si se paga voluntariamente dentro del plazo legal?",
+    "ru": "На сколько уменьшается штраф при добровольной оплате в установленный срок, если применима сокращённая процедура?",
+    "options": [
+      "Un 50 %",
+      "Un 25 %",
+      "Un 75 %"
+    ],
+    "optionsRu": [
+      "На 50 %",
+      "На 25 %",
+      "На 75 %"
+    ],
+    "explanation": "При сокращённой процедуре добровольная оплата в срок уменьшает штраф на 50 %.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a94",
+    "article": "LSV, art. 94.a",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-payment-days",
+    "chapter": 2,
+    "subtopic": "Оплата штрафов",
+    "es": "Para una multa que admite pago reducido, ¿qué plazo se cuenta desde el día siguiente a la notificación?",
+    "ru": "Какой срок для оплаты штрафа со скидкой отсчитывается со дня, следующего за уведомлением?",
+    "options": [
+      "Veinte días hábiles",
+      "Veinte días naturales",
+      "Treinta días naturales"
+    ],
+    "optionsRu": [
+      "Двадцать рабочих дней",
+      "Двадцать календарных дней",
+      "Тридцать календарных дней"
+    ],
+    "explanation": "Для сокращённой процедуры предусмотрены двадцать календарных дней.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a94",
+    "article": "LSV, art. 94, párr. inicial",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-payment-allegations",
+    "chapter": 2,
+    "subtopic": "Оплата штрафов",
+    "es": "Si paga la multa con reducción por el procedimiento abreviado, ¿qué ocurre con las alegaciones que presente en ese procedimiento?",
+    "ru": "Вы оплатили штраф со скидкой в рамках сокращённой процедуры. Что произойдёт с возражениями, которые вы подадите в этом административном производстве?",
+    "options": [
+      "Se tienen por no presentadas",
+      "Se estudian si se presentan en los veinte días siguientes",
+      "Se tramitan como recurso judicial"
+    ],
+    "optionsRu": [
+      "Их считают неподанными",
+      "Их рассмотрят, если они поданы в следующие двадцать дней",
+      "Их автоматически рассматривают как обращение в суд"
+    ],
+    "explanation": "Оплата со скидкой означает отказ от административных возражений. Право обратиться в суд сохраняется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a94",
+    "article": "LSV, art. 94.b y d",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Проверяется требование к документам, сумме или процедуре. Изображение не требуется."
+    }
+  },
+  {
+    "id": "legal016-no-authorisation",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Un particular circula con su propio coche, que nunca ha obtenido autorización para circular. ¿Pueden los agentes inmovilizarlo?",
+    "ru": "Водитель едет на своей машине, которой никогда не выдавали разрешение на участие в дорожном движении. Вправе ли инспекторы запретить дальнейшее движение машины?",
+    "options": [
+      "Sí, pero solo si también carece de seguro",
+      "No, basta con sancionar al titular",
+      "Sí, por carecer de autorización"
+    ],
+    "optionsRu": [
+      "Да, но только если также отсутствует страховка",
+      "Нет, достаточно оштрафовать владельца",
+      "Да, из-за отсутствия разрешения"
+    ],
+    "explanation": "Основание для запрета движения здесь — отсутствие самого разрешения у автомобиля. Забытый дома документ был бы другой ситуацией.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.a",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-grave-defect",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Un agente detecta un fallo de los frenos de un coche particular que supone un riesgo especialmente grave para la seguridad vial. ¿Puede inmovilizarlo?",
+    "ru": "Инспектор обнаружил у личного автомобиля неисправность тормозов, создающую особо серьёзную опасность. Вправе ли он запретить дальнейшее движение?",
+    "options": [
+      "Solo si ya ha ocurrido un accidente",
+      "Sí, aunque la ITV siga en vigor",
+      "Sí, pero solo si además ha caducado la ITV"
+    ],
+    "optionsRu": [
+      "Только если уже произошло ДТП",
+      "Да, даже при действующем техосмотре",
+      "Да, но только если к тому же просрочен техосмотр"
+    ],
+    "explanation": "При особо серьёзной угрозе безопасности из-за неисправности инспектор вправе запретить дальнейшее движение, даже если ДТП не произошло.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.b",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-child-immobilise",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Una familia viaja en su propio turismo con un niño sin el sistema de retención infantil obligatorio. ¿Pueden los agentes inmovilizar el coche?",
+    "ru": "Семья едет на своей машине с ребёнком без обязательного детского удерживающего устройства. Могут ли инспекторы запретить дальнейшее движение автомобиля?",
+    "options": [
+      "No, en ese caso solo cabe una multa",
+      "Sí, aunque el niño vaya detrás",
+      "Sí, pero solo si circulan por una vía interurbana"
+    ],
+    "optionsRu": [
+      "Нет, возможен только штраф",
+      "Да, даже если ребёнок едет сзади",
+      "Да, но только если они едут по загородной дороге"
+    ],
+    "explanation": "Если обязательное детское удерживающее устройство не используется, инспекторы вправе запретить дальнейшее движение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.c",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-cycle-helmet-exception",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Un ciclista circula sin casco en un tramo donde está obligado a usarlo. ¿Pueden los agentes inmovilizar la bicicleta por ese único motivo según la Ley de Tráfico?",
+    "ru": "Велосипедист едет без шлема на участке, где он обязателен. Могут ли инспекторы запретить движение велосипеда исключительно на этом основании по закону о дорожном движении?",
+    "options": [
+      "No, pero solo si es mayor de edad",
+      "Sí, siempre que sea obligatorio el casco",
+      "No, los ciclistas están excluidos de esa medida"
+    ],
+    "optionsRu": [
+      "Нет, но только если он совершеннолетний",
+      "Да, везде, где шлем обязателен",
+      "Нет, для велосипедистов предусмотрено исключение"
+    ],
+    "explanation": "Для велосипедистов предусмотрено исключение из этой меры. Обязанность носить шлем там, где он требуется, сохраняется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.c, última frase",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-insurance-immobilise",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Un agente comprueba que un particular circula en su propio turismo sin seguro obligatorio. ¿Puede inmovilizar el coche?",
+    "ru": "Инспектор установил, что водитель едет на собственной машине без обязательной страховки. Вправе ли он запретить дальнейшее движение?",
+    "options": [
+      "Sí, aunque no haya ocurrido un accidente",
+      "No, si la ITV está en vigor",
+      "Solo si el titular ya ha sido sancionado por ello"
+    ],
+    "optionsRu": [
+      "Да, даже если ДТП не было",
+      "Нет, если техосмотр действует",
+      "Только если владельца уже штрафовали за это"
+    ],
+    "explanation": "Отсутствие обязательного страхования позволяет запретить движение машины. Дополнительно применяются специальные правила закона об автостраховании.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.e y 104.4",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-overcrowding",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "En su coche de cinco plazas, incluida la del conductor, viaja con seis pasajeros. ¿Se alcanza el umbral de ocupación excesiva que permite inmovilizarlo?",
+    "ru": "Вы везёте шесть пассажиров в своей машине на пять мест, включая водительское. Достигнут ли порог превышения числа мест, при котором инспектор вправе запретить дальнейшее движение?",
+    "options": [
+      "No, el exceso debe ser superior al 50 %",
+      "No, el exceso se calcula sobre las cinco plazas",
+      "Sí, se alcanza el 50 % sobre las plazas de pasajeros"
+    ],
+    "optionsRu": [
+      "Нет, превышение должно быть больше 50 %",
+      "Нет, превышение считают от всех пяти мест",
+      "Да, превышение составляет 50 % от числа пассажирских мест"
+    ],
+    "explanation": "Разрешены четыре пассажирских места. Шесть пассажиров означают превышение на 50 %, без учёта места водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.g",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Число разрешённых мест и фактическое число пассажиров даны в условии. Схема расчёта подсказала бы ответ."
+    }
+  },
+  {
+    "id": "legal016-noise-immobilise",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Se comprueba que un turismo particular supera el nivel de ruido permitido para ese tipo de vehículo. ¿Pueden los agentes inmovilizarlo por este motivo?",
+    "ru": "Установлено, что уровень шума личного автомобиля выше предела для этого типа машин. Вправе ли инспекторы запретить дальнейшее движение по этой причине?",
+    "options": [
+      "Sí, pero solo si también supera el límite de emisiones",
+      "No, si el vehículo tiene la ITV en vigor",
+      "Sí, por superar el límite de ruido aplicable"
+    ],
+    "optionsRu": [
+      "Да, но только если превышена и норма выбросов",
+      "Нет, если техосмотр действует",
+      "Да, из-за превышения допустимого уровня шума"
+    ],
+    "explanation": "Превышения допустимого уровня шума достаточно. Для снятия этой меры назначенная инспектором мастерская должна подтвердить, что превышение устранено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.1.h y 104.3",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-end-cause",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Como regla general, ¿cuándo debe levantarse la inmovilización de un vehículo?",
+    "ru": "Когда по общему правилу следует снять введённый инспектором запрет на дальнейшее движение автомобиля?",
+    "options": [
+      "Cuando cese la causa que la motivó, cumplidos los requisitos aplicables",
+      "Al pagar la multa, aunque la causa persista",
+      "Cuando se cumplan 24 horas desde la intervención"
+    ],
+    "optionsRu": [
+      "Когда устранена причина и выполнены применимые требования",
+      "После оплаты штрафа, даже если причина осталась",
+      "Через 24 часа после вмешательства инспектора"
+    ],
+    "explanation": "Причину запрета нужно устранить. Если возникли подлежащие оплате расходы, их оплачивают до снятия меры. В отдельных случаях требуется подтверждение мастерской.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.2, 3 y 6",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-place-agent",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Si procede inmovilizar un turismo, ¿quién determina el lugar donde quedará detenido?",
+    "ru": "Кто определяет, где должна остаться машина, если её дальнейшее движение запрещено?",
+    "options": [
+      "El conductor del turismo",
+      "Los agentes de la autoridad",
+      "El titular del vehículo"
+    ],
+    "optionsRu": [
+      "Водитель автомобиля",
+      "Инспекторы",
+      "Владелец автомобиля"
+    ],
+    "explanation": "Место указывают инспекторы. Они могут разрешить водителю продолжить движение до указанного места.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.5",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-rental-use",
+    "chapter": 2,
+    "subtopic": "Иммобилизация",
+    "es": "Un conductor comete una infracción que da lugar a la inmovilización de su coche de alquiler. ¿Qué medida la sustituye por tratarse de un vehículo alquilado?",
+    "ru": "Водитель арендованной машины совершил нарушение, за которое предусмотрен запрет дальнейшего движения автомобиля. Какая мера заменяет этот запрет при аренде?",
+    "options": [
+      "La retirada del permiso de conducir del infractor",
+      "La suspensión de la autorización de circulación del coche",
+      "La prohibición de utilizarlo por el infractor"
+    ],
+    "optionsRu": [
+      "Изъятие водительского удостоверения нарушителя",
+      "Приостановление разрешения машины на участие в движении",
+      "Запрет нарушителю пользоваться автомобилем"
+    ],
+    "explanation": "При аренде запрет пользоваться автомобилем адресован самому нарушителю.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a104",
+    "article": "LSV, art. 104.7",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Основание и вид меры определяются по описанным обстоятельствам. Распознавание внешних признаков не требуется."
+    }
+  },
+  {
+    "id": "legal016-tow-accident",
+    "chapter": 2,
+    "subtopic": "Эвакуация",
+    "es": "Un coche accidentado no puede continuar la marcha y su responsable no lo retira de la vía. ¿Puede la autoridad ordenar su retirada y depósito?",
+    "ru": "После ДТП машина не может двигаться дальше. Тот, кто обязан убрать её с дороги, этого не сделал. Вправе ли дорожные власти распорядиться об эвакуации машины на спецстоянку?",
+    "options": [
+      "Sí, si el accidente impide continuar la marcha",
+      "No, antes debe concluir el atestado",
+      "Sí, pero solo a petición del conductor"
+    ],
+    "optionsRu": [
+      "Да, если из-за ДТП машина не может ехать дальше",
+      "Нет, сначала нужно закончить оформление ДТП",
+      "Да, но только по просьбе водителя"
+    ],
+    "explanation": "Невозможность продолжить движение после ДТП является основанием для эвакуации при бездействии обязанного лица.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a105",
+    "article": "LSV, art. 105.1.b",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Описаны условия эвакуации. Место автомобиля и траектории не влияют на применимое правило."
+    }
+  },
+  {
+    "id": "legal016-tow-disabled",
+    "chapter": 2,
+    "subtopic": "Эвакуация",
+    "es": "Un turismo ocupa una plaza municipal reservada a personas con discapacidad sin colocar el distintivo que lo autoriza. El obligado no retira el coche. ¿Puede retirarlo la autoridad?",
+    "ru": "Машина стоит на месте, которое муниципалитет выделил для людей с инвалидностью. Разрешительная карточка не выставлена. Тот, кто обязан убрать машину, этого не сделал. Могут ли власти её эвакуировать?",
+    "options": [
+      "Sí, pero solo si impide la salida de otro vehículo",
+      "Sí, aunque no bloquee la circulación",
+      "Solo si otra persona reclama la plaza"
+    ],
+    "optionsRu": [
+      "Да, но только если машина мешает выезду другой",
+      "Да, даже если машина не мешает проезду",
+      "Только если кто-то ещё претендует на это место"
+    ],
+    "explanation": "Если на таком месте стоит машина без выставленного разрешительного знака и её не убирают, власти вправе её эвакуировать.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a105",
+    "article": "LSV, art. 105.1.e",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение места и нарушение уже установлены. Проверяется право эвакуации, распознавать знак не нужно."
+    }
+  },
+  {
+    "id": "legal016-tow-loading",
+    "chapter": 2,
+    "subtopic": "Эвакуация",
+    "es": "Durante el horario reservado a carga y descarga, un turismo sin autorización está estacionado allí sin realizar esas operaciones. El responsable no lo retira. ¿Puede la autoridad ordenar su retirada?",
+    "ru": "Легковую машину без разрешения оставили в зоне погрузки в часы действия ограничения. Грузовых операций нет, ответственный за машину её не убирает. Вправе ли власти её эвакуировать?",
+    "options": [
+      "Sí, aunque se pueda circular por el carril contiguo",
+      "No, si tiene encendidas las luces de emergencia",
+      "Sí, pero solo si hay vehículos esperando para descargar"
+    ],
+    "optionsRu": [
+      "Да, даже если по соседней полосе можно проехать",
+      "Нет, если включена аварийная сигнализация",
+      "Да, но только если есть машины, ожидающие разгрузки"
+    ],
+    "explanation": "Если машину не убрали из действующей зоны погрузки и разгрузки, власти могут распорядиться об эвакуации. Ждать появления грузовика не требуется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a105",
+    "article": "LSV, art. 105.1.f",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Назначение места и нарушение уже установлены. Проверяется право эвакуации, распознавать знак не нужно."
+    }
+  },
+  {
+    "id": "legal016-tow-notice",
+    "chapter": 2,
+    "subtopic": "Эвакуация",
+    "es": "¿En qué plazo debe comunicar la Administración al titular la retirada y depósito de su vehículo?",
+    "ru": "В какой срок администрация должна сообщить владельцу об эвакуации и помещении автомобиля на спецстоянку?",
+    "options": [
+      "Veinticuatro horas",
+      "Siete días",
+      "Un mes"
+    ],
+    "optionsRu": [
+      "Двадцать четыре часа",
+      "Семь дней",
+      "Один месяц"
+    ],
+    "explanation": "Статья 105.3 устанавливает срок уведомления в 24 часа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a105",
+    "article": "LSV, art. 105.3",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Описаны условия эвакуации. Место автомобиля и траектории не влияют на применимое правило."
+    }
+  },
+  {
+    "id": "legal016-tow-cost",
+    "chapter": 2,
+    "subtopic": "Эвакуация",
+    "es": "El titular paga los gastos de retirada para recuperar su vehículo. ¿Conserva el derecho a recurrir la medida?",
+    "ru": "Чтобы забрать машину, владелец оплачивает расходы на эвакуацию. Сохраняет ли он право обжаловать эту меру?",
+    "options": [
+      "Sí, puede recurrir después de pagar",
+      "No, pagar equivale a renunciar al recurso",
+      "Solo si pagó sin retirar el coche del depósito"
+    ],
+    "optionsRu": [
+      "Да, он вправе обжаловать её после оплаты",
+      "Нет, оплата означает отказ от обжалования",
+      "Право сохраняется, только если он оплатил расходы, но не забрал машину"
+    ],
+    "explanation": "Обязанность оплатить расходы до возврата машины не лишает права обжаловать меру.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a105",
+    "article": "LSV, art. 105.2",
+    "effective": "2016-01-31",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Описаны условия эвакуации. Место автомобиля и траектории не влияют на применимое правило."
+    }
+  },
+  {
+    "id": "legal016-uninsured-drive",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Un turismo particular matriculado en España carece del seguro obligatorio. ¿Puede circular en España si el conductor se compromete a pagar personalmente los daños que cause?",
+    "ru": "У зарегистрированной в Испании личной машины нет обязательной страховки. Можно ли ездить на ней в Испании, если водитель обязуется сам возместить возможный ущерб?",
+    "options": [
+      "Sí, si firma una declaración",
+      "No, aunque disponga de dinero para responder",
+      "Sí, si no lleva pasajeros"
+    ],
+    "optionsRu": [
+      "Да, если подпишет заявление",
+      "Нет, даже если у водителя достаточно средств",
+      "Да, если нет пассажиров"
+    ],
+    "explanation": "Незастрахованному автомобилю запрещено участвовать в движении. Личное обязательство возместить ущерб не заменяет страховку.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a3",
+    "article": "RDL 8/2004, art. 3.1.a",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-uninsured-fine-range",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "¿Entre qué cuantías puede situarse la multa legal por incumplir la obligación de asegurar un vehículo a motor?",
+    "ru": "В каких пределах установлен штраф за невыполнение обязанности застраховать автомобиль?",
+    "options": [
+      "De 200 a 500 euros",
+      "De 601 a 3.005 euros",
+      "De 1.000 a 6.000 euros"
+    ],
+    "optionsRu": [
+      "От 200 до 500 евро",
+      "От 601 до 3 005 евро",
+      "От 1 000 до 6 000 евро"
+    ],
+    "explanation": "Штраф составляет от 601 до 3 005 евро. Учитываются, в частности, использование машины, продолжительность отсутствия страховки и повторность нарушения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a3",
+    "article": "RDL 8/2004, art. 3.1.c",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-uninsured-deposit",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Un coche está en depósito por falta de seguro obligatorio. Además de pagar o garantizar los gastos, ¿qué debe acreditar el propietario para que se levante la medida?",
+    "ru": "Машину поместили на спецстоянку из-за отсутствия обязательной страховки. Что должен подтвердить собственник помимо оплаты расходов или предоставления гарантии их оплаты?",
+    "options": [
+      "Que ha solicitado un presupuesto de seguro",
+      "Que ha pagado la multa por circular sin seguro",
+      "Que dispone del seguro correspondiente"
+    ],
+    "optionsRu": [
+      "Что запросил расчёт стоимости страховки",
+      "Что оплатил штраф за езду без страховки",
+      "Наличие соответствующей страховки"
+    ],
+    "explanation": "Для снятия меры нужно подтвердить наличие обязательной страховки. До возврата машины собственник должен оплатить расходы на помещение на стоянку или гарантировать их оплату.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a3",
+    "article": "RDL 8/2004, art. 3.1.b",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-own-car-damage",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "El conductor causa una colisión y su propio turismo resulta dañado. ¿Cubre el seguro obligatorio de responsabilidad civil de ese coche la reparación del propio vehículo?",
+    "ru": "Водитель стал виновником столкновения. Покрывает ли обязательная страховка гражданской ответственности его автомобиля ремонт самой машины?",
+    "options": [
+      "No, salvo si el coche está al corriente de la ITV",
+      "Sí, hasta el límite de daños materiales a terceros",
+      "No, los daños al propio turismo quedan excluidos"
+    ],
+    "optionsRu": [
+      "Нет, кроме случая, когда у машины действует техосмотр",
+      "Да, в пределах лимита ущерба имуществу третьих лиц",
+      "Нет, повреждения самой машины исключены"
+    ],
+    "explanation": "Повреждение самого застрахованного автомобиля исключено из обязательного покрытия. Для такого случая может быть предусмотрена дополнительная страховка.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a5",
+    "article": "RDL 8/2004, art. 5.2, vehículo asegurado",
+    "effective": "2004-11-06",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-carried-goods",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "En el turismo que causa un accidente se daña la maleta de un pasajero. ¿Qué ocurre con la maleta en el seguro obligatorio de ese turismo?",
+    "ru": "При ДТП повреждён чемодан пассажира в машине виновника. Как обязательная страховка этой машины распространяется на багаж?",
+    "options": [
+      "Queda cubierta si iba en el maletero",
+      "Queda cubierta por pertenecer a un pasajero",
+      "Queda excluida por ser un objeto transportado en ese coche"
+    ],
+    "optionsRu": [
+      "Страховка покрывает ущерб, если чемодан лежал в багажнике",
+      "Страховка покрывает ущерб, так как чемодан принадлежит пассажиру",
+      "Страховка не покрывает ущерб, так как чемодан перевозили в этой машине"
+    ],
+    "explanation": "Вещи, которые перевозят в машине виновника, исключены из обязательного покрытия. Это относится и к чемодану пассажира.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a5",
+    "article": "RDL 8/2004, art. 5.2, cosas transportadas",
+    "effective": "2004-11-06",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-deductible-victim",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "La póliza del coche causante incluye una franquicia. ¿Puede el asegurador descontarla de la indemnización que corresponde a un tercero perjudicado por el seguro obligatorio?",
+    "ru": "В полисе машины виновника указана франшиза. Может ли страховщик вычесть её из выплаты, положенной пострадавшему третьему лицу по обязательному страхованию?",
+    "options": [
+      "No, la franquicia no se aplica al perjudicado",
+      "Sí, si el tomador aceptó la franquicia por escrito",
+      "No, salvo si se trata de daños materiales"
+    ],
+    "optionsRu": [
+      "Нет, франшиза не применяется к потерпевшему",
+      "Да, если страхователь письменно согласился на франшизу",
+      "Нет, кроме случаев имущественного ущерба"
+    ],
+    "explanation": "Условие о франшизе в договоре не позволяет уменьшить положенную потерпевшему выплату по обязательному страхованию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a6",
+    "article": "RDL 8/2004, art. 6, párr. 4",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-no-friendly-report",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Tras un accidente, los dos conductores no rellenan la declaración amistosa. ¿Puede el asegurador denegar al perjudicado la indemnización del seguro obligatorio solo por ese motivo?",
+    "ru": "После ДТП два водителя не заполнили совместное извещение о происшествии. Вправе ли страховщик отказать потерпевшему в выплате по обязательной страховке только по этой причине?",
+    "options": [
+      "Sí, si los dos conductores pudieron firmarla",
+      "No, la falta del parte amistoso no basta",
+      "No, salvo si solo hay daños materiales"
+    ],
+    "optionsRu": [
+      "Да, если оба водителя могли подписать извещение",
+      "Нет, одного отсутствия извещения недостаточно",
+      "Нет, кроме случаев, когда причинён только имущественный ущерб"
+    ],
+    "explanation": "Отсутствие согласованного извещения о ДТП само по себе не является допустимым основанием для такого отказа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a6",
+    "article": "RDL 8/2004, art. 6, párr. 5",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-unlicensed-victim",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "El propietario de un turismo asegurado causa un accidente al conducir sin permiso. ¿Puede su aseguradora rechazar la indemnización obligatoria a un tercero perjudicado solo porque la póliza excluye la conducción sin permiso?",
+    "ru": "Владелец застрахованной машины стал виновником ДТП, управляя без прав. Может ли страховщик отказать пострадавшему третьему лицу в обязательной выплате лишь потому, что полис исключает вождение без прав?",
+    "options": [
+      "No, esa cláusula no se puede aplicar al perjudicado",
+      "Sí, si el propietario firmó la cláusula",
+      "No, salvo si el conductor nunca obtuvo el permiso"
+    ],
+    "optionsRu": [
+      "Нет, это условие нельзя применить к потерпевшему",
+      "Да, если владелец подписал это условие",
+      "Нет, кроме случая, когда водитель никогда не получал права"
+    ],
+    "explanation": "Страховщик не может применить к потерпевшему договорное исключение о вождении без прав. Ответственность самого водителя рассматривают отдельно.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a6",
+    "article": "RDL 8/2004, art. 6, párr. 2",
+    "effective": "2004-11-06",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-passenger-knowledge",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Un pasajero lesionado sabía que el conductor causante del accidente estaba bajo los efectos del alcohol. ¿Puede la aseguradora excluir al pasajero de la cobertura obligatoria solo por una cláusula basada en ese conocimiento?",
+    "ru": "Пострадавший пассажир знал, что водитель, ставший виновником ДТП, находится под действием алкоголя. Вправе ли страховщик отказать пассажиру в обязательной выплате лишь на основании условия полиса о такой осведомлённости?",
+    "options": [
+      "Sí, si el pasajero subió por voluntad propia",
+      "No, ese conocimiento no basta para excluirlo",
+      "No, salvo si lo sabía antes de subir al coche"
+    ],
+    "optionsRu": [
+      "Да, если пассажир добровольно сел в машину",
+      "Нет, такой осведомлённости недостаточно для отказа",
+      "Нет, кроме случая, когда пассажир знал об этом до посадки"
+    ],
+    "explanation": "Страховщик не может отказать пассажиру в обязательном покрытии только потому, что тот знал или должен был знать о состоянии водителя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a6",
+    "article": "RDL 8/2004, art. 6, párr. 3",
+    "effective": "2007-08-11",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-direct-claim",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Una conductora sufre daños cubiertos por el seguro obligatorio del otro vehículo. ¿Puede reclamar directamente a la aseguradora del responsable?",
+    "ru": "Водительнице причинён ущерб, покрываемый обязательной страховкой другого автомобиля. Может ли она обратиться за возмещением напрямую к страховщику виновника?",
+    "options": [
+      "No, debe reclamar primero al conductor responsable",
+      "Solo si lo autoriza el tomador del seguro",
+      "Sí, sin autorización del tomador del seguro"
+    ],
+    "optionsRu": [
+      "Нет, сначала нужно обратиться к водителю, причинившему ущерб",
+      "Только с согласия страхователя",
+      "Да, без согласия страхователя"
+    ],
+    "explanation": "Потерпевший вправе потребовать возмещение напрямую у страховщика виновника в пределах обязательного покрытия.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a7",
+    "article": "RDL 8/2004, art. 7.1, párr. 2",
+    "effective": "2025-07-26",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
+  },
+  {
+    "id": "legal016-claim-before-lawsuit",
+    "chapter": 2,
+    "subtopic": "Обязательное страхование",
+    "es": "Tras un accidente, sin actuaciones judiciales iniciadas de oficio, el perjudicado quiere demandar al asegurador del responsable. ¿Qué debe hacer antes de presentar la demanda?",
+    "ru": "После ДТП потерпевший хочет подать иск к страховщику виновника. Производство по инициативе властей не возбуждалось. Что нужно сделать до подачи иска?",
+    "options": [
+      "Comunicar el siniestro al asegurador y pedir la indemnización",
+      "Esperar a conocer el importe exacto antes de presentar la reclamación",
+      "Reclamar únicamente al conductor que causó el accidente"
+    ],
+    "optionsRu": [
+      "Сообщить страховщику о ДТП и потребовать возмещение",
+      "Дождаться точной суммы ущерба до обращения к страховщику",
+      "Направить требование только водителю, причинившему ущерб"
+    ],
+    "explanation": "До подачи иска нужно сообщить страховщику о ДТП и потребовать возмещение. Точную сумму указывать необязательно. Если дело начато по инициативе властей, уведомление направляет суд.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a7",
+    "article": "RDL 8/2004, art. 7.1, párrs. 3–7",
+    "effective": "2025-07-26",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.37.0",
+    "status": "published",
+    "visualReview": {
+      "reason": "Важны условия страхования и права сторон. Схема ДТП не нужна, виновность устанавливать не требуется."
+    }
   }
 ];
