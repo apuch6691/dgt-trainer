@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" role="img" aria-labelledby="title">
+<title id="title">Синий круг. Белые стрелки расходятся вниз влево и вниз вправо.</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9d8ec"/><stop offset="1" stop-color="#eff6f6"/></linearGradient></defs><rect x="0" y="0" width="400" height="225" rx="0" fill="url(#sky)"/><path d="M0 185Q79 146 160 185T320 182L400 155V225H0Z" fill="#b3ccca"/><path d="M0 189Q100 217 244 189T400 201V225H0Z" fill="#91b4a7"/><rect x="192" y="102" width="16" height="123" rx="0" fill="#71848a"/><rect x="196" y="102" width="6" height="123" rx="0" fill="#bac8cc"/>
+<g transform="translate(200 109) rotate(0) scale(1)"><circle cx="0" cy="0" r="93" fill="#ffffff"/><circle cx="0" cy="0" r="90" fill="#0053df"/><g transform="translate(-38 -3) rotate(-140) scale(0.68)"><path d="M0 -64L32 -3L10 -11V64H-10V-11L-32 -3Z" fill="#ffffff"/></g><g transform="translate(38 -3) rotate(140) scale(0.68)"><path d="M0 -64L32 -3L10 -11V64H-10V-11L-32 -3Z" fill="#ffffff"/></g></g>
+</svg>

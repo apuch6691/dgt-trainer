@@ -17532,5 +17532,1755 @@ const importedQuestions = [
       "src": "figures/catalog-s-960.svg",
       "alt": "Синий квадрат с белым полем, чёрной трубкой и буквами S.O.S."
     }
+  },
+  {
+    "id": "vertical-019-p-1e",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Quién debe ceder el paso en los accesos del tramo anunciado por la señal?",
+    "ru": "Кто должен уступать дорогу на выездах, о которых предупреждает этот знак?",
+    "options": [
+      "Quienes se incorporan desde esos accesos.",
+      "Quienes ya circulan por la carretera.",
+      "Siempre el que tenga al otro a su derecha."
+    ],
+    "optionsRu": [
+      "Те, кто выезжает с прилегающих участков.",
+      "Те, кто уже едет по дороге.",
+      "Всегда тот, у кого другой участник находится справа."
+    ],
+    "explanation": "На участке впереди несколько выездов непосредственно на дорогу. Выезжающие обязаны уступить тем, кто уже по ней движется.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-1e",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-1e.svg",
+      "alt": "Треугольный знак с красной каймой. Толстая вертикальная линия с двумя смещёнными боковыми ответвлениями.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-1e.svg",
+      "alt": "Треугольный знак с красной каймой. Толстая вертикальная линия с двумя смещёнными боковыми ответвлениями."
+    }
+  },
+  {
+    "id": "vertical-019-p-3",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "En una carretera interurbana aparece este triángulo. ¿Qué debe prever?",
+    "ru": "Чего следует ожидать, увидев этот знак на загородной дороге?",
+    "options": [
+      "Un control aduanero próximo.",
+      "Una intersección o un tramo regulado por semáforos.",
+      "Un paso ferroviario sin barreras."
+    ],
+    "optionsRu": [
+      "Ближайший таможенный контроль.",
+      "Перекрёсток или участок со светофорным регулированием.",
+      "Железнодорожный переезд без шлагбаумов."
+    ],
+    "explanation": "Знак предупреждает об отдельном перекрёстке или участке со светофорным регулированием. Сам знак остановки не требует.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-3",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-3.svg",
+      "alt": "Треугольный знак с красной каймой. Три круга по вертикали. Красный сверху, зелёный снизу.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-3.svg",
+      "alt": "Треугольный знак с красной каймой. Три круга по вертикали. Красный сверху, зелёный снизу."
+    }
+  },
+  {
+    "id": "vertical-019-p-5",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Según esta señal, ¿por qué puede interrumpirse temporalmente la circulación?",
+    "ru": "По какой причине, судя по этому знаку, движение могут временно перекрыть?",
+    "options": [
+      "Por el paso de un tren.",
+      "Por la caída de rocas.",
+      "Por la apertura de un puente móvil."
+    ],
+    "optionsRu": [
+      "Из-за прохода поезда.",
+      "Из-за камнепада.",
+      "Из-за разведения моста."
+    ],
+    "explanation": "Мост может подниматься или поворачиваться, временно перекрывая проезд.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-5",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-5.svg",
+      "alt": "Треугольный знак с красной каймой. Наклонный пролёт над волнами.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-5.svg",
+      "alt": "Треугольный знак с красной каймой. Наклонный пролёт над волнами."
+    }
+  },
+  {
+    "id": "vertical-019-p-6",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué medio de transporte puede cruzar la calzada en el punto anunciado por esta señal?",
+    "ru": "Какой транспорт может пересечь проезжую часть в месте, о котором предупреждает этот знак?",
+    "options": [
+      "Un tranvía.",
+      "Un tren en un paso sin barreras.",
+      "Un trolebús en un carril reservado."
+    ],
+    "optionsRu": [
+      "Трамвай.",
+      "Поезд на переезде без шлагбаумов.",
+      "Троллейбус на выделенной полосе."
+    ],
+    "explanation": "Впереди пересечение с трамвайной линией. Знак предупреждает о преимуществе трамвая.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-6",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-6.svg",
+      "alt": "Треугольный знак с красной каймой. Вагон в профиль с токоприёмником над крышей.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-6.svg",
+      "alt": "Треугольный знак с красной каймой. Вагон в профиль с токоприёмником над крышей."
+    }
+  },
+  {
+    "id": "vertical-019-p-7",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué protección anuncia esta señal en el próximo paso a nivel?",
+    "ru": "О каком оборудовании на ближайшем переезде предупреждает этот знак?",
+    "options": [
+      "Barreras o semibarreras.",
+      "Solo señales luminosas, sin barreras.",
+      "Únicamente una cruz de San Andrés."
+    ],
+    "optionsRu": [
+      "Шлагбаумы или полушлагбаумы.",
+      "Только световая сигнализация без шлагбаумов.",
+      "Только Андреевский крест."
+    ],
+    "explanation": "Символ ограждения предупреждает о переезде со шлагбаумами либо полушлагбаумами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-7",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-7.svg",
+      "alt": "Треугольный знак с красной каймой. Три вертикальные стойки с поперечинами.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-7.svg",
+      "alt": "Треугольный знак с красной каймой. Три вертикальные стойки с поперечинами."
+    }
+  },
+  {
+    "id": "vertical-019-p-8",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué indica esta señal sobre el próximo paso a nivel?",
+    "ru": "Что этот знак сообщает о ближайшем железнодорожном переезде?",
+    "options": [
+      "Está protegido mediante barreras completas.",
+      "Tiene semibarreras.",
+      "No dispone de barreras ni semibarreras."
+    ],
+    "optionsRu": [
+      "Имеются полные шлагбаумы.",
+      "Установлены полушлагбаумы.",
+      "Нет шлагбаумов и полушлагбаумов."
+    ],
+    "explanation": "Изображение поезда предупреждает о приближении к переезду без шлагбаумов и полушлагбаумов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-8",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-8.svg",
+      "alt": "Треугольный знак с красной каймой. Рельсовый транспорт, вид спереди.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-8.svg",
+      "alt": "Треугольный знак с красной каймой. Рельсовый транспорт, вид спереди."
+    }
+  },
+  {
+    "id": "vertical-019-p-9a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Ve estas señales a la derecha de la calzada. ¿Qué distancia indica la baliza hasta el paso a nivel?",
+    "ru": "Справа от проезжей части установлены эти знаки. Какое расстояние до переезда обозначает щит с полосами?",
+    "options": [
+      "A 300 metros.",
+      "A 200 metros.",
+      "A 150 metros."
+    ],
+    "optionsRu": [
+      "В 300 метрах.",
+      "В 200 метрах.",
+      "В 150 метрах."
+    ],
+    "explanation": "Три красные полосы на правом щите P-9a обозначают 200 м. Верхний знак в этом примере предупреждает о переезде со шлагбаумами или полушлагбаумами.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-9a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-9a.svg",
+      "alt": "Треугольник с ограждением. Под ним три красные полосы, восходящие слева направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-9a.svg",
+      "alt": "Треугольник с ограждением. Под ним три красные полосы, восходящие слева направо."
+    }
+  },
+  {
+    "id": "vertical-019-p-9b",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Se aproxima a un puente móvil. ¿Qué distancia falta hasta el puente al pasar junto a esta baliza?",
+    "ru": "Вы приближаетесь к разводному мосту. Сколько метров остаётся до моста от этого щита?",
+    "options": [
+      "150 metros.",
+      "200 metros.",
+      "100 metros."
+    ],
+    "optionsRu": [
+      "150 метров.",
+      "200 метров.",
+      "100 метров."
+    ],
+    "explanation": "Две красные полосы на правом щите P-9b обозначают 150 м до моста, переезда или причала.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-9b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-9b.svg",
+      "alt": "Белый щит с двумя красными полосами, восходящими слева направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-9b.svg",
+      "alt": "Белый щит с двумя красными полосами, восходящими слева направо."
+    }
+  },
+  {
+    "id": "vertical-019-p-9c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿A qué distancia del muelle se encuentra esta baliza del lado derecho?",
+    "ru": "На каком расстоянии от причала установлен этот щит с правой стороны дороги?",
+    "options": [
+      "50 metros.",
+      "100 metros.",
+      "150 metros."
+    ],
+    "optionsRu": [
+      "50 метров.",
+      "100 метров.",
+      "150 метров."
+    ],
+    "explanation": "Одна красная полоса на правом щите P-9c обозначает 100 м до причала, переезда или разводного моста.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-9c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-9c.svg",
+      "alt": "Белый щит с одной красной полосой, восходящей слева направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-9c.svg",
+      "alt": "Белый щит с одной красной полосой, восходящей слева направо."
+    }
+  },
+  {
+    "id": "vertical-019-p-10a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿A qué lado de la calzada corresponde la baliza situada bajo el triángulo?",
+    "ru": "На какой стороне проезжей части устанавливают показанный под треугольником щит?",
+    "options": [
+      "En el derecho.",
+      "En el centro de la calzada.",
+      "En el izquierdo."
+    ],
+    "optionsRu": [
+      "Справа.",
+      "По центру проезжей части.",
+      "Слева."
+    ],
+    "explanation": "У P-10a полосы идут вниз слева направо. Этот щит устанавливают слева за 200 м до опасности. Здесь верхний знак предупреждает о переезде без шлагбаумов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-10a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-10a.svg",
+      "alt": "Треугольник с поездом. Под ним три красные полосы, нисходящие слева направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-10a.svg",
+      "alt": "Треугольник с поездом. Под ним три красные полосы, нисходящие слева направо."
+    }
+  },
+  {
+    "id": "vertical-019-p-11",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué indica esta cruz en la carretera?",
+    "ru": "Что означает такой крест на дороге?",
+    "options": [
+      "Que está justo ante un paso a nivel sin barreras.",
+      "Que hay un paso a nivel sin barreras a 200 m.",
+      "Que está justo ante un paso a nivel con barreras."
+    ],
+    "optionsRu": [
+      "Непосредственно впереди переезд без шлагбаумов.",
+      "Через 200 м переезд без шлагбаумов.",
+      "Непосредственно впереди переезд со шлагбаумами."
+    ],
+    "explanation": "Андреевский крест P-11 стоит непосредственно у железнодорожного переезда без шлагбаумов. Щиты с красными полосами предупреждают о расстоянии до переезда.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-11",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-11.svg",
+      "alt": "Один белый косой крест с красной окантовкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-p-11.svg",
+      "alt": "Один белый косой крест с красной окантовкой."
+    }
+  },
+  {
+    "id": "vertical-019-s-107",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué actividad está permitida en el lugar indicado por este cartel?",
+    "ru": "Какое занятие разрешено в месте, обозначенном этим знаком?",
+    "options": [
+      "Estacionar solo caravanas.",
+      "Acampar.",
+      "Realizar una inspección técnica."
+    ],
+    "optionsRu": [
+      "Ставить на стоянку только жилые прицепы.",
+      "Разбивать лагерь.",
+      "Проходить технический осмотр."
+    ],
+    "explanation": "S-107 обозначает место, где разрешено размещать палаточный лагерь.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-107",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-107.svg",
+      "alt": "Синий щит. Белое поле с чёрной палаткой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-107.svg",
+      "alt": "Синий щит. Белое поле с чёрной палаткой."
+    }
+  },
+  {
+    "id": "vertical-019-r-106",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Una furgoneta destinada al transporte de mercancías tiene una MMA de 2.800 kg. ¿Le afecta esta prohibición?",
+    "ru": "Грузовой фургон имеет разрешённую максимальную массу 2800 кг. Распространяется ли на него данный запрет?",
+    "options": [
+      "Sí, aunque su MMA sea inferior a 3.500 kg.",
+      "No, porque solo afecta a camiones pesados.",
+      "No, si transporta mercancías propias."
+    ],
+    "optionsRu": [
+      "Да, даже если его разрешённая максимальная масса меньше 3500 кг.",
+      "Нет, запрет касается только тяжёлых грузовиков.",
+      "Нет, если он перевозит собственный груз."
+    ],
+    "explanation": "Знак запрещает въезд грузовикам, седельным тягачам и грузовым фургонам независимо от массы.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-106",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-106.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт грузовой машины без числа.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-106.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт грузовой машины без числа."
+    }
+  },
+  {
+    "id": "vertical-019-r-107",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Un camión de mercancías circula vacío. Su MMA es de 6 t. ¿Puede entrar por el acceso de la figura?",
+    "ru": "Грузовик с разрешённой максимальной массой 6 т едет порожним. Можно ли ему въехать под этот знак?",
+    "options": [
+      "Sí, si su masa real es menor de 5,5 t.",
+      "No, se tiene en cuenta la MMA.",
+      "Sí, por no transportar mercancías en ese momento."
+    ],
+    "optionsRu": [
+      "Да, если фактическая масса меньше 5,5 т.",
+      "Нет, учитывается разрешённая максимальная масса.",
+      "Да, поскольку сейчас он не перевозит груз."
+    ],
+    "explanation": "Здесь разрешённая максимальная масса грузовика превышает указанные на знаке 5,5 т. Даже порожнему грузовику въезд запрещён.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-107",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-107.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт грузовой машины с надписью 5,5 t.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-107.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт грузовой машины с надписью 5,5 t."
+    }
+  },
+  {
+    "id": "vertical-019-r-108",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿A qué vehículos prohíbe la entrada esta señal?",
+    "ru": "Каким транспортным средствам этот знак запрещает въезд?",
+    "options": [
+      "A todos los que transportan mercancías.",
+      "A los que transportan mercancías peligrosas y deben señalizarse como tales.",
+      "A todos los que circulan con remolque."
+    ],
+    "optionsRu": [
+      "Всем, кто перевозит грузы.",
+      "Тем, которые перевозят опасные грузы и должны иметь соответствующие обозначения.",
+      "Всем, кто едет с прицепом."
+    ],
+    "explanation": "Запрет действует при перевозке опасных грузов, если по специальным правилам само транспортное средство должно иметь соответствующие обозначения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-108",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-108.svg",
+      "alt": "Круглый знак с красной каймой. Вид сзади, оранжевый прямоугольник в чёрной рамке.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-108.svg",
+      "alt": "Круглый знак с красной каймой. Вид сзади, оранжевый прямоугольник в чёрной рамке."
+    }
+  },
+  {
+    "id": "vertical-019-r-109",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué tipo de carga motiva esta prohibición si el vehículo debe llevar la señalización específica correspondiente?",
+    "ru": "Из-за какого груза запрещён въезд, если для его перевозки на автомобиле обязательны специальные обозначения?",
+    "options": [
+      "Mercancías explosivas o fácilmente inflamables.",
+      "Productos perecederos refrigerados.",
+      "Cargas de gran longitud."
+    ],
+    "optionsRu": [
+      "Из-за взрывчатых или легковоспламеняющихся грузов.",
+      "Из-за скоропортящихся охлаждённых продуктов.",
+      "Из-за длинномерных грузов."
+    ],
+    "explanation": "Запрет касается перевозки взрывчатых или легковоспламеняющихся грузов, когда на транспортном средстве обязательны специальные обозначения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-109",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-109.svg",
+      "alt": "Круглый знак с красной каймой. Вид сзади, чёрные языки пламени на оранжевом фоне.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-109.svg",
+      "alt": "Круглый знак с красной каймой. Вид сзади, чёрные языки пламени на оранжевом фоне."
+    }
+  },
+  {
+    "id": "vertical-019-r-110",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Un vehículo lleva 1.200 litros de un producto capaz de contaminar el agua. ¿Le afecta esta señal?",
+    "ru": "Автомобиль перевозит 1200 литров вещества, способного загрязнить воду. Распространяется ли на него знак?",
+    "options": [
+      "No, porque el límite es de 2.000 litros.",
+      "No, si circula fuera de poblado.",
+      "Sí, porque supera los 1.000 litros."
+    ],
+    "optionsRu": [
+      "Нет, поскольку предел составляет 2000 литров.",
+      "Нет, если он движется вне населённого пункта.",
+      "Да, поскольку объём превышает 1000 литров."
+    ],
+    "explanation": "R-110 запрещает въезд при перевозке более 1000 литров веществ, способных загрязнять воду.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-110",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-110.svg",
+      "alt": "Круглый знак с красной каймой. Оранжевая цистерна над волнистыми линиями.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-110.svg",
+      "alt": "Круглый знак с красной каймой. Оранжевая цистерна над волнистыми линиями."
+    }
+  },
+  {
+    "id": "vertical-019-r-111",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Afecta esta prohibición a una cosechadora autopropulsada?",
+    "ru": "Распространяется ли этот запрет на самоходный комбайн?",
+    "options": [
+      "Sí, es una máquina agrícola autopropulsada.",
+      "No, solo se prohíbe la entrada a tractores con remolque.",
+      "No, si no transporta mercancías."
+    ],
+    "optionsRu": [
+      "Да, это самоходная сельскохозяйственная машина.",
+      "Нет, въезд запрещён только тракторам с прицепом.",
+      "Нет, если он не перевозит груз."
+    ],
+    "explanation": "Запрет касается тракторов и других самоходных сельскохозяйственных машин.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-111",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-111.svg",
+      "alt": "Круглый знак с красной каймой. Сельскохозяйственная машина с большим задним колесом.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-111.svg",
+      "alt": "Круглый знак с красной каймой. Сельскохозяйственная машина с большим задним колесом."
+    }
+  },
+  {
+    "id": "vertical-019-r-113",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué tipo de vehículo no puede acceder a la vía señalizada de este modo?",
+    "ru": "Какому виду транспортных средств запрещён въезд на дорогу с этим знаком?",
+    "options": [
+      "Un turismo eléctrico.",
+      "Una bicicleta con remolque.",
+      "Un carro tirado por animales."
+    ],
+    "optionsRu": [
+      "Электрическому легковому автомобилю.",
+      "Велосипеду с прицепом.",
+      "Гужевой повозке."
+    ],
+    "explanation": "Знак запрещает въезд гужевым транспортным средствам.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-113",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-113.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт лошади с повозкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-113.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт лошади с повозкой."
+    }
+  },
+  {
+    "id": "vertical-019-r-115",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿A qué vehículo prohíbe la entrada esta señal?",
+    "ru": "Какому транспортному средству этот знак запрещает въезд?",
+    "options": [
+      "A un carro de mano.",
+      "A una furgoneta.",
+      "A un remolque agrícola."
+    ],
+    "optionsRu": [
+      "Ручной тележке.",
+      "Грузовому фургону.",
+      "Сельскохозяйственному прицепу."
+    ],
+    "explanation": "Знак запрещает въезд ручным тележкам.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-115",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-115.svg",
+      "alt": "Круглый знак с красной каймой. Человек рядом с наклонённой тележкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-115.svg",
+      "alt": "Круглый знак с красной каймой. Человек рядом с наклонённой тележкой."
+    }
+  },
+  {
+    "id": "vertical-019-r-400c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué dirección debe seguir al llegar a la intersección con esta señal?",
+    "ru": "Как нужно ехать на перекрёстке с таким знаком?",
+    "options": [
+      "Solo de frente.",
+      "Solo a la izquierda.",
+      "Solo a la derecha."
+    ],
+    "optionsRu": [
+      "Только прямо.",
+      "Только налево.",
+      "Только направо."
+    ],
+    "explanation": "Круглый синий знак с прямой стрелкой предписывает движение в указанном направлении.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-400c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-400c.svg",
+      "alt": "Синий круг. Одна белая стрелка вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-400c.svg",
+      "alt": "Синий круг. Одна белая стрелка вверх."
+    }
+  },
+  {
+    "id": "vertical-019-r-401c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Ante una isleta con esta señal, ¿por qué lado debe pasar?",
+    "ru": "С какой стороны нужно объехать островок с таким знаком?",
+    "options": [
+      "Exclusivamente por la derecha.",
+      "Por uno de los dos lados indicados por las flechas.",
+      "Exclusivamente por la izquierda."
+    ],
+    "optionsRu": [
+      "Только справа.",
+      "С одной из двух сторон, указанных стрелками.",
+      "Только слева."
+    ],
+    "explanation": "Две расходящиеся стрелки допускают выбор одного из обозначенных объездов островка.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-401c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-401c.svg",
+      "alt": "Синий круг. Белые стрелки расходятся вниз влево и вниз вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-401c.svg",
+      "alt": "Синий круг. Белые стрелки расходятся вниз влево и вниз вправо."
+    }
+  },
+  {
+    "id": "vertical-019-r-403a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿A qué vehículos impide girar a la izquierda esta combinación de señal y panel en la intersección?",
+    "ru": "Каким транспортным средствам это сочетание знака и таблички запрещает повернуть налево на перекрёстке?",
+    "options": [
+      "A todos los vehículos de motor.",
+      "Solo a los camiones de más de 3.500 kg de MMA.",
+      "A todos los camiones, independientemente de su MMA."
+    ],
+    "optionsRu": [
+      "Всем механическим транспортным средствам.",
+      "Только грузовикам с разрешённой максимальной массой более 3500 кг.",
+      "Всем грузовикам независимо от разрешённой максимальной массы."
+    ],
+    "explanation": "Табличка S-880a ограничивает действие знака R-403a грузовиками. Именно им здесь предписано ехать прямо или направо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-403a + § 3.17, S-880a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-403a-s-880a.svg",
+      "alt": "Синий круг со стрелками прямо и вправо. Под ним табличка с грузовиком.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-403a-s-880a.svg",
+      "alt": "Синий круг со стрелками прямо и вправо. Под ним табличка с грузовиком."
+    }
+  },
+  {
+    "id": "vertical-019-r-403c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Ante esta señal, ¿puede seguir de frente en la intersección?",
+    "ru": "Можно ли при таком знаке проехать перекрёсток прямо?",
+    "options": [
+      "Sí, si no hay tráfico transversal.",
+      "Sí, porque las flechas son recomendaciones.",
+      "No, solo se permite girar a derecha o izquierda."
+    ],
+    "optionsRu": [
+      "Да, если нет поперечного движения.",
+      "Да, поскольку стрелки имеют рекомендательный характер.",
+      "Нет, разрешены только повороты направо или налево."
+    ],
+    "explanation": "Знак предписывает выбрать одно из двух указанных направлений, исключая движение прямо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-403c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-403c.svg",
+      "alt": "Синий круг. Разветвлённая стрелка с концами влево и вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-403c.svg",
+      "alt": "Синий круг. Разветвлённая стрелка с концами влево и вправо."
+    }
+  },
+  {
+    "id": "vertical-019-r-406",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Obliga esta señal sin indicación de masa al conductor de una furgoneta de mercancías de 2.500 kg de MMA a utilizar esa calzada?",
+    "ru": "Обязан ли водитель грузового фургона с разрешённой максимальной массой 2500 кг ехать по этой проезжей части, если на знаке нет указания массы?",
+    "options": [
+      "Sí, la obligación incluye las furgonetas con independencia de su masa.",
+      "No, solo es obligatorio para vehículos de más de 3.500 kg.",
+      "No, si la furgoneta está vacía."
+    ],
+    "optionsRu": [
+      "Да, требование касается фургонов независимо от массы.",
+      "Нет, обязательно только для машин тяжелее 3500 кг.",
+      "Нет, если фургон пустой."
+    ],
+    "explanation": "Без указания массы знак обязывает водителей грузовиков, седельных тягачей и фургонов ехать по этой проезжей части. Если масса указана, требование действует только при превышении этой величины разрешённой максимальной массой машины или состава.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-406",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-406.svg",
+      "alt": "Синий круг. Белый силуэт грузовой машины без цифр.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-406.svg",
+      "alt": "Синий круг. Белый силуэт грузовой машины без цифр."
+    }
+  },
+  {
+    "id": "vertical-019-r-407a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Conduce un turismo y no tiene autorización especial. ¿Puede tomar como atajo la vía señalizada así?",
+    "ru": "Вы за рулём легкового автомобиля, специального разрешения у вас нет. Можно ли сократить путь по дороге с таким знаком?",
+    "options": [
+      "Sí, si mantiene una velocidad baja.",
+      "Sí, cuando no circulen ciclistas.",
+      "No, la vía está reservada a los ciclos."
+    ],
+    "optionsRu": [
+      "Да, если движется медленно.",
+      "Да, если велосипедистов нет.",
+      "Нет, дорога предназначена для велотранспорта."
+    ],
+    "explanation": "Дорога со знаком R-407a предназначена для велотранспорта, а обычному легковому автомобилю пользоваться ею запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-407a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-407a.svg",
+      "alt": "Синий круг. Велосипед с педалями.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-407a.svg",
+      "alt": "Синий круг. Велосипед с педалями."
+    }
+  },
+  {
+    "id": "vertical-019-r-407b",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué conductores deben utilizar la vía señalizada de esta forma?",
+    "ru": "Кто из водителей обязан пользоваться дорогой с таким знаком?",
+    "options": [
+      "Los de turismos.",
+      "Los de motocicletas.",
+      "Los de ciclomotores."
+    ],
+    "optionsRu": [
+      "Водители легковых автомобилей.",
+      "Водители мотоциклов.",
+      "Водители мопедов."
+    ],
+    "explanation": "Дорога со знаком R-407b предназначена для мопедов. Водители мопедов обязаны ей пользоваться, другим участникам движение по ней запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-407b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-407b.svg",
+      "alt": "Синий круг. Двухколёсное транспортное средство с сиденьем и двигателем.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-407b.svg",
+      "alt": "Синий круг. Двухколёсное транспортное средство с сиденьем и двигателем."
+    }
+  },
+  {
+    "id": "vertical-019-r-408",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué debe hacer el conductor de un carro tirado por un caballo ante esta señal?",
+    "ru": "Как должен поступить возница конной повозки при виде этого знака?",
+    "options": [
+      "Utilizar el camino señalado.",
+      "Evitar el camino señalado.",
+      "Utilizarlo solo si transporta mercancías."
+    ],
+    "optionsRu": [
+      "Ехать по обозначенной дороге.",
+      "Не пользоваться обозначенной дорогой.",
+      "Использовать её только при перевозке груза."
+    ],
+    "explanation": "Знак R-408 предписывает использовать указанную дорогу транспортным средствам с животной тягой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-408",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-408.svg",
+      "alt": "Синий круг. Белая лошадь с повозкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-408.svg",
+      "alt": "Синий круг. Белая лошадь с повозкой."
+    }
+  },
+  {
+    "id": "vertical-019-r-409",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué indica esta señal a quien va a caballo?",
+    "ru": "Что этот знак предписывает всаднику?",
+    "options": [
+      "Que se le recomienda utilizar el camino.",
+      "Que tiene prohibido utilizar el camino.",
+      "Que debe utilizar el camino reservado a las monturas."
+    ],
+    "optionsRu": [
+      "Ему рекомендуют воспользоваться этой дорогой.",
+      "Ему запрещено пользоваться этой дорогой.",
+      "Он обязан ехать по дороге, отведённой для верховых животных."
+    ],
+    "explanation": "Всадники обязаны пользоваться этой дорогой. Остальным участникам движение по ней запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-409",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-409.svg",
+      "alt": "Синий круг. Лошадь с всадником.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-409.svg",
+      "alt": "Синий круг. Лошадь с всадником."
+    }
+  },
+  {
+    "id": "vertical-019-r-412",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Su turismo ya lleva neumáticos especiales de nieve adecuados. ¿Exige esta señal que monte además cadenas?",
+    "ru": "На автомобиле уже установлены подходящие специальные шины для снега. Требует ли этот знак дополнительно установить цепи?",
+    "options": [
+      "Sí, siempre se exigen ambas cosas.",
+      "No, esos neumáticos son una alternativa admitida.",
+      "Sí, salvo que el vehículo sea de tracción trasera."
+    ],
+    "optionsRu": [
+      "Да, всегда нужны и шины, и цепи.",
+      "Нет, такие шины являются допустимой альтернативой.",
+      "Да, кроме заднеприводных автомобилей."
+    ],
+    "explanation": "R-412 допускает специальные шины для снега как альтернативу цепям или другим разрешённым противоскользящим устройствам. Если выбраны цепи или устройства, они должны действовать хотя бы на одно колесо с каждой стороны одной ведущей оси.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-412",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-412.svg",
+      "alt": "Синий круг. Белая шина с чёрными перекрёстными звеньями.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-412.svg",
+      "alt": "Синий круг. Белая шина с чёрными перекрёстными звеньями."
+    }
+  },
+  {
+    "id": "vertical-019-r-414",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Un vehículo transporta mercancías peligrosas y debe ir señalizado como tal. ¿Qué indica este disco a su conductor?",
+    "ru": "Автомобиль перевозит опасные грузы и должен иметь соответствующие обозначения. Что предписывает водителю этот знак?",
+    "options": [
+      "Debe utilizar la calzada indicada.",
+      "Tiene prohibido acceder a esa calzada.",
+      "Puede elegir cualquier itinerario sin atender a la señal."
+    ],
+    "optionsRu": [
+      "Ехать по обозначенной проезжей части.",
+      "Не въезжать на эту проезжую часть.",
+      "Выбрать любой маршрут по своему усмотрению."
+    ],
+    "explanation": "Синий круг R-414 обязывает водителей таких машин ехать по указанной проезжей части. Запрет въезда обозначается знаком R-108 с красной каймой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-414",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-414.svg",
+      "alt": "Синий круг. Белый силуэт с оранжевым прямоугольником.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-414.svg",
+      "alt": "Синий круг. Белый силуэт с оранжевым прямоугольником."
+    }
+  },
+  {
+    "id": "vertical-019-r-415",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Un vehículo transporta 1.100 litros de un producto que puede contaminar el agua. ¿Qué exige la señal a su conductor?",
+    "ru": "Водитель перевозит 1100 л вещества, способного загрязнить воду. Чего требует от него этот знак?",
+    "options": [
+      "Evitar la calzada señalizada.",
+      "Circular por la calzada señalizada.",
+      "Elegir la calzada según la masa del vehículo exclusivamente."
+    ],
+    "optionsRu": [
+      "Не въезжать на обозначенную проезжую часть.",
+      "Двигаться по обозначенной проезжей части.",
+      "Выбирать проезжую часть только по массе автомобиля."
+    ],
+    "explanation": "R-415 требует использовать обозначенную дорогу при перевозке более 1000 литров веществ, способных загрязнять воду.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-415",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-415.svg",
+      "alt": "Синий круг. Оранжевая цистерна над белыми волнами.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-415.svg",
+      "alt": "Синий круг. Оранжевая цистерна над белыми волнами."
+    }
+  },
+  {
+    "id": "vertical-019-r-416",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué vehículos deben utilizar esta calzada por la clase de mercancía que transportan?",
+    "ru": "Какие транспортные средства обязаны ехать по этой проезжей части из-за вида перевозимого груза?",
+    "options": [
+      "Los que transportan productos refrigerados en vehículos frigoríficos.",
+      "Los que llevan mercancías explosivas o fácilmente inflamables y deben ir señalizados como tales.",
+      "Los que transportan mercancías de cualquier clase en un remolque."
+    ],
+    "optionsRu": [
+      "Машины, перевозящие охлаждённые продукты в рефрижераторах.",
+      "Машины, которые перевозят взрывчатые или легковоспламеняющиеся грузы и должны иметь соответствующие обозначения.",
+      "Машины, перевозящие в прицепе любые грузы."
+    ],
+    "explanation": "R-416 обязывает ехать по указанной проезжей части при перевозке взрывчатых или легковоспламеняющихся грузов, если транспортное средство должно иметь специальные обозначения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-416",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-416.svg",
+      "alt": "Синий круг. Белый силуэт с чёрным пламенем на оранжевом фоне.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-r-416.svg",
+      "alt": "Синий круг. Белый силуэт с чёрным пламенем на оранжевом фоне."
+    }
+  },
+  {
+    "id": "vertical-019-s-108",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué encontrará en el lugar indicado por esta señal de servicio?",
+    "ru": "Что находится в месте, обозначенном этим знаком сервиса?",
+    "options": [
+      "Una fuente de agua.",
+      "Una estación de lavado de vehículos.",
+      "Un surtidor de carburante."
+    ],
+    "optionsRu": [
+      "Источник воды.",
+      "Автомойку.",
+      "Топливную колонку."
+    ],
+    "explanation": "S-108 обозначает источник воды. Сам знак не сообщает, пригодна ли вода для питья.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-108",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-108.svg",
+      "alt": "Синий щит. Чёрная колонка с краном и чашей.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-108.svg",
+      "alt": "Синий щит. Чёрная колонка с краном и чашей."
+    }
+  },
+  {
+    "id": "vertical-019-s-9",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Si las condiciones de la vía, del tráfico y del tiempo son favorables, ¿cómo debe interpretar esta señal?",
+    "ru": "Как понимать этот знак при хорошей погоде, благоприятных дорожных условиях и свободном движении?",
+    "options": [
+      "Es obligatorio circular entre 70 y 90 km/h.",
+      "Se aconseja circular entre 70 y 90 km/h.",
+      "El mínimo obligatorio es 70 km/h y el máximo aconsejado es 90 km/h."
+    ],
+    "optionsRu": [
+      "Ехать со скоростью от 70 до 90 км/ч обязательно.",
+      "Рекомендуется ехать со скоростью от 70 до 90 км/ч.",
+      "Обязательный минимум составляет 70 км/ч, рекомендованный максимум — 90 км/ч."
+    ],
+    "explanation": "Диапазон от 70 до 90 км/ч рекомендован при благоприятных условиях. Обязательные ограничения скорости сохраняются.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-9",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-9.svg",
+      "alt": "Синий щит. Белые числа 70 и 90 через дефис.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-9.svg",
+      "alt": "Синий щит. Белые числа 70 и 90 через дефис."
+    }
+  },
+  {
+    "id": "vertical-019-s-10",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué efecto tiene este cartel sobre un intervalo de velocidad aconsejado anteriormente?",
+    "ru": "Как этот знак влияет на ранее рекомендованный диапазон скоростей?",
+    "options": [
+      "El intervalo pasa a ser obligatorio.",
+      "El intervalo deja de aplicarse.",
+      "El valor superior pasa a ser la velocidad mínima."
+    ],
+    "optionsRu": [
+      "Диапазон становится обязательным.",
+      "Диапазон перестаёт действовать.",
+      "Верхнее значение становится минимальной скоростью."
+    ],
+    "explanation": "С этого места ранее обозначенный рекомендуемый диапазон скоростей больше не действует.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-10",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-10.svg",
+      "alt": "Синий щит. Числа 70 и 90 перечёркнуты красной полосой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-10.svg",
+      "alt": "Синий щит. Числа 70 и 90 перечёркнуты красной полосой."
+    }
+  },
+  {
+    "id": "vertical-019-s-11a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Cómo se organiza la circulación en la calzada que indica este cartel?",
+    "ru": "Как организовано движение на проезжей части, обозначенной этим знаком?",
+    "options": [
+      "Dos carriles en sentidos opuestos.",
+      "Dos carriles reversibles.",
+      "Dos carriles en el mismo sentido."
+    ],
+    "optionsRu": [
+      "Две полосы во встречных направлениях.",
+      "Две реверсивные полосы.",
+      "Две полосы в одном направлении."
+    ],
+    "explanation": "Обе полосы предназначены для движения в одном направлении. Движение навстречу стрелкам запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-11a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-11a.svg",
+      "alt": "Синий щит. Две параллельные стрелки вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-11a.svg",
+      "alt": "Синий щит. Две параллельные стрелки вверх."
+    }
+  },
+  {
+    "id": "vertical-019-s-12a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Desde su posición, ¿en qué sentido prohíbe esta señal circular por la calle transversal?",
+    "ru": "В каком направлении, если смотреть с вашей позиции, этот знак запрещает ехать по пересекающей улице?",
+    "options": [
+      "Hacia la derecha.",
+      "En ambos sentidos.",
+      "Hacia la izquierda."
+    ],
+    "optionsRu": [
+      "Направо.",
+      "В обоих направлениях.",
+      "Налево."
+    ],
+    "explanation": "Стрелка S-12a показывает направление движения по одностороннему участку вправо. Ехать по нему влево запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-12a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-12a.svg",
+      "alt": "Синий щит. Белая стрелка вправо на прямоугольном поле.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-12a.svg",
+      "alt": "Синий щит. Белая стрелка вправо на прямоугольном поле."
+    }
+  },
+  {
+    "id": "vertical-019-s-13",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué indica este cartel azul con una figura sobre franjas?",
+    "ru": "Что обозначает синий знак с фигурой человека на полосах?",
+    "options": [
+      "La situación de un paso para peatones.",
+      "La proximidad de un paso a 200 m.",
+      "El inicio de una zona peatonal."
+    ],
+    "optionsRu": [
+      "Расположение пешеходного перехода.",
+      "Приближение к переходу через 200 м.",
+      "Начало пешеходной зоны."
+    ],
+    "explanation": "S-13 служит указателем расположения перехода, в отличие от треугольного предупреждающего знака.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-13",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-13.svg",
+      "alt": "Синий щит. На белом треугольнике человек и полосы.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-13.svg",
+      "alt": "Синий щит. На белом треугольнике человек и полосы."
+    }
+  },
+  {
+    "id": "vertical-019-s-14a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué tipo de paso señala este cartel?",
+    "ru": "Какой переход обозначен этим знаком?",
+    "options": [
+      "Un paso inferior para peatones.",
+      "Un paso para peatones a la altura de la calzada.",
+      "Un paso superior para peatones."
+    ],
+    "optionsRu": [
+      "Подземный пешеходный переход.",
+      "Наземный пешеходный переход.",
+      "Надземный пешеходный переход."
+    ],
+    "explanation": "S-14a указывает расположение надземного пешеходного перехода.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-14a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-14a.svg",
+      "alt": "Синий щит. Идущий человек и лестница с высокой ступенью слева.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-14a.svg",
+      "alt": "Синий щит. Идущий человек и лестница с высокой ступенью слева."
+    }
+  },
+  {
+    "id": "vertical-019-s-14b",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Dónde cruzarán la carretera los peatones que utilicen la instalación indicada?",
+    "ru": "Где пройдут пешеходы, если воспользуются обозначенным переходом?",
+    "options": [
+      "Por encima de la calzada.",
+      "Por debajo de la calzada.",
+      "Por un paso de peatones al mismo nivel."
+    ],
+    "optionsRu": [
+      "Над проезжей частью.",
+      "Под проезжей частью.",
+      "По наземному переходу."
+    ],
+    "explanation": "S-14b обозначает подземный пешеходный переход.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-14b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-14b.svg",
+      "alt": "Синий щит. Идущий человек и лестница с высокой ступенью справа.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-14b.svg",
+      "alt": "Синий щит. Идущий человек и лестница с высокой ступенью справа."
+    }
+  },
+  {
+    "id": "vertical-019-s-14c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué tipo de paso peatonal identifica esta señal?",
+    "ru": "Какой пешеходный переход обозначает этот знак?",
+    "options": [
+      "Un paso inferior con rampa.",
+      "Un paso superior con rampa.",
+      "Un paso superior solo con escaleras."
+    ],
+    "optionsRu": [
+      "Подземный переход с пандусом.",
+      "Надземный переход с пандусом.",
+      "Надземный переход только с лестницей."
+    ],
+    "explanation": "S-14c показывает надземный пешеходный переход с пандусом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-14c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-14c.svg",
+      "alt": "Синий щит. Человек над наклонной плоскостью с высокой стороной слева.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-14c.svg",
+      "alt": "Синий щит. Человек над наклонной плоскостью с высокой стороной слева."
+    }
+  },
+  {
+    "id": "vertical-019-s-14f",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué instalación adicional para los ciclos ofrece el paso inferior indicado?",
+    "ru": "Чем оборудован этот подземный переход для перемещения велосипедов?",
+    "options": [
+      "Un raíl o una rampa para ciclos.",
+      "Un carril reservado para circular en bicicleta.",
+      "Un punto de reparación de bicicletas."
+    ],
+    "optionsRu": [
+      "Направляющей или пандусом для велосипедов.",
+      "Выделенной полосой для езды на велосипеде.",
+      "Пунктом ремонта велосипедов."
+    ],
+    "explanation": "S-14f указывает подземный пешеходный переход с направляющей или пандусом для велосипедов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-14f",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-14f.svg",
+      "alt": "Синий щит. Человек с велосипедом и ступени, поднимающиеся вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-14f.svg",
+      "alt": "Синий щит. Человек с велосипедом и ступени, поднимающиеся вправо."
+    }
+  },
+  {
+    "id": "vertical-019-s-50a",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "En esta calzada de doble sentido, ¿dónde se añade el carril con la velocidad mínima señalizada?",
+    "ru": "Где на этой дороге с двусторонним движением появляется дополнительная полоса с обозначенной минимальной скоростью?",
+    "options": [
+      "A la derecha, en su sentido.",
+      "A la izquierda, en su sentido.",
+      "En el sentido contrario."
+    ],
+    "optionsRu": [
+      "Справа в вашем направлении.",
+      "Слева в вашем направлении.",
+      "Во встречном направлении."
+    ],
+    "explanation": "Слева по ходу движения появляется полоса, которой можно пользоваться при скорости не ниже 70 км/ч. Когда обстановка позволяет, нужно ехать по правой полосе.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.9, S-50a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-50a.svg",
+      "alt": "Синий щит. Встречная стрелка слева, справа две стрелки вверх и число 70 в синем круге.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-50a.svg",
+      "alt": "Синий щит. Встречная стрелка слева, справа две стрелки вверх и число 70 в синем круге."
+    }
+  },
+  {
+    "id": "vertical-019-s-52b",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué cambio de carriles anuncia esta señal en una calzada de doble sentido?",
+    "ru": "Как изменяется число полос на этой дороге с двусторонним движением?",
+    "options": [
+      "Termina el carril derecho de su sentido.",
+      "Termina el carril del sentido contrario.",
+      "Termina el carril izquierdo de su sentido."
+    ],
+    "optionsRu": [
+      "Заканчивается правая попутная полоса.",
+      "Заканчивается встречная полоса.",
+      "Заканчивается левая попутная полоса."
+    ],
+    "explanation": "В вашем направлении заканчивается левая полоса. Тем, кто по ней едет, нужно перестроиться вправо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.9, S-52b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-52b.svg",
+      "alt": "Синий щит. Слева стрелка вниз, посередине линия соединяется с правой стрелкой вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-52b.svg",
+      "alt": "Синий щит. Слева стрелка вниз, посередине линия соединяется с правой стрелкой вверх."
+    }
+  },
+  {
+    "id": "vertical-019-s-105c",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué combustible suministra el surtidor indicado?",
+    "ru": "Каким топливом можно заправиться на обозначенной колонке?",
+    "options": [
+      "Gas natural comprimido.",
+      "Gas licuado de petróleo.",
+      "Hidrógeno."
+    ],
+    "optionsRu": [
+      "Сжатым природным газом.",
+      "Сжиженным нефтяным газом.",
+      "Водородом."
+    ],
+    "explanation": "S-105c обозначает наличие заправки сжиженным нефтяным газом, который отличается от природного газа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-105c",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-105c.svg",
+      "alt": "Синий щит. Синяя колонка с буквами GLP.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-105c.svg",
+      "alt": "Синий щит. Синяя колонка с буквами GLP."
+    }
+  },
+  {
+    "id": "vertical-019-s-105d",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué dos servicios anuncia la señal de la figura?",
+    "ru": "Какие две услуги обозначает этот знак?",
+    "options": [
+      "Repostaje de carburante y lavado.",
+      "Recarga eléctrica y reparación de vehículos.",
+      "Repostaje de carburante y recarga eléctrica."
+    ],
+    "optionsRu": [
+      "Заправку топливом и мойку.",
+      "Электрозарядку и ремонт автомобилей.",
+      "Заправку топливом и электрическую зарядку."
+    ],
+    "explanation": "Комбинированный щит S-105d сообщает о заправочной станции с электрической зарядкой.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-105d",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-105d.svg",
+      "alt": "Синий щит. Чёрная колонка и зелёная стойка EV.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-105d.svg",
+      "alt": "Синий щит. Чёрная колонка и зелёная стойка EV."
+    }
+  },
+  {
+    "id": "vertical-019-s-105e",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué instalación anuncia este cartel de servicio?",
+    "ru": "Какой объект обозначен этим знаком сервиса?",
+    "options": [
+      "Una estación de suministro de GLP.",
+      "Un taller de reparación de baterías.",
+      "Una estación de recarga eléctrica."
+    ],
+    "optionsRu": [
+      "Станцию заправки сжиженным газом.",
+      "Мастерскую ремонта аккумуляторов.",
+      "Зарядную станцию для электромобилей."
+    ],
+    "explanation": "Знак S-105e обозначает место электрической зарядки транспортных средств.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-105e",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-105e.svg",
+      "alt": "Синий щит. Зелёная стойка с буквами EV и вилкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-105e.svg",
+      "alt": "Синий щит. Зелёная стойка с буквами EV и вилкой."
+    }
+  },
+  {
+    "id": "vertical-019-s-105f",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "Además de carburante convencional y recarga eléctrica, ¿qué otro suministro anuncia este cartel?",
+    "ru": "Какой дополнительный вид заправки, помимо обычного топлива и электрозарядки, обозначен этим щитом?",
+    "options": [
+      "GLP o autogás.",
+      "Hidrógeno.",
+      "Gas natural comprimido."
+    ],
+    "optionsRu": [
+      "Сжиженный нефтяной газ или автогаз.",
+      "Водород.",
+      "Сжатый природный газ."
+    ],
+    "explanation": "S-105f указывает на возможность заправиться обычным топливом и сжиженным нефтяным газом, а также зарядить электромобиль.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-105f",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-105f.svg",
+      "alt": "Синий щит. Три символа, буквы GLP и EV.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-105f.svg",
+      "alt": "Синий щит. Три символа, буквы GLP и EV."
+    }
+  },
+  {
+    "id": "vertical-019-s-106",
+    "chapter": 8,
+    "subtopic": "Дорожные знаки: предупреждения, ограничения, направления и сервис",
+    "es": "¿Qué servicios encontrará en el lugar indicado por este cartel?",
+    "ru": "Какие услуги доступны в месте, обозначенном этим знаком?",
+    "options": [
+      "Inspección técnica y aparcamiento.",
+      "Taller de reparación y surtidor de carburante.",
+      "Reparación de vehículos y recarga eléctrica."
+    ],
+    "optionsRu": [
+      "Технический осмотр и стоянку.",
+      "Ремонтную мастерскую и заправку топливом.",
+      "Ремонт автомобилей и электрозарядку."
+    ],
+    "explanation": "S-106 указывает объект, где имеются и ремонтная мастерская, и топливная заправка.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.10, S-106",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.40.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-106.svg",
+      "alt": "Синий щит. Два белых поля с инструментом и колонкой.",
+      "solution": false
+    },
+    "artworkRevision": "0.40.0",
+    "visualReview": {
+      "src": "figures/catalog-s-106.svg",
+      "alt": "Синий щит. Два белых поля с инструментом и колонкой."
+    }
   }
 ];

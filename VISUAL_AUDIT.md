@@ -1214,3 +1214,60 @@
 | `vertical-018-s-890c` | [Число 70, ниже силуэт автомобиля и горизонтальные штрихи.](figures/catalog-s-890c.svg) | [BOE 110](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_110.png) |
 | `vertical-018-s-892` | [Число 70, ниже наклонённый прибор на креплении.](figures/catalog-s-892.svg) | [BOE 110](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_110.png) |
 | `vertical-018-s-960` | [Синий квадрат с белым полем, чёрной трубкой и буквами S.O.S.](figures/catalog-s-960.svg) | [BOE 113](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_113.png) |
+
+## 0.40.0 · Знаки приближения, ограничения, полосы и сервис
+
+13.12.2026 · Глава 9. Каждому из 50 заданий нужен рисунок. Созданы 50 отдельных авторских цветных SVG размером 400 × 225, повторно использовано 0 готовых файлов. Сверены форма, окантовка, цвет, символы, направления стрелок, числа и сочетания табличек с основными знаками по листам каталога BOE. Проверены наклон и число полос P-9a/b/c и P-10a, сочетания с P-7 и P-8, отдельная схема R-403a с S-880a, ориентация лестниц и пандуса, геометрия полос S-50a и S-52b, пиктограммы топлива и зарядки. После просмотра в Chrome уточнены крепления щитов и изображения мопеда, цепей, переходов и заправок. Схемы без выделения ответа, прежние адреса сохранены. Всего у 390 вопросов есть иллюстрации, для них используются 376 разных файлов.
+
+| ID | Авторская схема | Лист каталога |
+|---|---|---|
+| `vertical-019-p-1e` | [Треугольный знак с красной каймой. Толстая вертикальная линия с двумя смещёнными боковыми ответвлениями.](figures/catalog-p-1e.svg) | [BOE 3](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_3.png) |
+| `vertical-019-p-3` | [Треугольный знак с красной каймой. Три круга по вертикали. Красный сверху, зелёный снизу.](figures/catalog-p-3.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-5` | [Треугольный знак с красной каймой. Наклонный пролёт над волнами.](figures/catalog-p-5.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-6` | [Треугольный знак с красной каймой. Вагон в профиль с токоприёмником над крышей.](figures/catalog-p-6.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-7` | [Треугольный знак с красной каймой. Три вертикальные стойки с поперечинами.](figures/catalog-p-7.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-8` | [Треугольный знак с красной каймой. Рельсовый транспорт, вид спереди.](figures/catalog-p-8.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-9a` | [Треугольник с ограждением. Под ним три красные полосы, восходящие слева направо.](figures/catalog-p-9a.svg) | [BOE 4](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_4.png) |
+| `vertical-019-p-9b` | [Белый щит с двумя красными полосами, восходящими слева направо.](figures/catalog-p-9b.svg) | [BOE 5](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_5.png) |
+| `vertical-019-p-9c` | [Белый щит с одной красной полосой, восходящей слева направо.](figures/catalog-p-9c.svg) | [BOE 5](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_5.png) |
+| `vertical-019-p-10a` | [Треугольник с поездом. Под ним три красные полосы, нисходящие слева направо.](figures/catalog-p-10a.svg) | [BOE 5](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_5.png) |
+| `vertical-019-p-11` | [Один белый косой крест с красной окантовкой.](figures/catalog-p-11.svg) | [BOE 5](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_5.png) |
+| `vertical-019-s-107` | [Синий щит. Белое поле с чёрной палаткой.](figures/catalog-s-107.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-r-106` | [Круглый знак с красной каймой. Силуэт грузовой машины без числа.](figures/catalog-r-106.svg) | [BOE 17](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_17.png) |
+| `vertical-019-r-107` | [Круглый знак с красной каймой. Силуэт грузовой машины с надписью 5,5 t.](figures/catalog-r-107.svg) | [BOE 17](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_17.png) |
+| `vertical-019-r-108` | [Круглый знак с красной каймой. Вид сзади, оранжевый прямоугольник в чёрной рамке.](figures/catalog-r-108.svg) | [BOE 17](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_17.png) |
+| `vertical-019-r-109` | [Круглый знак с красной каймой. Вид сзади, чёрные языки пламени на оранжевом фоне.](figures/catalog-r-109.svg) | [BOE 17](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_17.png) |
+| `vertical-019-r-110` | [Круглый знак с красной каймой. Оранжевая цистерна над волнистыми линиями.](figures/catalog-r-110.svg) | [BOE 18](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_18.png) |
+| `vertical-019-r-111` | [Круглый знак с красной каймой. Сельскохозяйственная машина с большим задним колесом.](figures/catalog-r-111.svg) | [BOE 18](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_18.png) |
+| `vertical-019-r-113` | [Круглый знак с красной каймой. Силуэт лошади с повозкой.](figures/catalog-r-113.svg) | [BOE 18](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_18.png) |
+| `vertical-019-r-115` | [Круглый знак с красной каймой. Человек рядом с наклонённой тележкой.](figures/catalog-r-115.svg) | [BOE 19](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_19.png) |
+| `vertical-019-r-400c` | [Синий круг. Одна белая стрелка вверх.](figures/catalog-r-400c.svg) | [BOE 29](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_29.png) |
+| `vertical-019-r-401c` | [Синий круг. Белые стрелки расходятся вниз влево и вниз вправо.](figures/catalog-r-401c.svg) | [BOE 30](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_30.png) |
+| `vertical-019-r-403a` | [Синий круг со стрелками прямо и вправо. Под ним табличка с грузовиком.](figures/catalog-r-403a-s-880a.svg) | [BOE 30](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_30.png) и [BOE 109](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_109.png) |
+| `vertical-019-r-403c` | [Синий круг. Разветвлённая стрелка с концами влево и вправо.](figures/catalog-r-403c.svg) | [BOE 30](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_30.png) |
+| `vertical-019-r-406` | [Синий круг. Белый силуэт грузовой машины без цифр.](figures/catalog-r-406.svg) | [BOE 31](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_31.png) |
+| `vertical-019-r-407a` | [Синий круг. Велосипед с педалями.](figures/catalog-r-407a.svg) | [BOE 31](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_31.png) |
+| `vertical-019-r-407b` | [Синий круг. Двухколёсное транспортное средство с сиденьем и двигателем.](figures/catalog-r-407b.svg) | [BOE 31](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_31.png) |
+| `vertical-019-r-408` | [Синий круг. Белая лошадь с повозкой.](figures/catalog-r-408.svg) | [BOE 31](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_31.png) |
+| `vertical-019-r-409` | [Синий круг. Лошадь с всадником.](figures/catalog-r-409.svg) | [BOE 32](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_32.png) |
+| `vertical-019-r-412` | [Синий круг. Белая шина с чёрными перекрёстными звеньями.](figures/catalog-r-412.svg) | [BOE 32](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_32.png) |
+| `vertical-019-r-414` | [Синий круг. Белый силуэт с оранжевым прямоугольником.](figures/catalog-r-414.svg) | [BOE 33](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_33.png) |
+| `vertical-019-r-415` | [Синий круг. Оранжевая цистерна над белыми волнами.](figures/catalog-r-415.svg) | [BOE 33](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_33.png) |
+| `vertical-019-r-416` | [Синий круг. Белый силуэт с чёрным пламенем на оранжевом фоне.](figures/catalog-r-416.svg) | [BOE 33](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_33.png) |
+| `vertical-019-s-108` | [Синий щит. Чёрная колонка с краном и чашей.](figures/catalog-s-108.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-s-9` | [Синий щит. Белые числа 70 и 90 через дефис.](figures/catalog-s-9.svg) | [BOE 42](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_42.png) |
+| `vertical-019-s-10` | [Синий щит. Числа 70 и 90 перечёркнуты красной полосой.](figures/catalog-s-10.svg) | [BOE 42](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_42.png) |
+| `vertical-019-s-11a` | [Синий щит. Две параллельные стрелки вверх.](figures/catalog-s-11a.svg) | [BOE 43](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_43.png) |
+| `vertical-019-s-12a` | [Синий щит. Белая стрелка вправо на прямоугольном поле.](figures/catalog-s-12a.svg) | [BOE 43](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_43.png) |
+| `vertical-019-s-13` | [Синий щит. На белом треугольнике человек и полосы.](figures/catalog-s-13.svg) | [BOE 43](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_43.png) |
+| `vertical-019-s-14a` | [Синий щит. Идущий человек и лестница с высокой ступенью слева.](figures/catalog-s-14a.svg) | [BOE 43](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_43.png) |
+| `vertical-019-s-14b` | [Синий щит. Идущий человек и лестница с высокой ступенью справа.](figures/catalog-s-14b.svg) | [BOE 44](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_44.png) |
+| `vertical-019-s-14c` | [Синий щит. Человек над наклонной плоскостью с высокой стороной слева.](figures/catalog-s-14c.svg) | [BOE 44](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_44.png) |
+| `vertical-019-s-14f` | [Синий щит. Человек с велосипедом и ступени, поднимающиеся вправо.](figures/catalog-s-14f.svg) | [BOE 44](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_44.png) |
+| `vertical-019-s-50a` | [Синий щит. Встречная стрелка слева, справа две стрелки вверх и число 70 в синем круге.](figures/catalog-s-50a.svg) | [BOE 54](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_54.png) |
+| `vertical-019-s-52b` | [Синий щит. Слева стрелка вниз, посередине линия соединяется с правой стрелкой вверх.](figures/catalog-s-52b.svg) | [BOE 56](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_56.png) |
+| `vertical-019-s-105c` | [Синий щит. Синяя колонка с буквами GLP.](figures/catalog-s-105c.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-s-105d` | [Синий щит. Чёрная колонка и зелёная стойка EV.](figures/catalog-s-105d.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-s-105e` | [Синий щит. Зелёная стойка с буквами EV и вилкой.](figures/catalog-s-105e.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-s-105f` | [Синий щит. Три символа, буквы GLP и EV.](figures/catalog-s-105f.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
+| `vertical-019-s-106` | [Синий щит. Два белых поля с инструментом и колонкой.](figures/catalog-s-106.svg) | [BOE 66](https://www.boe.es/datos/imagenes/disp/2025/145/12199_15781073_66.png) |
