@@ -10133,5 +10133,1720 @@ const importedQuestions = [
     "visualReview": {
       "reason": "Опасность обозначена голосом. Изображение препятствия противоречило бы условию."
     }
+  },
+  {
+    "id": "vertical-014-p-13a",
+    "chapter": 8,
+    "subtopic": "Curva",
+    "es": "Al aproximarse a esta señal, ¿qué debe prever?",
+    "ru": "Чего следует ожидать впереди, увидев этот знак?",
+    "options": [
+      "Una salida situada a la derecha.",
+      "Un giro obligatorio a la derecha.",
+      "Una curva peligrosa a la derecha."
+    ],
+    "optionsRu": [
+      "Съезда справа.",
+      "Обязательного поворота направо.",
+      "Опасного поворота направо."
+    ],
+    "explanation": "Впереди опасный поворот дороги направо. Знак предупреждает об изгибе дороги и не предписывает поворачивать на перекрёстке.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-13a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-13a.svg",
+      "alt": "Треугольный знак с красной каймой. Один изгиб вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-13a.svg",
+      "alt": "Треугольный знак с красной каймой. Один изгиб вправо."
+    }
+  },
+  {
+    "id": "vertical-014-p-13b",
+    "chapter": 8,
+    "subtopic": "Curva",
+    "es": "¿Qué anuncia este triángulo al conductor que se acerca a una curva?",
+    "ru": "О чём предупреждает этот треугольный знак при приближении к повороту?",
+    "options": [
+      "Varias curvas peligrosas, la primera a la izquierda.",
+      "Una curva peligrosa hacia la izquierda.",
+      "Una curva peligrosa hacia la derecha."
+    ],
+    "optionsRu": [
+      "О нескольких опасных поворотах, первый из которых налево.",
+      "Об опасном повороте налево.",
+      "Об опасном повороте направо."
+    ],
+    "explanation": "Впереди одиночный опасный поворот налево. На знаке, предупреждающем о серии поворотов, линия меняет направление несколько раз.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-13b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-13b.svg",
+      "alt": "Треугольный знак с красной каймой. Один изгиб влево.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-13b.svg",
+      "alt": "Треугольный знак с красной каймой. Один изгиб влево."
+    }
+  },
+  {
+    "id": "vertical-014-p-14a",
+    "chapter": 8,
+    "subtopic": "Curvas",
+    "es": "Según el dibujo de la señal, ¿qué trazado encontrará más adelante?",
+    "ru": "Какая конфигурация дороги ожидает вас за этим знаком?",
+    "options": [
+      "Un tramo de curvas peligrosas que comienza a la derecha.",
+      "Una sola curva peligrosa a la derecha.",
+      "Varias curvas peligrosas, la primera a la izquierda."
+    ],
+    "optionsRu": [
+      "Участок опасных поворотов, первый направо.",
+      "Один опасный поворот направо.",
+      "Несколько опасных поворотов, первый налево."
+    ],
+    "explanation": "Впереди несколько опасных поворотов подряд. Если проследить линию снизу вверх, первый изгиб направлен вправо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-14a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-14a.svg",
+      "alt": "Треугольный знак с красной каймой. Чёрная линия с двумя изгибами. Нижний изгиб направлен вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-14a.svg",
+      "alt": "Треугольный знак с красной каймой. Чёрная линия с двумя изгибами. Нижний изгиб направлен вправо."
+    }
+  },
+  {
+    "id": "vertical-014-p-15",
+    "chapter": 8,
+    "subtopic": "Perfil",
+    "es": "¿Qué peligro para la conducción señala este perfil?",
+    "ru": "О какой опасности для водителя предупреждает этот знак?",
+    "options": [
+      "Irregularidades del pavimento.",
+      "Una pendiente descendente prolongada.",
+      "Un cambio de anchura de la calzada."
+    ],
+    "optionsRu": [
+      "О неровностях дорожного покрытия.",
+      "О затяжном спуске.",
+      "Об изменении ширины проезжей части."
+    ],
+    "explanation": "Впереди может быть выпуклая неровность, впадина или участок с плохим покрытием. Заранее выберите безопасную скорость.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-15",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-15.svg",
+      "alt": "Треугольный знак с красной каймой. Чёрный профиль с двумя буграми.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-15.svg",
+      "alt": "Треугольный знак с красной каймой. Чёрный профиль с двумя буграми."
+    }
+  },
+  {
+    "id": "vertical-014-p-16a",
+    "chapter": 8,
+    "subtopic": "Pendiente",
+    "es": "¿A qué se refiere el 10 % indicado en esta señal?",
+    "ru": "Что означает число 10 % на этом знаке?",
+    "options": [
+      "A la reducción obligatoria de velocidad.",
+      "A la longitud del descenso respecto del trayecto.",
+      "A la inclinación del descenso."
+    ],
+    "optionsRu": [
+      "Обязательное снижение скорости.",
+      "Долю спуска в длине маршрута.",
+      "Крутизну спуска."
+    ],
+    "explanation": "Стрелка направлена вниз по склону. В процентах указана крутизна спуска.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-16a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-16a.svg",
+      "alt": "Треугольный знак с красной каймой. Наклон и стрелка вниз направо, надпись 10%.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-16a.svg",
+      "alt": "Треугольный знак с красной каймой. Наклон и стрелка вниз направо, надпись 10%."
+    }
+  },
+  {
+    "id": "vertical-014-p-16b",
+    "chapter": 8,
+    "subtopic": "Pendiente",
+    "es": "¿Qué situación anuncia el símbolo de esta señal?",
+    "ru": "О чём предупреждает изображённый знак?",
+    "options": [
+      "Una bajada de fuerte pendiente.",
+      "Una subida de fuerte pendiente.",
+      "Una zona con velocidad mínima."
+    ],
+    "optionsRu": [
+      "О крутом спуске.",
+      "О крутом подъёме.",
+      "Об участке с обязательной минимальной скоростью."
+    ],
+    "explanation": "Стрелка направлена вверх по склону. Знак предупреждает о крутом подъёме, а число показывает уклон.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-16b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-16b.svg",
+      "alt": "Треугольный знак с красной каймой. Наклон и стрелка вверх направо, надпись 10%.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-16b.svg",
+      "alt": "Треугольный знак с красной каймой. Наклон и стрелка вверх направо, надпись 10%."
+    }
+  },
+  {
+    "id": "vertical-014-p-17a",
+    "chapter": 8,
+    "subtopic": "Estrechamiento",
+    "es": "¿Por qué lado se estrecha la calzada según esta señal?",
+    "ru": "С какой стороны сужается проезжая часть согласно этому знаку?",
+    "options": [
+      "Por ambos lados.",
+      "Por la izquierda.",
+      "Por la derecha."
+    ],
+    "optionsRu": [
+      "С обеих сторон.",
+      "Слева.",
+      "Справа."
+    ],
+    "explanation": "Сужение показано справа. Этот знак также может предупреждать об уменьшении ширины правой обочины. Преимущество при разъезде он не устанавливает.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-17a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-17a.svg",
+      "alt": "Треугольный знак с красной каймой. Левая линия прямая, правая смещается к ней.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-17a.svg",
+      "alt": "Треугольный знак с красной каймой. Левая линия прямая, правая смещается к ней."
+    }
+  },
+  {
+    "id": "vertical-014-p-19",
+    "chapter": 8,
+    "subtopic": "Adherencia",
+    "es": "¿Qué riesgo advierte esta señal en el tramo próximo?",
+    "ru": "О какой опасности на ближайшем участке предупреждает этот знак?",
+    "options": [
+      "Un desnivel junto al borde de la calzada.",
+      "Pavimento que puede resultar deslizante.",
+      "La proyección de gravilla."
+    ],
+    "optionsRu": [
+      "О перепаде высоты у края проезжей части.",
+      "О возможном скользком покрытии.",
+      "О возможном выбросе гравия."
+    ],
+    "explanation": "Впереди может быть скользкое покрытие. Из-за ухудшения сцепления шины легче срываются в скольжение.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-19",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-19.svg",
+      "alt": "Треугольный знак с красной каймой. Наклонённая машина с извилистыми следами.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-19.svg",
+      "alt": "Треугольный знак с красной каймой. Наклонённая машина с извилистыми следами."
+    }
+  },
+  {
+    "id": "vertical-014-p-20",
+    "chapter": 8,
+    "subtopic": "Peatones",
+    "es": "¿Qué anuncia esta señal con una persona sobre unas franjas?",
+    "ru": "О чём предупреждает знак с пешеходом на полосах?",
+    "options": [
+      "El comienzo de una vía exclusiva para peatones.",
+      "La proximidad de uno o varios pasos de peatones.",
+      "El final de una zona residencial."
+    ],
+    "optionsRu": [
+      "Начало дороги только для пешеходов.",
+      "О приближении к одному или нескольким пешеходным переходам.",
+      "Конец жилой зоны."
+    ],
+    "explanation": "Впереди один или несколько пешеходных переходов. Полосы под фигурой отличают этот знак от предупреждения об участке с интенсивным движением пешеходов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-20a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-20a.svg",
+      "alt": "Треугольный знак с красной каймой. Пешеход на белых и чёрных полосах.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-20a.svg",
+      "alt": "Треугольный знак с красной каймой. Пешеход на белых и чёрных полосах."
+    }
+  },
+  {
+    "id": "vertical-014-p-21",
+    "chapter": 8,
+    "subtopic": "Menores",
+    "es": "Al ver estas dos figuras en una señal de peligro, ¿qué debe tener en cuenta?",
+    "ru": "Что нужно учитывать, увидев эти две фигуры на предупреждающем знаке?",
+    "options": [
+      "Una prohibición de acceso a vehículos escolares.",
+      "Un paso reservado exclusivamente a menores.",
+      "La posible presencia de menores en la vía o sus proximidades."
+    ],
+    "optionsRu": [
+      "Запрет въезда школьного транспорта.",
+      "Переход исключительно для детей.",
+      "Возможное присутствие детей на дороге или рядом с ней."
+    ],
+    "explanation": "Рядом место, где часто бывают дети, например школа или игровая площадка. Дети могут неожиданно выйти на дорогу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-21a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-21a.svg",
+      "alt": "Треугольный знак с красной каймой. Две бегущие детские фигуры, одна с портфелем.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-21a.svg",
+      "alt": "Треугольный знак с красной каймой. Две бегущие детские фигуры, одна с портфелем."
+    }
+  },
+  {
+    "id": "vertical-014-p-22",
+    "chapter": 8,
+    "subtopic": "Ciclistas",
+    "es": "¿Qué indica el símbolo de este triángulo sin marcas transversales bajo las ruedas?",
+    "ru": "О чём предупреждает этот треугольный знак без поперечной разметки под колёсами?",
+    "options": [
+      "La proximidad de un tramo con circulación frecuente de ciclistas.",
+      "La proximidad de un paso para ciclistas.",
+      "El comienzo de una vía exclusiva para ciclos."
+    ],
+    "optionsRu": [
+      "О приближении к участку с частым движением велосипедистов.",
+      "О приближении к велопереезду.",
+      "О начале дороги исключительно для велосипедов."
+    ],
+    "explanation": "Впереди участок, где часто ездят велосипедисты. Для предупреждения о велопереезде служит другой знак, на котором показана и поперечная разметка.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-22b",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-22b.svg",
+      "alt": "Треугольный знак с красной каймой. Велосипедист без поперечной разметки.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-22b.svg",
+      "alt": "Треугольный знак с красной каймой. Велосипедист без поперечной разметки."
+    }
+  },
+  {
+    "id": "vertical-014-p-23",
+    "chapter": 8,
+    "subtopic": "Animales",
+    "es": "¿Qué puede encontrarse en la carretera después de esta señal?",
+    "ru": "Что может встретиться на дороге после этого знака?",
+    "options": [
+      "Vehículos agrícolas estacionados.",
+      "Animales en libertad, como ciervos.",
+      "Animales domésticos que pueden atravesar la vía."
+    ],
+    "optionsRu": [
+      "Припаркованный сельскохозяйственный транспорт.",
+      "Дикие животные, например олени.",
+      "Домашние животные, которые могут пересекать дорогу."
+    ],
+    "explanation": "В этом месте дорогу часто пересекают домашние животные или скот. Знак предупреждает водителя о возможном выходе животных на дорогу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-23",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-23.svg",
+      "alt": "Треугольный знак с красной каймой. Силуэт коровы.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-23.svg",
+      "alt": "Треугольный знак с красной каймой. Силуэт коровы."
+    }
+  },
+  {
+    "id": "vertical-014-p-24",
+    "chapter": 8,
+    "subtopic": "Animales",
+    "es": "¿Qué peligro anuncia el animal representado en esta señal?",
+    "ru": "О чём предупреждает изображение животного на этом знаке?",
+    "options": [
+      "Un camino reservado a jinetes.",
+      "El paso de ganado doméstico.",
+      "El cruce frecuente de animales en libertad."
+    ],
+    "optionsRu": [
+      "О дороге только для всадников.",
+      "О перегоне домашнего скота.",
+      "О частом пересечении дороги дикими животными."
+    ],
+    "explanation": "Впереди место, где на дорогу часто выходят дикие животные. Опасность не ограничивается оленями.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-24",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-24.svg",
+      "alt": "Треугольный знак с красной каймой. Силуэт прыгающего оленя с рогами.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-24.svg",
+      "alt": "Треугольный знак с красной каймой. Силуэт прыгающего оленя с рогами."
+    }
+  },
+  {
+    "id": "vertical-014-p-25",
+    "chapter": 8,
+    "subtopic": "Circulación",
+    "es": "¿Qué anuncian las flechas de este triángulo?",
+    "ru": "Что означают стрелки на этом треугольном знаке?",
+    "options": [
+      "Prioridad sobre el sentido contrario.",
+      "Circulación en ambos sentidos.",
+      "Un carril reversible abierto."
+    ],
+    "optionsRu": [
+      "Преимущество перед встречным движением.",
+      "Движение в обоих направлениях.",
+      "Открытую реверсивную полосу."
+    ],
+    "explanation": "Впереди участок с движением в обоих направлениях. Знак не устанавливает преимущество перед встречным транспортом.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-25",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-25.svg",
+      "alt": "Треугольный знак с красной каймой. Слева вертикальная стрелка вниз, справа вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-25.svg",
+      "alt": "Треугольный знак с красной каймой. Слева вертикальная стрелка вниз, справа вверх."
+    }
+  },
+  {
+    "id": "vertical-014-p-28",
+    "chapter": 8,
+    "subtopic": "Gravilla",
+    "es": "¿De qué peligro advierte esta señal con un automóvil y pequeñas partículas?",
+    "ru": "О какой опасности предупреждает знак с автомобилем и мелкими частицами?",
+    "options": [
+      "Desprendimientos desde un talud.",
+      "Salpicaduras de agua acumulada.",
+      "Proyección de gravilla al pasar."
+    ],
+    "optionsRu": [
+      "О падении камней со склона.",
+      "О брызгах скопившейся на дороге воды.",
+      "О вылете мелкого гравия из-под колёс."
+    ],
+    "explanation": "Из-под колёс может вылетать мелкий гравий. Об опасности падения камней со склона предупреждает другой знак.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.1, P-28",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-p-28.svg",
+      "alt": "Треугольный знак с красной каймой. Фрагмент автомобиля слева, мелкие камни разлетаются вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-p-28.svg",
+      "alt": "Треугольный знак с красной каймой. Фрагмент автомобиля слева, мелкие камни разлетаются вправо."
+    }
+  },
+  {
+    "id": "vertical-014-r-102",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿A quién afecta esta prohibición de entrada sin panel complementario?",
+    "ru": "Кому этот знак без дополнительной таблички запрещает въезд?",
+    "options": [
+      "Solo a los turismos particulares.",
+      "Solo a los vehículos de mercancías.",
+      "A los vehículos de motor."
+    ],
+    "optionsRu": [
+      "Только личным легковым автомобилям.",
+      "Только грузовым автомобилям.",
+      "Механическим транспортным средствам."
+    ],
+    "explanation": "Запрет распространяется на все механические транспортные средства. Двухколёсные мотоциклы также входят в эту категорию.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-102",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-102.svg",
+      "alt": "Круглый знак с красной каймой. Сверху автомобиль, снизу мотоциклист, между ними красная полоса.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-102.svg",
+      "alt": "Круглый знак с красной каймой. Сверху автомобиль, снизу мотоциклист, между ними красная полоса."
+    }
+  },
+  {
+    "id": "vertical-014-r-103",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿Cómo afecta esta señal a los vehículos de motor?",
+    "ru": "Как этот знак ограничивает въезд механических транспортных средств?",
+    "options": [
+      "Prohíbe la entrada a vehículos de motor sin excepción.",
+      "Permite entrar a las motocicletas de dos ruedas y a los vehículos de tres ruedas asimilados a motocicletas.",
+      "Solo permite la entrada a turismos y vehículos de tres ruedas."
+    ],
+    "optionsRu": [
+      "Запрещает въезд всем механическим транспортным средствам.",
+      "Допускает въезд двухколёсных мотоциклов и приравненных к мотоциклам трициклов.",
+      "Разрешает въезд только легковым и трёхколёсным транспортным средствам."
+    ],
+    "explanation": "Из запрета исключены двухколёсные мотоциклы и приравненные к мотоциклам трёхколёсные транспортные средства. Легковой автомобиль под исключение не подпадает.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-103",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-103.svg",
+      "alt": "Круглый знак с красной каймой. Автомобиль спереди.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-103.svg",
+      "alt": "Круглый знак с красной каймой. Автомобиль спереди."
+    }
+  },
+  {
+    "id": "vertical-014-r-104",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿Qué establece esta señal para una motocicleta de dos ruedas?",
+    "ru": "Что означает этот знак для двухколёсного мотоцикла?",
+    "options": [
+      "Entrada prohibida a motocicletas.",
+      "Calzada reservada a motocicletas.",
+      "Peligro por presencia de motocicletas."
+    ],
+    "optionsRu": [
+      "Въезд мотоциклов запрещён.",
+      "Проезжая часть только для мотоциклов.",
+      "Опасность из-за присутствия мотоциклов."
+    ],
+    "explanation": "Въезд мотоциклов запрещён. Запрет распространяется также на трёхколёсные транспортные средства, приравненные к мотоциклам.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-104",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-104.svg",
+      "alt": "Круглый знак с красной каймой. Мотоциклист в шлеме.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-104.svg",
+      "alt": "Круглый знак с красной каймой. Мотоциклист в шлеме."
+    }
+  },
+  {
+    "id": "vertical-014-r-105",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿Qué norma impone este disco de borde rojo a los ciclomotores?",
+    "ru": "Какое требование этот знак с красной каймой устанавливает для мопедов?",
+    "options": [
+      "Deben utilizar esa calzada.",
+      "No pueden entrar por este acceso.",
+      "Solo pueden entrar por el arcén."
+    ],
+    "optionsRu": [
+      "Они обязаны ехать по этой проезжей части.",
+      "Им запрещено въезжать с этой стороны.",
+      "Им можно въезжать только по обочине."
+    ],
+    "explanation": "Знак запрещает въезд мопедов. Запрет также распространяется на специальную категорию транспортных средств для людей с ограниченной подвижностью.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-105",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-105.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт мопеда без водителя.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-105.svg",
+      "alt": "Круглый знак с красной каймой. Силуэт мопеда без водителя."
+    }
+  },
+  {
+    "id": "vertical-014-r-114",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿Puede un ciclista entrar pedaleando por este acceso?",
+    "ru": "Можно ли въехать здесь на велосипеде, не спешиваясь?",
+    "options": [
+      "Sí, circulando por el arcén.",
+      "Sí, si lleva casco.",
+      "No, la entrada a ciclos está prohibida."
+    ],
+    "optionsRu": [
+      "Да, по обочине.",
+      "Да, если надет шлем.",
+      "Нет, въезд велосипедов запрещён."
+    ],
+    "explanation": "Ни движение по обочине, ни шлем не отменяют запрет въезда велосипедов.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-114",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-114.svg",
+      "alt": "Круглый знак с красной каймой. Велосипед без седока.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-114.svg",
+      "alt": "Круглый знак с красной каймой. Велосипед без седока."
+    }
+  },
+  {
+    "id": "vertical-014-r-116",
+    "chapter": 8,
+    "subtopic": "Entrada",
+    "es": "¿Qué acceso prohíbe este disco con una figura humana?",
+    "ru": "Какой запрет устанавливает этот круглый знак с фигурой человека?",
+    "options": [
+      "El adelantamiento a peatones.",
+      "La parada de vehículos para recoger viajeros.",
+      "La entrada a peatones."
+    ],
+    "optionsRu": [
+      "Обгон пешеходов.",
+      "Остановку машин для посадки пассажиров.",
+      "Проход пешеходов."
+    ],
+    "explanation": "Знак относится к пешеходам, а не к остановке автомобилей.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.3, R-116",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-116.svg",
+      "alt": "Круглый знак с красной каймой. Идущий человек.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-116.svg",
+      "alt": "Круглый знак с красной каймой. Идущий человек."
+    }
+  },
+  {
+    "id": "vertical-014-r-200",
+    "chapter": 8,
+    "subtopic": "Control",
+    "es": "Al llegar a este control no hay cola. ¿Basta con reducir la velocidad?",
+    "ru": "У контрольного пункта с этим знаком нет очереди. Достаточно ли снизить скорость?",
+    "options": [
+      "No, debe realizarse la detención exigida.",
+      "Sí, si se circula a menos de 20 km/h.",
+      "Sí, si no hay barrera física."
+    ],
+    "optionsRu": [
+      "Нет, необходимо выполнить требуемую остановку.",
+      "Да, при скорости менее 20 км/ч.",
+      "Да, если нет физического шлагбаума."
+    ],
+    "explanation": "Знак требует остановиться. Даже при свободном проезде продолжать движение можно только после выполнения требования на этом пункте.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.4, R-200",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-200.svg",
+      "alt": "Круглый знак с красной каймой. Чёрная горизонтальная полоса на белом поле.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-200.svg",
+      "alt": "Круглый знак с красной каймой. Чёрная горизонтальная полоса на белом поле."
+    }
+  },
+  {
+    "id": "vertical-014-r-201",
+    "chapter": 8,
+    "subtopic": "Masa",
+    "es": "La masa en carga de su vehículo es de 3,2 t. ¿Puede pasar por este punto?",
+    "ru": "Фактическая масса вашего автомобиля с грузом составляет 3,2 т. Можно ли здесь проехать?",
+    "options": [
+      "Sí, si su permiso es de clase B.",
+      "Sí, si circula sin pasajeros.",
+      "No, supera la masa indicada."
+    ],
+    "optionsRu": [
+      "Да, если права категории B.",
+      "Да, если он едет без пассажиров.",
+      "Нет, масса превышает указанную."
+    ],
+    "explanation": "На знаке указан предел 3 т. Фактическая масса с грузом составляет 3,2 т и превышает этот предел.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.4, R-201",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-201.svg",
+      "alt": "Круглый знак с красной каймой. Надпись 3 t.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-201.svg",
+      "alt": "Круглый знак с красной каймой. Надпись 3 t."
+    }
+  },
+  {
+    "id": "vertical-014-r-203",
+    "chapter": 8,
+    "subtopic": "Dimensiones",
+    "es": "Un conjunto de vehículos mide 11 m en total con la carga. ¿Puede continuar tras esta señal?",
+    "ru": "Длина состава транспортных средств вместе с грузом составляет 11 м. Можно ли продолжить движение за знаком?",
+    "options": [
+      "No, la longitud total excede el límite.",
+      "Sí, si cada vehículo mide menos de 10 m.",
+      "Sí, si el remolque va vacío."
+    ],
+    "optionsRu": [
+      "Нет, общая длина превышает предел.",
+      "Да, если каждое транспортное средство короче 10 м.",
+      "Да, если прицеп пустой."
+    ],
+    "explanation": "Сравнивают общую длину состава вместе с грузом с указанными на знаке 10 м. Состав длиной 11 м не проходит по этому ограничению.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.4, R-203",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-203.svg",
+      "alt": "Круглый знак с красной каймой. Грузовик и надпись 10 m между стрелками.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-203.svg",
+      "alt": "Круглый знак с красной каймой. Грузовик и надпись 10 m между стрелками."
+    }
+  },
+  {
+    "id": "vertical-014-r-204",
+    "chapter": 8,
+    "subtopic": "Dimensiones",
+    "es": "El ancho total de un vehículo con su carga es de 2,4 m. ¿Puede franquear este acceso?",
+    "ru": "Ширина автомобиля вместе с грузом составляет 2,4 м. Разрешено ли проехать за этот знак?",
+    "options": [
+      "Sí, si la carrocería sola mide menos de 2,2 m.",
+      "Sí, si circula a velocidad de peatón.",
+      "No, la anchura total supera la indicada."
+    ],
+    "optionsRu": [
+      "Да, если сам кузов уже 2,2 м.",
+      "Да, при скорости пешехода.",
+      "Нет, полная ширина превышает указанную."
+    ],
+    "explanation": "Учитывается полная ширина автомобиля с грузом. Она превышает обозначенный предел 2,2 м.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.4, R-204",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-204.svg",
+      "alt": "Круглый знак с красной каймой. Острия направлены внутрь с боков, значение 2,2 м.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-204.svg",
+      "alt": "Круглый знак с красной каймой. Острия направлены внутрь с боков, значение 2,2 м."
+    }
+  },
+  {
+    "id": "vertical-014-r-205",
+    "chapter": 8,
+    "subtopic": "Dimensiones",
+    "es": "Su automóvil mide 2,8 m de alto con el equipaje del techo. ¿Qué debe hacer aquí?",
+    "ru": "Высота автомобиля вместе с багажом на крыше составляет 2,8 м. Как поступить у этого знака?",
+    "options": [
+      "No pasar por ese acceso.",
+      "Pasar si no hay otros vehículos.",
+      "Pasar despacio por el centro."
+    ],
+    "optionsRu": [
+      "Не проезжать через этот въезд.",
+      "Проехать при отсутствии других машин.",
+      "Медленно проехать по центру."
+    ],
+    "explanation": "Высота автомобиля с багажом превышает обозначенный предел 2,5 м. Даже при свободной дороге проезжать нельзя.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.4, R-205",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-205.svg",
+      "alt": "Круглый знак с красной каймой. Острия сверху и снизу, значение 2,5 м.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-205.svg",
+      "alt": "Круглый знак с красной каймой. Острия сверху и снизу, значение 2,5 м."
+    }
+  },
+  {
+    "id": "vertical-014-r-302",
+    "chapter": 8,
+    "subtopic": "Giro",
+    "es": "¿Qué maniobra prohíbe la flecha tachada de este disco?",
+    "ru": "Какой манёвр запрещает этот знак с перечёркнутой стрелкой?",
+    "options": [
+      "Girar a la derecha.",
+      "Girar a la izquierda.",
+      "Continuar de frente."
+    ],
+    "optionsRu": [
+      "Поворот направо.",
+      "Поворот налево.",
+      "Движение прямо."
+    ],
+    "explanation": "Запрет касается указанного направления поворота.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.5, R-302",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-302.svg",
+      "alt": "Круглый знак с красной каймой. Диагональная красная черта поверх чёрной стрелки направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-302.svg",
+      "alt": "Круглый знак с красной каймой. Диагональная красная черта поверх чёрной стрелки направо."
+    }
+  },
+  {
+    "id": "vertical-014-r-303",
+    "chapter": 8,
+    "subtopic": "Giro",
+    "es": "¿Permite esta señal efectuar un cambio de sentido en ese punto?",
+    "ru": "Можно ли выполнить разворот в месте действия этого знака?",
+    "options": [
+      "Sí, si se realiza en una sola maniobra.",
+      "No, también prohíbe el cambio de sentido.",
+      "Sí, si no hay tráfico contrario."
+    ],
+    "optionsRu": [
+      "Да, если выполнить его за один манёвр.",
+      "Нет, разворот также запрещён.",
+      "Да, если нет встречного движения."
+    ],
+    "explanation": "Запрет левого поворота включает запрет разворота.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.5, R-303",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-303.svg",
+      "alt": "Круглый знак с красной каймой. Диагональная красная черта поверх чёрной стрелки налево.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-303.svg",
+      "alt": "Круглый знак с красной каймой. Диагональная красная черта поверх чёрной стрелки налево."
+    }
+  },
+  {
+    "id": "vertical-014-r-304",
+    "chapter": 8,
+    "subtopic": "Giro",
+    "es": "¿Prohíbe este disco por sí solo girar a la izquierda hacia otra calle?",
+    "ru": "Запрещает ли этот знак сам по себе повернуть налево на другую улицу?",
+    "options": [
+      "Sí, prohíbe cualquier giro a la izquierda.",
+      "No, esa señal no prohíbe por sí sola el giro a la izquierda.",
+      "Sí, salvo a los vehículos de dos ruedas."
+    ],
+    "optionsRu": [
+      "Да, он запрещает любой поворот налево.",
+      "Нет, сам по себе этот знак не запрещает левый поворот.",
+      "Да, кроме двухколёсного транспорта."
+    ],
+    "explanation": "Знак запрещает разворот. Повернуть налево можно, если это разрешают остальные правила и знаки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.5, R-304",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-304.svg",
+      "alt": "Круглый знак с красной каймой. Перечёркнутая красным чёрная стрелка с изгибом на 180 градусов.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-304.svg",
+      "alt": "Круглый знак с красной каймой. Перечёркнутая красным чёрная стрелка с изгибом на 180 градусов."
+    }
+  },
+  {
+    "id": "vertical-014-r-401",
+    "chapter": 8,
+    "subtopic": "Paso",
+    "es": "Al llegar a una isleta encuentra esta señal. ¿Cómo debe pasar?",
+    "ru": "Перед островком установлен этот знак. С какой стороны нужно объехать островок?",
+    "options": [
+      "Por la derecha de la isleta.",
+      "Por cualquiera de los dos lados.",
+      "Por la izquierda de la isleta."
+    ],
+    "optionsRu": [
+      "Справа от островка.",
+      "С любой стороны.",
+      "Слева от островка."
+    ],
+    "explanation": "Стрелка указывает сторону, с которой нужно объехать островок. Здесь объезд обязателен справа.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-401a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-401a.svg",
+      "alt": "Синий круг. Белая стрелка по диагонали вниз и вправо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-401a.svg",
+      "alt": "Синий круг. Белая стрелка по диагонали вниз и вправо."
+    }
+  },
+  {
+    "id": "vertical-014-r-402",
+    "chapter": 8,
+    "subtopic": "Glorieta",
+    "es": "¿Qué indican las tres flechas de este disco azul?",
+    "ru": "Что указывают три стрелки на синем круге?",
+    "options": [
+      "La prioridad de los vehículos que van a entrar.",
+      "El sentido de circulación obligatorio alrededor de la isleta.",
+      "La obligación de completar una vuelta entera."
+    ],
+    "optionsRu": [
+      "Преимущество въезжающих автомобилей.",
+      "Обязательное направление движения вокруг островка.",
+      "Обязанность совершить полный круг."
+    ],
+    "explanation": "Стрелки задают обязательное направление кругового движения. Водитель может выехать с перекрёстка, не совершая полного круга.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-402",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-402.svg",
+      "alt": "Синий круг. Три белые стрелки по кругу.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-402.svg",
+      "alt": "Синий круг. Три белые стрелки по кругу."
+    }
+  },
+  {
+    "id": "vertical-014-r-403",
+    "chapter": 8,
+    "subtopic": "Dirección",
+    "es": "Ante este disco azul, ¿puede girar a la izquierda en la intersección?",
+    "ru": "Можно ли на этом перекрёстке повернуть налево при таком знаке?",
+    "options": [
+      "No, solo se permiten las direcciones indicadas.",
+      "Sí, si la calle de la izquierda está vacía.",
+      "Sí, si lo señaliza previamente."
+    ],
+    "optionsRu": [
+      "Нет, разрешены только указанные направления.",
+      "Да, если улица слева свободна.",
+      "Да, если заранее подать сигнал."
+    ],
+    "explanation": "Стрелки разрешают только два направления движения. Можно ехать прямо или повернуть направо.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-403a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-403a.svg",
+      "alt": "Синий круг. Белые стрелки прямо и направо.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-403a.svg",
+      "alt": "Синий круг. Белые стрелки прямо и направо."
+    }
+  },
+  {
+    "id": "vertical-014-r-404",
+    "chapter": 8,
+    "subtopic": "Calzada",
+    "es": "¿Está obligado el conductor de un turismo a utilizar la calzada señalizada así?",
+    "ru": "Обязан ли водитель легкового автомобиля использовать проезжую часть с этим знаком?",
+    "options": [
+      "Sí, la señal obliga a los turismos.",
+      "No, es únicamente una recomendación.",
+      "No, se reserva a camiones."
+    ],
+    "optionsRu": [
+      "Да, предписание распространяется на легковые автомобили.",
+      "Нет, это только рекомендация.",
+      "Нет, она предназначена для грузовиков."
+    ],
+    "explanation": "Для легкового автомобиля эта проезжая часть обязательна. Исключение из требования действует для двухколёсных мотоциклов и приравненных к мотоциклам трёхколёсных транспортных средств.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-404",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-404.svg",
+      "alt": "Синий круг. Белый автомобиль спереди.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-404.svg",
+      "alt": "Синий круг. Белый автомобиль спереди."
+    }
+  },
+  {
+    "id": "vertical-014-r-405",
+    "chapter": 8,
+    "subtopic": "Calzada",
+    "es": "¿A qué vehículos obliga esta señal a utilizar la calzada?",
+    "ru": "Какие транспортные средства обязаны двигаться по обозначенной этим знаком проезжей части?",
+    "options": [
+      "A los turismos y a las motocicletas con sidecar.",
+      "A las motocicletas de dos ruedas y a los vehículos de tres ruedas asimilados a motocicletas.",
+      "A los ciclomotores y a las bicicletas con pedaleo asistido."
+    ],
+    "optionsRu": [
+      "Легковые автомобили и мотоциклы с коляской.",
+      "Двухколёсные мотоциклы и приравненные к ним трёхколёсные транспортные средства.",
+      "Мопеды и велосипеды с электроприводом, помогающим крутить педали."
+    ],
+    "explanation": "Этой проезжей частью обязаны пользоваться водители двухколёсных мотоциклов и приравненных к мотоциклам трёхколёсных транспортных средств.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-405",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-405.svg",
+      "alt": "Синий круг. Белый силуэт мотоциклиста.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-405.svg",
+      "alt": "Синий круг. Белый силуэт мотоциклиста."
+    }
+  },
+  {
+    "id": "vertical-014-r-410",
+    "chapter": 8,
+    "subtopic": "Peatones",
+    "es": "¿Puede un turismo utilizar el camino señalizado así para evitar una retención?",
+    "ru": "Может ли водитель легкового автомобиля объехать затор по дорожке с этим знаком?",
+    "options": [
+      "Sí, si circula muy despacio.",
+      "Sí, si no hay peatones en ese momento.",
+      "No, el camino está reservado a peatones."
+    ],
+    "optionsRu": [
+      "Да, если едет очень медленно.",
+      "Да, если в этот момент нет пешеходов.",
+      "Нет, дорожка предназначена для пешеходов."
+    ],
+    "explanation": "Отсутствие пешеходов не превращает выделенную дорожку в автомобильную дорогу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-410",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-410.svg",
+      "alt": "Синий круг. Белый силуэт пешехода.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-410.svg",
+      "alt": "Синий круг. Белый силуэт пешехода."
+    }
+  },
+  {
+    "id": "vertical-014-r-413",
+    "chapter": 8,
+    "subtopic": "Alumbrado",
+    "es": "Es de día y la visibilidad es buena. ¿Qué alumbrado exige como mínimo esta señal a un turismo?",
+    "ru": "День, видимость хорошая. Какое освещение требует этот знак от водителя легкового автомобиля как минимум?",
+    "options": [
+      "El alumbrado de carretera.",
+      "Solo las luces de posición.",
+      "El alumbrado de cruce."
+    ],
+    "optionsRu": [
+      "Дальний свет.",
+      "Только габаритные огни.",
+      "Ближний свет."
+    ],
+    "explanation": "С места установки знака до отмены требования должен быть включён как минимум ближний свет независимо от освещённости дороги и видимости.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-413",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-413.svg",
+      "alt": "Синий круг. Изображение фары, лучи направлены вниз влево.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-413.svg",
+      "alt": "Синий круг. Изображение фары, лучи направлены вниз влево."
+    }
+  },
+  {
+    "id": "vertical-014-r-418",
+    "chapter": 8,
+    "subtopic": "Peaje",
+    "es": "Llega a un peaje con un turismo sin equipo de telepeaje. ¿Puede usar el carril con este disco azul?",
+    "ru": "Вы подъехали к пункту оплаты на автомобиле без устройства электронной оплаты проезда. Можно ли воспользоваться полосой с этим синим знаком?",
+    "options": [
+      "Sí, si lleva dinero en efectivo.",
+      "No, debe elegir otra vía de pago habilitada.",
+      "Sí, si tiene una tarjeta bancaria."
+    ],
+    "optionsRu": [
+      "Да, если есть наличные.",
+      "Нет, следует выбрать другую доступную полосу оплаты.",
+      "Да, если есть банковская карта."
+    ],
+    "explanation": "Данная полоса требует работающего оборудования электронной оплаты.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-418",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-418.svg",
+      "alt": "Синий круг. Белый стилизованный символ в виде буквы T.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-418.svg",
+      "alt": "Синий круг. Белый стилизованный символ в виде буквы T."
+    }
+  },
+  {
+    "id": "vertical-014-r-421",
+    "chapter": 8,
+    "subtopic": "Vía reservada",
+    "es": "¿Puede el conductor de un turismo tomar esta vía para acortar el recorrido?",
+    "ru": "Может ли водитель легкового автомобиля воспользоваться этой дорогой, чтобы сократить путь?",
+    "options": [
+      "Sí, si no adelanta a nadie.",
+      "No, no pertenece a los vehículos autorizados.",
+      "Sí, si circula a menos de 10 km/h."
+    ],
+    "optionsRu": [
+      "Да, если никого не обгоняет.",
+      "Нет, он не относится к разрешённым транспортным средствам.",
+      "Да, если движется медленнее 10 км/ч."
+    ],
+    "explanation": "Знак предписывает пользоваться этой дорогой водителям велосипедов и средств индивидуальной мобильности. Для остальных участников, в том числе водителей легковых автомобилей, проезд по ней запрещён.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-421",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-421.svg",
+      "alt": "Синий круг. Вверху электросамокат, внизу велосипед.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-421.svg",
+      "alt": "Синий круг. Вверху электросамокат, внизу велосипед."
+    }
+  },
+  {
+    "id": "vertical-014-r-422",
+    "chapter": 8,
+    "subtopic": "Desmontar",
+    "es": "¿Cómo debe continuar el ciclista ante esta señal sin panel complementario?",
+    "ru": "Как должен продолжить движение велосипедист, увидев этот знак без дополнительной таблички?",
+    "options": [
+      "Bajarse de la bicicleta y continuar andando.",
+      "Seguir en bicicleta a velocidad de peatón.",
+      "Detenerse sin posibilidad de continuar a pie."
+    ],
+    "optionsRu": [
+      "Сойти с велосипеда и продолжить путь пешком.",
+      "Продолжить ехать со скоростью пешехода.",
+      "Остановиться без возможности продолжить пешком."
+    ],
+    "explanation": "Нужно спешиться и продолжить путь пешком. Если требование действует только в определённое время, это указывают на дополнительной табличке.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.6, R-422",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-r-422.svg",
+      "alt": "Синий круг. Белый силуэт человека рядом с велосипедом, вид спереди.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-r-422.svg",
+      "alt": "Синий круг. Белый силуэт человека рядом с велосипедом, вид спереди."
+    }
+  },
+  {
+    "id": "vertical-014-s-1",
+    "chapter": 8,
+    "subtopic": "Autopista",
+    "es": "Esta señal está situada en el punto donde comienza una nueva clase de vía. ¿Qué cambia al rebasarla?",
+    "ru": "Этот знак установлен в месте начала дороги другого типа. Что изменится после проезда знака?",
+    "options": [
+      "Se aplican las normas de circulación de una autopista.",
+      "Todos los enlaces pasan a ser de peaje.",
+      "Deja de existir un límite general de velocidad."
+    ],
+    "optionsRu": [
+      "Начинают действовать правила движения по автомагистрали.",
+      "Все съезды становятся платными.",
+      "Перестаёт действовать общее ограничение скорости."
+    ],
+    "explanation": "В указанном месте начинаются особые правила движения по автомагистрали. Такой знак также может обозначать ведущий к ней съезд.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-1",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-1.svg",
+      "alt": "Синий щит. Две белые расходящиеся полосы и поперечная эстакада.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-1.svg",
+      "alt": "Синий щит. Две белые расходящиеся полосы и поперечная эстакада."
+    }
+  },
+  {
+    "id": "vertical-014-s-2",
+    "chapter": 8,
+    "subtopic": "Fin",
+    "es": "¿Qué indica la franja roja sobre el símbolo de esta vía?",
+    "ru": "Что означает красная полоса поверх символа дороги?",
+    "options": [
+      "Que es obligatorio detener el vehículo.",
+      "Que comienza necesariamente una travesía.",
+      "Que termina la autopista."
+    ],
+    "optionsRu": [
+      "Что необходимо остановить автомобиль.",
+      "Что обязательно начинается участок загородной дороги в населённом пункте.",
+      "Что автомагистраль заканчивается."
+    ],
+    "explanation": "После окончания автомагистрали применяются правила следующего типа дороги и действующие знаки.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-2",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-2.svg",
+      "alt": "Синий щит. Две белые расходящиеся полосы и эстакада перечёркнуты красным.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-2.svg",
+      "alt": "Синий щит. Две белые расходящиеся полосы и эстакада перечёркнуты красным."
+    }
+  },
+  {
+    "id": "vertical-014-s-5",
+    "chapter": 8,
+    "subtopic": "Túnel",
+    "es": "¿Qué indica el panel azul situado en la entrada de este tramo?",
+    "ru": "Что обозначает синий знак при въезде на этот участок?",
+    "options": [
+      "El comienzo de un túnel, un paso inferior o un tramo equiparado a un túnel.",
+      "La obligación de detenerse antes de entrar.",
+      "La prohibición de entrar durante la noche."
+    ],
+    "optionsRu": [
+      "Начало тоннеля, подземного проезда или приравненного к тоннелю участка.",
+      "Требование остановиться перед въездом.",
+      "Запрет на въезд в ночное время."
+    ],
+    "explanation": "Знак обозначает начало тоннеля, подземного проезда или приравненного к тоннелю участка. В нижней части знака также могут указать длину в метрах.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-5",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-5.svg",
+      "alt": "Синий щит. На белом поле виден арочный портал.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-5.svg",
+      "alt": "Синий щит. На белом поле виден арочный портал."
+    }
+  },
+  {
+    "id": "vertical-014-s-7",
+    "chapter": 8,
+    "subtopic": "Velocidad",
+    "es": "En condiciones favorables, ¿qué significa el 60 de esta señal cuadrada?",
+    "ru": "Как понимать число 60 на таком квадратном знаке при благоприятных условиях?",
+    "options": [
+      "Se aconseja no superar los 60 km/h.",
+      "Es obligatorio circular al menos a 60 km/h.",
+      "Se prohíbe circular a más de 60 km/h."
+    ],
+    "optionsRu": [
+      "Рекомендуется не превышать 60 км/ч.",
+      "Обязательно двигаться со скоростью не менее 60 км/ч.",
+      "Движение со скоростью выше 60 км/ч запрещено."
+    ],
+    "explanation": "Даже в благоприятных условиях рекомендуется не превышать 60 км/ч. Обязательные ограничения сохраняют силу, а при ухудшении условий может потребоваться меньшая скорость.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-7",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-7.svg",
+      "alt": "Синий щит. Число 60 белого цвета.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-7.svg",
+      "alt": "Синий щит. Число 60 белого цвета."
+    }
+  },
+  {
+    "id": "vertical-014-s-8",
+    "chapter": 8,
+    "subtopic": "Velocidad",
+    "es": "¿Quedan anulados los límites obligatorios de velocidad al rebasar este panel?",
+    "ru": "Отменяются ли обязательные ограничения скорости после проезда этого знака?",
+    "options": [
+      "Sí, desaparecen todos los límites de velocidad.",
+      "Sí, excepto en autopistas.",
+      "No, solo termina la recomendación correspondiente."
+    ],
+    "optionsRu": [
+      "Да, отменяются все ограничения скорости.",
+      "Да, кроме автомагистралей.",
+      "Нет, заканчивается только соответствующая рекомендация."
+    ],
+    "explanation": "Окончание рекомендации не отменяет самостоятельные обязательные ограничения.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-8",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 2,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-8.svg",
+      "alt": "Синий щит. Число 60 перечёркнуто красной диагональю.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-8.svg",
+      "alt": "Синий щит. Число 60 перечёркнуто красной диагональю."
+    }
+  },
+  {
+    "id": "vertical-014-s-11",
+    "chapter": 8,
+    "subtopic": "Sentido",
+    "es": "¿Cómo se organiza la circulación en la calzada de un carril que continúa tras esta señal?",
+    "ru": "Как организовано движение на однополосной проезжей части за этим знаком?",
+    "options": [
+      "Se circula en ambos sentidos por turnos.",
+      "Solo se circula en el sentido de la flecha.",
+      "El carril es reversible."
+    ],
+    "optionsRu": [
+      "Попеременное движение в обе стороны.",
+      "Движение только в направлении стрелки.",
+      "Полоса реверсивная."
+    ],
+    "explanation": "Движение разрешено только в направлении стрелки. Встречное движение по этой проезжей части запрещено.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-11",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-11.svg",
+      "alt": "Синий щит. Одна белая стрелка вверх.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-11.svg",
+      "alt": "Синий щит. Одна белая стрелка вверх."
+    }
+  },
+  {
+    "id": "vertical-014-s-15",
+    "chapter": 8,
+    "subtopic": "Sin salida",
+    "es": "¿Qué anuncia la barra roja al final del trazo blanco?",
+    "ru": "О чём сообщает красная перекладина в конце белой линии?",
+    "options": [
+      "Una calzada sin salida.",
+      "Una prohibición de entrada a todos los vehículos.",
+      "Una parada obligatoria al principio de la calle."
+    ],
+    "optionsRu": [
+      "О тупиковой дороге.",
+      "О запрете въезда всех транспортных средств.",
+      "Об обязательной остановке в начале улицы."
+    ],
+    "explanation": "У обозначенной дороги нет сквозного выезда. Сам знак не запрещает въезжать на эту дорогу.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-15a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-15a.svg",
+      "alt": "Синий щит. Белая вертикальная линия заканчивается красной перекладиной.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-15a.svg",
+      "alt": "Синий щит. Белая вертикальная линия заканчивается красной перекладиной."
+    }
+  },
+  {
+    "id": "vertical-014-s-17",
+    "chapter": 8,
+    "subtopic": "Estacionamiento",
+    "es": "Sin otros símbolos ni paneles, ¿qué indica esta señal con la letra P?",
+    "ru": "Что обозначает знак с буквой P без других символов и табличек?",
+    "options": [
+      "Un lugar donde está prohibido estacionar.",
+      "Un lugar habilitado para estacionar.",
+      "Una parada obligatoria para pagar un peaje."
+    ],
+    "optionsRu": [
+      "Место, где стоянка запрещена.",
+      "Место, предназначенное для стоянки.",
+      "Обязательную остановку для оплаты проезда."
+    ],
+    "explanation": "Здесь разрешена стоянка. Дополнительные обозначения могут ограничить продолжительность стоянки или круг транспортных средств.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-17",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-17.svg",
+      "alt": "Синий щит. Белая буква P.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-17.svg",
+      "alt": "Синий щит. Белая буква P."
+    }
+  },
+  {
+    "id": "vertical-014-s-18",
+    "chapter": 8,
+    "subtopic": "Taxi",
+    "es": "¿Puede estacionar aquí un conductor particular con un turismo que no es un taxi?",
+    "ru": "Можно ли поставить здесь на стоянку личный легковой автомобиль, который не работает как такси?",
+    "options": [
+      "Sí, si deja las luces de emergencia encendidas.",
+      "No, está destinada a los taxis.",
+      "Sí, mientras espera dentro del coche."
+    ],
+    "optionsRu": [
+      "Да, если включит аварийную сигнализацию.",
+      "Нет, она предназначена для такси.",
+      "Да, если ждёт внутри машины."
+    ],
+    "explanation": "Знак резервирует место для остановки и стоянки свободных такси, находящихся на линии. Аварийная сигнализация не даёт другим автомобилям права занять это место.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-18",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 1,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-18.svg",
+      "alt": "Синий щит. Белая надпись TAXI.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-18.svg",
+      "alt": "Синий щит. Белая надпись TAXI."
+    }
+  },
+  {
+    "id": "vertical-014-s-17a",
+    "chapter": 8,
+    "subtopic": "Estacionamiento de necesidad",
+    "es": "Quiere estacionar diez minutos solo para descansar. No va a la farmacia indicada en la señal. ¿Puede ocupar esta plaza?",
+    "ru": "Вы хотите припарковаться на десять минут только для отдыха. В указанную на знаке аптеку вы не идёте. Можно ли занять это место?",
+    "options": [
+      "No, la plaza está reservada para acudir a la farmacia.",
+      "Sí, porque no supera los 15 minutos.",
+      "Sí, si permanece dentro del coche."
+    ],
+    "optionsRu": [
+      "Нет, место предназначено для посетителей аптеки.",
+      "Да, ведь стоянка займёт меньше 15 минут.",
+      "Да, если оставаться в автомобиле."
+    ],
+    "explanation": "Здесь можно припарковаться только для посещения аптеки. Табличка ограничивает время стоянки 15 минутами. Даже более короткая стоянка для отдыха не разрешена.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#A5",
+    "article": "RGC, anexo I, 5.1, tomo I, § 3.8, S-17a",
+    "effective": "2025-07-01",
+    "reviewed": "2026-12-13",
+    "answer": 0,
+    "revision": "0.35.0",
+    "status": "published",
+    "illustration": {
+      "src": "figures/catalog-s-17a.svg",
+      "alt": "Белая буква P, зелёный крест, часы и табличка 15 min.",
+      "solution": false
+    },
+    "artworkRevision": "0.35.0",
+    "visualReview": {
+      "src": "figures/catalog-s-17a.svg",
+      "alt": "Белая буква P, зелёный крест, часы и табличка 15 min."
+    }
   }
 ];
