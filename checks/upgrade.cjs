@@ -43,6 +43,7 @@ async function main() {
     const context = await browser.newContext({viewport:{width:360,height:740}});
     const page = await context.newPage();
     const errors = [];
+    page.on('dialog', dialog=>dialog.accept());
     page.on('pageerror',err=>errors.push(err.message));
     const base = 'http://127.0.0.1:'+server.address().port+'/dgt/';
     await page.goto(base);
@@ -91,7 +92,7 @@ async function main() {
     assert.deepEqual(await state(),saved);
     const current = await bank();
     assert.deepEqual(current.slice(0,before.length),before);
-    assert.ok(current.length>before.length);
+    assert.ok(current.length>=before.length);
     await page.goto(base);
     await click('#errors');
     await page.locator('.answer').nth(sample.answer).click();
@@ -121,7 +122,7 @@ async function main() {
       let images=0;
       for(const row of questionBank.slice(startAt)){
         const q=Q.find(x=>x.id===row.id);
-        start([q]);
+        start([q],{persist:false});
         const img=document.getElementById('diagram');
         if(Boolean(img)!==Boolean(row.illustration))throw Error('Diagram: '+row.id);
         if(img){

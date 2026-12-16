@@ -25,6 +25,7 @@ async function main() {
     const context = await browser.newContext({viewport:{width:360,height:740}});
     const page = await context.newPage();
     const errors = [];
+    page.on('dialog', dialog=>dialog.accept());
     page.on('pageerror', err => errors.push(err.message));
     const base = 'http://127.0.0.1:' + server.address().port + '/dgt/';
     await page.goto(base);
@@ -68,7 +69,7 @@ async function main() {
           if (!img.alt || img.src.includes('#solution') || box.width < 200 || box.right > innerWidth || box.left < 0) throw Error(img.src);
         }
         for (const q of Q.filter(item => item.illustration)) {
-          start([q]);
+          start([q],{persist:false});
           await inspect(document.getElementById('diagram'));
           count++;
         }
@@ -95,7 +96,6 @@ async function main() {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await page.goto(base);
     await page.locator('#exam').click();
-    page.on('dialog', dialog=>dialog.accept());
     for (const wrong of [3,4]) {
       await page.locator('#begin-exam').click();
       await page.locator('#clock').waitFor();

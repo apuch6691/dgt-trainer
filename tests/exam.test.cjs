@@ -20,6 +20,7 @@ function harness(initial) {
     return nodes.get(id);
   }
   const jumps = [];
+  let repeated = [];
   const context = vm.createContext({
     Q: rows, L: [['Тема']], editorialRecords:Object.fromEntries(rows.map(q=>[q.id,{chapter:0}])),
     document: {
@@ -34,14 +35,14 @@ function harness(initial) {
     },
     getStored:k=>storage.get(k)??null, setStored:(k,v)=>storage.set(k,v),
     app, navigator:{}, crypto:{randomUUID}, Date,
-    confirm:()=>true, home(){}, setInterval:()=>1, clearInterval(){},
+    confirm:()=>true, home(){}, start(rows){repeated = Array.from(rows,q=>q.id)}, setInterval:()=>1, clearInterval(){},
     window:{addEventListener:(name,fn)=>{events[name]=fn}}
   });
   vm.runInContext(source,context);
   const run = script => vm.runInContext(script,context);
   const saved = () => JSON.parse(storage.get(key));
   const sheet = () => JSON.parse(run('JSON.stringify(newExam(Date.now()))'));
-  return {run,sheet,saved,storage,app,button,jumps,events};
+  return {run,sheet,saved,storage,app,button,jumps,events,repeated:()=>repeated};
 }
 
 test('damaged JSON is backed up and a new exam can start', async () => {
@@ -145,7 +146,7 @@ test('old exam results show only saved Russian explanations without rewriting sn
   await h.run("changeExam('finish', examData().active.token)");
   const result = h.saved().history[0];
   assert.deepEqual(result.questions,active.questions);
-  const review = h.app.children.at(-1).children.slice(1).map(p=>p.textContent);
+  const review = h.app.children.at(-1).children.filter(p=>!p.onclick).slice(1).map(p=>p.textContent);
   assert.equal(review.length,30);
   assert.ok(review[0].endsWith(saved) && review[1].endsWith(saved));
   assert.ok(review[2].endsWith('Правило — исключение.'));
@@ -170,4 +171,38 @@ test('legacy sheets migrate with original keys and a mismatched key blocks even 
   await h.run("changeExam('open')");
   assert.match(h.app.innerHTML,/другой версии/);
   assert.equal(h.storage.get(key),expired);
+});
+
+test('QA-002: mistake history renders the saved illustration, not the current bank image', async () => {
+  const h = harness();
+  const active = h.sheet();
+  const saved = {src:'priority-crossing.svg',alt:'Сохранённая схема'};
+  active.questions[0].illustration=saved;
+  active.questions[1].illustration={src:'figures/left-indicator.svg',alt:'Сохранённая схема обгона'};
+  h.storage.set(key,JSON.stringify({active,history:[]}));
+  await h.run("changeExam('open')");
+  await h.run("changeExam('finish', examData().active.token)");
+  const entries=h.app.children.at(-1).children.filter(p=>!p.onclick);
+  assert.equal(entries[1].children[0].src,saved.src);
+  assert.equal(entries[1].children[0].alt,saved.alt);
+  assert.equal(entries[2].children[0].src,'figures/left-indicator.svg');
+  assert.equal(entries[3].children.length,0);
+});
+
+test('QA-003: all 29 exam mistakes including blanks can be repeated without changing history', async () => {
+  const h=harness();
+  const active=h.sheet();
+  active.answers[0]=active.questions[0].key;
+  active.answers[1]=(active.questions[1].key+1)%3;
+  h.storage.set(key,JSON.stringify({active,history:[]}));
+  await h.run("changeExam('open')");
+  await h.run("changeExam('finish', examData().active.token)");
+  const saved=h.storage.get(key);
+  const result=h.saved().history[0];
+  assert.equal(result.mistakes.length,29);
+  const retry=h.app.children.at(-1).children.find(x=>typeof x.onclick==='function');
+  assert.match(retry.textContent,/29/);
+  retry.onclick();
+  assert.deepEqual(h.repeated(),result.mistakes);
+  assert.equal(h.storage.get(key),saved);
 });
