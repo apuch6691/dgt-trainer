@@ -34,6 +34,7 @@ async function main() {
       if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
     });
     await page.locator('#start').click();
+    await page.locator('.answer').first().waitFor();
     const other = await context.newPage();
     await other.goto(base+'#concept-herd');
     await page.goto(base+'#concept-stroller');
@@ -44,18 +45,21 @@ async function main() {
     await page.locator('#start').click();
     const bankSize = await page.evaluate(()=>Q.length);
     for (let i=0; i<bankSize; i++) {
+      await page.waitForFunction(pos=>i===pos && !answered && document.querySelectorAll('.answer').length===3,i);
       assert.equal(await page.locator('.answer').count(),3);
       assert.equal(await page.locator('.option-ru:visible').count(),0);
       await page.locator('#translate').click();
       assert.equal(await page.locator('.option-ru:visible').count(),3);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await page.locator('.answer').nth(await page.evaluate(() => items[i][5])).click();
+      await page.locator('#next:visible').waitFor();
       assert.ok(await page.evaluate(() => {
         const row = editorialRecords[items[i].id];
         return document.querySelector('#feedback').firstChild.textContent === 'Верно. ' + row.explanation;
       }));
       await page.locator('#next').click();
     }
+    await page.locator('#back').waitFor();
     assert.ok((await page.locator('#app').innerText()).includes(bankSize+' / '+bankSize));
     await context.setOffline(true);
     await page.reload();

@@ -173,7 +173,8 @@ async function changeExam(action, token, update) {
     renderExam(data, notice);
   }
   try {
-    if (navigator.locks) await navigator.locks.request(examStorage, apply);
+    if (typeof withProgressLock === 'function') await withProgressLock(examStorage, apply);
+    else if (navigator.locks) await navigator.locks.request(examStorage, apply);
     else apply();
   } catch {
     stopExamClock();

@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><meta name="description" content="Авторские тренировки по ПДД Испании для категории B. Вопросы на испанском с русским переводом и разбором ошибок."><link rel="apple-touch-icon" href="icon-192.png"><title>DGT Trainer ES/RU</title><style>*{box-sizing:border-box}body{background:#101827;color:#fff;font:18px system-ui;margin:auto;padding:20px;max-width:680px}h1{color:#8ed6ff;font-size:26px}button{display:block;width:100%;padding:16px;margin:10px 0;border:1px solid #53647b;border-radius:12px;background:#24344a;color:white;font:inherit;text-align:left}button[hidden]{display:none}button:disabled{opacity:.8}.ok{background:#176344}.bad{background:#873a40}small,p{color:#c3d0e0}#feedback{padding:10px 0} figure{margin:1rem 0}#app img{display:block;width:100%;max-width:480px;height:auto;border-radius:8px}figcaption{font-size:.9em;color:#c3d0e0;margin-top:.3em} </style></head><body><h1>DGT Trainer ES/RU</h1><small>Версия 0.41.0 · учебный прототип</small><p id="storage-warning" role="alert" hidden>Хранилище недоступно: новые изменения сохраняются только до перезагрузки страницы.</p><p id="training-notice" role="status" hidden></p><main id="app"></main>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><meta name="description" content="Авторские тренировки по ПДД Испании для категории B. Вопросы на испанском с русским переводом и разбором ошибок."><link rel="apple-touch-icon" href="icon-192.png"><title>DGT Trainer ES/RU</title><style>*{box-sizing:border-box}body{background:#101827;color:#fff;font:18px system-ui;margin:auto;padding:20px;max-width:680px}h1{color:#8ed6ff;font-size:26px}button{display:block;width:100%;padding:16px;margin:10px 0;border:1px solid #53647b;border-radius:12px;background:#24344a;color:white;font:inherit;text-align:left}button[hidden]{display:none}button:disabled{opacity:.8}.ok{background:#176344}.bad{background:#873a40}small,p{color:#c3d0e0}#feedback{padding:10px 0} figure{margin:1rem 0}#app img{display:block;width:100%;max-width:480px;height:auto;border-radius:8px}figcaption{font-size:.9em;color:#c3d0e0;margin-top:.3em} </style></head><body><h1>DGT Trainer ES/RU</h1><small>Версия 0.42.0 · учебный прототип</small><p id="storage-warning" role="alert" hidden>Хранилище недоступно: новые изменения сохраняются только до перезагрузки страницы.</p><p id="training-notice" role="status" hidden></p><main id="app"></main>
 <script src="exam.js"></script>
 <script src="core-questions.js"></script>
 <script src="curriculum.js"></script>
@@ -141,9 +141,76 @@ function readTraining() {
   if(!rows.every((q,p)=>q && q[5]===saved.keys[p]))return {invalid:true};
   return {...saved,rows};
 }
+// In Chrome a tab can acquire the Web Lock while its localStorage mirror still
+// shows the preceding value. Keep only the two latest fingerprints per key in
+// IndexedDB. Do not copy, restore or migrate user data from the coordination DB.
+let coordinationDB;
+function openCoordinationDB() {
+  if(!coordinationDB)coordinationDB=new Promise(resolve=>{
+    const request=indexedDB.open('dgt-progress-coordination',1);
+    request.onupgradeneeded=()=>request.result.createObjectStore('recent');
+    request.onsuccess=()=>resolve(request.result);
+    request.onerror=request.onblocked=()=>resolve(null);
+  }).catch(()=>null);
+  return coordinationDB;
+}
+function recentWrite(db,key,record) {
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('recent',record?'readwrite':'readonly');
+    const store=tx.objectStore('recent');
+    const request=record?store.put(record,key):store.get(key);
+    tx.oncomplete=()=>resolve(request.result);
+    tx.onabort=()=>reject(tx.error);
+  });
+}
+async function fingerprint(value) {
+  if(value===null)return null;
+  const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(hash)).join('.');
+}
+async function withProgressLock(key,apply) {
+  if(!navigator.locks?.request)return apply();
+  return navigator.locks.request(key,async()=>{
+    if(!storageAvailable)return apply();
+    const db=await openCoordinationDB();
+    const last=db && await recentWrite(db,key).catch(()=>null);
+    // Fail closed on a stale read. An external reset must never resurrect data.
+    if(last && Math.abs(Date.now()-last.time)<10000){
+      for(let attempt=0;;attempt++){
+        const observed=getStored(key);
+        const hash=await fingerprint(observed);
+        if(hash===last.after)break;
+        if(hash!==last.before && observed===getStored(key))break;
+        if(attempt===8)throw Error('Storage mirror is stale');
+        await new Promise(done=>setTimeout(done,8));
+      }
+    }
+    const before=getStored(key);
+    apply();
+    const after=getStored(key);
+    if(db && storageAvailable && before!==after){
+      const record={before:await fingerprint(before),after:await fingerprint(after),time:Date.now()};
+      await recentWrite(db,key,record).catch(()=>{});
+    }
+  });
+}
+function withTrainingLock(apply) {
+  if (!navigator.locks?.request) return apply();
+  return withProgressLock(trainingStorage, apply).catch(() => {
+    home();
+    trainingNotice('Не удалось сохранить действие. Откройте тренировку заново.');
+  });
+}
 function requestTraining(rows) {
-  if(rawTraining() && !confirm('Начать новый тест вместо сохранённой тренировки?'))return;
-  start(rows);
+  const previous = getStored(trainingStorage);
+  const screen = app.firstChild;
+  if(previous !== null && previous !== 'null' &&
+    !confirm('Начать новый тест вместо сохранённой тренировки?'))return;
+  return withTrainingLock(() => {
+    if (screen !== app.firstChild) return;
+    if (getStored(trainingStorage) !== previous) return trainingConflict();
+    start(rows);
+  });
 }
 function trainingSnapshot() {
   return JSON.stringify({schema:1,token:trainingToken,revision:trainingRevision,
@@ -155,17 +222,25 @@ function ownsTraining() {
 }
 function trainingConflict() {
   trainingToken=null;
-  trainingNotice('Сохранённая тренировка изменилась в другой вкладке. Эта вкладка больше не записывает её ход.');
+  home();
+  trainingNotice('Тренировка изменилась в другой вкладке. Ваше действие не записано. Проверьте текущий прогресс на главной.');
+}
+function trainingStep(button,apply) {
+  if(!trainingPersistent)return apply();
+  return withTrainingLock(()=>{
+    // A queued click from a detached question must never edit the next one.
+    if(document.getElementById('next') !== button)return;
+    if(!trainingToken || !ownsTraining())return trainingConflict();
+    apply();
+  });
 }
 function persistTraining() {
   if(!trainingToken)return;
-  if(!ownsTraining()){trainingConflict();return;}
   trainingRevision++;
   setStored(trainingStorage,trainingSnapshot());
 }
 function clearTraining() {
   if(!trainingToken)return;
-  if(!ownsTraining()){trainingConflict();return;}
   setStored(trainingStorage,'null');
   trainingToken=null;
 }
@@ -218,7 +293,8 @@ function revealAnswer(n) {
   source.style.color='#8ed6ff';document.getElementById('feedback').append(source);
   document.getElementById('next').hidden=false;
 }
-answerButtons.forEach(b=>b.onclick=()=>{
+const next=document.getElementById('next');
+answerButtons.forEach(b=>b.onclick=()=>trainingStep(next,()=>{
   if(answered)return;
   const n=+b.dataset.n,correct=n===q[5];
   trainingAnswers[i]=n;
@@ -226,8 +302,13 @@ answerButtons.forEach(b=>b.onclick=()=>{
   if(correct)score++;else missed.push(q);
   persistTraining();
   revealAnswer(n);
+}));
+next.onclick=()=>trainingStep(next,()=>{
+  if(!answered)return;
+  i++;
+  if(i<items.length)persistTraining();
+  show();
 });
-document.getElementById('next').onclick=()=>{if(!answered)return;i++;if(i<items.length)persistTraining();show()};
 if(trainingAnswers[i]!==null)revealAnswer(trainingAnswers[i]);
 }
 function openLocation() {

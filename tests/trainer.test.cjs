@@ -325,6 +325,34 @@ test('QA-004: a stale training tab cannot overwrite the more recent revision', (
   const saved=storage.get('category-b-training-v1');
   b.answers[2].onclick();
   assert.equal(storage.get('category-b-training-v1'),saved);
+  assert.equal(storage.get('mistake:concept-herd'),'0');
+});
+
+test('QA-004: a stale final step cannot replace a later result or clear another draft', () => {
+  const storage=new Map();
+  const a=openApp(storage);
+  a.run('start([Q[0]])');
+  a.answers[0].onclick();
+  const b=openApp(storage);
+  b.button('resume-training').onclick();
+  a.button('next').onclick();
+  a.run('start([Q[1]])');
+  a.answers[0].onclick();
+  a.button('next').onclick();
+  a.run('start(Q.slice(0,3))');
+  const before=Array.from(storage);
+  b.button('next').onclick();
+  assert.deepEqual(Array.from(storage),before);
+});
+
+test('QA-004: a confirmation cannot replace a draft changed during the prompt', () => {
+  const storage=new Map();
+  const a=openApp(storage);
+  a.run('start(Q.slice(0,2))');
+  const b=openApp(storage,{confirm(){a.answers[0].onclick();return true;}});
+  b.button('start').onclick();
+  const current=JSON.parse(storage.get('category-b-training-v1'));
+  assert.deepEqual(current.answers,[0,null]);
 });
 
 test('QA-005: overtaking lesson links only to existing questions in its own chapter', () => {
