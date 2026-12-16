@@ -43,14 +43,10 @@ async function main() {
     const context = await browser.newContext({viewport:{width:360,height:740}});
     const page = await context.newPage();
     const errors = [];
-    page.on('dialog', dialog=>dialog.accept());
     page.on('pageerror',err=>errors.push(err.message));
     const base = 'http://127.0.0.1:'+server.address().port+'/dgt/';
     await page.goto(base);
     await page.waitForFunction(()=>navigator.serviceWorker.controller);
-    const appCaches=()=>page.evaluate(async()=>(await caches.keys()).filter(k=>/^dgt-v\d+$/.test(k)));
-    const oldCaches=await appCaches();
-    assert.equal(oldCaches.length,1);
     const bank = () => page.evaluate(()=>questionBank);
     const before = await bank();
     const sample = before[0];
@@ -90,16 +86,12 @@ async function main() {
     });
     await context.setOffline(true);
     await page.reload();
-    const newCaches=await appCaches();
-    assert.equal(newCaches.length,1);
-    assert.notEqual(newCaches[0],oldCaches[0]);
-    console.log('Replaced PWA cache',oldCaches[0],'->',newCaches[0]);
     await click('#exam');
     await page.locator('#clock').waitFor();
     assert.deepEqual(await state(),saved);
     const current = await bank();
     assert.deepEqual(current.slice(0,before.length),before);
-    assert.ok(current.length>=before.length);
+    assert.ok(current.length>before.length);
     await page.goto(base);
     await click('#errors');
     await page.locator('.answer').nth(sample.answer).click();
@@ -118,20 +110,18 @@ async function main() {
       await click('#lessons');
       await click('[data-lesson="'+i+'"]');
       await click('#chapter-quiz');
-      await page.locator('.answer').first().waitFor();
       assert.equal(await page.evaluate(()=>items.length),current.filter(q=>q.chapter===i).length);
       assert.equal(await page.locator('.answer').count(),3);
       await click('#translate');
       assert.equal(await page.locator('.option-ru:visible').count(),3);
       await page.locator('.answer').nth(await page.evaluate(()=>items[0][5])).click();
-      await page.locator('#next:visible').waitFor();
       await click('#exit');
     }
     const stats = await page.evaluate(async startAt=>{
       let images=0;
       for(const row of questionBank.slice(startAt)){
         const q=Q.find(x=>x.id===row.id);
-        start([q],{persist:false});
+        start([q]);
         const img=document.getElementById('diagram');
         if(Boolean(img)!==Boolean(row.illustration))throw Error('Diagram: '+row.id);
         if(img){

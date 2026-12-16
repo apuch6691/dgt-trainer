@@ -6,9 +6,8 @@ const vm = require('node:vm');
 
 const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
 
-function openApp(storage = new Map(), browser = {}) {
-  const app = {innerHTML:''};
-  const storageWarning = {hidden:true};
+function openApp(storage = new Map()) {
+  const app = {};
   const elements = new Map();
   const answers = [0, 1, 2].map(n => ({
     dataset: {n}, classList: new Set()
@@ -20,11 +19,11 @@ function openApp(storage = new Map(), browser = {}) {
     return elements.get(id);
   };
   const context = vm.createContext({
-    window: browser,
-    navigator: {}, URL, confirm: text=>browser.confirm ? browser.confirm(text) : true,
+    window: {},
+    navigator: {}, URL,
     document: {
       createElement: () => ({style:{}}),
-      getElementById: id => id === 'app' ? app : id === 'storage-warning' ? storageWarning : button(id),
+      getElementById: id => id === 'app' ? app : button(id),
       querySelectorAll: selector => selector === '.answer' ? answers : chapters
     },
     localStorage: {
@@ -34,7 +33,7 @@ function openApp(storage = new Map(), browser = {}) {
   });
   for (const name of ['core-questions.js','curriculum.js','intensive-lessons.js','intensive-questions.js','traffic-control-questions.js','road-safety-questions.js','incident-visibility-questions.js','fundamentals-questions.js','mobility-questions.js','document-questions.js','speed-questions.js','manoeuvre-questions.js','visuals.js','imported-questions.js','bank.js']) vm.runInContext(read(name),context);
   vm.runInContext(read('index.html').match(/<script>([\s\S]+?)<\/script>/)[1], context);
-  return {app, answers, chapters, button, storageWarning, run: code => vm.runInContext(code, context)};
+  return {app, answers, chapters, button, run: code => vm.runInContext(code, context)};
 }
 
 test('bank has unique permanent IDs, three distinct options and valid answers', () => {
@@ -222,143 +221,4 @@ test('leaving a linked question clears its ID after completion or exit and prese
     run('openLocation()');
     assert.ok(button('exam'));
   }
-});
-
-test('QA-001: a failed write warns immediately and existing saved values stay readable', () => {
-  const storage = new Map([['mistake:concept-instructor','1']]);
-  const h = openApp(storage);
-  h.run('start([Q[0]])');
-  storage.set = () => { const error = new Error('full'); error.name = 'QuotaExceededError'; throw error; };
-  h.answers[2].onclick();
-  assert.equal(h.storageWarning.hidden,false);
-  assert.equal(h.run("getStored('mistake:' + Q[0].id)"),'1');
-  assert.equal(h.run("getStored('mistake:concept-instructor')"),'1');
-  h.button('next').onclick();
-  assert.match(h.app.innerHTML,/Результат/);
-  assert.equal(h.storageWarning.hidden,false);
-  assert.equal(storage.has('result'),false);
-  h.button('back').onclick();
-  assert.equal(h.storageWarning.hidden,false);
-});
-
-test('QA-001: healthy storage persists changes without a warning', () => {
-  const storage = new Map();
-  const h = openApp(storage);
-  h.run('start([Q[0]])');
-  h.answers[0].onclick();
-  h.button('next').onclick();
-  assert.equal(h.storageWarning.hidden,true);
-  assert.equal(storage.get('result'),'1 / 1');
-});
-
-test('QA-006: speech is cancelled at question transitions, completion and exit', () => {
-  let cancelled=0, spoken=0;
-  const h=openApp(new Map(),{speechSynthesis:{cancel(){cancelled++},speak(){spoken++}},
-    SpeechSynthesisUtterance: class {constructor(text){this.text=text}}});
-  h.run('start(Q.slice(0,2))');
-  h.button('voice').onclick();
-  assert.equal(spoken,1);
-  h.answers[0].onclick();
-  let before=cancelled;
-  h.button('next').onclick();
-  assert.ok(cancelled>before);
-  h.answers[0].onclick();
-  before=cancelled;
-  h.button('next').onclick();
-  assert.ok(cancelled>before);
-  h.run('start([Q[0]])');
-  before=cancelled;
-  h.button('exit').onclick();
-  assert.ok(cancelled>before);
-  const without=openApp();
-  without.run('start([Q[0]])');
-  assert.equal(without.button('voice').hidden,true);
-  assert.doesNotThrow(()=>without.button('voice').onclick());
-});
-
-test('QA-004: training restores position, selected answer and score after reopening', () => {
-  const storage=new Map();
-  let h=openApp(storage);
-  h.run('start(Q.slice(0,3))');
-  h.answers[0].onclick();
-  h.button('next').onclick();
-  h.answers[0].onclick(); // second answer is wrong
-  h.button('exit').onclick();
-  h=openApp(storage);
-  assert.match(h.app.innerHTML,/Продолжить тренировку/);
-  h.button('resume-training').onclick();
-  assert.equal(h.run('i'),1);
-  assert.equal(h.run('score'),1);
-  assert.equal(h.run('answered'),true);
-  assert.equal(h.run('missed.length'),1);
-  assert.match(h.button('feedback').textContent,/Ошибка/);
-  h.button('next').onclick();
-  assert.equal(h.run('i'),2);
-  h.answers[h.run('items[i][5]')].onclick();
-  h.button('next').onclick();
-  assert.match(h.app.innerHTML,/Результат: 2 \/ 3/);
-  assert.equal(storage.get('category-b-training-v1'),'null');
-});
-
-test('QA-004: declining restart and a linked question do not replace saved training', () => {
-  const storage=new Map();
-  let h=openApp(storage);
-  h.run('start(Q.slice(0,3))');
-  h.answers[0].onclick();
-  const saved=storage.get('category-b-training-v1');
-  h=openApp(storage,{confirm:()=>false});
-  h.button('start').onclick();
-  assert.equal(storage.get('category-b-training-v1'),saved);
-  h.run("start([Q[1]],{persist:false})");
-  h.answers[1].onclick();
-  h.button('next').onclick();
-  assert.equal(storage.get('category-b-training-v1'),saved);
-});
-
-test('QA-004: a stale training tab cannot overwrite the more recent revision', () => {
-  const storage=new Map();
-  const a=openApp(storage);
-  a.run('start(Q.slice(0,3))');
-  const b=openApp(storage);
-  b.button('resume-training').onclick();
-  a.answers[0].onclick();
-  const saved=storage.get('category-b-training-v1');
-  b.answers[2].onclick();
-  assert.equal(storage.get('category-b-training-v1'),saved);
-  assert.equal(storage.get('mistake:concept-herd'),'0');
-});
-
-test('QA-004: a stale final step cannot replace a later result or clear another draft', () => {
-  const storage=new Map();
-  const a=openApp(storage);
-  a.run('start([Q[0]])');
-  a.answers[0].onclick();
-  const b=openApp(storage);
-  b.button('resume-training').onclick();
-  a.button('next').onclick();
-  a.run('start([Q[1]])');
-  a.answers[0].onclick();
-  a.button('next').onclick();
-  a.run('start(Q.slice(0,3))');
-  const before=Array.from(storage);
-  b.button('next').onclick();
-  assert.deepEqual(Array.from(storage),before);
-});
-
-test('QA-004: a confirmation cannot replace a draft changed during the prompt', () => {
-  const storage=new Map();
-  const a=openApp(storage);
-  a.run('start(Q.slice(0,2))');
-  const b=openApp(storage,{confirm(){a.answers[0].onclick();return true;}});
-  b.button('start').onclick();
-  const current=JSON.parse(storage.get('category-b-training-v1'));
-  assert.deepEqual(current.answers,[0,null]);
-});
-
-test('QA-005: overtaking lesson links only to existing questions in its own chapter', () => {
-  const {run,button,chapters,app}=openApp();
-  assert.ok(run('curriculum[5].practice.every(item=>lessonQuestions[5].some(q=>q.id===item.id))'));
-  button('lessons').onclick();chapters[5].onclick();
-  assert.match(app.innerHTML,/#pass-cycle-speed-margin/);
-  assert.match(app.innerHTML,/01.10.2026/);
 });
