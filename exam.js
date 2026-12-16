@@ -147,8 +147,10 @@ async function changeExam(action, token, update) {
     }
     if (data.damaged) {
       // Keep the entire original, including unknown future IDs, before saving a repaired record.
-      setStored(examStorage + '-backup-' + crypto.randomUUID(), getStored(examStorage));
-      notice = 'Сохранённые данные восстановлены. Исходная запись оставлена в резервной копии на устройстве.';
+      const backedUp = setStored(examStorage + '-backup-' + crypto.randomUUID(), getStored(examStorage));
+      notice = backedUp
+        ? 'Сохранённые данные восстановлены. Исходная запись оставлена в резервной копии на устройстве.'
+        : 'Не удалось записать резервную копию на устройство. Восстановление действует только до перезагрузки.';
       changed = true;
     }
     if (!data.active && action === 'start') {
@@ -208,6 +210,13 @@ function renderExam(data, notice = '') {
         const answer = entry.answers[entry.ids.indexOf(id)];
         p.textContent = q.topic + ' · ' + q.prompt + ' · Ваш ответ: ' +
           (answer === null ? 'пропущен' : q.choices[answer]) + ' · Верно: ' + q.choices[q.key] + '. ' + examExplanation(q);
+        if (q.illustration) {
+          const image = document.createElement('img');
+          image.src = q.illustration.src;
+          image.alt = q.illustration.alt;
+          image.loading = 'lazy';
+          p.append(image);
+        }
         details.append(p);
       }
       app.append(details);

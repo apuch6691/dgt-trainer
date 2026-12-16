@@ -171,3 +171,19 @@ test('legacy sheets migrate with original keys and a mismatched key blocks even 
   assert.match(h.app.innerHTML,/другой версии/);
   assert.equal(h.storage.get(key),expired);
 });
+
+test('QA-002: mistake history renders the saved illustration, not the current bank image', async () => {
+  const h = harness();
+  const active = h.sheet();
+  const saved = {src:'priority-crossing.svg',alt:'Сохранённая схема'};
+  active.questions[0].illustration=saved;
+  active.questions[1].illustration={src:'figures/pass-left-turn.svg',alt:'Сохранённая схема обгона'};
+  h.storage.set(key,JSON.stringify({active,history:[]}));
+  await h.run("changeExam('open')");
+  await h.run("changeExam('finish', examData().active.token)");
+  const entries=h.app.children.at(-1).children;
+  assert.equal(entries[1].children[0].src,saved.src);
+  assert.equal(entries[1].children[0].alt,saved.alt);
+  assert.equal(entries[2].children[0].src,'figures/pass-left-turn.svg');
+  assert.equal(entries[3].children.length,0);
+});
