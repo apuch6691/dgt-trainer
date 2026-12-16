@@ -21,7 +21,7 @@ function openApp(storage = new Map(), browser = {}) {
   };
   const context = vm.createContext({
     window: browser,
-    navigator: {}, URL,
+    navigator: {}, URL, confirm: text=>browser.confirm ? browser.confirm(text) : true,
     document: {
       createElement: () => ({style:{}}),
       getElementById: id => id === 'app' ? app : id === 'storage-warning' ? storageWarning : button(id),
@@ -274,4 +274,63 @@ test('QA-006: speech is cancelled at question transitions, completion and exit',
   without.run('start([Q[0]])');
   assert.equal(without.button('voice').hidden,true);
   assert.doesNotThrow(()=>without.button('voice').onclick());
+});
+
+test('QA-004: training restores position, selected answer and score after reopening', () => {
+  const storage=new Map();
+  let h=openApp(storage);
+  h.run('start(Q.slice(0,3))');
+  h.answers[0].onclick();
+  h.button('next').onclick();
+  h.answers[0].onclick(); // second answer is wrong
+  h.button('exit').onclick();
+  h=openApp(storage);
+  assert.match(h.app.innerHTML,/Продолжить тренировку/);
+  h.button('resume-training').onclick();
+  assert.equal(h.run('i'),1);
+  assert.equal(h.run('score'),1);
+  assert.equal(h.run('answered'),true);
+  assert.equal(h.run('missed.length'),1);
+  assert.match(h.button('feedback').textContent,/Ошибка/);
+  h.button('next').onclick();
+  assert.equal(h.run('i'),2);
+  h.answers[h.run('items[i][5]')].onclick();
+  h.button('next').onclick();
+  assert.match(h.app.innerHTML,/Результат: 2 \/ 3/);
+  assert.equal(storage.get('category-b-training-v1'),'null');
+});
+
+test('QA-004: declining restart and a linked question do not replace saved training', () => {
+  const storage=new Map();
+  let h=openApp(storage);
+  h.run('start(Q.slice(0,3))');
+  h.answers[0].onclick();
+  const saved=storage.get('category-b-training-v1');
+  h=openApp(storage,{confirm:()=>false});
+  h.button('start').onclick();
+  assert.equal(storage.get('category-b-training-v1'),saved);
+  h.run("start([Q[1]],{persist:false})");
+  h.answers[1].onclick();
+  h.button('next').onclick();
+  assert.equal(storage.get('category-b-training-v1'),saved);
+});
+
+test('QA-004: a stale training tab cannot overwrite the more recent revision', () => {
+  const storage=new Map();
+  const a=openApp(storage);
+  a.run('start(Q.slice(0,3))');
+  const b=openApp(storage);
+  b.button('resume-training').onclick();
+  a.answers[0].onclick();
+  const saved=storage.get('category-b-training-v1');
+  b.answers[2].onclick();
+  assert.equal(storage.get('category-b-training-v1'),saved);
+});
+
+test('QA-005: overtaking lesson links only to existing questions in its own chapter', () => {
+  const {run,button,chapters,app}=openApp();
+  assert.ok(run('curriculum[5].practice.every(item=>lessonQuestions[5].some(q=>q.id===item.id))'));
+  button('lessons').onclick();chapters[5].onclick();
+  assert.match(app.innerHTML,/#pass-cycle-speed-margin/);
+  assert.match(app.innerHTML,/01.10.2026/);
 });
