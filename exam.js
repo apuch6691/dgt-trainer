@@ -201,6 +201,22 @@ function renderExam(data, notice = '') {
       summary.textContent = new Date(entry.finished).toLocaleString('ru') + ' · ' +
         (entry.mistakes.length <= 3 ? 'Сдан' : 'Не сдан') + ' · ошибок: ' + entry.mistakes.length;
       details.append(summary);
+      const reviewRows = entry.mistakes.map(id => Q.find(q => q.id === id)).filter(Boolean);
+      if (reviewRows.length) {
+        const retry = document.createElement('button');
+        retry.textContent = 'Повторить ошибки экзамена по актуальному банку (' + reviewRows.length + ')';
+        retry.onclick = () => {
+          stopExamClock();
+          if (typeof requestTraining === 'function') requestTraining(reviewRows);
+          else start(reviewRows);
+        };
+        details.append(retry);
+      }
+      if (reviewRows.length !== entry.mistakes.length) {
+        const unavailable = document.createElement('p');
+        unavailable.textContent = 'В актуальном банке отсутствует вопросов: ' + (entry.mistakes.length - reviewRows.length) + '. Сохранённые результаты не изменены.';
+        details.append(unavailable);
+      }
       for (const id of entry.mistakes) {
         const live = Q.find(item => item.id === id);
         const q = entry.questions?.find?.(item => validSnapshot(item,id)) ||
