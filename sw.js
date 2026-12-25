@@ -1,4 +1,4 @@
-const C='dgt-v0410';
+const C='dgt-v0421';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./manifest.json','./visuals.js','./imported-questions.js',
   './figures/signal020-fixed.svg',

@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><meta name="description" content="Авторские тренировки по ПДД Испании для категории B. Вопросы на испанском с русским переводом и разбором ошибок."><link rel="apple-touch-icon" href="icon-192.png"><title>DGT Trainer ES/RU</title><style>*{box-sizing:border-box}body{background:#101827;color:#fff;font:18px system-ui;margin:auto;padding:20px;max-width:680px}h1{color:#8ed6ff;font-size:26px}button{display:block;width:100%;padding:16px;margin:10px 0;border:1px solid #53647b;border-radius:12px;background:#24344a;color:white;font:inherit;text-align:left}button[hidden]{display:none}button:disabled{opacity:.8}.ok{background:#176344}.bad{background:#873a40}small,p{color:#c3d0e0}#feedback{padding:10px 0} figure{margin:1rem 0}#app img{display:block;width:100%;max-width:480px;height:auto;border-radius:8px}figcaption{font-size:.9em;color:#c3d0e0;margin-top:.3em} </style></head><body><h1>DGT Trainer ES/RU</h1><small>Версия 0.41.0 · учебный прототип</small><main id="app"></main>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><meta name="description" content="Авторские тренировки по ПДД Испании для категории B. Вопросы на испанском с русским переводом и разбором ошибок."><link rel="apple-touch-icon" href="icon-192.png"><title>DGT Trainer ES/RU</title><style>*{box-sizing:border-box}body{background:#101827;color:#fff;font:18px system-ui;margin:auto;padding:20px;max-width:680px}h1{color:#8ed6ff;font-size:26px}button{display:block;width:100%;padding:16px;margin:10px 0;border:1px solid #53647b;border-radius:12px;background:#24344a;color:white;font:inherit;text-align:left}button[hidden]{display:none}button:disabled{opacity:.8}.ok{background:#176344}.bad{background:#873a40}small,p{color:#c3d0e0}#feedback{padding:10px 0} figure{margin:1rem 0}#app img{display:block;width:100%;max-width:480px;height:auto;border-radius:8px}figcaption{font-size:.9em;color:#c3d0e0;margin-top:.3em} </style></head><body><h1>DGT Trainer ES/RU</h1><small>Версия 0.42.1 · учебный прототип</small><p id="storage-warning" role="alert" hidden>Хранилище недоступно: новые изменения сохраняются только до перезагрузки страницы.</p><p id="training-notice" role="status" hidden></p><main id="app"></main>
 <script src="exam.js"></script>
 <script src="core-questions.js"></script>
 <script src="curriculum.js"></script>
@@ -11,7 +11,43 @@
 <script src="visuals.js"></script>
 <script src="mobility-questions.js"></script><script src="document-questions.js"></script><script src="speed-questions.js"></script><script src="manoeuvre-questions.js"></script><script src="imported-questions.js"></script><script src="bank.js"></script>
 <script>
-const memoryStore=new Map();let storageAvailable=true;function getStored(key){if(storageAvailable){try{const value=localStorage.getItem(key); memoryStore.set(key,value); return value}catch{storageAvailable=false}}return memoryStore.get(key)??null}function setStored(key,value){memoryStore.set(key,value);if(storageAvailable){try{localStorage.setItem(key,value)}catch{storageAvailable=false}}}
+const memoryStore = new Map();
+const volatileKeys = new Set();
+let storageAvailable = true;
+function markStorageUnavailable() {
+  storageAvailable = false;
+  const warning = document.getElementById('storage-warning');
+  if (warning) warning.hidden = false;
+}
+function getStored(key) {
+  if (volatileKeys.has(key)) return memoryStore.get(key) ?? null;
+  try {
+    const value = localStorage.getItem(key);
+    memoryStore.set(key, value);
+    return value;
+  } catch {
+    markStorageUnavailable();
+    return memoryStore.get(key) ?? null;
+  }
+}
+function setStored(key, value) {
+  memoryStore.set(key, value);
+  if (storageAvailable) {
+    try {
+      localStorage.setItem(key, value);
+      return true;
+    } catch { markStorageUnavailable(); }
+  }
+  volatileKeys.add(key);
+  return false;
+}
+function cancelTrainingSpeech() {
+  try { window.speechSynthesis?.cancel(); } catch { /* Speech is optional. */ }
+}
+function canSpeakTraining() {
+  return typeof window.speechSynthesis?.speak === 'function' &&
+    typeof window.SpeechSynthesisUtterance === 'function';
+}
 function storedErrorIds() {
   try {
     const raw = getStored('errors-v06') ?? getStored('errors-v05') ?? '[]';
@@ -37,9 +73,11 @@ function questionCount(n) {
   const word = new Intl.PluralRules('ru').select(n);
   return n+' '+({one:'вопрос',few:'вопроса',many:'вопросов'}[word] || 'вопросов');
 }
-let i=0,score=0,answered=false,items=Q;const app=document.getElementById('app');function home(){app.innerHTML='<h2>Подготовка к DGT</h2><p>Категория B · авторские тренировочные вопросы ES/RU</p><button id="start">Начать тренировку · '+questionCount(Q.length)+'</button><button id="exam">Пробный экзамен B</button><button id="lessons">Темы и словарь · '+L.length+' глав</button><button id="errors">Работа над ошибками</button><p>Последний результат: '+(getStored('result')||'нет').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</p>';if(!storageAvailable){const warning=document.createElement('p');warning.textContent='Хранилище недоступно: прогресс сохраняется только до перезагрузки страницы.';app.appendChild(warning)}document.getElementById('lessons').onclick = showChapters;
+let i=0,score=0,answered=false,items=Q;const app=document.getElementById('app');function home(){cancelTrainingSpeech();const draft=readTraining();app.innerHTML='<h2>Подготовка к DGT</h2><p>Категория B · авторские тренировочные вопросы ES/RU</p>'+(draft?.rows?'<button id="resume-training">Продолжить тренировку · '+(draft.position+1)+' / '+draft.rows.length+'</button>':draft?'<p>Сохранённая тренировка не может быть восстановлена в этой версии. Она не будет заменена без вашего подтверждения.</p>':'')+'<button id="start">'+(draft?'Начать новую тренировку':'Начать тренировку')+' · '+questionCount(Q.length)+'</button><button id="exam">Пробный экзамен B</button><button id="lessons">Темы и словарь · '+L.length+' глав</button><button id="errors">Работа над ошибками</button><p>Последний результат: '+(getStored('result')||'нет').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</p>';document.getElementById('lessons').onclick = showChapters;
 document.getElementById('exam').onclick=()=>changeExam('open');
-document.getElementById('start').onclick=()=>start(Q);document.getElementById('errors').onclick=()=>{let e=readErrors();if(e.length)start(e.map(id=>Q.find(q=>q.id===id)));else alert('Ошибок пока нет')};}function showChapters() {
+if(draft?.rows) document.getElementById('resume-training').onclick=resumeTraining;
+document.getElementById('start').onclick=()=>requestTraining(Q);document.getElementById('errors').onclick=()=>{let e=readErrors();if(e.length)requestTraining(e.map(id=>Q.find(q=>q.id===id)));else alert('Ошибок пока нет')};}function showChapters() {
+  cancelTrainingSpeech();
   app.innerHTML = '<h2>Учебные главы</h2>' + L.map((chapter, index) =>
     '<button data-lesson="' + index + '">' + (index + 1) + '. ' + chapter[0] + '</button>'
   ).join('') + '<button id="back">Главная</button>';
@@ -50,6 +88,7 @@ document.getElementById('start').onclick=()=>start(Q);document.getElementById('e
 }
 
 function showLesson(index) {
+  cancelTrainingSpeech();
   const [title, spanish, glossary] = L[index];
   const lesson = curriculum[index];
   const questions = lessonQuestions[index];
@@ -62,11 +101,12 @@ function showLesson(index) {
       const {src, alt} = questionVisuals[id];
       return '<figure><img src="' + src + '" alt="' + alt + '"><figcaption>' + alt + '</figcaption></figure>';
     }).join('')
+    + (lesson?.practice?.length ? '<h3>Разобрать на практике</h3>' + lesson.practice.filter(item=>questions?.some(q=>q.id===item.id)).map(item=>'<p><a style="color:#8ed6ff" href="#'+item.id+'">'+item.label+'</a></p>').join('') : '')
     + (questions ? '<button id="chapter-quiz">Тест по уроку · ' + questionCount(questions.length) + '</button>' : '')
     + '<button id="chapters">Все главы</button><button id="back">Главная</button>';
   document.getElementById('back').onclick = home;
   document.getElementById('chapters').onclick = showChapters;
-  if (questions) document.getElementById('chapter-quiz').onclick = () => start(questions);
+  if (questions) document.getElementById('chapter-quiz').onclick = () => requestTraining(questions);
 }
 
 function leaveTraining() {
@@ -74,23 +114,207 @@ function leaveTraining() {
   home();
 }
 
-let missed = [];
-function start(a){items=a;missed=[];i=0;score=0;show()}function show(){answered=false;if(i===items.length){setStored('result',score+' / '+items.length);app.innerHTML='<h2>Результат: '+score+' / '+items.length+'</h2>' + (missed.length ? '<button id="retry">Повторить ошибки этой тренировки (' + missed.length + ')</button>' : '') + '<button id="back">Главная</button>';if(missed.length) document.getElementById('retry').onclick=()=>start(missed);document.getElementById('back').onclick=leaveTraining;return}let q=items[i];
+const trainingStorage = 'category-b-training-v1';
+let missed = [], trainingAnswers = [], trainingToken = null, trainingRevision = 0, trainingPersistent = false;
+function trainingNotice(text='') {
+  const node=document.getElementById('training-notice');
+  if(node){node.textContent=text;node.hidden=!text;}
+}
+function rawTraining() {
+  const raw=getStored(trainingStorage);
+  if(raw===null || raw==='null') return null;
+  try {return JSON.parse(raw) || {invalid:true};} catch {return {invalid:true};}
+}
+function readTraining() {
+  const saved=rawTraining();
+  if(saved===null)return null;
+  if(saved.schema!==1 || typeof saved.token!=='string' || !saved.token ||
+    !Number.isSafeInteger(saved.revision) || saved.revision<0 ||
+    !Array.isArray(saved.ids) || !saved.ids.length || new Set(saved.ids).size!==saved.ids.length ||
+    !Array.isArray(saved.keys) || saved.keys.length!==saved.ids.length ||
+    !Array.isArray(saved.answers) || saved.answers.length!==saved.ids.length ||
+    !Number.isInteger(saved.position) || saved.position<0 || saved.position>=saved.ids.length ||
+    !saved.answers.every((n,p)=>(n===null || (Number.isInteger(n)&&n>=0&&n<3)) &&
+      (p>=saved.position || n!==null) && (p<=saved.position || n===null)))return {invalid:true};
+  const byId=new Map(Q.map(q=>[q.id,q]));
+  const rows=saved.ids.map(id=>byId.get(id));
+  if(!rows.every((q,p)=>q && q[5]===saved.keys[p]))return {invalid:true};
+  return {...saved,rows};
+}
+// In Chrome a tab can acquire the Web Lock while its localStorage mirror still
+// shows the preceding value. Keep only the two latest fingerprints per key in
+// IndexedDB. Do not copy, restore or migrate user data from the coordination DB.
+let coordinationDB;
+function openCoordinationDB() {
+  if(!coordinationDB)coordinationDB=new Promise(resolve=>{
+    const request=indexedDB.open('dgt-progress-coordination',1);
+    request.onupgradeneeded=()=>request.result.createObjectStore('recent');
+    request.onsuccess=()=>resolve(request.result);
+    request.onerror=request.onblocked=()=>resolve(null);
+  }).catch(()=>null);
+  return coordinationDB;
+}
+function recentWrite(db,key,record) {
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('recent',record?'readwrite':'readonly');
+    const store=tx.objectStore('recent');
+    const request=record?store.put(record,key):store.get(key);
+    tx.oncomplete=()=>resolve(request.result);
+    tx.onabort=()=>reject(tx.error);
+  });
+}
+async function fingerprint(value) {
+  if(value===null)return null;
+  const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(hash)).join('.');
+}
+async function withProgressLock(key,apply) {
+  if(!navigator.locks?.request)return apply();
+  return navigator.locks.request(key,async()=>{
+    if(!storageAvailable)return apply();
+    const db=await openCoordinationDB();
+    const last=db && await recentWrite(db,key).catch(()=>null);
+    // Fail closed on a stale read. An external reset must never resurrect data.
+    if(last && Math.abs(Date.now()-last.time)<10000){
+      for(let attempt=0;;attempt++){
+        const observed=getStored(key);
+        const hash=await fingerprint(observed);
+        if(hash===last.after)break;
+        if(hash!==last.before && observed===getStored(key))break;
+        if(attempt===8)throw Error('Storage mirror is stale');
+        await new Promise(done=>setTimeout(done,8));
+      }
+    }
+    const before=getStored(key);
+    apply();
+    const after=getStored(key);
+    if(db && storageAvailable && before!==after){
+      const record={before:await fingerprint(before),after:await fingerprint(after),time:Date.now()};
+      await recentWrite(db,key,record).catch(()=>{});
+    }
+  });
+}
+function withTrainingLock(apply) {
+  if (!navigator.locks?.request) return apply();
+  return withProgressLock(trainingStorage, apply).catch(() => {
+    home();
+    trainingNotice('Не удалось сохранить действие. Откройте тренировку заново.');
+  });
+}
+function requestTraining(rows) {
+  const previous = getStored(trainingStorage);
+  const screen = app.firstChild;
+  if(previous !== null && previous !== 'null' &&
+    !confirm('Начать новый тест вместо сохранённой тренировки?'))return;
+  return withTrainingLock(() => {
+    if (screen !== app.firstChild) return;
+    if (getStored(trainingStorage) !== previous) return trainingConflict();
+    start(rows);
+  });
+}
+function trainingSnapshot() {
+  return JSON.stringify({schema:1,token:trainingToken,revision:trainingRevision,
+    ids:items.map(q=>q.id),keys:items.map(q=>q[5]),answers:trainingAnswers,position:i});
+}
+function ownsTraining() {
+  const current=rawTraining();
+  return current?.token===trainingToken && current?.revision===trainingRevision;
+}
+function trainingConflict() {
+  trainingToken=null;
+  home();
+  trainingNotice('Тренировка изменилась в другой вкладке. Ваше действие не записано. Проверьте текущий прогресс на главной.');
+}
+function trainingStep(button,apply) {
+  if(!trainingPersistent)return apply();
+  return withTrainingLock(()=>{
+    // A queued click from a detached question must never edit the next one.
+    if(document.getElementById('next') !== button)return;
+    if(!trainingToken || !ownsTraining())return trainingConflict();
+    apply();
+  });
+}
+function persistTraining() {
+  if(!trainingToken)return;
+  trainingRevision++;
+  setStored(trainingStorage,trainingSnapshot());
+}
+function clearTraining() {
+  if(!trainingToken)return;
+  setStored(trainingStorage,'null');
+  trainingToken=null;
+}
+function resumeTraining() {
+  const saved=readTraining();
+  if(!saved?.rows){home();return;}
+  trainingNotice();
+  items=saved.rows;
+  i=saved.position;
+  trainingAnswers=saved.answers;
+  trainingToken=saved.token;
+  trainingRevision=saved.revision;
+  trainingPersistent=true;
+  score=trainingAnswers.filter((n,p)=>n!==null && n===items[p][5]).length;
+  missed=items.filter((q,p)=>trainingAnswers[p]!==null && trainingAnswers[p]!==q[5]);
+  show();
+}
+function start(a,{persist=true}={}) {
+  items=[...a];missed=[];i=0;score=0;trainingAnswers=Array(items.length).fill(null);
+  trainingPersistent=persist;trainingToken=null;trainingRevision=0;trainingNotice();
+  if(persist && items.length){
+    trainingToken=typeof crypto!=='undefined' && typeof crypto.randomUUID==='function'
+      ? crypto.randomUUID() : Date.now()+'-'+Math.random();
+    setStored(trainingStorage,trainingSnapshot());
+  }
+  show();
+}
+function show(){cancelTrainingSpeech();answered=false;if(i===items.length){setStored('result',score+' / '+items.length);clearTraining();app.innerHTML='<h2>Результат: '+score+' / '+items.length+'</h2>' + (missed.length ? '<button id="retry">Повторить ошибки этой тренировки (' + missed.length + ')</button>' : '') + '<button id="back">Главная</button>';if(missed.length) document.getElementById('retry').onclick=()=>trainingPersistent?requestTraining(missed):start(missed,{persist:false});document.getElementById('back').onclick=leaveTraining;return}let q=items[i];
 const diagram = q.illustration
   ? '<img id="diagram" src="' + q.illustration.src + '" alt="' + q.illustration.alt + '">'
   : '';
-app.innerHTML='<small>Вопрос '+(i+1)+' / '+items.length+'</small><h2 lang="es">'+q[0]+'</h2>'+diagram+'<button id="voice">🔊 Вопрос и варианты</button><button id="translate">Показать перевод</button><p id="ru" hidden>'+q[1]+'</p>'+q.slice(2,5).map((a,n)=>'<button class="answer" data-n="'+n+'">'+String.fromCharCode(65+n)+'. <span lang="es">'+a+'</span><span class="option-ru" hidden><br>'+optionsRu[q.id][n]+'</span></button>').join('')+'<div id="feedback" aria-live="polite"></div><button id="next" hidden>Следующий вопрос</button><button id="exit">Главная</button>';document.getElementById('voice').onclick=()=>{if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance([q[0], ...q.slice(2,5).map((text,n)=>String.fromCharCode(65+n)+'. '+text)].join('. '));u.lang='es-ES';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}};document.getElementById('translate').onclick = () => {
+app.innerHTML='<small>Вопрос '+(i+1)+' / '+items.length+'</small><h2 lang="es">'+q[0]+'</h2>'+diagram+'<button id="voice">🔊 Вопрос и варианты</button><button id="translate">Показать перевод</button><p id="ru" hidden>'+q[1]+'</p>'+q.slice(2,5).map((a,n)=>'<button class="answer" data-n="'+n+'">'+String.fromCharCode(65+n)+'. <span lang="es">'+a+'</span><span class="option-ru" hidden><br>'+optionsRu[q.id][n]+'</span></button>').join('')+'<div id="feedback" aria-live="polite"></div><button id="next" hidden>Следующий вопрос</button><button id="exit">Главная</button>';document.getElementById('voice').onclick=()=>{if(canSpeakTraining()){try{let u=new window.SpeechSynthesisUtterance([q[0], ...q.slice(2,5).map((text,n)=>String.fromCharCode(65+n)+'. '+text)].join('. '));u.lang='es-ES';u.rate=.8;cancelTrainingSpeech();window.speechSynthesis.speak(u)}catch{/* Speech is optional. */}}};document.getElementById('translate').onclick = () => {
   const translation = document.getElementById('ru');
   translation.hidden = !translation.hidden;
   document.querySelectorAll('.option-ru').forEach(option => { option.hidden = translation.hidden; });
   document.getElementById('translate').textContent = translation.hidden ? 'Показать перевод' : 'Скрыть перевод';
 };
-if (!('speechSynthesis' in window)) document.getElementById('voice').hidden = true;
-document.getElementById('exit').onclick=leaveTraining;document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>{if(answered)return;answered=true;let n=+b.dataset.n;const correct=n===q[5];setStored('mistake:'+q.id,correct?'0':'1');if(correct){score++}else{missed.push(q);b.classList.add('bad')}if(q.illustration?.solution) document.getElementById('diagram').src=q.illustration.src+'#solution';document.querySelectorAll('.answer').forEach((a,j)=>{a.disabled=true;if(j===q[5])a.classList.add('ok')});document.getElementById('feedback').textContent=(n===q[5]?'Верно. ':'Ошибка. Правильный ответ — '+q[2+q[5]]+'. ')+q[6];const record=editorialRecords[q.id];const source=document.createElement('a');source.href=record.source;source.textContent=' · '+(new URL(record.source).hostname.endsWith('boe.es')?'BOE':'DGT')+', '+record.article;source.style.color='#8ed6ff';document.getElementById('feedback').append(source);document.getElementById('next').hidden=false});document.getElementById('next').onclick=()=>{i++;show()}}
+if (!canSpeakTraining()) document.getElementById('voice').hidden = true;
+document.getElementById('exit').onclick=leaveTraining;
+const answerButtons=document.querySelectorAll('.answer');
+function revealAnswer(n) {
+  answered=true;
+  if(n!==q[5])answerButtons[n].classList.add('bad');
+  if(q.illustration?.solution)document.getElementById('diagram').src=q.illustration.src+'#solution';
+  answerButtons.forEach((a,j)=>{a.disabled=true;if(j===q[5])a.classList.add('ok')});
+  document.getElementById('feedback').textContent=(n===q[5]?'Верно. ':'Ошибка. Правильный ответ — '+q[2+q[5]]+'. ')+q[6];
+  const record=editorialRecords[q.id];
+  const source=document.createElement('a');source.href=record.source;
+  source.textContent=' · '+(new URL(record.source).hostname.endsWith('boe.es')?'BOE':'DGT')+', '+record.article;
+  source.style.color='#8ed6ff';document.getElementById('feedback').append(source);
+  document.getElementById('next').hidden=false;
+}
+const next=document.getElementById('next');
+answerButtons.forEach(b=>b.onclick=()=>trainingStep(next,()=>{
+  if(answered)return;
+  const n=+b.dataset.n,correct=n===q[5];
+  trainingAnswers[i]=n;
+  setStored('mistake:'+q.id,correct?'0':'1');
+  if(correct)score++;else missed.push(q);
+  persistTraining();
+  revealAnswer(n);
+}));
+next.onclick=()=>trainingStep(next,()=>{
+  if(!answered)return;
+  i++;
+  if(i<items.length)persistTraining();
+  show();
+});
+if(trainingAnswers[i]!==null)revealAnswer(trainingAnswers[i]);
+}
 function openLocation() {
 if(typeof stopExamClock === "function") stopExamClock();
 const linkedQuestion = Q.find(question => '#' + question.id === window.location?.hash);
-if (linkedQuestion) start([linkedQuestion]);
+if (linkedQuestion) start([linkedQuestion],{persist:false});
 else home();
 }
 openLocation();

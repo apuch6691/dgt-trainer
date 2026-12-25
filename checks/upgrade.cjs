@@ -43,10 +43,14 @@ async function main() {
     const context = await browser.newContext({viewport:{width:360,height:740}});
     const page = await context.newPage();
     const errors = [];
+    page.on('dialog', dialog=>dialog.accept());
     page.on('pageerror',err=>errors.push(err.message));
     const base = 'http://127.0.0.1:'+server.address().port+'/dgt/';
     await page.goto(base);
     await page.waitForFunction(()=>navigator.serviceWorker.controller);
+    const appCaches=()=>page.evaluate(async()=>(await caches.keys()).filter(k=>/^dgt-v\d+$/.test(k)));
+    const oldCaches=await appCaches();
+    assert.equal(oldCaches.length,1);
     const bank = () => page.evaluate(()=>questionBank);
     const before = await bank();
     const sample = before[0];
@@ -64,8 +68,19 @@ async function main() {
     await click('#forward');
     await page.waitForFunction(()=>examData().active.position===1);
     const state = () => page.evaluate(()=>({
-      exam:examData(), mistakes:readErrors(), result:getStored('result')
+      exam:examData(), mistakes:readErrors(), result:getStored('result'),
+      training:getStored('category-b-training-v1')
     }));
+    // 0.42.0 was briefly deployed and restored training sessions. Verify that
+    // those sessions also survive this release, along with an active exam.
+    if (await page.evaluate(()=>typeof trainingStorage !== 'undefined')) {
+      await click('#exam-home');
+      await click('#start');
+      await page.locator('.answer').nth((sample.answer+1)%3).click();
+      await click('#next');
+      await page.waitForFunction(()=>i===1 && !answered);
+      await click('#exit');
+    }
     const saved = await state();
     assert.equal(saved.exam.active.questions.length,30);
     assert.equal(saved.exam.active.answers[0],2);
@@ -86,12 +101,25 @@ async function main() {
     });
     await context.setOffline(true);
     await page.reload();
+    const newCaches=await appCaches();
+    assert.equal(newCaches.length,1);
+    assert.notEqual(newCaches[0],oldCaches[0]);
+    console.log('Replaced PWA cache',oldCaches[0],'->',newCaches[0]);
+    if (saved.training && saved.training !== 'null') {
+      const draft=JSON.parse(saved.training);
+      assert.equal(draft.position,1);
+      await click('#resume-training');
+      assert.deepEqual(await page.evaluate(()=>({position:i,answers:trainingAnswers,ids:items.map(q=>q.id),score,missed:missed.map(q=>q.id)})),
+        {position:draft.position,answers:draft.answers,ids:draft.ids,score:0,missed:[sample.id]});
+      await click('#exit');
+      console.log('Saved training also survived the offline upgrade.');
+    }
     await click('#exam');
     await page.locator('#clock').waitFor();
     assert.deepEqual(await state(),saved);
     const current = await bank();
     assert.deepEqual(current.slice(0,before.length),before);
-    assert.ok(current.length>before.length);
+    assert.ok(current.length>=before.length);
     await page.goto(base);
     await click('#errors');
     await page.locator('.answer').nth(sample.answer).click();
@@ -110,18 +138,20 @@ async function main() {
       await click('#lessons');
       await click('[data-lesson="'+i+'"]');
       await click('#chapter-quiz');
+      await page.locator('.answer').first().waitFor();
       assert.equal(await page.evaluate(()=>items.length),current.filter(q=>q.chapter===i).length);
       assert.equal(await page.locator('.answer').count(),3);
       await click('#translate');
       assert.equal(await page.locator('.option-ru:visible').count(),3);
       await page.locator('.answer').nth(await page.evaluate(()=>items[0][5])).click();
+      await page.locator('#next:visible').waitFor();
       await click('#exit');
     }
     const stats = await page.evaluate(async startAt=>{
       let images=0;
       for(const row of questionBank.slice(startAt)){
         const q=Q.find(x=>x.id===row.id);
-        start([q]);
+        start([q],{persist:false});
         const img=document.getElementById('diagram');
         if(Boolean(img)!==Boolean(row.illustration))throw Error('Diagram: '+row.id);
         if(img){
