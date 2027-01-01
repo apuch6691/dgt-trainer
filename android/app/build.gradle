@@ -7,17 +7,17 @@ android {
         applicationId 'com.apuch6691.dgttrainer'
         minSdk 26
         targetSdk 36
-        versionCode 3
-        versionName '0.44.0'
+        versionCode 4
+        versionName '0.45.0'
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         manifestPlaceholders = [displayName: 'DGT Trainer ES/RU']
     }
     buildTypes {
         debug {
             // Preview must coexist with previously installed .dev APK signed by a different CI key.
-            applicationIdSuffix '.uxtrial'
+            applicationIdSuffix '.uxroute'
             versionNameSuffix '-uxtrial'
-            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Trial']
+            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Route']
         }
         release { minifyEnabled false }
     }

@@ -9,3 +9,35 @@ html[data-theme=dark]{color-scheme:dark;--bg:#0e2235;--paper:#193148;--ink:#f6f2
 @media(min-width:650px){main{padding:24px 24px 100px}.q-main{padding:20px 24px 30px}.hero{grid-template-columns:2fr 1fr;min-height:180px}.hero h1{font-size:30px}.hero img{max-height:180px}.q-image{max-height:340px}}
 @media(max-width:350px){.hero{grid-template-columns:1.25fr 1fr;padding:12px 10px}.hero h1{font-size:21px}.hero img{min-height:112px}.q-main,main{padding-left:12px;padding-right:12px}.q-actions-inline button{min-width:110px}.question-title{font-size:20px}}
 .jump{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px;color:var(--muted);font-size:13px}.jump input{width:72px;min-height:40px;padding:8px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--paper)}.jump button{min-height:40px;padding:8px 10px;font-size:13px}
+
+/* Learning route */
+#top{gap:4px;padding:5px 9px;min-height:56px}
+#top button{min-width:44px;min-height:44px;border:0;padding:5px;display:grid;place-items:center}
+#top .question-counter{font-size:15px}
+#top .timer{font-size:16px}
+#top .fav[aria-pressed=true] svg{fill:var(--gold);color:var(--gold)}
+.summary{padding:18px 18px 4px;background:var(--paper);border-radius:20px}
+.summary button{background:transparent;padding:0;border:0;color:var(--teal);font-size:14px}
+#progress,.metrics{display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;gap:12px}
+#progress{color:var(--ink);margin:7px 0}
+#progress b{font-size:clamp(20px,6vw,29px);white-space:nowrap;letter-spacing:-1px}
+.route{margin:14px 0;min-height:58px}
+.action-card:not(.exam-card){border:0;background:transparent;padding:10px 2px}
+.action-card .glyph{background:var(--paper)}
+.action-card .arrow, #bottom .glyph{display:flex}
+#lesson-practice{position:sticky;bottom:calc(78px + env(safe-area-inset-bottom))}
+summary{padding:12px 0;cursor:pointer;font-weight:700}
+.q-main{padding:0 12px 14px}
+.q-main>.meter{height:3px;margin:0 0 12px}
+.q-main .q-image{max-height:min(23vh,190px);margin-bottom:10px}
+.q-main .question-title{font-size:19px;line-height:1.28;margin:10px 0}
+.q-actions-inline{gap:4px;margin:6px 0}
+.q-actions-inline button{min-height:44px;padding:5px 7px;font-size:13px;border:none}
+.q-controls{position:sticky;bottom:0;background:var(--bg);z-index:3;padding:8px 0 max(8px,env(safe-area-inset-bottom));gap:6px}
+.q-controls button{display:grid;place-items:center;flex:0 0 46px;min-height:48px;padding:6px}
+.q-controls button.primary{flex:1}
+#overlay .dialog{max-height:90dvh;padding:16px}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(45px,1fr));gap:5px;margin:12px 0}
+#overlay .numbers button{margin:0;height:45px;padding:0;font-size:14px;min-width:0}
+#overlay #dismiss{position:sticky;top:0;z-index:1}
+.sheet summary{text-align:left}

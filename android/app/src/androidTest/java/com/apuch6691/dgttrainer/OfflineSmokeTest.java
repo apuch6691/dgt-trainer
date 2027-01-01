@@ -42,15 +42,16 @@ public class OfflineSmokeTest {
         try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)) {
             waitFor(scenario,"isSecureContext && Q.length===1000 && L.length===16 && document.getElementById('exam')");
             assertEquals("1000",eval(scenario,"new Set(Q.map(q=>q.id)).size"));
-            waitFor(scenario,"document.querySelector('.hero img')?.naturalWidth>0");
+            waitFor(scenario,"document.querySelector('.brand img')?.naturalWidth>0");
             click(scenario,"settings");
             eval(scenario,"document.getElementById('theme').value='dark';document.getElementById('theme').dispatchEvent(new Event('change'))");
             waitFor(scenario,"document.documentElement.dataset.theme==='dark'");
             click(scenario,"nav-back");
+            eval(scenario,"document.querySelector('[data-nav=practice]').click()");
             click(scenario,"marathon");
             click(scenario,"begin");
             waitFor(scenario,"document.querySelectorAll('[data-answer]').length===3");
-            eval(scenario,"document.getElementById('jump-input').value=Q.findIndex(q=>q.illustration)+1;document.getElementById('jump').dispatchEvent(new Event('submit',{cancelable:true}))");
+            eval(scenario,"document.getElementById('counter').click();document.querySelectorAll('[data-number]')[Q.findIndex(q=>q.illustration)].click()");
             waitFor(scenario,"document.querySelector('.q-image')?.naturalWidth>0");
             click(scenario,"translate");
             waitFor(scenario,"document.querySelectorAll('.ru-choice').length===3");

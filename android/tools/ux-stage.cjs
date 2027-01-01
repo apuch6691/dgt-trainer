@@ -9,7 +9,7 @@ function make(rootDir,output,standalone){
   function inline(s){return '<script>'+s.replace(/<\/script/gi,'<\\/script')+'</script>';}
   let html=read(path.join(__dirname,'ux/index.html'));
   html=html.replace('<!-- BANK_SCRIPTS -->',scripts.map(s=>'<script src="'+s+'"></script>').join('\n'));
-  if(!standalone){stage(rootDir,output,path.join(path.dirname(output),'dgt-res'));for(const name of ['ux.css','ux.js'])fs.copyFileSync(path.join(__dirname,'ux',name),path.join(output,name));fs.writeFileSync(path.join(output,'index.html'),html);return;}
+  if(!standalone){stage(rootDir,output,path.join(path.dirname(output),'dgt-res'));for(const name of ['ux.css','ux.js'])fs.copyFileSync(path.join(__dirname,'ux',name),path.join(output,name));for(const file of ['exam.js','android-design.js','android-design.css'])fs.rmSync(path.join(output,file),{force:true});fs.writeFileSync(path.join(output,'index.html'),html.replace("script-src 'self' 'unsafe-inline'","script-src 'self'"));return;}
   const ctx=vm.createContext({});for(const s of scripts)vm.runInContext(read(path.join(rootDir,s)),ctx,{filename:s});
   const data=vm.runInContext('({ids:Q.map(q=>q.id),images:[...new Set(Q.filter(q=>q.illustration).map(q=>q.illustration.src))],chapters:L.length})',ctx);
   assert.equal(data.ids.length,1000);assert.equal(new Set(data.ids).size,1000);assert.equal(data.chapters,16);

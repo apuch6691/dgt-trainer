@@ -14,6 +14,7 @@
     cancel: () => send('cancel')
   });
   window.dgtAndroidBack = () => {
+    if(window.dgtUxBack)return window.dgtUxBack();
     const welcome = document.getElementById('dgt-welcome');
     if(welcome && !welcome.hidden){
       document.getElementById('dgt-welcome-start')?.click();
