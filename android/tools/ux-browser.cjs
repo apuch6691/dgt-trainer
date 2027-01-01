@@ -1,0 +1,90 @@
+'use strict';
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict'),path=require('node:path');
+const {pathToFileURL}=require('node:url');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH||undefined,headless:true,args:['--no-sandbox']});
+ try{
+ const context=await browser.newContext({viewport:{width:360,height:800},deviceScaleFactor:1});
+ const page=await context.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const key='dgt-ux-prototype-v1',saved=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+ const assertNoOverflow=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth);
+ await page.goto(pathToFileURL(path.resolve(process.argv[2])).href);
+ await page.locator('#exam').waitFor();
+ if(process.env.DGT_SCREENSHOTS)await page.screenshot({path:path.join(process.env.DGT_SCREENSHOTS,'01-home.png'),fullPage:true});
+ assert.equal(await page.evaluate(()=>Q.length),1000);
+ assert.equal(await page.evaluate(()=>L.length),16);
+ await page.locator('.hero img').evaluate(i=>i.decode());
+ for(const width of [320,360,412,760]){await page.setViewportSize({width,height:800});assert.ok(await assertNoOverflow());}
+ await page.setViewportSize({width:360,height:800});
+ await page.locator('#tickets').click();
+ assert.equal(await page.locator('[data-ticket]').count(),34);
+ await page.locator('[data-ticket]').first().click();
+ assert.equal((await saved()).sessions['ticket:0'].ids.length,30);
+ await page.locator('#translate').click();
+ assert.equal(await page.locator('.ru-choice').count(),3);
+ await page.locator('#favorite').click();
+ const first=await saved(),id=first.sessions['ticket:0'].ids[0];
+ assert.ok(first.favorites.includes(id));
+ const right=await page.evaluate(id=>Q.find(q=>q.id===id)[5],id);
+ await page.locator('[data-answer]').nth((right+1)%3).click();
+ assert.equal((await saved()).last[id],'wrong');
+ assert.equal(await page.locator('.q-feedback').count(),1);
+ await page.locator('[data-number="5"]').click();
+ assert.equal((await saved()).sessions['ticket:0'].pos,5);
+ await page.reload();await page.locator('#resume').click();
+ assert.match(await page.locator('.question-counter').innerText(),/6 \/ 30/);
+ await page.locator('#nav-back').click();await page.locator('#errors').click();await page.locator('#begin').click();
+ await page.locator('[data-answer]').nth(right).click();await page.locator('#finish-session').click();
+ assert.equal((await saved()).last[id],'correct');
+ await page.locator('#home-result').click();
+ await page.locator('#exam').click();
+ await page.locator('input[value=confirm]').check();
+ await page.locator('#start-exam').click();
+ const before=await saved();
+ assert.equal(before.sessions.exam.ids.length,30);
+ assert.equal(new Set(before.sessions.exam.ids).size,30);
+ await page.locator('[data-answer]').nth(2).click();
+ assert.equal((await saved()).sessions.exam.answers[0],null);
+ await page.locator('#confirm-answer').click();
+ assert.equal((await saved()).sessions.exam.answers[0],2);
+ assert.equal((await saved()).sessions.exam.pos,1);
+ assert.equal(await page.locator('.q-feedback').count(),0);
+ if(process.env.DGT_SCREENSHOTS)await page.screenshot({path:path.join(process.env.DGT_SCREENSHOTS,'02-exam.png'),fullPage:true});
+ await page.reload();await page.locator('#exam').click();
+ assert.equal((await saved()).sessions.exam.deadline,before.sessions.exam.deadline);
+ assert.equal((await saved()).sessions.exam.pos,1);
+ await page.locator('#finish-session').click();await page.locator('#finish-yes').click();
+ assert.equal((await saved()).history[0].answers.filter(a=>a===null).length,29);
+ await page.locator('#home-result').click();
+ await page.locator('#exam').click();await page.locator('input[value=instant]').check();await page.locator('#start-exam').click();
+ await page.locator('[data-answer]').first().click();
+ assert.equal((await saved()).sessions.exam.pos,1);
+ await page.locator('#nav-back').click();
+ await page.locator('#topics').click();assert.equal(await page.locator('[data-topic]').count(),16);
+ await page.locator('#nav-back').click();await page.locator('[data-nav=reference]').click();
+ await page.locator('[data-topic]').first().click();assert.equal(await page.locator('.lesson').count(),1);
+ await page.locator('#nav-back').click();await page.locator('[data-nav=home]').click();
+ await page.locator('#settings').click();await page.locator('#theme').selectOption('dark');
+ await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+ await page.locator('#marathon').click();await page.locator('#begin').click();
+ const all=await page.evaluate(async()=>{
+  let pictures=0;
+  for(let i=0;i<1000;i++){
+   document.getElementById('jump-input').value=i+1;
+   document.getElementById('jump').dispatchEvent(new Event('submit',{cancelable:true}));
+   if(document.querySelectorAll('[data-answer]').length!==3)throw Error('Answers '+i);
+   document.getElementById('translate').click();
+   if([...document.querySelectorAll('.ru-choice')].some(n=>!n.textContent.trim()))throw Error('Translation '+i);
+   const img=document.querySelector('.q-image');if(img){await img.decode();if(!img.naturalWidth)throw Error('Image '+i);pictures++;}
+   if(document.documentElement.scrollWidth>innerWidth)throw Error('Overflow '+i);
+  }
+  return pictures;
+ });
+ assert.equal(all,await page.evaluate(()=>Q.filter(q=>q.illustration).length));
+ assert.equal((await saved()).sessions.marathon.pos,999);
+ assert.deepEqual(errors,[]);
+ console.log('Browser passed: 1000 questions, '+all+' illustrated questions, 16 chapters, 34 tickets, exam modes, resume, favorites, review, dark mode and widths.');
+ }finally{await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});

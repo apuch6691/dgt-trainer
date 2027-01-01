@@ -7,17 +7,17 @@ android {
         applicationId 'com.apuch6691.dgttrainer'
         minSdk 26
         targetSdk 36
-        versionCode 2
-        versionName '0.43.0'
+        versionCode 3
+        versionName '0.44.0'
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         manifestPlaceholders = [displayName: 'DGT Trainer ES/RU']
     }
     buildTypes {
         debug {
             // Preview must coexist with previously installed .dev APK signed by a different CI key.
-            applicationIdSuffix '.preview'
-            versionNameSuffix '-preview'
-            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Preview']
+            applicationIdSuffix '.uxtrial'
+            versionNameSuffix '-uxtrial'
+            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Trial']
         }
         release { minifyEnabled false }
     }
@@ -33,14 +33,18 @@ android {
     }
 }
 
+androidComponents {
+    beforeVariants(selector().withBuildType("release")) { variantBuilder -> variantBuilder.enable = false }
+}
+
 tasks.register('stageDgtAssets', Exec) {
     workingDir rootProject.projectDir
-    commandLine 'node', 'tools/stage-assets.cjs'
+    commandLine 'node', 'tools/ux-stage.cjs'
     inputs.files(fileTree(rootProject.projectDir.parentFile) {
         include '*.js', 'index.html', 'manifest.json', '*.png', '*.svg', 'figures/**'
     })
     inputs.files(fileTree(rootProject.projectDir.toPath().resolve('tools').toFile()) {
-        include '*.js', '*.css', 'stage-assets.cjs', 'design/**'
+        include '*.js', '*.css', 'stage-assets.cjs', 'ux-stage.cjs', 'ux/**', 'design/**'
     })
     outputs.dirs(layout.buildDirectory.dir('generated/dgt-assets'),
                  layout.buildDirectory.dir('generated/dgt-res'))
