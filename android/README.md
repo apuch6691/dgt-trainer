@@ -11,8 +11,7 @@ Android-версия существующего учебного приложе�
 те же вопросы, уроки, варианты, объяснения и иллюстрации; упаковка использует
 SHELL из sw.js и не создаёт вторую базу. Веб-версия не изменяется.
 
-- Предварительный package ID: com.apuch6691.dgttrainer; test APK — .dev (прогресс
-  тестовой и будущей магазинной установок раздельный).
+- Предварительный package ID магазинной версии: com.apuch6691.dgttrainer; текущий preview APK — com.apuch6691.dgttrainer.preview, отдельно от прежних тестовых APK .dev. Прежняя установка и её данные не удаляются, новый preview начинает с отдельного локального хранилища.
 - Android 8.0+ (minSdk 26), compileSdk 36, targetSdk 36, versionName 0.43.0. Переустановка debug APK из разных CI-запусков может требовать удаления предыдущей сборки, если отличаются тестовые ключи. Для будущего обновления и миграции предназначена постоянная подпись владельца.
 - WebViewAssetLoader предоставляет доверенный локальный HTTPS-origin.
   В APK нет разрешения INTERNET, нет удалённого JavaScript, рекламы, аккаунтов
@@ -42,7 +41,7 @@ Debug APK: android/app/build/outputs/apk/debug/app-debug.apk.
 Release bundle: android/app/build/outputs/bundle/release/app-release.aab
 (не подписан до настройки ключа владельца; не загружать в Play Console как есть).
 
-CI на ветке android/initial-0421 собирает debug APK и неподписанный AAB;
+CI на ветке android/initial-0421 собирает preview APK и неподписанный AAB;
 в отдельном этапе предусмотрен инструментальный офлайн-тест Android 16.
 Не хранить ключи подписи, пароли и личные данные в GitHub. До публикации см.
 [карточку готовности Google Play](PLAY_RELEASE.md).

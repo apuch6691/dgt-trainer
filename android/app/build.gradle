@@ -14,9 +14,10 @@ android {
     }
     buildTypes {
         debug {
-            applicationIdSuffix '.dev'
-            versionNameSuffix '-test'
-            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Test']
+            // Preview must coexist with previously installed .dev APK signed by a different CI key.
+            applicationIdSuffix '.preview'
+            versionNameSuffix '-preview'
+            manifestPlaceholders = [displayName: 'DGT Trainer ES/RU Preview']
         }
         release { minifyEnabled false }
     }

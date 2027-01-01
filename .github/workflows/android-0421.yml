@@ -1,9 +1,10 @@
-name: Android 0.43.0 design test build
+name: Android 0.43.0 standalone preview build
 on:
   push:
     branches: [android/initial-0421]
 permissions:
   contents: read
+  actions: read
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -52,16 +53,18 @@ jobs:
       - name: Verify APK signature, target and embedded data
         run: |
           mkdir -p dist-android
-          cp android/app/build/outputs/apk/debug/app-debug.apk dist-android/DGT-Trainer-0.43.0-test.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk dist-android/DGT-Trainer-0.43.0-preview.apk
           cp android/app/build/outputs/bundle/release/app-release.aab dist-android/DGT-Trainer-0.43.0-unsigned.aab
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose dist-android/DGT-Trainer-0.43.0-test.apk
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging dist-android/DGT-Trainer-0.43.0-test.apk
-          unzip -p dist-android/DGT-Trainer-0.43.0-test.apk assets/imported-questions.js | cmp - imported-questions.js
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose dist-android/DGT-Trainer-0.43.0-preview.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging dist-android/DGT-Trainer-0.43.0-preview.apk | tee /tmp/dgt-apk-badging.txt
+          grep -F "package: name='com.apuch6691.dgttrainer.preview'" /tmp/dgt-apk-badging.txt
+          grep -F "application-label:'DGT Trainer ES/RU Preview'" /tmp/dgt-apk-badging.txt
+          unzip -p dist-android/DGT-Trainer-0.43.0-preview.apk assets/imported-questions.js | cmp - imported-questions.js
           unzip -p dist-android/DGT-Trainer-0.43.0-unsigned.aab base/assets/imported-questions.js | cmp - imported-questions.js
           (cd dist-android && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: dgt-android-0430-test-build
+          name: dgt-android-0430-preview-build
           path: dist-android/
           retention-days: 30
   emulator:
@@ -90,6 +93,15 @@ jobs:
           test -e /dev/kvm
           sudo setfacl -m "u:$(id -un):rw" /dev/kvm
           sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
+      - name: Download previous test APK for coexistence check
+        id: previous_apk
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: dgt-android-0421-test-build
+          path: /tmp/dgt-old-test
+          run-id: 53137150983
+          github-token: ${{ github.token }}
       - name: Instrumented offline Android tests
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -103,6 +115,17 @@ jobs:
           script: |
             adb shell svc wifi disable
             adb shell svc data disable
+            if [ -f /tmp/dgt-old-test/DGT-Trainer-0.42.1-test.apk ]; then
+              echo 'Test coexistence with actual previously distributed .dev APK'
+              adb install /tmp/dgt-old-test/DGT-Trainer-0.42.1-test.apk
+              gradle -p android :app:assembleDebug --no-daemon
+              adb install android/app/build/outputs/apk/debug/app-debug.apk
+              adb shell pm list packages | tr -d '\r' | grep -Fx 'package:com.apuch6691.dgttrainer.dev'
+              adb shell pm list packages | tr -d '\r' | grep -Fx 'package:com.apuch6691.dgttrainer.preview'
+              echo 'Both installations coexist'
+            else
+              echo 'Previous artifact unavailable; coexistence not tested on emulator'
+            fi
             gradle -p android :app:connectedDebugAndroidTest --no-daemon
       - uses: actions/upload-artifact@v4
         if: always()
