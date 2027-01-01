@@ -14,6 +14,11 @@
     cancel: () => send('cancel')
   });
   window.dgtAndroidBack = () => {
+    const welcome = document.getElementById('dgt-welcome');
+    if(welcome && !welcome.hidden){
+      document.getElementById('dgt-welcome-start')?.click();
+      return true;
+    }
     // Reuse the web app's own controls so that timer and training semantics stay intact.
     for (const id of ['exit', 'exam-home', 'chapters', 'back']) {
       const button = document.getElementById(id);

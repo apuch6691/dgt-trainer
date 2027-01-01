@@ -50,7 +50,7 @@ public final class MainActivity extends Activity {
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         root = new FrameLayout(this);
-        root.setBackgroundColor(Color.rgb(16, 24, 39));
+        root.setBackgroundColor(Color.rgb(18, 40, 63));
         // Android 15/16 enforce edge-to-edge for target API 36. Keep all controls
         // inside system-bar/cutout insets in portrait and landscape.
         if (Build.VERSION.SDK_INT >= 30) {
@@ -80,7 +80,7 @@ public final class MainActivity extends Activity {
             .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
             .build();
         web = new WebView(this);
-        web.setBackgroundColor(Color.rgb(16,24,39));
+        web.setBackgroundColor(Color.rgb(18,40,63));
         web.setLayoutParams(new FrameLayout.LayoutParams(
             FrameLayout.LayoutParams.MATCH_PARENT,FrameLayout.LayoutParams.MATCH_PARENT));
         WebView.setWebContentsDebuggingEnabled(false);

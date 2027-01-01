@@ -42,6 +42,11 @@ public class OfflineSmokeTest {
         try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)) {
             waitFor(scenario,"isSecureContext && Q.length===1000 && L.length===16 && document.getElementById('start')");
             assertEquals("1000",eval(scenario,"new Set(Q.map(q=>q.id)).size"));
+            waitFor(scenario,"!document.getElementById('dgt-welcome').hidden");
+            click(scenario,"dgt-welcome-start");
+            waitFor(scenario,"document.getElementById('dgt-welcome').hidden && document.querySelector('.dgt-home-photo')?.naturalWidth>0");
+            click(scenario,"dgt-theme");
+            waitFor(scenario,"document.documentElement.dataset.theme==='dark'");
             // A packaged SVG must decode without any network.
             eval(scenario,"location.hash='priority-crossing'");
             waitFor(scenario,"document.querySelector('#diagram')?.naturalWidth>0");
@@ -55,7 +60,7 @@ public class OfflineSmokeTest {
             scenario.onActivity(MainActivity::goBack);
             waitFor(scenario,"document.getElementById('resume-training')");
             scenario.recreate();
-            waitFor(scenario,"document.getElementById('resume-training')");
+            waitFor(scenario,"document.getElementById('resume-training') && document.getElementById('dgt-welcome').hidden && document.documentElement.dataset.theme==='dark'");
             click(scenario,"resume-training");
             waitFor(scenario,"i===1 && score===1 && trainingAnswers[0]===items[0][5]");
             click(scenario,"exit");

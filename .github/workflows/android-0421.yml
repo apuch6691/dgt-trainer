@@ -1,4 +1,4 @@
-name: Android 0.42.1 test build
+name: Android 0.43.0 design test build
 on:
   push:
     branches: [android/initial-0421]
@@ -29,6 +29,22 @@ jobs:
         run: |
           node --test
           node android/tools/stage-assets.cjs
+      - name: Test staged Android UI in mobile Chrome
+        run: |
+          npm install --prefix /tmp/dgt-browser-tools --no-package-lock --no-save playwright@1.62.1
+          export NODE_PATH=/tmp/dgt-browser-tools/node_modules
+          export BROWSER_PATH="$(command -v google-chrome)"
+          test -x "$BROWSER_PATH"
+          mkdir -p dist-design
+          export DGT_SCREENSHOTS="$PWD/dist-design"
+          node android/tools/design-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-0430-design-screens
+          path: dist-design/
+          if-no-files-found: ignore
+          retention-days: 30
       - name: Android SDK 36
         run: sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
       - name: Build native APK, unsigned release bundle and tests
@@ -36,16 +52,16 @@ jobs:
       - name: Verify APK signature, target and embedded data
         run: |
           mkdir -p dist-android
-          cp android/app/build/outputs/apk/debug/app-debug.apk dist-android/DGT-Trainer-0.42.1-test.apk
-          cp android/app/build/outputs/bundle/release/app-release.aab dist-android/DGT-Trainer-0.42.1-unsigned.aab
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose dist-android/DGT-Trainer-0.42.1-test.apk
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging dist-android/DGT-Trainer-0.42.1-test.apk
-          unzip -p dist-android/DGT-Trainer-0.42.1-test.apk assets/imported-questions.js | cmp - imported-questions.js
-          unzip -p dist-android/DGT-Trainer-0.42.1-unsigned.aab base/assets/imported-questions.js | cmp - imported-questions.js
+          cp android/app/build/outputs/apk/debug/app-debug.apk dist-android/DGT-Trainer-0.43.0-test.apk
+          cp android/app/build/outputs/bundle/release/app-release.aab dist-android/DGT-Trainer-0.43.0-unsigned.aab
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose dist-android/DGT-Trainer-0.43.0-test.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging dist-android/DGT-Trainer-0.43.0-test.apk
+          unzip -p dist-android/DGT-Trainer-0.43.0-test.apk assets/imported-questions.js | cmp - imported-questions.js
+          unzip -p dist-android/DGT-Trainer-0.43.0-unsigned.aab base/assets/imported-questions.js | cmp - imported-questions.js
           (cd dist-android && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: dgt-android-0421-test-build
+          name: dgt-android-0430-test-build
           path: dist-android/
           retention-days: 30
   emulator:
@@ -69,21 +85,25 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.13'
-      - name: Android SDK and emulator
+      - name: Enable KVM
         run: |
-          sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools" "emulator" "system-images;android-36;google_apis;x86_64"
-          if ! test -r /dev/kvm || ! test -w /dev/kvm; then
-            sudo setfacl -m "u:$(id -un):rw" /dev/kvm
-          fi
-          echo no | avdmanager create avd -n dgt-api36 -k "system-images;android-36;google_apis;x86_64" --force
-          nohup "$ANDROID_HOME/emulator/emulator" -avd dgt-api36 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot > /tmp/dgt-emulator.log 2>&1 &
-          adb wait-for-device
-          timeout 240 bash -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 3; done'
-          adb shell input keyevent 82
-          adb shell svc wifi disable
-          adb shell svc data disable
+          test -e /dev/kvm
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
       - name: Instrumented offline Android tests
-        run: gradle -p android :app:connectedDebugAndroidTest --no-daemon
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          emulator-boot-timeout: 240
+          emulator-options: -no-snapshot -no-window -gpu swiftshader -noaudio -no-boot-anim -camera-back none -camera-front none
+          disable-animations: true
+          script: |
+            adb shell svc wifi disable
+            adb shell svc data disable
+            gradle -p android :app:connectedDebugAndroidTest --no-daemon
       - uses: actions/upload-artifact@v4
         if: always()
         with:
